@@ -1691,7 +1691,7 @@ window.MODELS=[
 "what": "11-yard/pull-up-bar",
 "name": "Pull up bar",
 "place": "Yard",
-"status": "review",
+"status": "fixing",
 "pr": "",
 "triangles": [
 1276,
@@ -8508,7 +8508,7 @@ window.MODELS=[
 "what": "9-security-and-visitors/police-bench",
 "name": "Police bench",
 "place": "Security and visitors",
-"status": "review",
+"status": "fixing",
 "pr": "",
 "triangles": [
 1028,
@@ -8517,19 +8517,19 @@ window.MODELS=[
 120
 ],
 "note": "Your feedback: the carvings are drawn stroke by stroke as their own texture, no font. The previous texture is kept.",
-"rev": "c6dd95d8cc",
-"updated": "2026-12-24T03:57Z",
-"thumb": "pics/9-security-and-visitors/police-bench/latest_front.webp?c6dd95d8cc",
+"rev": "41a5c4448d",
+"updated": "2026-12-24T04:49Z",
+"thumb": "pics/9-security-and-visitors/police-bench/latest_front.webp?41a5c4448d",
 "proof": [
 {
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/original_front.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/original_front.webp?41a5c4448d",
 "t": "Original"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/latest_front.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/latest_front.webp?41a5c4448d",
 "t": "New"
 }
 ]
@@ -8538,11 +8538,11 @@ window.MODELS=[
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/original_back.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/original_back.webp?41a5c4448d",
 "t": "Original"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/latest_back.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/latest_back.webp?41a5c4448d",
 "t": "New"
 }
 ]
@@ -8551,11 +8551,11 @@ window.MODELS=[
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/original_side.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/original_side.webp?41a5c4448d",
 "t": "Original"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/latest_side.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/latest_side.webp?41a5c4448d",
 "t": "New"
 }
 ]
@@ -8564,7 +8564,7 @@ window.MODELS=[
 "t": "Close-up: end",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/end.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/end.webp?41a5c4448d",
 "t": ""
 }
 ]
@@ -8573,7 +8573,7 @@ window.MODELS=[
 "t": "Close-up: seat",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/seat.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/seat.webp?41a5c4448d",
 "t": ""
 }
 ]
@@ -8582,7 +8582,7 @@ window.MODELS=[
 "t": "Close-up: middle",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/middle.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/middle.webp?41a5c4448d",
 "t": ""
 }
 ]
@@ -8591,19 +8591,19 @@ window.MODELS=[
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/latest_front.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/latest_front.webp?41a5c4448d",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod1_front.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/lod1_front.webp?41a5c4448d",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod2_front.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/lod2_front.webp?41a5c4448d",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod3_front.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/lod3_front.webp?41a5c4448d",
 "t": "Level 3"
 }
 ]
@@ -8612,19 +8612,19 @@ window.MODELS=[
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/wire0_front.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/wire0_front.webp?41a5c4448d",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire1_front.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/wire1_front.webp?41a5c4448d",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire2_front.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/wire2_front.webp?41a5c4448d",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire3_front.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/wire3_front.webp?41a5c4448d",
 "t": "Level 3"
 }
 ]
@@ -8633,19 +8633,19 @@ window.MODELS=[
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/latest_back.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/latest_back.webp?41a5c4448d",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod1_back.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/lod1_back.webp?41a5c4448d",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod2_back.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/lod2_back.webp?41a5c4448d",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod3_back.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/lod3_back.webp?41a5c4448d",
 "t": "Level 3"
 }
 ]
@@ -8654,19 +8654,19 @@ window.MODELS=[
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/wire0_back.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/wire0_back.webp?41a5c4448d",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire1_back.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/wire1_back.webp?41a5c4448d",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire2_back.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/wire2_back.webp?41a5c4448d",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire3_back.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/wire3_back.webp?41a5c4448d",
 "t": "Level 3"
 }
 ]
@@ -8675,19 +8675,19 @@ window.MODELS=[
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/latest_side.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/latest_side.webp?41a5c4448d",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod1_side.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/lod1_side.webp?41a5c4448d",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod2_side.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/lod2_side.webp?41a5c4448d",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod3_side.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/lod3_side.webp?41a5c4448d",
 "t": "Level 3"
 }
 ]
@@ -8696,19 +8696,19 @@ window.MODELS=[
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/wire0_side.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/wire0_side.webp?41a5c4448d",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire1_side.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/wire1_side.webp?41a5c4448d",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire2_side.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/wire2_side.webp?41a5c4448d",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire3_side.webp?c6dd95d8cc",
+"u": "pics/9-security-and-visitors/police-bench/wire3_side.webp?41a5c4448d",
 "t": "Level 3"
 }
 ]
