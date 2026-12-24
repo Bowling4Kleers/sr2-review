@@ -2649,6 +2649,312 @@
 ]
 },
 {
+"what": "11-yard/tower-door",
+"name": "Tower door",
+"place": "Yard",
+"status": "review",
+"pr": "",
+"triangles": [
+2828,
+1024,
+542,
+138
+],
+"note": "New. In the game this is a hatch in the ceiling of the prison tower, seen only from below, so look at the underside pictures first. Frame profile, molding, the width of all eight planks and their tones follow the game's texture. Not in the game's model: two strap hinges, a pull handle and nails, all inside the recess so the outline stays the same, and two battens on the hidden upper side.",
+"rev": "afb9276ee1",
+"updated": "2026-12-24T08:36Z",
+"thumb": "pics/11-yard/tower-door/latest_front.webp?afb9276ee1",
+"proof": [
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/11-yard/tower-door/original_front.webp?afb9276ee1",
+"t": "Original"
+},
+{
+"u": "pics/11-yard/tower-door/latest_front.webp?afb9276ee1",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/11-yard/tower-door/original_side.webp?afb9276ee1",
+"t": "Original"
+},
+{
+"u": "pics/11-yard/tower-door/latest_side.webp?afb9276ee1",
+"t": "New"
+}
+]
+},
+{
+"t": "Under, original and new",
+"im": [
+{
+"u": "pics/11-yard/tower-door/original_under.webp?afb9276ee1",
+"t": "Original"
+},
+{
+"u": "pics/11-yard/tower-door/latest_under.webp?afb9276ee1",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: strap",
+"im": [
+{
+"u": "pics/11-yard/tower-door/strap.webp?afb9276ee1",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: pull",
+"im": [
+{
+"u": "pics/11-yard/tower-door/pull.webp?afb9276ee1",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "pics/11-yard/tower-door/corner.webp?afb9276ee1",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: knots",
+"im": [
+{
+"u": "pics/11-yard/tower-door/knots.webp?afb9276ee1",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: above",
+"im": [
+{
+"u": "pics/11-yard/tower-door/above.webp?afb9276ee1",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/11-yard/tower-door/latest_front.webp?afb9276ee1",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/tower-door/lod1_front.webp?afb9276ee1",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/tower-door/lod2_front.webp?afb9276ee1",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/tower-door/lod3_front.webp?afb9276ee1",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/11-yard/tower-door/wire0_front.webp?afb9276ee1",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/tower-door/wire1_front.webp?afb9276ee1",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/tower-door/wire2_front.webp?afb9276ee1",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/tower-door/wire3_front.webp?afb9276ee1",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/11-yard/tower-door/latest_side.webp?afb9276ee1",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/tower-door/lod1_side.webp?afb9276ee1",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/tower-door/lod2_side.webp?afb9276ee1",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/tower-door/lod3_side.webp?afb9276ee1",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/11-yard/tower-door/wire0_side.webp?afb9276ee1",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/tower-door/wire1_side.webp?afb9276ee1",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/tower-door/wire2_side.webp?afb9276ee1",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/tower-door/wire3_side.webp?afb9276ee1",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, levels of detail, near to far",
+"im": [
+{
+"u": "pics/11-yard/tower-door/latest_under.webp?afb9276ee1",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/tower-door/lod1_under.webp?afb9276ee1",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/tower-door/lod2_under.webp?afb9276ee1",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/tower-door/lod3_under.webp?afb9276ee1",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, wireframes, near to far",
+"im": [
+{
+"u": "pics/11-yard/tower-door/wire0_under.webp?afb9276ee1",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/tower-door/wire1_under.webp?afb9276ee1",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/tower-door/wire2_under.webp?afb9276ee1",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/tower-door/wire3_under.webp?afb9276ee1",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Tower door",
+"page": "https://www.istockphoto.com/photos/rusty-barn-door-hinge",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Tower door",
+"page": "https://www.alamy.com/stock-photo/trap-door.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Tower door",
+"page": "https://www.dreamstime.com/heavy-rusty-iron-door-knocker-ring-front-rectangular-plate-weathered-grained-massive-old-wooden-entrance-castle-image240234384",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Tower door",
+"page": "https://www.alamy.com/stock-photo/iron-strap-hinge.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Tower door",
+"page": "https://www.alamy.com/old-door-made-of-wooden-planks-with-iron-hinges-and-locks-beautiful-wood-textures-image601086981.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Tower door",
+"page": "https://www.alamy.com/stock-photo/trap-door.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Tower door",
+"page": "https://mromavolley.com/floor-trap-door-hinges/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Tower door",
+"page": "https://uk.pinterest.com/pin/hinges-for-trap-door-in-floor--281543718800961/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Tower door",
+"page": "https://www.etsy.com/listing/1732916589/custom-hatch-door-for-easy-cellar-and",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Tower door",
+"page": "https://www.shutterstock.com/search/trap-door",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Tower door",
+"page": "https://www.pinterest.com/pin/trapdoor-pull--356206651774760391/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Tower door",
+"page": "https://commons.wikimedia.org/wiki/File:Eschenheimer-Turm_Falltuer_02122009.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Eschenheimer-Turm_Falltuer_02122009.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Eschenheimer-Turm_Falltuer_02122009.JPG"
+}
+]
+},
+{
+"t": "Tower door",
+"page": "https://commons.wikimedia.org/wiki/File:Pfk_%C3%9Cbelbach_Zugang_Beinhaus_01.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Pfk_%C3%9Cbelbach_Zugang_Beinhaus_01.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Pfk_%C3%9Cbelbach_Zugang_Beinhaus_01.jpg"
+}
+]
+}
+]
+},
+{
 "what": "11-yard/wooden-barrel",
 "name": "Wooden barrel",
 "place": "Yard",
