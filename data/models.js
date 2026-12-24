@@ -6169,7 +6169,7 @@ window.MODELS=[
 523,
 341
 ],
-"note": "Your feedback: the grating becomes dark iron.",
+"note": "Your feedback: the ten cross bars of the grating are now dark gray iron with a little rust. The rest is unchanged.",
 "rev": "4ee2c7a771",
 "updated": "2026-12-24T20:59Z",
 "thumb": "pics/8-cell-block/ceiling-light-box/latest_front.webp?4ee2c7a771",
