@@ -4069,6 +4069,248 @@
 ]
 },
 {
+"what": "12-staff-and-kitchen/wooden-desk",
+"name": "Wooden desk",
+"place": "Staff and kitchen",
+"status": "review",
+"pr": "",
+"triangles": [
+5258,
+1266,
+492,
+242
+],
+"note": "New. Grey steel desk with a cherry laminate top. Pulls under the label frames are added; the game's desk has only frames and latches. Label cards are blank.",
+"rev": "46562adce5",
+"updated": "2026-12-24T05:45Z",
+"thumb": "pics/12-staff-and-kitchen/wooden-desk/latest_front.webp?46562adce5",
+"proof": [
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/original_front.webp?46562adce5",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/latest_front.webp?46562adce5",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/original_back.webp?46562adce5",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/latest_back.webp?46562adce5",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/original_side.webp?46562adce5",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/latest_side.webp?46562adce5",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: drawers",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/drawers.webp?46562adce5",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: hardware",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/hardware.webp?46562adce5",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: middle",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/middle.webp?46562adce5",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/corner.webp?46562adce5",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/latest_front.webp?46562adce5",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/lod1_front.webp?46562adce5",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/lod2_front.webp?46562adce5",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/lod3_front.webp?46562adce5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/wire0_front.webp?46562adce5",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/wire1_front.webp?46562adce5",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/wire2_front.webp?46562adce5",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/wire3_front.webp?46562adce5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/latest_back.webp?46562adce5",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/lod1_back.webp?46562adce5",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/lod2_back.webp?46562adce5",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/lod3_back.webp?46562adce5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/wire0_back.webp?46562adce5",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/wire1_back.webp?46562adce5",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/wire2_back.webp?46562adce5",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/wire3_back.webp?46562adce5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/latest_side.webp?46562adce5",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/lod1_side.webp?46562adce5",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/lod2_side.webp?46562adce5",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/lod3_side.webp?46562adce5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/wire0_side.webp?46562adce5",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/wire1_side.webp?46562adce5",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/wire2_side.webp?46562adce5",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/wire3_side.webp?46562adce5",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Wooden desk",
+"page": "https://commons.wikimedia.org/wiki/File:ASE_file_cabinet.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/ASE_file_cabinet.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/ASE_file_cabinet.JPG"
+}
+]
+},
+{
+"t": "Wooden desk",
+"page": "https://commons.wikimedia.org/wiki/File:Daniel_Ellsberg_psychiatrist_filing_cabinet.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel_Ellsberg_psychiatrist_filing_cabinet.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel_Ellsberg_psychiatrist_filing_cabinet.jpg"
+}
+]
+}
+]
+},
+{
 "what": "14-docks/ground-light-inset",
 "name": "Ground light inset",
 "place": "Docks",
