@@ -10367,16 +10367,16 @@ window.MODELS=[
 1390,
 586
 ],
-"note": "",
-"rev": "6e001f8a39",
-"updated": "2026-12-24T20:29Z",
-"thumb": "pics/18-coal-tunnel/coal-cart/latest_front.webp?6e001f8a39",
+"note": "New. Same size, slopes, load height and place as the old cart. New: riveted corner angles and seam straps, rivets on the rim and the lower band, a load of real crushed stone with loose broken stones on top, and four small castors with round wheels, axles and brackets. Worn red-brown primer with rust in the old colors. No text or numbers, as on the old one. The plan's large rail wheels are left out, because the old model has four small castors.",
+"rev": "9242b86ee6",
+"updated": "2026-12-24T20:36Z",
+"thumb": "pics/18-coal-tunnel/coal-cart/latest_front.webp?9242b86ee6",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/18-coal-tunnel/coal-cart/sheet-look.webp?a670c16cd7",
+"u": "pics/18-coal-tunnel/coal-cart/sheet-look.webp?05172b7154",
 "t": ""
 }
 ]
@@ -10385,7 +10385,7 @@ window.MODELS=[
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/18-coal-tunnel/coal-cart/sheet-all.webp?ff03169cfe",
+"u": "pics/18-coal-tunnel/coal-cart/sheet-all.webp?d494c43d60",
 "t": ""
 }
 ]
@@ -10394,11 +10394,11 @@ window.MODELS=[
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/18-coal-tunnel/coal-cart/original_front.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/original_front.webp?9242b86ee6",
 "t": "Original"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/latest_front.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/latest_front.webp?9242b86ee6",
 "t": "New"
 }
 ]
@@ -10407,11 +10407,11 @@ window.MODELS=[
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/18-coal-tunnel/coal-cart/original_side.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/original_side.webp?9242b86ee6",
 "t": "Original"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/latest_side.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/latest_side.webp?9242b86ee6",
 "t": "New"
 }
 ]
@@ -10420,11 +10420,11 @@ window.MODELS=[
 "t": "Top, original and new",
 "im": [
 {
-"u": "pics/18-coal-tunnel/coal-cart/original_top.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/original_top.webp?9242b86ee6",
 "t": "Original"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/latest_top.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/latest_top.webp?9242b86ee6",
 "t": "New"
 }
 ]
@@ -10433,11 +10433,11 @@ window.MODELS=[
 "t": "Under, original and new",
 "im": [
 {
-"u": "pics/18-coal-tunnel/coal-cart/original_under.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/original_under.webp?9242b86ee6",
 "t": "Original"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/latest_under.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/latest_under.webp?9242b86ee6",
 "t": "New"
 }
 ]
@@ -10446,7 +10446,7 @@ window.MODELS=[
 "t": "Close-up: corner",
 "im": [
 {
-"u": "pics/18-coal-tunnel/coal-cart/corner.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/corner.webp?9242b86ee6",
 "t": ""
 }
 ]
@@ -10455,7 +10455,7 @@ window.MODELS=[
 "t": "Close-up: ledge",
 "im": [
 {
-"u": "pics/18-coal-tunnel/coal-cart/ledge.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/ledge.webp?9242b86ee6",
 "t": ""
 }
 ]
@@ -10464,7 +10464,7 @@ window.MODELS=[
 "t": "Close-up: heap",
 "im": [
 {
-"u": "pics/18-coal-tunnel/coal-cart/heap.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/heap.webp?9242b86ee6",
 "t": ""
 }
 ]
@@ -10473,7 +10473,7 @@ window.MODELS=[
 "t": "Close-up: castor",
 "im": [
 {
-"u": "pics/18-coal-tunnel/coal-cart/castor.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/castor.webp?9242b86ee6",
 "t": ""
 }
 ]
@@ -10482,19 +10482,19 @@ window.MODELS=[
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/18-coal-tunnel/coal-cart/latest_front.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/latest_front.webp?9242b86ee6",
 "t": "Level 0"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/lod1_front.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/lod1_front.webp?9242b86ee6",
 "t": "Level 1"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/lod2_front.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/lod2_front.webp?9242b86ee6",
 "t": "Level 2"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/lod3_front.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/lod3_front.webp?9242b86ee6",
 "t": "Level 3"
 }
 ]
@@ -10503,19 +10503,19 @@ window.MODELS=[
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/18-coal-tunnel/coal-cart/wire0_front.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/wire0_front.webp?9242b86ee6",
 "t": "Level 0"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/wire1_front.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/wire1_front.webp?9242b86ee6",
 "t": "Level 1"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/wire2_front.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/wire2_front.webp?9242b86ee6",
 "t": "Level 2"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/wire3_front.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/wire3_front.webp?9242b86ee6",
 "t": "Level 3"
 }
 ]
@@ -10524,19 +10524,19 @@ window.MODELS=[
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/18-coal-tunnel/coal-cart/latest_side.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/latest_side.webp?9242b86ee6",
 "t": "Level 0"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/lod1_side.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/lod1_side.webp?9242b86ee6",
 "t": "Level 1"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/lod2_side.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/lod2_side.webp?9242b86ee6",
 "t": "Level 2"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/lod3_side.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/lod3_side.webp?9242b86ee6",
 "t": "Level 3"
 }
 ]
@@ -10545,19 +10545,19 @@ window.MODELS=[
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/18-coal-tunnel/coal-cart/wire0_side.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/wire0_side.webp?9242b86ee6",
 "t": "Level 0"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/wire1_side.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/wire1_side.webp?9242b86ee6",
 "t": "Level 1"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/wire2_side.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/wire2_side.webp?9242b86ee6",
 "t": "Level 2"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/wire3_side.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/wire3_side.webp?9242b86ee6",
 "t": "Level 3"
 }
 ]
@@ -10566,19 +10566,19 @@ window.MODELS=[
 "t": "Top, levels of detail, near to far",
 "im": [
 {
-"u": "pics/18-coal-tunnel/coal-cart/latest_top.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/latest_top.webp?9242b86ee6",
 "t": "Level 0"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/lod1_top.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/lod1_top.webp?9242b86ee6",
 "t": "Level 1"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/lod2_top.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/lod2_top.webp?9242b86ee6",
 "t": "Level 2"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/lod3_top.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/lod3_top.webp?9242b86ee6",
 "t": "Level 3"
 }
 ]
@@ -10587,19 +10587,19 @@ window.MODELS=[
 "t": "Top, wireframes, near to far",
 "im": [
 {
-"u": "pics/18-coal-tunnel/coal-cart/wire0_top.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/wire0_top.webp?9242b86ee6",
 "t": "Level 0"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/wire1_top.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/wire1_top.webp?9242b86ee6",
 "t": "Level 1"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/wire2_top.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/wire2_top.webp?9242b86ee6",
 "t": "Level 2"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/wire3_top.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/wire3_top.webp?9242b86ee6",
 "t": "Level 3"
 }
 ]
@@ -10608,19 +10608,19 @@ window.MODELS=[
 "t": "Under, levels of detail, near to far",
 "im": [
 {
-"u": "pics/18-coal-tunnel/coal-cart/latest_under.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/latest_under.webp?9242b86ee6",
 "t": "Level 0"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/lod1_under.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/lod1_under.webp?9242b86ee6",
 "t": "Level 1"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/lod2_under.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/lod2_under.webp?9242b86ee6",
 "t": "Level 2"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/lod3_under.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/lod3_under.webp?9242b86ee6",
 "t": "Level 3"
 }
 ]
@@ -10629,19 +10629,19 @@ window.MODELS=[
 "t": "Under, wireframes, near to far",
 "im": [
 {
-"u": "pics/18-coal-tunnel/coal-cart/wire0_under.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/wire0_under.webp?9242b86ee6",
 "t": "Level 0"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/wire1_under.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/wire1_under.webp?9242b86ee6",
 "t": "Level 1"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/wire2_under.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/wire2_under.webp?9242b86ee6",
 "t": "Level 2"
 },
 {
-"u": "pics/18-coal-tunnel/coal-cart/wire3_under.webp?6e001f8a39",
+"u": "pics/18-coal-tunnel/coal-cart/wire3_under.webp?9242b86ee6",
 "t": "Level 3"
 }
 ]
@@ -11131,7 +11131,7 @@ window.MODELS=[
 "what": "18-coal-tunnel/tunnel-gate",
 "name": "Tunnel gate",
 "place": "Coal tunnel",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
 7594,
@@ -11139,7 +11139,7 @@ window.MODELS=[
 510,
 298
 ],
-"note": "New. Shape is ready; white patches on the upper bars are being repainted.",
+"note": "New. Same size, slopes, bends and colors as the original: a rusty arched gate, broken open at the right post. New: a truly round arch, rounded bar edges, smooth bends in the lock bar and the upright beside it, rivets on both sides of every crossing, welded corners. Brown rust with gray-brown iron where it is thin, darker damp patches, a little dust on the ledges.",
 "rev": "62ecdfeddc",
 "updated": "2026-12-24T20:01Z",
 "thumb": "pics/18-coal-tunnel/tunnel-gate/latest_front.webp?62ecdfeddc",
