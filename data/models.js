@@ -5435,6 +5435,277 @@ window.MODELS=[
 ]
 },
 {
+"what": "14-docks/concrete-and-construction-dumpster",
+"name": "Concrete and construction dumpster",
+"place": "Docks",
+"status": "review",
+"pr": "",
+"triangles": [
+1366,
+740,
+240,
+234
+],
+"note": "New. Outline, rim, brown bars, patch plate, truck pocket and floor channels follow the old model. New are pressed steel ribs (the game only painted them), a weld round the patch and a crust of dried cement on the floor. Dark blue and brown as in the game, with small paint chips and cement splashes. No lettering. From the third level on the ribs are painted only.",
+"rev": "9b0f1a28ed",
+"updated": "2026-12-24T10:48Z",
+"thumb": "pics/14-docks/concrete-and-construction-dumpster/latest_front.webp?9b0f1a28ed",
+"proof": [
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/original_front.webp?9b0f1a28ed",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/latest_front.webp?9b0f1a28ed",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/original_side.webp?9b0f1a28ed",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/latest_side.webp?9b0f1a28ed",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/original_top.webp?9b0f1a28ed",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/latest_top.webp?9b0f1a28ed",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: patch",
+"im": [
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/patch.webp?9b0f1a28ed",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: pocket",
+"im": [
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/pocket.webp?9b0f1a28ed",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: ribs",
+"im": [
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/ribs.webp?9b0f1a28ed",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: inside",
+"im": [
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/inside.webp?9b0f1a28ed",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: lip",
+"im": [
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/lip.webp?9b0f1a28ed",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/latest_front.webp?9b0f1a28ed",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/lod1_front.webp?9b0f1a28ed",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/lod2_front.webp?9b0f1a28ed",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/lod3_front.webp?9b0f1a28ed",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/wire0_front.webp?9b0f1a28ed",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/wire1_front.webp?9b0f1a28ed",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/wire2_front.webp?9b0f1a28ed",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/wire3_front.webp?9b0f1a28ed",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/latest_side.webp?9b0f1a28ed",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/lod1_side.webp?9b0f1a28ed",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/lod2_side.webp?9b0f1a28ed",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/lod3_side.webp?9b0f1a28ed",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/wire0_side.webp?9b0f1a28ed",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/wire1_side.webp?9b0f1a28ed",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/wire2_side.webp?9b0f1a28ed",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/wire3_side.webp?9b0f1a28ed",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/latest_top.webp?9b0f1a28ed",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/lod1_top.webp?9b0f1a28ed",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/lod2_top.webp?9b0f1a28ed",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/lod3_top.webp?9b0f1a28ed",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/wire0_top.webp?9b0f1a28ed",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/wire1_top.webp?9b0f1a28ed",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/wire2_top.webp?9b0f1a28ed",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/wire3_top.webp?9b0f1a28ed",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Concrete and construction dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:Skip.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Skip.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Skip.JPG"
+}
+]
+},
+{
+"t": "Concrete and construction dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:Fort_8_rawelin_under_construction,_august_2026_(7).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Fort_8_rawelin_under_construction%2C_august_2026_%287%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Fort_8_rawelin_under_construction%2C_august_2026_%287%29.jpg"
+}
+]
+},
+{
+"t": "Concrete and construction dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:Blue_yellow_skip.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_yellow_skip.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_yellow_skip.jpg"
+}
+]
+},
+{
+"t": "Concrete and construction dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:Roll-Off.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Roll-Off.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Roll-Off.jpg"
+}
+]
+}
+]
+},
+{
 "what": "14-docks/dock-railing",
 "name": "Dock railing",
 "place": "Docks",
