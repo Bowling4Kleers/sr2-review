@@ -5967,6 +5967,366 @@
 ]
 },
 {
+"what": "19-cell-block-building/broken-drop-ladder",
+"name": "Broken drop ladder",
+"place": "Cell block building",
+"status": "review",
+"pr": "",
+"triangles": [
+3528,
+1756,
+784,
+340
+],
+"note": "New. Same size and place as the old ladder, with every bend, lean and broken rung where it was. New: rails of real angle iron, hollow sleeves and sliding tubes, ragged torn rung ends, riveted rung feet, bolts and packing pieces between rail and sleeve, T-shaped lugs. Galvanized gray with brown rust specks in the old colors, more rust at torn ends and rivets. No text or numbers.",
+"rev": "20697ec536",
+"updated": "2026-12-24T21:08Z",
+"thumb": "pics/19-cell-block-building/broken-drop-ladder/latest_front.webp?20697ec536",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/sheet-look.webp?e837f8b451",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/sheet-all.webp?0f1a37178a",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/original_front.webp?20697ec536",
+"t": "Original"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/latest_front.webp?20697ec536",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/original_back.webp?20697ec536",
+"t": "Original"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/latest_back.webp?20697ec536",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/original_side.webp?20697ec536",
+"t": "Original"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/latest_side.webp?20697ec536",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/original_top.webp?20697ec536",
+"t": "Original"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/latest_top.webp?20697ec536",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: sleeve",
+"im": [
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/sleeve.webp?20697ec536",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rungs",
+"im": [
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/rungs.webp?20697ec536",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: torn",
+"im": [
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/torn.webp?20697ec536",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: lug",
+"im": [
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/lug.webp?20697ec536",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/latest_front.webp?20697ec536",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/lod1_front.webp?20697ec536",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/lod2_front.webp?20697ec536",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/lod3_front.webp?20697ec536",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/wire0_front.webp?20697ec536",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/wire1_front.webp?20697ec536",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/wire2_front.webp?20697ec536",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/wire3_front.webp?20697ec536",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/latest_back.webp?20697ec536",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/lod1_back.webp?20697ec536",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/lod2_back.webp?20697ec536",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/lod3_back.webp?20697ec536",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/wire0_back.webp?20697ec536",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/wire1_back.webp?20697ec536",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/wire2_back.webp?20697ec536",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/wire3_back.webp?20697ec536",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/latest_side.webp?20697ec536",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/lod1_side.webp?20697ec536",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/lod2_side.webp?20697ec536",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/lod3_side.webp?20697ec536",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/wire0_side.webp?20697ec536",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/wire1_side.webp?20697ec536",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/wire2_side.webp?20697ec536",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/wire3_side.webp?20697ec536",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/latest_top.webp?20697ec536",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/lod1_top.webp?20697ec536",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/lod2_top.webp?20697ec536",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/lod3_top.webp?20697ec536",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/wire0_top.webp?20697ec536",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/wire1_top.webp?20697ec536",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/wire2_top.webp?20697ec536",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/broken-drop-ladder/wire3_top.webp?20697ec536",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Fire escape",
+"page": "https://commons.wikimedia.org/wiki/File:Fire-escape-New-York-September-2014.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Fire-escape-New-York-September-2014.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Fire-escape-New-York-September-2014.jpg"
+}
+]
+},
+{
+"t": "Fire escape",
+"page": "https://commons.wikimedia.org/wiki/File:Feuerleiter_in_Manhattan_001.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Feuerleiter_in_Manhattan_001.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Feuerleiter_in_Manhattan_001.JPG"
+}
+]
+},
+{
+"t": "Coal pipes",
+"page": "https://commons.wikimedia.org/wiki/File:BG_Nagle_23.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/BG_Nagle_23.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/BG_Nagle_23.jpg"
+}
+]
+},
+{
+"t": "Tunnel gate",
+"page": "https://commons.wikimedia.org/wiki/File:The_Fix_(186287877).jpeg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Fix_%28186287877%29.jpeg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Fix_%28186287877%29.jpeg"
+}
+]
+},
+{
+"t": "Steel window",
+"page": "https://www.nps.gov/orgs/1739/upload/preservation-brief-13-steel-windows.pdf",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Support beams",
+"page": "https://commons.wikimedia.org/wiki/File:I-beam_raw_material_at_WP_Welding_1.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/I-beam_raw_material_at_WP_Welding_1.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/I-beam_raw_material_at_WP_Welding_1.jpg"
+}
+]
+},
+{
+"t": "Coal cart",
+"page": "https://commons.wikimedia.org/wiki/File:Klinknagel_Waalbrug_Nijmegen_-_Vrijheidsmuseum_Groesbeek_1.2.1408_0001.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Klinknagel_Waalbrug_Nijmegen_-_Vrijheidsmuseum_Groesbeek_1.2.1408_0001.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Klinknagel_Waalbrug_Nijmegen_-_Vrijheidsmuseum_Groesbeek_1.2.1408_0001.jpg"
+}
+]
+}
+]
+},
+{
 "what": "37-police-rooms-and-science-museum/orange-traffic-cone",
 "name": "Orange traffic cone",
 "place": "Police rooms and science museum",
