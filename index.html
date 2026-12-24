@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>SR2 model review</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23e0a81c' d='M1 1h6v6H1z'/%3E%3Cpath fill='%236d756f' d='M9 1h6v6H9zM1 9h6v6H1zM9 9h6v6H9z'/%3E%3C/svg%3E">
+<style>
+:root{--ground:#1b1c1c;--raised:#252726;--line:#3b3e3c;--edge:#565a57;--text:#e9e7e0;--soft:#aeb0a8;--enamel:#e0a81c;--ink:#201800;--fixes:#d07a40;--claimed:#58a6c7;--done:#7fae6a;--head:"Bahnschrift","DIN Alternate","Roboto Condensed","Arial Narrow",sans-serif;--body:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+*{box-sizing:border-box}html{color-scheme:dark;scrollbar-gutter:stable}
+body{margin:0;background:var(--ground);color:var(--text);font:16px/1.5 var(--body)}
+.wrap{max-width:1280px;margin:0 auto;padding:0 28px}
+h1,h2{font-family:var(--head);font-weight:600;line-height:1.1;margin:0}
+h1{font-size:clamp(1.8rem,3vw,2.5rem)}h2{font-size:1.35rem;overflow-wrap:anywhere}
+p{margin:0}a{color:var(--enamel);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--enamel);outline-offset:2px}
+.soft{color:var(--soft)}
+header.wrap{padding-top:32px;padding-bottom:20px}header p{color:var(--soft);margin-top:8px;max-width:70ch}
+.bar{position:sticky;top:0;z-index:5;background:var(--ground);border-block:1px solid var(--line)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:10px;padding-top:12px;padding-bottom:12px}
+input,select,textarea{font:inherit;color:var(--text);background:var(--raised);border:1px solid var(--edge);border-radius:4px;padding:10px 12px;min-width:0}
+input{flex:1 1 220px}
+.b{font:600 1rem/1.1 var(--head);padding:13px 16px;border-radius:4px;border:1px solid var(--edge);color:var(--text);background:none;cursor:pointer;min-height:44px}
+.b:hover{border-color:var(--soft)}.b.go{background:var(--enamel);border-color:var(--enamel);color:var(--ink)}.b.go:hover{background:#f3c552}.b:disabled{opacity:.45;cursor:default}
+.row{display:grid;grid-template-columns:220px minmax(0,1fr) minmax(260px,360px);gap:8px 26px;padding:24px 0;border-bottom:1px solid var(--line);align-items:start}
+.thumb{all:unset;cursor:pointer;display:block;aspect-ratio:4/3;background:#cfd0cd;border-radius:4px;overflow:hidden}.thumb:focus-visible{outline:3px solid var(--enamel);outline-offset:3px}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.st{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin:6px 0;color:var(--soft);font-size:.95rem}
+i.d{width:12px;height:12px;border-radius:2px;background:var(--c);flex:none}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.note{font-size:.95rem;margin-top:6px;max-width:62ch}
+.fb{display:flex;flex-direction:column;gap:10px}.fb textarea{width:100%;min-height:92px;resize:vertical}.fb label{font:600 1rem var(--head)}
+.mine{border:1px solid var(--line);border-radius:4px;padding:10px 12px;font-size:.95rem;white-space:pre-wrap;overflow-wrap:anywhere;margin-top:10px;max-width:62ch}
+dialog{color:var(--text);background:var(--ground);border:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none}
+dialog[open]{display:flex;flex-direction:column}
+.dh{display:flex;gap:14px;justify-content:space-between;align-items:center;padding:12px 18px;border-bottom:1px solid var(--line)}
+.dh p{font-size:.95rem;color:var(--soft)}
+#stage{flex:1;min-height:0;display:grid;gap:8px;padding:10px;touch-action:pan-y pinch-zoom}
+#stage[data-n="2"]{grid-template-columns:1fr 1fr}#stage[data-n="4"]{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
+#stage figure{margin:0;min-height:0;min-width:0;display:flex;flex-direction:column}
+#stage figcaption{text-align:center;font-size:.95rem;color:var(--soft);padding:2px 0 4px}
+#stage a.im{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
+#stage img{max-width:100%;max-height:100%;object-fit:contain}
+.msg{align-self:center;justify-self:center;text-align:center;max-width:46ch;padding:20px}
+.df{display:flex;gap:10px;justify-content:space-between;align-items:center;padding:12px 18px;border-top:1px solid var(--line)}
+.df p{text-align:center;min-width:0;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+@media(max-width:980px){.row{grid-template-columns:180px minmax(0,1fr)}.fb{grid-column:1/-1}}
+@media(max-width:600px){.wrap{padding:0 16px}.row{grid-template-columns:minmax(0,1fr)}.acts .b{flex:1 1 44%}#stage[data-n="2"]{grid-template-columns:1fr;grid-template-rows:1fr 1fr}.dh,.df{padding:10px 12px}}
+</style>
+</head>
+<body>
+<header class="wrap"><h1>SR2 model review</h1><p>One model per row. Approve and feedback each open a filled-in GitHub issue: press its green button to send it. You need to be signed in to GitHub as Bowling4Kleers, issues from anyone else are ignored.</p></header>
+<div class="bar"><div class="wrap"><input type="search" id="q" placeholder="Search: barrel, light, cell…" aria-label="Search models"><select id="s" aria-label="Status"></select></div></div>
+<main class="wrap"><p class="soft" id="n" style="margin-top:16px" role="status">Loading…</p><div id="l"></div></main>
+<dialog id="g" aria-labelledby="gt"><div class="dh"><div><h2 id="gt"></h2><p id="gc"></p></div><button class="b" id="gx">Close</button></div><div id="stage"></div><div class="df"><button class="b" id="gp">Previous</button><p id="gl"></p><button class="b" id="gn">Next</button></div></dialog>
+<script>
+const REPO='Bowling4Kleers/sr2-review',OWNER='Bowling4Kleers',$=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const ST={review:['Ready for review','--enamel'],fixing:['Can be reviewed, repairs to come','--fixes'],feedback:['Feedback sent','--claimed'],approved:['Approved, waiting for the pull request','--done'],pr:['Pull request open','--claimed'],merged:['Merged','--done']},ORDER=Object.keys(ST);
+let M=[],D={},slides=[],at=0;
+// a decision counts for the version it was made on; a rebuilt model asks again
+const mine=m=>(D[m.what]||[]).find(d=>d.rev===m.rev&&d.open),status=m=>{if(m.status==='merged'||m.status==='pr')return m.status;const d=mine(m);return d?(d.kind==='Approve'?'approved':'feedback'):m.status};
+const issue=(m,kind,text)=>`https://github.com/${REPO}/issues/new?title=${encodeURIComponent(kind+': '+m.what)}&body=${encodeURIComponent((text?text+'\n\n':'')+'Model: '+m.what+'\nVersion: '+m.rev)}`;
+const draft=(k,v)=>{try{if(v===undefined)return localStorage.getItem('fb:'+k)||'';v?localStorage.setItem('fb:'+k,v):localStorage.removeItem('fb:'+k)}catch{return''}};
+function row(m){
+ const st=status(m),d=mine(m),closed=st==='merged'||st==='pr';
+ return `<article class="row" data-k="${esc(m.what)}"><button class="thumb" data-a="proof" aria-label="Proof images of ${esc(m.name)}"><img loading="lazy" src="${esc(m.thumb)}" alt=""></button>
+<div><h2>${esc(m.name)}</h2><div class="st"><i class="d" style="--c:var(${ST[st][1]})"></i>${ST[st][0]}${m.pr?` · <a href="${esc(m.pr)}">pull request</a>`:''}</div>
+<p class="soft">${esc(m.place)} · ${m.triangles.map(t=>t.toLocaleString('en-US')).join(' / ')} triangles</p>${m.note?`<p class="note">${esc(m.note)}</p>`:''}
+<div class="acts"><button class="b" data-a="proof">Proof images (${m.proof.length})</button><button class="b" data-a="refs">Reference images (${m.refs.length})</button>${closed?'':`<button class="b go" data-a="ok" ${st==='approved'?'disabled':''}>${st==='approved'?'Approved':'Approve for merge'}</button>`}</div>
+${d&&d.text?`<div class="mine">${esc(d.text)}</div>`:''}</div>
+${closed?'<div></div>':`<div class="fb"><label for="t-${esc(m.what)}">Feedback</label><textarea id="t-${esc(m.what)}" placeholder="What should be fixed or rebuilt?">${esc(draft(m.what))}</textarea><button class="b" data-a="fb">Send feedback</button></div>`}</article>`}
+function list(){
+ const q=$('q').value.trim().toLowerCase(),s=$('s').value,L=M.filter(m=>(!s||status(m)===s)&&(!q||(m.what+' '+m.name).toLowerCase().includes(q))).sort((a,b)=>ORDER.indexOf(status(a))-ORDER.indexOf(status(b))||b.updated.localeCompare(a.updated)||a.name.localeCompare(b.name));
+ $('n').textContent=L.length?`${L.length} of ${M.length} models`:'Nothing found. Try another word or status.';$('l').innerHTML=L.map(row).join('')}
+function filters(){const c={},v=$('s').value;for(const m of M){const s=status(m);c[s]=(c[s]||0)+1}$('s').innerHTML=`<option value="">Every status</option>`+ORDER.filter(s=>c[s]).map(s=>`<option value="${s}">${ST[s][0]} (${c[s]})</option>`).join('');$('s').value=v}
+function show(i){
+ at=(i+slides.length)%slides.length;const s=slides[at];$('stage').dataset.n=s.im?s.im.length:1;
+ $('stage').innerHTML=s.im?s.im.map(p=>`<figure>${p.t?`<figcaption>${esc(p.t)}</figcaption>`:''}<a class="im" href="${esc(p.big||p.u)}" target="_blank" rel="noreferrer"><img src="${esc(p.u)}" alt="${esc(p.t||s.t)}" referrerpolicy="no-referrer"></a></figure>`).join(''):`<div class="msg"><p>${esc(s.msg)}</p>${s.page?`<p style="margin-top:12px"><a href="${esc(s.page)}" target="_blank" rel="noreferrer">Open the page with this photo</a></p>`:''}</div>`;
+ for(const im of $('stage').querySelectorAll('img'))im.onerror=()=>{const p=document.createElement('p');p.className='soft';p.textContent='This picture did not load.';im.replaceWith(p)};
+ $('gc').textContent=`${at+1} of ${slides.length}`;$('gl').innerHTML=esc(s.t)+(s.im&&s.page?` · <a href="${esc(s.page)}" target="_blank" rel="noreferrer">source</a>`:'')}
+function gallery(m,what){slides=m[what];if(!slides.length)return;$('gt').textContent=m.name+(what==='refs'?', references':', proof');$('gp').disabled=$('gn').disabled=slides.length<2;$('g').showModal();show(0)}
+$('l').onclick=e=>{const b=e.target.closest('[data-a]');if(!b)return;const r=b.closest('.row'),m=M.find(q=>q.what===r.dataset.k),a=b.dataset.a;
+ if(a==='proof'||a==='refs')return gallery(m,a);
+ if(a==='ok')return void window.open(issue(m,'Approve'),'_blank','noopener');
+ const t=r.querySelector('textarea');if(!t.value.trim()){t.focus();return}window.open(issue(m,'Feedback',t.value.trim()),'_blank','noopener')};
+$('l').oninput=e=>{if(e.target.tagName==='TEXTAREA')draft(e.target.closest('.row').dataset.k,e.target.value)};
+$('q').oninput=$('s').onchange=list;$('gx').onclick=()=>$('g').close();$('gp').onclick=()=>show(at-1);$('gn').onclick=()=>show(at+1);
+$('g').onkeydown=e=>{if(e.key==='ArrowLeft')show(at-1);if(e.key==='ArrowRight')show(at+1)};
+let x0=null,y0;$('stage').ontouchstart=e=>{x0=e.touches.length===1?e.touches[0].clientX:null;y0=e.touches[0].clientY};$('stage').ontouchend=e=>{if(x0===null||(window.visualViewport?.scale||1)>1.05)return;const t=e.changedTouches[0],dx=t.clientX-x0;if(Math.abs(dx)>50&&Math.abs(dx)>2*Math.abs(t.clientY-y0))show(at+(dx<0?1:-1))};
+async function decisions(){
+ const r=await fetch(`https://api.github.com/repos/${REPO}/issues?state=all&creator=${OWNER}&per_page=100`,{cache:'no-store'});if(!r.ok)throw Error(r.status);const o={};
+ for(const i of await r.json()){const t=/^(Approve|Feedback): (\S+)/.exec(i.title);if(!t||i.pull_request||i.user.login!==OWNER)continue;const b=i.body||'';(o[t[2]]??=[]).push({kind:t[1],open:i.state==='open',rev:(/Version: (\w+)/.exec(b)||[])[1],text:t[1]==='Feedback'?b.replace(/\s*Model: \S+\s+Version: \w+\s*$/,''):''})}
+ for(const m of M){const d=(o[m.what]||[]).find(q=>q.kind==='Feedback'&&q.rev===m.rev);if(d&&draft(m.what).trim()===d.text.trim())draft(m.what,'')}
+ D=o}
+const busy=()=>document.activeElement?.tagName==='TEXTAREA'||$('g').open;
+async function sync(){try{await decisions();if(!busy()){filters();list()}}catch{}}
+(async()=>{try{const r=await fetch('data/models.json',{cache:'no-cache'});if(!r.ok)throw Error(r.status);M=await r.json()}catch{$('n').textContent='The list did not load. Reload the page.';return}filters();list();sync()})();
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&M.length)sync()});
+</script>
+</body>
+</html>
