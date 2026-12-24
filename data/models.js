@@ -6589,6 +6589,337 @@ window.MODELS=[
 ]
 },
 {
+"what": "16-fences-gates-and-street/traffic-barrier-arm",
+"name": "Traffic barrier arm",
+"place": "Fences gates and street",
+"status": "review",
+"pr": "",
+"triangles": [
+6146,
+2680,
+1114,
+332
+],
+"note": "New. It is a folding wooden barricade, not a gate arm. The lamp is not lit, because the game should bring the light: say so if you want it glowing. The game keeps the two halves as separate objects so they fall apart when hit; ours is one model with the parts of each half named, ready to split.",
+"rev": "da02acce94",
+"updated": "2026-12-24T06:01Z",
+"thumb": "pics/16-fences-gates-and-street/traffic-barrier-arm/latest_front.webp?da02acce94",
+"proof": [
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/original_front.webp?da02acce94",
+"t": "Original"
+},
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/latest_front.webp?da02acce94",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/original_back.webp?da02acce94",
+"t": "Original"
+},
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/latest_back.webp?da02acce94",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/original_side.webp?da02acce94",
+"t": "Original"
+},
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/latest_side.webp?da02acce94",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: board",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/board.webp?da02acce94",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: lamp",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/lamp.webp?da02acce94",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: hinge",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/hinge.webp?da02acce94",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: leg",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/leg.webp?da02acce94",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rearboard",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/rearboard.webp?da02acce94",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/latest_front.webp?da02acce94",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/lod1_front.webp?da02acce94",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/lod2_front.webp?da02acce94",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/lod3_front.webp?da02acce94",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/wire0_front.webp?da02acce94",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/wire1_front.webp?da02acce94",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/wire2_front.webp?da02acce94",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/wire3_front.webp?da02acce94",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/latest_back.webp?da02acce94",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/lod1_back.webp?da02acce94",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/lod2_back.webp?da02acce94",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/lod3_back.webp?da02acce94",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/wire0_back.webp?da02acce94",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/wire1_back.webp?da02acce94",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/wire2_back.webp?da02acce94",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/wire3_back.webp?da02acce94",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/latest_side.webp?da02acce94",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/lod1_side.webp?da02acce94",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/lod2_side.webp?da02acce94",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/lod3_side.webp?da02acce94",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/wire0_side.webp?da02acce94",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/wire1_side.webp?da02acce94",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/wire2_side.webp?da02acce94",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/wire3_side.webp?da02acce94",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Traffic barrier arm",
+"page": "https://dev.tapconet.com/product/type-i-type-ii-barricades-with-wood-panels-galv-steel-legs",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://www.trans-supply.com/pg/81/type-i-plywood-barricades",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://dev.tapconet.com/product/type-i-type-ii-barricades-with-wood-panels-galv-steel-legs",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://commons.wikimedia.org/wiki/File:2023_LLSWS_%E2%80%94_Day_4_(53106259490).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2023_LLSWS_%E2%80%94_Day_4_%2853106259490%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2023_LLSWS_%E2%80%94_Day_4_%2853106259490%29.jpg"
+}
+]
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://www.collectorsweekly.com/stories/308401-two-barricade-light-flashers",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://dev.tapconet.com/product/type-i-type-ii-barricades-with-wood-panels-galv-steel-legs",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://commons.wikimedia.org/wiki/File:Barricade_(17183577115).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Barricade_%2817183577115%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Barricade_%2817183577115%29.jpg"
+}
+]
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://commons.wikimedia.org/wiki/File:2023_LLSWS_%E2%80%94_Day_4_(53105846731).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2023_LLSWS_%E2%80%94_Day_4_%2853105846731%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2023_LLSWS_%E2%80%94_Day_4_%2853105846731%29.jpg"
+}
+]
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://patents.google.com/patent/US3221300/en",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://commons.wikimedia.org/wiki/File:Canal_Street_New_Orleans_Hard_Rock_Hotel_9th_December_2019_01.png",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Canal_Street_New_Orleans_Hard_Rock_Hotel_9th_December_2019_01.png?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Canal_Street_New_Orleans_Hard_Rock_Hotel_9th_December_2019_01.png"
+}
+]
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://commons.wikimedia.org/wiki/File:2015-03-25_13_25_53_Barrier_and_Dead_End_sign_at_an_interruption_in_3rd_Street_in_Elko,_Nevada.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2015-03-25_13_25_53_Barrier_and_Dead_End_sign_at_an_interruption_in_3rd_Street_in_Elko%2C_Nevada.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2015-03-25_13_25_53_Barrier_and_Dead_End_sign_at_an_interruption_in_3rd_Street_in_Elko%2C_Nevada.JPG"
+}
+]
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://patents.google.com/patent/US3221300/en",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://www.collectorsweekly.com/stories/308401-two-barricade-light-flashers",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://www.collectorsweekly.com/stories/308401-two-barricade-light-flashers",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://patents.google.com/patent/US3221300/en",
+"msg": "This photo is only on its own website and cannot be shown here."
+}
+]
+},
+{
 "what": "18-coal-tunnel/steel-exterior-door",
 "name": "Steel exterior door",
 "place": "Coal tunnel",
