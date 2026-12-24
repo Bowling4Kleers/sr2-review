@@ -4493,15 +4493,15 @@
 492
 ],
 "note": "",
-"rev": "0c0d1787e8",
-"updated": "2026-12-24T05:37Z",
-"thumb": "pics/12-staff-and-kitchen/dolly/latest_front.webp?0c0d1787e8",
+"rev": "e58c76be6a",
+"updated": "2026-12-24T20:17Z",
+"thumb": "pics/12-staff-and-kitchen/dolly/wheel.webp?e58c76be6a",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/dolly/sheet-look.webp?54f7d53e3e",
+"u": "pics/12-staff-and-kitchen/dolly/sheet-look.webp?14d5f77aaf",
 "t": ""
 }
 ]
@@ -4510,47 +4510,8 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/dolly/sheet-all.webp?46870bd685",
+"u": "pics/12-staff-and-kitchen/dolly/sheet-all.webp?2a1def8fe8",
 "t": ""
-}
-]
-},
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/dolly/original_front.webp?0c0d1787e8",
-"t": "Original"
-},
-{
-"u": "pics/12-staff-and-kitchen/dolly/latest_front.webp?0c0d1787e8",
-"t": "New"
-}
-]
-},
-{
-"t": "Back, original and new",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/dolly/original_back.webp?0c0d1787e8",
-"t": "Original"
-},
-{
-"u": "pics/12-staff-and-kitchen/dolly/latest_back.webp?0c0d1787e8",
-"t": "New"
-}
-]
-},
-{
-"t": "Side, original and new",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/dolly/original_side.webp?0c0d1787e8",
-"t": "Original"
-},
-{
-"u": "pics/12-staff-and-kitchen/dolly/latest_side.webp?0c0d1787e8",
-"t": "New"
 }
 ]
 },
@@ -4558,7 +4519,7 @@
 "t": "Close-up: wheel",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/dolly/wheel.webp?0c0d1787e8",
+"u": "pics/12-staff-and-kitchen/dolly/wheel.webp?e58c76be6a",
 "t": ""
 }
 ]
@@ -4567,134 +4528,8 @@
 "t": "Close-up: toe",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/dolly/toe.webp?0c0d1787e8",
+"u": "pics/12-staff-and-kitchen/dolly/toe.webp?e58c76be6a",
 "t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/dolly/latest_front.webp?0c0d1787e8",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/dolly/lod1_front.webp?0c0d1787e8",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/dolly/lod2_front.webp?0c0d1787e8",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/dolly/lod3_front.webp?0c0d1787e8",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/dolly/wire0_front.webp?0c0d1787e8",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/dolly/wire1_front.webp?0c0d1787e8",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/dolly/wire2_front.webp?0c0d1787e8",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/dolly/wire3_front.webp?0c0d1787e8",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Back, levels of detail, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/dolly/latest_back.webp?0c0d1787e8",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/dolly/lod1_back.webp?0c0d1787e8",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/dolly/lod2_back.webp?0c0d1787e8",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/dolly/lod3_back.webp?0c0d1787e8",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Back, wireframes, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/dolly/wire0_back.webp?0c0d1787e8",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/dolly/wire1_back.webp?0c0d1787e8",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/dolly/wire2_back.webp?0c0d1787e8",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/dolly/wire3_back.webp?0c0d1787e8",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, levels of detail, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/dolly/latest_side.webp?0c0d1787e8",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/dolly/lod1_side.webp?0c0d1787e8",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/dolly/lod2_side.webp?0c0d1787e8",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/dolly/lod3_side.webp?0c0d1787e8",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, wireframes, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/dolly/wire0_side.webp?0c0d1787e8",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/dolly/wire1_side.webp?0c0d1787e8",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/dolly/wire2_side.webp?0c0d1787e8",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/dolly/wire3_side.webp?0c0d1787e8",
-"t": "Level 3"
 }
 ]
 }
@@ -5759,6 +5594,285 @@
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/Friday%2C_the_13th_in_a_Kalender.jpg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Friday%2C_the_13th_in_a_Kalender.jpg"
+}
+]
+}
+]
+},
+{
+"what": "13-operating-room-and-evidence/fake-wooden-door",
+"name": "Fake wooden door",
+"place": "Operating room and evidence",
+"status": "review",
+"pr": "",
+"triangles": [
+4306,
+1532,
+576,
+312
+],
+"note": "New. Same size, frame, brown leaf with level grain, tread plate, handle, lock and hanging blank board as the old model. New: a frame of three separate boards with sunk nails and chipped paint, a real forged handle with thumb piece, a lock cylinder with keyway, a tread plate with raised diamonds and screws, and the board on a string over a nail. The back, which stands against the wall, is plain wood. The board stays blank, as in the game. The game also has this door without the board; that version is not made yet.",
+"rev": "7f40ed4329",
+"updated": "2026-12-24T20:17Z",
+"thumb": "pics/13-operating-room-and-evidence/fake-wooden-door/latest_front.webp?7f40ed4329",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/sheet-look.webp?27c98c8258",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/sheet-all.webp?a28519d127",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/original_front.webp?7f40ed4329",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/latest_front.webp?7f40ed4329",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/original_back.webp?7f40ed4329",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/latest_back.webp?7f40ed4329",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/original_side.webp?7f40ed4329",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/latest_side.webp?7f40ed4329",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: handle",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/handle.webp?7f40ed4329",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: grip",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/grip.webp?7f40ed4329",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: lock",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/lock.webp?7f40ed4329",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: board",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/board.webp?7f40ed4329",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: nail",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/nail.webp?7f40ed4329",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/latest_front.webp?7f40ed4329",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/lod1_front.webp?7f40ed4329",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/lod2_front.webp?7f40ed4329",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/lod3_front.webp?7f40ed4329",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/wire0_front.webp?7f40ed4329",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/wire1_front.webp?7f40ed4329",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/wire2_front.webp?7f40ed4329",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/wire3_front.webp?7f40ed4329",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/latest_back.webp?7f40ed4329",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/lod1_back.webp?7f40ed4329",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/lod2_back.webp?7f40ed4329",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/lod3_back.webp?7f40ed4329",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/wire0_back.webp?7f40ed4329",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/wire1_back.webp?7f40ed4329",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/wire2_back.webp?7f40ed4329",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/wire3_back.webp?7f40ed4329",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/latest_side.webp?7f40ed4329",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/lod1_side.webp?7f40ed4329",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/lod2_side.webp?7f40ed4329",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/lod3_side.webp?7f40ed4329",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/wire0_side.webp?7f40ed4329",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/wire1_side.webp?7f40ed4329",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/wire2_side.webp?7f40ed4329",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/wire3_side.webp?7f40ed4329",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Fake wooden door",
+"page": "https://commons.wikimedia.org/wiki/File:Dyo-Choria,_Tinos,_Greece_2018040714230N00744.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Dyo-Choria%2C_Tinos%2C_Greece_2018040714230N00744.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Dyo-Choria%2C_Tinos%2C_Greece_2018040714230N00744.jpg"
+}
+]
+},
+{
+"t": "Fake wooden door",
+"page": "https://commons.wikimedia.org/wiki/File:DETAIL_OF_FRONT_DOOR_LATCH_-_Agness_Guard_Station,_Residence,_Confluence_of_Rogue_and_Illinois_Rivers,_Agness,_Curry_County,_OR_HABS_ORE,8-AGNES,1B-8.tif",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/DETAIL_OF_FRONT_DOOR_LATCH_-_Agness_Guard_Station%2C_Residence%2C_Confluence_of_Rogue_and_Illinois_Rivers%2C_Agness%2C_Curry_County%2C_OR_HABS_ORE%2C8-AGNES%2C1B-8.tif?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/DETAIL_OF_FRONT_DOOR_LATCH_-_Agness_Guard_Station%2C_Residence%2C_Confluence_of_Rogue_and_Illinois_Rivers%2C_Agness%2C_Curry_County%2C_OR_HABS_ORE%2C8-AGNES%2C1B-8.tif"
+}
+]
+},
+{
+"t": "Fake wooden door",
+"page": "https://commons.wikimedia.org/wiki/File:FIRST_FLOOR_INTERIOR,_DETAIL_OF_DOOR_LATCH_WITH_SCALE_-_Death_Valley_Ranch,_Chimes_Tower,_Death_Valley_Junction,_Inyo_County,_CA_HABS_CAL,14-DVNM,1-F-38.tif",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/FIRST_FLOOR_INTERIOR%2C_DETAIL_OF_DOOR_LATCH_WITH_SCALE_-_Death_Valley_Ranch%2C_Chimes_Tower%2C_Death_Valley_Junction%2C_Inyo_County%2C_CA_HABS_CAL%2C14-DVNM%2C1-F-38.tif?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/FIRST_FLOOR_INTERIOR%2C_DETAIL_OF_DOOR_LATCH_WITH_SCALE_-_Death_Valley_Ranch%2C_Chimes_Tower%2C_Death_Valley_Junction%2C_Inyo_County%2C_CA_HABS_CAL%2C14-DVNM%2C1-F-38.tif"
 }
 ]
 }
@@ -14175,15 +14289,15 @@
 164
 ],
 "note": "",
-"rev": "48f0882cf2",
-"updated": "2026-12-24T05:21Z",
-"thumb": "pics/8-cell-block/cell-sign/latest_front.webp?48f0882cf2",
+"rev": "85910fcb1c",
+"updated": "2026-12-24T20:17Z",
+"thumb": "pics/8-cell-block/cell-sign/latest_front.webp?85910fcb1c",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/8-cell-block/cell-sign/sheet-look.webp?d57ff1f296",
+"u": "pics/8-cell-block/cell-sign/sheet-look.webp?3253954425",
 "t": ""
 }
 ]
@@ -14192,7 +14306,7 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/8-cell-block/cell-sign/sheet-all.webp?96dce4651d",
+"u": "pics/8-cell-block/cell-sign/sheet-all.webp?7d364249d6",
 "t": ""
 }
 ]
@@ -14201,11 +14315,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/cell-sign/original_front.webp?48f0882cf2",
+"u": "pics/8-cell-block/cell-sign/original_front.webp?85910fcb1c",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/cell-sign/latest_front.webp?48f0882cf2",
+"u": "pics/8-cell-block/cell-sign/latest_front.webp?85910fcb1c",
 "t": "New"
 }
 ]
@@ -14214,11 +14328,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/cell-sign/original_side.webp?48f0882cf2",
+"u": "pics/8-cell-block/cell-sign/original_side.webp?85910fcb1c",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/cell-sign/latest_side.webp?48f0882cf2",
+"u": "pics/8-cell-block/cell-sign/latest_side.webp?85910fcb1c",
 "t": "New"
 }
 ]
@@ -14227,7 +14341,7 @@
 "t": "Close-up: straight",
 "im": [
 {
-"u": "pics/8-cell-block/cell-sign/straight.webp?48f0882cf2",
+"u": "pics/8-cell-block/cell-sign/straight.webp?85910fcb1c",
 "t": ""
 }
 ]
@@ -14236,7 +14350,7 @@
 "t": "Close-up: corner",
 "im": [
 {
-"u": "pics/8-cell-block/cell-sign/corner.webp?48f0882cf2",
+"u": "pics/8-cell-block/cell-sign/corner.webp?85910fcb1c",
 "t": ""
 }
 ]
@@ -14245,7 +14359,7 @@
 "t": "Close-up: rear bolt",
 "im": [
 {
-"u": "pics/8-cell-block/cell-sign/rear_bolt.webp?48f0882cf2",
+"u": "pics/8-cell-block/cell-sign/rear_bolt.webp?85910fcb1c",
 "t": ""
 }
 ]
@@ -14254,19 +14368,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-sign/latest_front.webp?48f0882cf2",
+"u": "pics/8-cell-block/cell-sign/latest_front.webp?85910fcb1c",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-sign/lod1_front.webp?48f0882cf2",
+"u": "pics/8-cell-block/cell-sign/lod1_front.webp?85910fcb1c",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-sign/lod2_front.webp?48f0882cf2",
+"u": "pics/8-cell-block/cell-sign/lod2_front.webp?85910fcb1c",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-sign/lod3_front.webp?48f0882cf2",
+"u": "pics/8-cell-block/cell-sign/lod3_front.webp?85910fcb1c",
 "t": "Level 3"
 }
 ]
@@ -14275,19 +14389,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-sign/wire0_front.webp?48f0882cf2",
+"u": "pics/8-cell-block/cell-sign/wire0_front.webp?85910fcb1c",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-sign/wire1_front.webp?48f0882cf2",
+"u": "pics/8-cell-block/cell-sign/wire1_front.webp?85910fcb1c",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-sign/wire2_front.webp?48f0882cf2",
+"u": "pics/8-cell-block/cell-sign/wire2_front.webp?85910fcb1c",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-sign/wire3_front.webp?48f0882cf2",
+"u": "pics/8-cell-block/cell-sign/wire3_front.webp?85910fcb1c",
 "t": "Level 3"
 }
 ]
@@ -14296,19 +14410,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-sign/latest_side.webp?48f0882cf2",
+"u": "pics/8-cell-block/cell-sign/latest_side.webp?85910fcb1c",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-sign/lod1_side.webp?48f0882cf2",
+"u": "pics/8-cell-block/cell-sign/lod1_side.webp?85910fcb1c",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-sign/lod2_side.webp?48f0882cf2",
+"u": "pics/8-cell-block/cell-sign/lod2_side.webp?85910fcb1c",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-sign/lod3_side.webp?48f0882cf2",
+"u": "pics/8-cell-block/cell-sign/lod3_side.webp?85910fcb1c",
 "t": "Level 3"
 }
 ]
@@ -14317,19 +14431,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-sign/wire0_side.webp?48f0882cf2",
+"u": "pics/8-cell-block/cell-sign/wire0_side.webp?85910fcb1c",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-sign/wire1_side.webp?48f0882cf2",
+"u": "pics/8-cell-block/cell-sign/wire1_side.webp?85910fcb1c",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-sign/wire2_side.webp?48f0882cf2",
+"u": "pics/8-cell-block/cell-sign/wire2_side.webp?85910fcb1c",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-sign/wire3_side.webp?48f0882cf2",
+"u": "pics/8-cell-block/cell-sign/wire3_side.webp?85910fcb1c",
 "t": "Level 3"
 }
 ]
@@ -14379,7 +14493,7 @@
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/8-cell-block/cell-toilet/sheet-look.webp?a333df5c05",
+"u": "pics/8-cell-block/cell-toilet/sheet-look.webp?4708ac3da1",
 "t": ""
 }
 ]
@@ -14388,7 +14502,7 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/8-cell-block/cell-toilet/sheet-all.webp?da095ab987",
+"u": "pics/8-cell-block/cell-toilet/sheet-all.webp?7118eab327",
 "t": ""
 }
 ]
@@ -14661,7 +14775,7 @@
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/sheet-look.webp?3dce70b6be",
+"u": "pics/8-cell-block/junk-mattress/sheet-look.webp?30deac55c0",
 "t": ""
 }
 ]
@@ -14670,7 +14784,7 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/sheet-all.webp?55f8cabca2",
+"u": "pics/8-cell-block/junk-mattress/sheet-all.webp?959c65a75c",
 "t": ""
 }
 ]
