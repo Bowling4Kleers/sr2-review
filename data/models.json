@@ -4189,6 +4189,316 @@
 ]
 },
 {
+"what": "15-warden-garden/patio-table-with-umbrella",
+"name": "Patio table with umbrella",
+"place": "Warden garden",
+"status": "review",
+"pr": "",
+"triangles": [
+11334,
+3464,
+1742,
+684
+],
+"note": "",
+"rev": "d9a307594c",
+"updated": "2026-12-24T21:53Z",
+"thumb": "pics/15-warden-garden/patio-table-with-umbrella/latest_front.webp?d9a307594c",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/sheet-look.webp?9239cd6b89",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/sheet-all.webp?67b8322713",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/original_front.webp?d9a307594c",
+"t": "Original"
+},
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/latest_front.webp?d9a307594c",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/original_side.webp?d9a307594c",
+"t": "Original"
+},
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/latest_side.webp?d9a307594c",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/original_top.webp?d9a307594c",
+"t": "Original"
+},
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/latest_top.webp?d9a307594c",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: tiles",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/tiles.webp?d9a307594c",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: ribs",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/ribs.webp?d9a307594c",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: vent",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/vent.webp?d9a307594c",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: base",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/base.webp?d9a307594c",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/latest_front.webp?d9a307594c",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/lod1_front.webp?d9a307594c",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/lod2_front.webp?d9a307594c",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/lod3_front.webp?d9a307594c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/wire0_front.webp?d9a307594c",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/wire1_front.webp?d9a307594c",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/wire2_front.webp?d9a307594c",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/wire3_front.webp?d9a307594c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/latest_side.webp?d9a307594c",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/lod1_side.webp?d9a307594c",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/lod2_side.webp?d9a307594c",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/lod3_side.webp?d9a307594c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/wire0_side.webp?d9a307594c",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/wire1_side.webp?d9a307594c",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/wire2_side.webp?d9a307594c",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/wire3_side.webp?d9a307594c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/latest_top.webp?d9a307594c",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/lod1_top.webp?d9a307594c",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/lod2_top.webp?d9a307594c",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/lod3_top.webp?d9a307594c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/wire0_top.webp?d9a307594c",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/wire1_top.webp?d9a307594c",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/wire2_top.webp?d9a307594c",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/patio-table-with-umbrella/wire3_top.webp?d9a307594c",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Patio table with umbrella",
+"page": "https://commons.wikimedia.org/wiki/File:HK_Kln_Park_%E9%A6%99%E6%B8%AF%E6%96%87%E7%89%A9%E6%8E%A2%E7%9F%A5%E9%A4%A8_Heritage_Discovery_Centre_Saturday_Umbrellas.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/HK_Kln_Park_%E9%A6%99%E6%B8%AF%E6%96%87%E7%89%A9%E6%8E%A2%E7%9F%A5%E9%A4%A8_Heritage_Discovery_Centre_Saturday_Umbrellas.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/HK_Kln_Park_%E9%A6%99%E6%B8%AF%E6%96%87%E7%89%A9%E6%8E%A2%E7%9F%A5%E9%A4%A8_Heritage_Discovery_Centre_Saturday_Umbrellas.JPG"
+}
+]
+},
+{
+"t": "Patio table with umbrella",
+"page": "https://commons.wikimedia.org/wiki/File:Anniversaire_Caf%C3%A9_%26_Restaurant,_Omote-Sando,_Tokyo_(2015-08-18_auntmasako_%40Pixabay_1664845).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Anniversaire_Caf%C3%A9_%26_Restaurant%2C_Omote-Sando%2C_Tokyo_%282015-08-18_auntmasako_%40Pixabay_1664845%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Anniversaire_Caf%C3%A9_%26_Restaurant%2C_Omote-Sando%2C_Tokyo_%282015-08-18_auntmasako_%40Pixabay_1664845%29.jpg"
+}
+]
+},
+{
+"t": "Patio table with umbrella",
+"page": "https://commons.wikimedia.org/wiki/File:Bartholdi_Park_with_Capitol_Building_(14675849583).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bartholdi_Park_with_Capitol_Building_%2814675849583%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bartholdi_Park_with_Capitol_Building_%2814675849583%29.jpg"
+}
+]
+},
+{
+"t": "Patio table with umbrella",
+"page": "https://commons.wikimedia.org/wiki/File:Blue_chairs_and_table_Capel_Manor_Gardens_Enfield_London_England.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_chairs_and_table_Capel_Manor_Gardens_Enfield_London_England.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_chairs_and_table_Capel_Manor_Gardens_Enfield_London_England.jpg"
+}
+]
+},
+{
+"t": "Patio table with umbrella",
+"page": "https://commons.wikimedia.org/wiki/File:Ampelschirm_3.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ampelschirm_3.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ampelschirm_3.jpg"
+}
+]
+},
+{
+"t": "Patio table with umbrella",
+"page": "https://commons.wikimedia.org/wiki/File:Ampelschirm_7.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ampelschirm_7.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ampelschirm_7.jpg"
+}
+]
+},
+{
+"t": "Patio table with umbrella",
+"page": "https://commons.wikimedia.org/wiki/File:Azul_(6033094593).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Azul_%286033094593%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Azul_%286033094593%29.jpg"
+}
+]
+}
+]
+},
+{
 "what": "16-fences-gates-and-street/barrier-pole",
 "name": "Barrier pole",
 "place": "Fences gates and street",
@@ -5626,6 +5936,729 @@
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Utility_pole_transformers.jpg"
 }
 ]
+}
+]
+},
+{
+"what": "17-cranes-towers-and-roofs/sewer-pipe",
+"name": "Sewer pipe",
+"place": "Cranes towers and roofs",
+"status": "review",
+"pr": "",
+"triangles": [
+7852,
+3028,
+1116,
+480
+],
+"note": "",
+"rev": "c33c81e621",
+"updated": "2026-12-24T21:53Z",
+"thumb": "pics/17-cranes-towers-and-roofs/sewer-pipe/latest_front.webp?c33c81e621",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/sheet-look.webp?db42ef0678",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/sheet-all.webp?5a20e21690",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/original_front.webp?c33c81e621",
+"t": "Original"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/latest_front.webp?c33c81e621",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/original_top.webp?c33c81e621",
+"t": "Original"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/latest_top.webp?c33c81e621",
+"t": "New"
+}
+]
+},
+{
+"t": "Under, original and new",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/original_under.webp?c33c81e621",
+"t": "Original"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/latest_under.webp?c33c81e621",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: mouth",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/mouth.webp?c33c81e621",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: grille",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/grille.webp?c33c81e621",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: lip",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lip.webp?c33c81e621",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: band",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/band.webp?c33c81e621",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: clip",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/clip.webp?c33c81e621",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/latest_front.webp?c33c81e621",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod1_front.webp?c33c81e621",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod2_front.webp?c33c81e621",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod3_front.webp?c33c81e621",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire0_front.webp?c33c81e621",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire1_front.webp?c33c81e621",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire2_front.webp?c33c81e621",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire3_front.webp?c33c81e621",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/latest_top.webp?c33c81e621",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod1_top.webp?c33c81e621",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod2_top.webp?c33c81e621",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod3_top.webp?c33c81e621",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire0_top.webp?c33c81e621",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire1_top.webp?c33c81e621",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire2_top.webp?c33c81e621",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire3_top.webp?c33c81e621",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, levels of detail, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/latest_under.webp?c33c81e621",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod1_under.webp?c33c81e621",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod2_under.webp?c33c81e621",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod3_under.webp?c33c81e621",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, wireframes, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire0_under.webp?c33c81e621",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire1_under.webp?c33c81e621",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire2_under.webp?c33c81e621",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire3_under.webp?c33c81e621",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Stone grate",
+"page": "https://www.pinterest.com/pin/old-stone-arch-with-iron-grid-gate-royalty-free-stock-image--706783735258530954/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Stone grate",
+"page": "https://www.gettyimages.com/photos/grill-gates",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Sewer pipe",
+"page": "https://commons.wikimedia.org/wiki/File:Betongr%C3%B8r_stablet.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Betongr%C3%B8r_stablet.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Betongr%C3%B8r_stablet.JPG"
+}
+]
+},
+{
+"t": "Sewer pipe",
+"page": "https://commons.wikimedia.org/wiki/File:Water_outfall_pipe_of_Bumpstead_Brook_at_Steeple_Bumpstead,_Essex,_England.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Water_outfall_pipe_of_Bumpstead_Brook_at_Steeple_Bumpstead%2C_Essex%2C_England.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Water_outfall_pipe_of_Bumpstead_Brook_at_Steeple_Bumpstead%2C_Essex%2C_England.jpg"
+}
+]
+},
+{
+"t": "Road tunnel",
+"page": "https://commons.wikimedia.org/wiki/File:Lagoon_Drain_-_Brisbane_-_Dark_Days_(16419817739).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Lagoon_Drain_-_Brisbane_-_Dark_Days_%2816419817739%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Lagoon_Drain_-_Brisbane_-_Dark_Days_%2816419817739%29.jpg"
+}
+]
+},
+{
+"t": "Stone grate",
+"page": "https://www.dreamstime.com/rusty-grate-storm-sewers-rain-city-gutter-water-flow-close-up-image227957854",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Stone grate",
+"page": "https://www.alamy.com/stock-photo/roadside-drain-gutter-edge-road.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Stone grate",
+"page": "https://www.gettyimages.in/photos/broken-steel-bars",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Yard park fence",
+"page": "https://cityscapedirect.com/collections/railings-for-transport",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Road tunnel",
+"page": "https://commons.wikimedia.org/wiki/File:Drain_Growth_(16550815719).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Drain_Growth_%2816550815719%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Drain_Growth_%2816550815719%29.jpg"
+}
+]
+}
+]
+},
+{
+"what": "17-cranes-towers-and-roofs/water-tower",
+"name": "Water tower",
+"place": "Cranes towers and roofs",
+"status": "review",
+"pr": "",
+"triangles": [
+11772,
+3612,
+1740,
+700
+],
+"note": "New. Same height, places and leaning legs as the old tank, but round instead of eight sided. New: overlapping corrugated sheets with screws, domed ends with weld lines, a ribbed belt, brackets that hold the legs, foot plates with bolts, a rounded funnel with a bolted flange. Gray zinc and old white paint in the old colors, with rust at laps, welds and feet. No text or numbers.",
+"rev": "8afb0b1056",
+"updated": "2026-12-24T21:53Z",
+"thumb": "pics/17-cranes-towers-and-roofs/water-tower/latest_front.webp?8afb0b1056",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/sheet-look.webp?fa4aa5528c",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/sheet-all.webp?d53a0cc298",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/original_front.webp?8afb0b1056",
+"t": "Original"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/latest_front.webp?8afb0b1056",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/original_side.webp?8afb0b1056",
+"t": "Original"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/latest_side.webp?8afb0b1056",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/original_top.webp?8afb0b1056",
+"t": "Original"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/latest_top.webp?8afb0b1056",
+"t": "New"
+}
+]
+},
+{
+"t": "Under, original and new",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/original_under.webp?8afb0b1056",
+"t": "Original"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/latest_under.webp?8afb0b1056",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: shell",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/shell.webp?8afb0b1056",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: belt",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/belt.webp?8afb0b1056",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/foot.webp?8afb0b1056",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: outlet",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/outlet.webp?8afb0b1056",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: flange",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/flange.webp?8afb0b1056",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/latest_front.webp?8afb0b1056",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/lod1_front.webp?8afb0b1056",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/lod2_front.webp?8afb0b1056",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/lod3_front.webp?8afb0b1056",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/wire0_front.webp?8afb0b1056",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/wire1_front.webp?8afb0b1056",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/wire2_front.webp?8afb0b1056",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/wire3_front.webp?8afb0b1056",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/latest_side.webp?8afb0b1056",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/lod1_side.webp?8afb0b1056",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/lod2_side.webp?8afb0b1056",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/lod3_side.webp?8afb0b1056",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/wire0_side.webp?8afb0b1056",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/wire1_side.webp?8afb0b1056",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/wire2_side.webp?8afb0b1056",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/wire3_side.webp?8afb0b1056",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/latest_top.webp?8afb0b1056",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/lod1_top.webp?8afb0b1056",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/lod2_top.webp?8afb0b1056",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/lod3_top.webp?8afb0b1056",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/wire0_top.webp?8afb0b1056",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/wire1_top.webp?8afb0b1056",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/wire2_top.webp?8afb0b1056",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/wire3_top.webp?8afb0b1056",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, levels of detail, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/latest_under.webp?8afb0b1056",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/lod1_under.webp?8afb0b1056",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/lod2_under.webp?8afb0b1056",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/lod3_under.webp?8afb0b1056",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, wireframes, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/wire0_under.webp?8afb0b1056",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/wire1_under.webp?8afb0b1056",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/wire2_under.webp?8afb0b1056",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/water-tower/wire3_under.webp?8afb0b1056",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Water tower",
+"page": "https://commons.wikimedia.org/wiki/File:Water_Tank_(174755031).jpeg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Water_Tank_%28174755031%29.jpeg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Water_Tank_%28174755031%29.jpeg"
+}
+]
+},
+{
+"t": "Water tower",
+"page": "https://commons.wikimedia.org/wiki/File:Water_tanks_in_NYC.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Water_tanks_in_NYC.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Water_tanks_in_NYC.jpg"
+}
+]
+},
+{
+"t": "Water tower",
+"page": "https://commons.wikimedia.org/wiki/File:R%C3%A9servoir_Coursay,_Faye_sur_Ardin_(79).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/R%C3%A9servoir_Coursay%2C_Faye_sur_Ardin_%2879%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/R%C3%A9servoir_Coursay%2C_Faye_sur_Ardin_%2879%29.jpg"
+}
+]
+},
+{
+"t": "Water tower",
+"page": "https://commons.wikimedia.org/wiki/File:Randall%27s_Island_td_(2021-06-07)_42_-_Wards_Island_Water_Tower.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Randall%27s_Island_td_%282021-06-07%29_42_-_Wards_Island_Water_Tower.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Randall%27s_Island_td_%282021-06-07%29_42_-_Wards_Island_Water_Tower.jpg"
+}
+]
+},
+{
+"t": "Water tower",
+"page": "https://commons.wikimedia.org/wiki/File:Water-Tower-in-NYC-1.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Water-Tower-in-NYC-1.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Water-Tower-in-NYC-1.jpg"
+}
+]
+},
+{
+"t": "Water tower",
+"page": "https://commons.wikimedia.org/wiki/File:Rusty_water_tank.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Rusty_water_tank.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Rusty_water_tank.JPG"
+}
+]
+},
+{
+"t": "Yard park fence",
+"page": "https://www.simplifiedbuilding.com/projects/attaching-railing-to-a-concrete-base-or-wall",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Pipes",
+"page": "https://commons.wikimedia.org/wiki/File:Haltern_am_See,_Silbersee_III,_Rohre_--_2025_--_8549.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Haltern_am_See%2C_Silbersee_III%2C_Rohre_--_2025_--_8549.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Haltern_am_See%2C_Silbersee_III%2C_Rohre_--_2025_--_8549.jpg"
+}
+]
+},
+{
+"t": "Pipes",
+"page": "https://commons.wikimedia.org/wiki/File:Haltern_am_See,_Silbersee_III,_Rohre_--_2025_--_8555.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Haltern_am_See%2C_Silbersee_III%2C_Rohre_--_2025_--_8555.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Haltern_am_See%2C_Silbersee_III%2C_Rohre_--_2025_--_8555.jpg"
+}
+]
+},
+{
+"t": "Water tower",
+"page": "https://commons.wikimedia.org/wiki/File:Water_tower_(125171750)_(2).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Water_tower_%28125171750%29_%282%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Water_tower_%28125171750%29_%282%29.jpg"
+}
+]
+},
+{
+"t": "Skylight",
+"page": "https://solarinnovations.com/our-products/aluminum-structures/canopies",
+"msg": "This photo is only on its own website and cannot be shown here."
 }
 ]
 },
