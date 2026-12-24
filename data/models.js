@@ -7000,6 +7000,505 @@ window.MODELS=[
 ]
 },
 {
+"what": "19-cell-block-building/boiler-water-tank",
+"name": "Boiler water tank",
+"place": "Cell block building",
+"status": "review",
+"pr": "",
+"triangles": [
+4836,
+2340,
+1228,
+644
+],
+"note": "New. Same size and the same bands as the old tank: ribbed sheets round the foot and the middle, bare steel between and above, a wide lid. New: truly round, riveted plates, straps with bolted clamps over the sheet edges, screws, a domed lid with a rolled edge. The straps, clamps and rivets are additions. Old colors: gray zinc, brown gray steel with pale runs and some rust. No text.",
+"rev": "f4683959d9",
+"updated": "2026-12-24T22:30Z",
+"thumb": "pics/19-cell-block-building/boiler-water-tank/latest_front.webp?f4683959d9",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/sheet-look.webp?63bd7a551b",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/sheet-all.webp?9b16aa9a85",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/original_front.webp?f4683959d9",
+"t": "Original"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/latest_front.webp?f4683959d9",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/original_side.webp?f4683959d9",
+"t": "Original"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/latest_side.webp?f4683959d9",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/original_top.webp?f4683959d9",
+"t": "Original"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/latest_top.webp?f4683959d9",
+"t": "New"
+}
+]
+},
+{
+"t": "Under, original and new",
+"im": [
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/original_under.webp?f4683959d9",
+"t": "Original"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/latest_under.webp?f4683959d9",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: clamp",
+"im": [
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/clamp.webp?f4683959d9",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: jacket",
+"im": [
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/jacket.webp?f4683959d9",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: steel",
+"im": [
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/steel.webp?f4683959d9",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rim",
+"im": [
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/rim.webp?f4683959d9",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: base",
+"im": [
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/base.webp?f4683959d9",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/latest_front.webp?f4683959d9",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/lod1_front.webp?f4683959d9",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/lod2_front.webp?f4683959d9",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/lod3_front.webp?f4683959d9",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/wire0_front.webp?f4683959d9",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/wire1_front.webp?f4683959d9",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/wire2_front.webp?f4683959d9",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/wire3_front.webp?f4683959d9",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/latest_side.webp?f4683959d9",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/lod1_side.webp?f4683959d9",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/lod2_side.webp?f4683959d9",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/lod3_side.webp?f4683959d9",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/wire0_side.webp?f4683959d9",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/wire1_side.webp?f4683959d9",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/wire2_side.webp?f4683959d9",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/wire3_side.webp?f4683959d9",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/latest_top.webp?f4683959d9",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/lod1_top.webp?f4683959d9",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/lod2_top.webp?f4683959d9",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/lod3_top.webp?f4683959d9",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/wire0_top.webp?f4683959d9",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/wire1_top.webp?f4683959d9",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/wire2_top.webp?f4683959d9",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/wire3_top.webp?f4683959d9",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, levels of detail, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/latest_under.webp?f4683959d9",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/lod1_under.webp?f4683959d9",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/lod2_under.webp?f4683959d9",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/lod3_under.webp?f4683959d9",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, wireframes, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/wire0_under.webp?f4683959d9",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/wire1_under.webp?f4683959d9",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/wire2_under.webp?f4683959d9",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/boiler-water-tank/wire3_under.webp?f4683959d9",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Steel silo on legs",
+"page": "https://www.sigmaequipment.com/equipment/used/silo-1700-cf-w-legs-14814",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Coal pipes",
+"page": "https://commons.wikimedia.org/wiki/File:Dortmund_-_Zeche_Zollern24_-_Schrottplatz_28_ies.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Dortmund_-_Zeche_Zollern24_-_Schrottplatz_28_ies.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Dortmund_-_Zeche_Zollern24_-_Schrottplatz_28_ies.jpg"
+}
+]
+},
+{
+"t": "Coal pipes",
+"page": "https://commons.wikimedia.org/wiki/File:Dortmund_-_Zeche_Zollern24_-_Schrottplatz_30_ies.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Dortmund_-_Zeche_Zollern24_-_Schrottplatz_30_ies.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Dortmund_-_Zeche_Zollern24_-_Schrottplatz_30_ies.jpg"
+}
+]
+},
+{
+"t": "Steel silo on legs",
+"page": "https://www.sigmaequipment.com/equipment/used/silo-1700-cf-w-legs-14814",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Steel silo on legs",
+"page": "https://www.sigmaequipment.com/equipment/used/silo-1700-cf-w-legs-14814",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Steel silo on legs",
+"page": "https://www.sigmaequipment.com/equipment/used/silo-1700-cf-w-legs-14814",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Steel silo on legs",
+"page": "https://www.sigmaequipment.com/equipment/used/silo-1700-cf-w-legs-14814",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Coal pipes",
+"page": "https://commons.wikimedia.org/wiki/File:BG_Nagle_23.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/BG_Nagle_23.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/BG_Nagle_23.jpg"
+}
+]
+},
+{
+"t": "Stone tower",
+"page": "https://commons.wikimedia.org/wiki/File:DETAIL_OF_ROOF_-_Alcatraz,_Sally_Port,_Alcatraz_Island,_San_Francisco_Bay,_San_Francisco,_San_Francisco_County,_CA_HABS_CAL,38-ALCA,1-K-6_(CT).tif",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/DETAIL_OF_ROOF_-_Alcatraz%2C_Sally_Port%2C_Alcatraz_Island%2C_San_Francisco_Bay%2C_San_Francisco%2C_San_Francisco_County%2C_CA_HABS_CAL%2C38-ALCA%2C1-K-6_%28CT%29.tif?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/DETAIL_OF_ROOF_-_Alcatraz%2C_Sally_Port%2C_Alcatraz_Island%2C_San_Francisco_Bay%2C_San_Francisco%2C_San_Francisco_County%2C_CA_HABS_CAL%2C38-ALCA%2C1-K-6_%28CT%29.tif"
+}
+]
+},
+{
+"t": "Brick chimney",
+"page": "https://commons.wikimedia.org/wiki/File:Brick_factory_chimney._-_%C3%93falu,_%C3%89rd.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Brick_factory_chimney._-_%C3%93falu%2C_%C3%89rd.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Brick_factory_chimney._-_%C3%93falu%2C_%C3%89rd.JPG"
+}
+]
+},
+{
+"t": "Support beams",
+"page": "https://commons.wikimedia.org/wiki/File:SteelBracedFrame.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/SteelBracedFrame.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/SteelBracedFrame.JPG"
+}
+]
+},
+{
+"t": "Support beams",
+"page": "https://commons.wikimedia.org/wiki/File:I-Tr%C3%A4ger_feuerverzinkt_mit_H%C3%A4ngeloch.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/I-Tr%C3%A4ger_feuerverzinkt_mit_H%C3%A4ngeloch.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/I-Tr%C3%A4ger_feuerverzinkt_mit_H%C3%A4ngeloch.jpg"
+}
+]
+},
+{
+"t": "Support beams",
+"page": "https://commons.wikimedia.org/wiki/File:Dersum_-_Mittelweg_-_H%C3%B6chstspannungsleitung_D%C3%B6rpen-West%E2%80%93Wesel_(construction)_15_ies.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Dersum_-_Mittelweg_-_H%C3%B6chstspannungsleitung_D%C3%B6rpen-West%E2%80%93Wesel_%28construction%29_15_ies.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Dersum_-_Mittelweg_-_H%C3%B6chstspannungsleitung_D%C3%B6rpen-West%E2%80%93Wesel_%28construction%29_15_ies.jpg"
+}
+]
+},
+{
+"t": "Floor grating",
+"page": "https://commons.wikimedia.org/wiki/File:Metal_steel_surface.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Metal_steel_surface.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Metal_steel_surface.jpg"
+}
+]
+},
+{
+"t": "Floor grating",
+"page": "https://commons.wikimedia.org/wiki/File:Tread_metal_rusty.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Tread_metal_rusty.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Tread_metal_rusty.jpg"
+}
+]
+},
+{
+"t": "Coal pipes",
+"page": "https://commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord,_Hochofen_5_--_2026_--_1482.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Duisburg%2C_Landschaftspark_Duisburg-Nord%2C_Hochofen_5_--_2026_--_1482.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Duisburg%2C_Landschaftspark_Duisburg-Nord%2C_Hochofen_5_--_2026_--_1482.jpg"
+}
+]
+},
+{
+"t": "Pipes",
+"page": "https://commons.wikimedia.org/wiki/File:Minas_de_Riotinto,_La_Naya_11.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Minas_de_Riotinto%2C_La_Naya_11.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Minas_de_Riotinto%2C_La_Naya_11.jpg"
+}
+]
+},
+{
+"t": "Coal pipes",
+"page": "https://commons.wikimedia.org/wiki/File:Conduite_forc%C3%A9e_alimentant_la_centrale_hydro%C3%A9lectrique_situ%C3%A9e_au_Villard,_Savoie_(5).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Conduite_forc%C3%A9e_alimentant_la_centrale_hydro%C3%A9lectrique_situ%C3%A9e_au_Villard%2C_Savoie_%285%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Conduite_forc%C3%A9e_alimentant_la_centrale_hydro%C3%A9lectrique_situ%C3%A9e_au_Villard%2C_Savoie_%285%29.jpg"
+}
+]
+},
+{
+"t": "Coal pipes",
+"page": "https://commons.wikimedia.org/wiki/File:2008-06-18_Structural_bolts.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2008-06-18_Structural_bolts.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2008-06-18_Structural_bolts.jpg"
+}
+]
+},
+{
+"t": "Coal pipes",
+"page": "https://commons.wikimedia.org/wiki/File:Haltern_am_See,_Silbersee_III,_Rohr_--_2020_--_7066.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Haltern_am_See%2C_Silbersee_III%2C_Rohr_--_2020_--_7066.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Haltern_am_See%2C_Silbersee_III%2C_Rohr_--_2020_--_7066.jpg"
+}
+]
+},
+{
+"t": "Coal pipes",
+"page": "https://commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord_--_2020_--_7803-5.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Duisburg%2C_Landschaftspark_Duisburg-Nord_--_2020_--_7803-5.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Duisburg%2C_Landschaftspark_Duisburg-Nord_--_2020_--_7803-5.jpg"
+}
+]
+},
+{
+"t": "Coal pipes",
+"page": "https://commons.wikimedia.org/wiki/File:Simple_Unnoticable_Everyday_Details_(60243064).jpeg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Simple_Unnoticable_Everyday_Details_%2860243064%29.jpeg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Simple_Unnoticable_Everyday_Details_%2860243064%29.jpeg"
+}
+]
+}
+]
+},
+{
 "what": "19-cell-block-building/broken-drop-ladder",
 "name": "Broken drop ladder",
 "place": "Cell block building",
