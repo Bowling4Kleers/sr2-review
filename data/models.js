@@ -4543,285 +4543,6 @@ window.MODELS=[
 ]
 },
 {
-"what": "11-yard/yard-park-fence",
-"name": "Yard park fence",
-"place": "Yard",
-"status": "review",
-"pr": "",
-"triangles": [
-3132,
-956,
-276,
-152
-],
-"note": "New. Same length, height, rail and leg thickness, uneven bar places and dull warm grey as the old model. New: round tubes with smooth bends and real weld beads, a little brown at the welds and feet. This is the fence section only; the concrete feet are separate objects in the game and are not remade. The plan's dent and rust patches are left out, because 32 sections stand in rows.",
-"rev": "6bc21623c5",
-"updated": "2026-12-24T14:54Z",
-"thumb": "pics/11-yard/yard-park-fence/latest_front.webp?6bc21623c5",
-"proof": [
-{
-"t": "Overview: original beside new, and all four levels",
-"im": [
-{
-"u": "pics/11-yard/yard-park-fence/sheet-look.webp?671636c85c",
-"t": ""
-}
-]
-},
-{
-"t": "All close-ups",
-"im": [
-{
-"u": "pics/11-yard/yard-park-fence/sheet-all.webp?e8dbe8392e",
-"t": ""
-}
-]
-},
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/11-yard/yard-park-fence/original_front.webp?6bc21623c5",
-"t": "Original"
-},
-{
-"u": "pics/11-yard/yard-park-fence/latest_front.webp?6bc21623c5",
-"t": "New"
-}
-]
-},
-{
-"t": "Side, original and new",
-"im": [
-{
-"u": "pics/11-yard/yard-park-fence/original_side.webp?6bc21623c5",
-"t": "Original"
-},
-{
-"u": "pics/11-yard/yard-park-fence/latest_side.webp?6bc21623c5",
-"t": "New"
-}
-]
-},
-{
-"t": "Top, original and new",
-"im": [
-{
-"u": "pics/11-yard/yard-park-fence/original_top.webp?6bc21623c5",
-"t": "Original"
-},
-{
-"u": "pics/11-yard/yard-park-fence/latest_top.webp?6bc21623c5",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: corner",
-"im": [
-{
-"u": "pics/11-yard/yard-park-fence/corner.webp?6bc21623c5",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: weld",
-"im": [
-{
-"u": "pics/11-yard/yard-park-fence/weld.webp?6bc21623c5",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: upper",
-"im": [
-{
-"u": "pics/11-yard/yard-park-fence/upper.webp?6bc21623c5",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: legweld",
-"im": [
-{
-"u": "pics/11-yard/yard-park-fence/legweld.webp?6bc21623c5",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: rail",
-"im": [
-{
-"u": "pics/11-yard/yard-park-fence/rail.webp?6bc21623c5",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/11-yard/yard-park-fence/latest_front.webp?6bc21623c5",
-"t": "Level 0"
-},
-{
-"u": "pics/11-yard/yard-park-fence/lod1_front.webp?6bc21623c5",
-"t": "Level 1"
-},
-{
-"u": "pics/11-yard/yard-park-fence/lod2_front.webp?6bc21623c5",
-"t": "Level 2"
-},
-{
-"u": "pics/11-yard/yard-park-fence/lod3_front.webp?6bc21623c5",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/11-yard/yard-park-fence/wire0_front.webp?6bc21623c5",
-"t": "Level 0"
-},
-{
-"u": "pics/11-yard/yard-park-fence/wire1_front.webp?6bc21623c5",
-"t": "Level 1"
-},
-{
-"u": "pics/11-yard/yard-park-fence/wire2_front.webp?6bc21623c5",
-"t": "Level 2"
-},
-{
-"u": "pics/11-yard/yard-park-fence/wire3_front.webp?6bc21623c5",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, levels of detail, near to far",
-"im": [
-{
-"u": "pics/11-yard/yard-park-fence/latest_side.webp?6bc21623c5",
-"t": "Level 0"
-},
-{
-"u": "pics/11-yard/yard-park-fence/lod1_side.webp?6bc21623c5",
-"t": "Level 1"
-},
-{
-"u": "pics/11-yard/yard-park-fence/lod2_side.webp?6bc21623c5",
-"t": "Level 2"
-},
-{
-"u": "pics/11-yard/yard-park-fence/lod3_side.webp?6bc21623c5",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, wireframes, near to far",
-"im": [
-{
-"u": "pics/11-yard/yard-park-fence/wire0_side.webp?6bc21623c5",
-"t": "Level 0"
-},
-{
-"u": "pics/11-yard/yard-park-fence/wire1_side.webp?6bc21623c5",
-"t": "Level 1"
-},
-{
-"u": "pics/11-yard/yard-park-fence/wire2_side.webp?6bc21623c5",
-"t": "Level 2"
-},
-{
-"u": "pics/11-yard/yard-park-fence/wire3_side.webp?6bc21623c5",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Top, levels of detail, near to far",
-"im": [
-{
-"u": "pics/11-yard/yard-park-fence/latest_top.webp?6bc21623c5",
-"t": "Level 0"
-},
-{
-"u": "pics/11-yard/yard-park-fence/lod1_top.webp?6bc21623c5",
-"t": "Level 1"
-},
-{
-"u": "pics/11-yard/yard-park-fence/lod2_top.webp?6bc21623c5",
-"t": "Level 2"
-},
-{
-"u": "pics/11-yard/yard-park-fence/lod3_top.webp?6bc21623c5",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Top, wireframes, near to far",
-"im": [
-{
-"u": "pics/11-yard/yard-park-fence/wire0_top.webp?6bc21623c5",
-"t": "Level 0"
-},
-{
-"u": "pics/11-yard/yard-park-fence/wire1_top.webp?6bc21623c5",
-"t": "Level 1"
-},
-{
-"u": "pics/11-yard/yard-park-fence/wire2_top.webp?6bc21623c5",
-"t": "Level 2"
-},
-{
-"u": "pics/11-yard/yard-park-fence/wire3_top.webp?6bc21623c5",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Yard park fence",
-"page": "https://commons.wikimedia.org/wiki/File:Basic_kee_klamp.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Basic_kee_klamp.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Basic_kee_klamp.jpg"
-}
-]
-},
-{
-"t": "Yard park fence",
-"page": "https://commons.wikimedia.org/wiki/File:Calles_del_centro_de_Xalapa,_estado_de_Veracruz_37.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Calles_del_centro_de_Xalapa%2C_estado_de_Veracruz_37.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Calles_del_centro_de_Xalapa%2C_estado_de_Veracruz_37.jpg"
-}
-]
-},
-{
-"t": "Yard park fence",
-"page": "https://commons.wikimedia.org/wiki/File:A_big_pen_for_a_little_animal_(2833092598).jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/A_big_pen_for_a_little_animal_%282833092598%29.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/A_big_pen_for_a_little_animal_%282833092598%29.jpg"
-}
-]
-}
-]
-},
-{
 "what": "12-staff-and-kitchen/coat-rack",
 "name": "Coat rack",
 "place": "Staff and kitchen",
@@ -7761,16 +7482,16 @@ window.MODELS=[
 240,
 234
 ],
-"note": "New. Outline, rim, brown bars, patch plate, truck pocket and floor channels follow the old model. New are pressed steel ribs (the game only painted them), a weld round the patch and a crust of dried cement on the floor. Dark blue and brown as in the game, with small paint chips and cement splashes. No lettering. From the third level on the ribs are painted only.",
-"rev": "9b0f1a28ed",
-"updated": "2026-12-24T10:48Z",
-"thumb": "pics/14-docks/concrete-and-construction-dumpster/latest_front.webp?9b0f1a28ed",
+"note": "Repaired after feedback: the underside now has one even tone. The darker part was a fault in the baked shading, not intended wear. Outline, rim, brown bars, patch plate, truck pocket and floor channels follow the old model. New are pressed steel ribs (the game only painted them), a weld round the patch and a crust of dried cement on the floor. Dark blue and brown as in the game, with small paint chips and cement splashes. No lettering. From the third level on the ribs are painted only.",
+"rev": "f65a10295c",
+"updated": "2026-12-24T15:34Z",
+"thumb": "pics/14-docks/concrete-and-construction-dumpster/latest_front.webp?f65a10295c",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/sheet-look.webp?0c59aefa85",
+"u": "pics/14-docks/concrete-and-construction-dumpster/sheet-look.webp?bd76780bc9",
 "t": ""
 }
 ]
@@ -7779,7 +7500,7 @@ window.MODELS=[
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/sheet-all.webp?d2d46824ad",
+"u": "pics/14-docks/concrete-and-construction-dumpster/sheet-all.webp?8377b6ad52",
 "t": ""
 }
 ]
@@ -7788,11 +7509,11 @@ window.MODELS=[
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/original_front.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/original_front.webp?f65a10295c",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/latest_front.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/latest_front.webp?f65a10295c",
 "t": "New"
 }
 ]
@@ -7801,11 +7522,11 @@ window.MODELS=[
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/original_side.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/original_side.webp?f65a10295c",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/latest_side.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/latest_side.webp?f65a10295c",
 "t": "New"
 }
 ]
@@ -7814,11 +7535,11 @@ window.MODELS=[
 "t": "Top, original and new",
 "im": [
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/original_top.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/original_top.webp?f65a10295c",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/latest_top.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/latest_top.webp?f65a10295c",
 "t": "New"
 }
 ]
@@ -7827,7 +7548,7 @@ window.MODELS=[
 "t": "Close-up: patch",
 "im": [
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/patch.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/patch.webp?f65a10295c",
 "t": ""
 }
 ]
@@ -7836,7 +7557,7 @@ window.MODELS=[
 "t": "Close-up: pocket",
 "im": [
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/pocket.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/pocket.webp?f65a10295c",
 "t": ""
 }
 ]
@@ -7845,7 +7566,7 @@ window.MODELS=[
 "t": "Close-up: ribs",
 "im": [
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/ribs.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/ribs.webp?f65a10295c",
 "t": ""
 }
 ]
@@ -7854,7 +7575,7 @@ window.MODELS=[
 "t": "Close-up: inside",
 "im": [
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/inside.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/inside.webp?f65a10295c",
 "t": ""
 }
 ]
@@ -7863,7 +7584,7 @@ window.MODELS=[
 "t": "Close-up: lip",
 "im": [
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/lip.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/lip.webp?f65a10295c",
 "t": ""
 }
 ]
@@ -7872,19 +7593,19 @@ window.MODELS=[
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/latest_front.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/latest_front.webp?f65a10295c",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/lod1_front.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/lod1_front.webp?f65a10295c",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/lod2_front.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/lod2_front.webp?f65a10295c",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/lod3_front.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/lod3_front.webp?f65a10295c",
 "t": "Level 3"
 }
 ]
@@ -7893,19 +7614,19 @@ window.MODELS=[
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/wire0_front.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/wire0_front.webp?f65a10295c",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/wire1_front.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/wire1_front.webp?f65a10295c",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/wire2_front.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/wire2_front.webp?f65a10295c",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/wire3_front.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/wire3_front.webp?f65a10295c",
 "t": "Level 3"
 }
 ]
@@ -7914,19 +7635,19 @@ window.MODELS=[
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/latest_side.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/latest_side.webp?f65a10295c",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/lod1_side.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/lod1_side.webp?f65a10295c",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/lod2_side.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/lod2_side.webp?f65a10295c",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/lod3_side.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/lod3_side.webp?f65a10295c",
 "t": "Level 3"
 }
 ]
@@ -7935,19 +7656,19 @@ window.MODELS=[
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/wire0_side.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/wire0_side.webp?f65a10295c",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/wire1_side.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/wire1_side.webp?f65a10295c",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/wire2_side.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/wire2_side.webp?f65a10295c",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/wire3_side.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/wire3_side.webp?f65a10295c",
 "t": "Level 3"
 }
 ]
@@ -7956,19 +7677,19 @@ window.MODELS=[
 "t": "Top, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/latest_top.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/latest_top.webp?f65a10295c",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/lod1_top.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/lod1_top.webp?f65a10295c",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/lod2_top.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/lod2_top.webp?f65a10295c",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/lod3_top.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/lod3_top.webp?f65a10295c",
 "t": "Level 3"
 }
 ]
@@ -7977,19 +7698,19 @@ window.MODELS=[
 "t": "Top, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/wire0_top.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/wire0_top.webp?f65a10295c",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/wire1_top.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/wire1_top.webp?f65a10295c",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/wire2_top.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/wire2_top.webp?f65a10295c",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/concrete-and-construction-dumpster/wire3_top.webp?9b0f1a28ed",
+"u": "pics/14-docks/concrete-and-construction-dumpster/wire3_top.webp?f65a10295c",
 "t": "Level 3"
 }
 ]
@@ -8033,285 +7754,6 @@ window.MODELS=[
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/Roll-Off.jpg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Roll-Off.jpg"
-}
-]
-}
-]
-},
-{
-"what": "14-docks/dock-railing",
-"name": "Dock railing",
-"place": "Docks",
-"status": "review",
-"pr": "",
-"triangles": [
-7840,
-2224,
-612,
-240
-],
-"note": "New. Outline, post and cap sizes, iron bands and the sag of the rope follow the game's model, and the wood, rope and iron tones were measured from its textures. The rope is modelled as three twisted strands near by and becomes a plain tube far away. Not in the game's model: open iron cups for the rope ends (the old ones were solid blocks), bolts and nails.",
-"rev": "839b6436c6",
-"updated": "2026-12-24T08:58Z",
-"thumb": "pics/14-docks/dock-railing/latest_front.webp?839b6436c6",
-"proof": [
-{
-"t": "Overview: original beside new, and all four levels",
-"im": [
-{
-"u": "pics/14-docks/dock-railing/sheet-look.webp?d8c3a6f945",
-"t": ""
-}
-]
-},
-{
-"t": "All close-ups",
-"im": [
-{
-"u": "pics/14-docks/dock-railing/sheet-all.webp?33065bca0a",
-"t": ""
-}
-]
-},
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/14-docks/dock-railing/original_front.webp?839b6436c6",
-"t": "Original"
-},
-{
-"u": "pics/14-docks/dock-railing/latest_front.webp?839b6436c6",
-"t": "New"
-}
-]
-},
-{
-"t": "Side, original and new",
-"im": [
-{
-"u": "pics/14-docks/dock-railing/original_side.webp?839b6436c6",
-"t": "Original"
-},
-{
-"u": "pics/14-docks/dock-railing/latest_side.webp?839b6436c6",
-"t": "New"
-}
-]
-},
-{
-"t": "Top, original and new",
-"im": [
-{
-"u": "pics/14-docks/dock-railing/original_top.webp?839b6436c6",
-"t": "Original"
-},
-{
-"u": "pics/14-docks/dock-railing/latest_top.webp?839b6436c6",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: cup",
-"im": [
-{
-"u": "pics/14-docks/dock-railing/cup.webp?839b6436c6",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: rope",
-"im": [
-{
-"u": "pics/14-docks/dock-railing/rope.webp?839b6436c6",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: post",
-"im": [
-{
-"u": "pics/14-docks/dock-railing/post.webp?839b6436c6",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: capend",
-"im": [
-{
-"u": "pics/14-docks/dock-railing/capend.webp?839b6436c6",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: mouth",
-"im": [
-{
-"u": "pics/14-docks/dock-railing/mouth.webp?839b6436c6",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/14-docks/dock-railing/latest_front.webp?839b6436c6",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/dock-railing/lod1_front.webp?839b6436c6",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/dock-railing/lod2_front.webp?839b6436c6",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/dock-railing/lod3_front.webp?839b6436c6",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/14-docks/dock-railing/wire0_front.webp?839b6436c6",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/dock-railing/wire1_front.webp?839b6436c6",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/dock-railing/wire2_front.webp?839b6436c6",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/dock-railing/wire3_front.webp?839b6436c6",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, levels of detail, near to far",
-"im": [
-{
-"u": "pics/14-docks/dock-railing/latest_side.webp?839b6436c6",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/dock-railing/lod1_side.webp?839b6436c6",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/dock-railing/lod2_side.webp?839b6436c6",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/dock-railing/lod3_side.webp?839b6436c6",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, wireframes, near to far",
-"im": [
-{
-"u": "pics/14-docks/dock-railing/wire0_side.webp?839b6436c6",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/dock-railing/wire1_side.webp?839b6436c6",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/dock-railing/wire2_side.webp?839b6436c6",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/dock-railing/wire3_side.webp?839b6436c6",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Top, levels of detail, near to far",
-"im": [
-{
-"u": "pics/14-docks/dock-railing/latest_top.webp?839b6436c6",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/dock-railing/lod1_top.webp?839b6436c6",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/dock-railing/lod2_top.webp?839b6436c6",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/dock-railing/lod3_top.webp?839b6436c6",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Top, wireframes, near to far",
-"im": [
-{
-"u": "pics/14-docks/dock-railing/wire0_top.webp?839b6436c6",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/dock-railing/wire1_top.webp?839b6436c6",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/dock-railing/wire2_top.webp?839b6436c6",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/dock-railing/wire3_top.webp?839b6436c6",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Dock railing",
-"page": "https://commons.wikimedia.org/wiki/File:Shoreham-by-Sea_houseboat,_Riverside_Moorings,_West_Sussex_01.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Shoreham-by-Sea_houseboat%2C_Riverside_Moorings%2C_West_Sussex_01.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Shoreham-by-Sea_houseboat%2C_Riverside_Moorings%2C_West_Sussex_01.jpg"
-}
-]
-},
-{
-"t": "Dock railing",
-"page": "https://commons.wikimedia.org/wiki/File:Camino_de_cuerdas.JPG",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Camino_de_cuerdas.JPG?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Camino_de_cuerdas.JPG"
-}
-]
-},
-{
-"t": "Dock railing",
-"page": "https://commons.wikimedia.org/wiki/File:2024-03-07_Dauerausstellung_des_Alpinen_Museums_M%C3%BCnchen_44.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2024-03-07_Dauerausstellung_des_Alpinen_Museums_M%C3%BCnchen_44.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2024-03-07_Dauerausstellung_des_Alpinen_Museums_M%C3%BCnchen_44.jpg"
 }
 ]
 }
@@ -9363,340 +8805,6 @@ window.MODELS=[
 ]
 },
 {
-"what": "14-docks/portable-toilet",
-"name": "Portable toilet",
-"place": "Docks",
-"status": "review",
-"pr": "",
-"triangles": [
-7401,
-3471,
-1309,
-418
-],
-"note": "New. Outline, roof ribs, wall fields, louvers, door channels, hinges, dial, vent, bench, seat and paper roll follow the game's model, in its colors. The yellow company signs and the raised maker's name are the game's own, set again so they can be read. The game keeps the door as a separate object; ours is a separate part, ready to split, and the inside is modeled.",
-"rev": "468b57f035",
-"updated": "2026-12-24T07:40Z",
-"thumb": "pics/14-docks/portable-toilet/latest_front.webp?468b57f035",
-"proof": [
-{
-"t": "Overview: original beside new, and all four levels",
-"im": [
-{
-"u": "pics/14-docks/portable-toilet/sheet-look.webp?900d6c5b56",
-"t": ""
-}
-]
-},
-{
-"t": "All close-ups",
-"im": [
-{
-"u": "pics/14-docks/portable-toilet/sheet-all.webp?22d10c8ba5",
-"t": ""
-}
-]
-},
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/14-docks/portable-toilet/original_front.webp?468b57f035",
-"t": "Original"
-},
-{
-"u": "pics/14-docks/portable-toilet/latest_front.webp?468b57f035",
-"t": "New"
-}
-]
-},
-{
-"t": "Back, original and new",
-"im": [
-{
-"u": "pics/14-docks/portable-toilet/original_back.webp?468b57f035",
-"t": "Original"
-},
-{
-"u": "pics/14-docks/portable-toilet/latest_back.webp?468b57f035",
-"t": "New"
-}
-]
-},
-{
-"t": "Side, original and new",
-"im": [
-{
-"u": "pics/14-docks/portable-toilet/original_side.webp?468b57f035",
-"t": "Original"
-},
-{
-"u": "pics/14-docks/portable-toilet/latest_side.webp?468b57f035",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: dial",
-"im": [
-{
-"u": "pics/14-docks/portable-toilet/dial.webp?468b57f035",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: hinge",
-"im": [
-{
-"u": "pics/14-docks/portable-toilet/hinge.webp?468b57f035",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: sign",
-"im": [
-{
-"u": "pics/14-docks/portable-toilet/sign.webp?468b57f035",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: louver",
-"im": [
-{
-"u": "pics/14-docks/portable-toilet/louver.webp?468b57f035",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: roof",
-"im": [
-{
-"u": "pics/14-docks/portable-toilet/roof.webp?468b57f035",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/14-docks/portable-toilet/latest_front.webp?468b57f035",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/portable-toilet/lod1_front.webp?468b57f035",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/portable-toilet/lod2_front.webp?468b57f035",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/portable-toilet/lod3_front.webp?468b57f035",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/14-docks/portable-toilet/wire0_front.webp?468b57f035",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/portable-toilet/wire1_front.webp?468b57f035",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/portable-toilet/wire2_front.webp?468b57f035",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/portable-toilet/wire3_front.webp?468b57f035",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Back, levels of detail, near to far",
-"im": [
-{
-"u": "pics/14-docks/portable-toilet/latest_back.webp?468b57f035",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/portable-toilet/lod1_back.webp?468b57f035",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/portable-toilet/lod2_back.webp?468b57f035",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/portable-toilet/lod3_back.webp?468b57f035",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Back, wireframes, near to far",
-"im": [
-{
-"u": "pics/14-docks/portable-toilet/wire0_back.webp?468b57f035",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/portable-toilet/wire1_back.webp?468b57f035",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/portable-toilet/wire2_back.webp?468b57f035",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/portable-toilet/wire3_back.webp?468b57f035",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, levels of detail, near to far",
-"im": [
-{
-"u": "pics/14-docks/portable-toilet/latest_side.webp?468b57f035",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/portable-toilet/lod1_side.webp?468b57f035",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/portable-toilet/lod2_side.webp?468b57f035",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/portable-toilet/lod3_side.webp?468b57f035",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, wireframes, near to far",
-"im": [
-{
-"u": "pics/14-docks/portable-toilet/wire0_side.webp?468b57f035",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/portable-toilet/wire1_side.webp?468b57f035",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/portable-toilet/wire2_side.webp?468b57f035",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/portable-toilet/wire3_side.webp?468b57f035",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Portable toilet",
-"page": "https://commons.wikimedia.org/wiki/File:(Hurricane_Katrina)_Algiers,_LA.,_10-29-2005_--_A_line_of_portable_toilets_at_a_Base_Camp._Base_camps_were_set_up_in_various_locations_around_New_orleans_for_rescue_workers_and_volu_-_DPLA_-_d3fabd2fe611d6f60636f9b80c50b152.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Hurricane_Katrina%29_Algiers%2C_LA.%2C_10-29-2005_--_A_line_of_portable_toilets_at_a_Base_Camp._Base_camps_were_set_up_in_various_locations_around_New_orleans_for_rescue_workers_and_volu_-_DPLA_-_d3fabd2fe611d6f60636f9b80c50b152.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Hurricane_Katrina%29_Algiers%2C_LA.%2C_10-29-2005_--_A_line_of_portable_toilets_at_a_Base_Camp._Base_camps_were_set_up_in_various_locations_around_New_orleans_for_rescue_workers_and_volu_-_DPLA_-_d3fabd2fe611d6f60636f9b80c50b152.jpg"
-}
-]
-},
-{
-"t": "Portable toilet",
-"page": "https://www.satelliteindustries.com/products/tufway.php",
-"msg": "This photo is only on its own website and cannot be shown here."
-},
-{
-"t": "Portable toilet",
-"page": "https://commons.wikimedia.org/wiki/File:Custer_Johns_1_(21107421).jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Custer_Johns_1_%2821107421%29.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Custer_Johns_1_%2821107421%29.jpg"
-}
-]
-},
-{
-"t": "Portable toilet",
-"page": "https://commons.wikimedia.org/wiki/File:Aloha_bitch_(1088932218).jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Aloha_bitch_%281088932218%29.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Aloha_bitch_%281088932218%29.jpg"
-}
-]
-},
-{
-"t": "Portable toilet",
-"page": "https://commons.wikimedia.org/wiki/File:Bagnochimicointerno.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bagnochimicointerno.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bagnochimicointerno.jpg"
-}
-]
-},
-{
-"t": "Portable toilet",
-"page": "https://commons.wikimedia.org/wiki/File:Codfish_Hollow_2017-4_(36218717323).jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Codfish_Hollow_2017-4_%2836218717323%29.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Codfish_Hollow_2017-4_%2836218717323%29.jpg"
-}
-]
-},
-{
-"t": "Portable toilet",
-"page": "https://commons.wikimedia.org/wiki/File:Cycle_Oregon_2012_(7996056398).jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Cycle_Oregon_2012_%287996056398%29.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Cycle_Oregon_2012_%287996056398%29.jpg"
-}
-]
-},
-{
-"t": "Portable toilet",
-"page": "https://commons.wikimedia.org/wiki/File:Higienizacao-de-toalete-portatil.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Higienizacao-de-toalete-portatil.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Higienizacao-de-toalete-portatil.jpg"
-}
-]
-},
-{
-"t": "Portable toilet",
-"page": "https://commons.wikimedia.org/wiki/File:Piss_shit_(125686618).jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Piss_shit_%28125686618%29.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Piss_shit_%28125686618%29.jpg"
-}
-]
-}
-]
-},
-{
 "what": "14-docks/propane-shelf",
 "name": "Propane shelf",
 "place": "Docks",
@@ -10339,266 +9447,6 @@ window.MODELS=[
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/American_Education_in_Dumpster.jpg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/American_Education_in_Dumpster.jpg"
-}
-]
-}
-]
-},
-{
-"what": "14-docks/shipping-container",
-"name": "Shipping container",
-"place": "Docks",
-"status": "review",
-"pr": "",
-"triangles": [
-5656,
-2912,
-1592,
-700
-],
-"note": "New. Size, sunk side fields, rails, fork channels, lock rods, handles and the brown clips sit where the game's model has them. Doors, hinges, seams and side rivets were only painted there and have depth now; the corner castings with their holes are added after photos. The grey is the game's own. The faint unreadable print on one door is left out, because ten of these stand on the dock.",
-"rev": "1b166b2e6b",
-"updated": "2026-12-24T10:09Z",
-"thumb": "pics/14-docks/shipping-container/latest_front.webp?1b166b2e6b",
-"proof": [
-{
-"t": "Overview: original beside new, and all four levels",
-"im": [
-{
-"u": "pics/14-docks/shipping-container/sheet-look.webp?661607ec16",
-"t": ""
-}
-]
-},
-{
-"t": "All close-ups",
-"im": [
-{
-"u": "pics/14-docks/shipping-container/sheet-all.webp?3352e51b3d",
-"t": ""
-}
-]
-},
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/14-docks/shipping-container/original_front.webp?1b166b2e6b",
-"t": "Original"
-},
-{
-"u": "pics/14-docks/shipping-container/latest_front.webp?1b166b2e6b",
-"t": "New"
-}
-]
-},
-{
-"t": "Side, original and new",
-"im": [
-{
-"u": "pics/14-docks/shipping-container/original_side.webp?1b166b2e6b",
-"t": "Original"
-},
-{
-"u": "pics/14-docks/shipping-container/latest_side.webp?1b166b2e6b",
-"t": "New"
-}
-]
-},
-{
-"t": "Top, original and new",
-"im": [
-{
-"u": "pics/14-docks/shipping-container/original_top.webp?1b166b2e6b",
-"t": "Original"
-},
-{
-"u": "pics/14-docks/shipping-container/latest_top.webp?1b166b2e6b",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: doors",
-"im": [
-{
-"u": "pics/14-docks/shipping-container/doors.webp?1b166b2e6b",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: lock",
-"im": [
-{
-"u": "pics/14-docks/shipping-container/lock.webp?1b166b2e6b",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: corner",
-"im": [
-{
-"u": "pics/14-docks/shipping-container/corner.webp?1b166b2e6b",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: rivets",
-"im": [
-{
-"u": "pics/14-docks/shipping-container/rivets.webp?1b166b2e6b",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/14-docks/shipping-container/latest_front.webp?1b166b2e6b",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/shipping-container/lod1_front.webp?1b166b2e6b",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/shipping-container/lod2_front.webp?1b166b2e6b",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/shipping-container/lod3_front.webp?1b166b2e6b",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/14-docks/shipping-container/wire0_front.webp?1b166b2e6b",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/shipping-container/wire1_front.webp?1b166b2e6b",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/shipping-container/wire2_front.webp?1b166b2e6b",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/shipping-container/wire3_front.webp?1b166b2e6b",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, levels of detail, near to far",
-"im": [
-{
-"u": "pics/14-docks/shipping-container/latest_side.webp?1b166b2e6b",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/shipping-container/lod1_side.webp?1b166b2e6b",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/shipping-container/lod2_side.webp?1b166b2e6b",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/shipping-container/lod3_side.webp?1b166b2e6b",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, wireframes, near to far",
-"im": [
-{
-"u": "pics/14-docks/shipping-container/wire0_side.webp?1b166b2e6b",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/shipping-container/wire1_side.webp?1b166b2e6b",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/shipping-container/wire2_side.webp?1b166b2e6b",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/shipping-container/wire3_side.webp?1b166b2e6b",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Top, levels of detail, near to far",
-"im": [
-{
-"u": "pics/14-docks/shipping-container/latest_top.webp?1b166b2e6b",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/shipping-container/lod1_top.webp?1b166b2e6b",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/shipping-container/lod2_top.webp?1b166b2e6b",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/shipping-container/lod3_top.webp?1b166b2e6b",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Top, wireframes, near to far",
-"im": [
-{
-"u": "pics/14-docks/shipping-container/wire0_top.webp?1b166b2e6b",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/shipping-container/wire1_top.webp?1b166b2e6b",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/shipping-container/wire2_top.webp?1b166b2e6b",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/shipping-container/wire3_top.webp?1b166b2e6b",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Shipping container",
-"page": "https://commons.wikimedia.org/wiki/File:Container_%E3%80%90_22%3F%3F_%E3%80%91_IPCU-081265_%E3%80%90_Container_pictures_taken_in_Japan_%E3%80%91.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Container_%E3%80%90_22%3F%3F_%E3%80%91_IPCU-081265_%E3%80%90_Container_pictures_taken_in_Japan_%E3%80%91.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Container_%E3%80%90_22%3F%3F_%E3%80%91_IPCU-081265_%E3%80%90_Container_pictures_taken_in_Japan_%E3%80%91.jpg"
-}
-]
-},
-{
-"t": "Shipping container",
-"page": "https://commons.wikimedia.org/wiki/File:Container_%E3%80%90_20ft_%E3%80%91_%EF%BC%9D_KTKU_001002(4)_%E3%80%90_Marine_container_only_for_Japan_Domestic_%E3%80%91.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Container_%E3%80%90_20ft_%E3%80%91_%EF%BC%9D_KTKU_001002%284%29_%E3%80%90_Marine_container_only_for_Japan_Domestic_%E3%80%91.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Container_%E3%80%90_20ft_%E3%80%91_%EF%BC%9D_KTKU_001002%284%29_%E3%80%90_Marine_container_only_for_Japan_Domestic_%E3%80%91.jpg"
 }
 ]
 }
@@ -11965,285 +10813,6 @@ window.MODELS=[
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/Garden_chair._Metal_and_wood._Have_a_Seat_in_Oy-Mittelberg%2C_Bavaria%2C_Germany.jpeg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Garden_chair._Metal_and_wood._Have_a_Seat_in_Oy-Mittelberg%2C_Bavaria%2C_Germany.jpeg"
-}
-]
-}
-]
-},
-{
-"what": "15-warden-garden/picket-fence",
-"name": "Picket fence",
-"place": "Warden garden",
-"status": "review",
-"pr": "",
-"triangles": [
-370,
-214,
-214,
-214
-],
-"note": "New. Same size, post, ten boards and two rails as the old model, with the game's cream color. New: worn board edges, a sloped post top, boards that stand a little uneven, painted nails with a trace of rust, and one board with a chipped point. There are five different boards, each used twice, so the chipped one shows up twice per section. The plan's concrete footing and broken stub are left out, because the game's model has neither.",
-"rev": "a8e63e7271",
-"updated": "2026-12-24T12:10Z",
-"thumb": "pics/15-warden-garden/picket-fence/latest_front.webp?a8e63e7271",
-"proof": [
-{
-"t": "Overview: original beside new, and all four levels",
-"im": [
-{
-"u": "pics/15-warden-garden/picket-fence/sheet-look.webp?eb33765e38",
-"t": ""
-}
-]
-},
-{
-"t": "All close-ups",
-"im": [
-{
-"u": "pics/15-warden-garden/picket-fence/sheet-all.webp?8779c86fbc",
-"t": ""
-}
-]
-},
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/15-warden-garden/picket-fence/original_front.webp?a8e63e7271",
-"t": "Original"
-},
-{
-"u": "pics/15-warden-garden/picket-fence/latest_front.webp?a8e63e7271",
-"t": "New"
-}
-]
-},
-{
-"t": "Side, original and new",
-"im": [
-{
-"u": "pics/15-warden-garden/picket-fence/original_side.webp?a8e63e7271",
-"t": "Original"
-},
-{
-"u": "pics/15-warden-garden/picket-fence/latest_side.webp?a8e63e7271",
-"t": "New"
-}
-]
-},
-{
-"t": "Top, original and new",
-"im": [
-{
-"u": "pics/15-warden-garden/picket-fence/original_top.webp?a8e63e7271",
-"t": "Original"
-},
-{
-"u": "pics/15-warden-garden/picket-fence/latest_top.webp?a8e63e7271",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: points",
-"im": [
-{
-"u": "pics/15-warden-garden/picket-fence/points.webp?a8e63e7271",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: broken",
-"im": [
-{
-"u": "pics/15-warden-garden/picket-fence/broken.webp?a8e63e7271",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: cap",
-"im": [
-{
-"u": "pics/15-warden-garden/picket-fence/cap.webp?a8e63e7271",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: nails",
-"im": [
-{
-"u": "pics/15-warden-garden/picket-fence/nails.webp?a8e63e7271",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: feet",
-"im": [
-{
-"u": "pics/15-warden-garden/picket-fence/feet.webp?a8e63e7271",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/15-warden-garden/picket-fence/latest_front.webp?a8e63e7271",
-"t": "Level 0"
-},
-{
-"u": "pics/15-warden-garden/picket-fence/lod1_front.webp?a8e63e7271",
-"t": "Level 1"
-},
-{
-"u": "pics/15-warden-garden/picket-fence/lod2_front.webp?a8e63e7271",
-"t": "Level 2"
-},
-{
-"u": "pics/15-warden-garden/picket-fence/lod3_front.webp?a8e63e7271",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/15-warden-garden/picket-fence/wire0_front.webp?a8e63e7271",
-"t": "Level 0"
-},
-{
-"u": "pics/15-warden-garden/picket-fence/wire1_front.webp?a8e63e7271",
-"t": "Level 1"
-},
-{
-"u": "pics/15-warden-garden/picket-fence/wire2_front.webp?a8e63e7271",
-"t": "Level 2"
-},
-{
-"u": "pics/15-warden-garden/picket-fence/wire3_front.webp?a8e63e7271",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, levels of detail, near to far",
-"im": [
-{
-"u": "pics/15-warden-garden/picket-fence/latest_side.webp?a8e63e7271",
-"t": "Level 0"
-},
-{
-"u": "pics/15-warden-garden/picket-fence/lod1_side.webp?a8e63e7271",
-"t": "Level 1"
-},
-{
-"u": "pics/15-warden-garden/picket-fence/lod2_side.webp?a8e63e7271",
-"t": "Level 2"
-},
-{
-"u": "pics/15-warden-garden/picket-fence/lod3_side.webp?a8e63e7271",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, wireframes, near to far",
-"im": [
-{
-"u": "pics/15-warden-garden/picket-fence/wire0_side.webp?a8e63e7271",
-"t": "Level 0"
-},
-{
-"u": "pics/15-warden-garden/picket-fence/wire1_side.webp?a8e63e7271",
-"t": "Level 1"
-},
-{
-"u": "pics/15-warden-garden/picket-fence/wire2_side.webp?a8e63e7271",
-"t": "Level 2"
-},
-{
-"u": "pics/15-warden-garden/picket-fence/wire3_side.webp?a8e63e7271",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Top, levels of detail, near to far",
-"im": [
-{
-"u": "pics/15-warden-garden/picket-fence/latest_top.webp?a8e63e7271",
-"t": "Level 0"
-},
-{
-"u": "pics/15-warden-garden/picket-fence/lod1_top.webp?a8e63e7271",
-"t": "Level 1"
-},
-{
-"u": "pics/15-warden-garden/picket-fence/lod2_top.webp?a8e63e7271",
-"t": "Level 2"
-},
-{
-"u": "pics/15-warden-garden/picket-fence/lod3_top.webp?a8e63e7271",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Top, wireframes, near to far",
-"im": [
-{
-"u": "pics/15-warden-garden/picket-fence/wire0_top.webp?a8e63e7271",
-"t": "Level 0"
-},
-{
-"u": "pics/15-warden-garden/picket-fence/wire1_top.webp?a8e63e7271",
-"t": "Level 1"
-},
-{
-"u": "pics/15-warden-garden/picket-fence/wire2_top.webp?a8e63e7271",
-"t": "Level 2"
-},
-{
-"u": "pics/15-warden-garden/picket-fence/wire3_top.webp?a8e63e7271",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Picket fence",
-"page": "https://commons.wikimedia.org/wiki/File:CarrolltonMailboxDogs.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/CarrolltonMailboxDogs.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/CarrolltonMailboxDogs.jpg"
-}
-]
-},
-{
-"t": "Picket fence",
-"page": "https://commons.wikimedia.org/wiki/File:A_bundle_of_snapdragon_flowers,_Stanfield,_Oregon.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/A_bundle_of_snapdragon_flowers%2C_Stanfield%2C_Oregon.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/A_bundle_of_snapdragon_flowers%2C_Stanfield%2C_Oregon.jpg"
-}
-]
-},
-{
-"t": "Picket fence",
-"page": "https://commons.wikimedia.org/wiki/File:HFF%21_(14928646235).jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/HFF%21_%2814928646235%29.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/HFF%21_%2814928646235%29.jpg"
 }
 ]
 }
@@ -18989,305 +17558,6 @@ window.MODELS=[
 ]
 },
 {
-"what": "9-security-and-visitors/big-whiteboard",
-"name": "Big whiteboard",
-"place": "Security and visitors",
-"status": "review",
-"pr": "",
-"triangles": [
-828,
-432,
-236,
-92
-],
-"note": "New. Same size, frame and white as the old model. The game's writing is redrawn stroke by stroke with the same words, places and colors; its picture was too small to reuse. New: rolled marker tray with an eraser and three markers, faint rests of older writing. The back is plain sheet metal: the old model showed the writing mirrored there by mistake. The prison also has a blank board of the same size, which is not made yet.",
-"rev": "c2b89e3806",
-"updated": "2026-12-24T14:10Z",
-"thumb": "pics/9-security-and-visitors/big-whiteboard/latest_front.webp?c2b89e3806",
-"proof": [
-{
-"t": "Overview: original beside new, and all four levels",
-"im": [
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/sheet-look.webp?a21bfb44dd",
-"t": ""
-}
-]
-},
-{
-"t": "All close-ups",
-"im": [
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/sheet-all.webp?de3c09253d",
-"t": ""
-}
-]
-},
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/original_front.webp?c2b89e3806",
-"t": "Original"
-},
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/latest_front.webp?c2b89e3806",
-"t": "New"
-}
-]
-},
-{
-"t": "Back, original and new",
-"im": [
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/original_back.webp?c2b89e3806",
-"t": "Original"
-},
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/latest_back.webp?c2b89e3806",
-"t": "New"
-}
-]
-},
-{
-"t": "Side, original and new",
-"im": [
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/original_side.webp?c2b89e3806",
-"t": "Original"
-},
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/latest_side.webp?c2b89e3806",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: words",
-"im": [
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/words.webp?c2b89e3806",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: drawing",
-"im": [
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/drawing.webp?c2b89e3806",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: tray",
-"im": [
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/tray.webp?c2b89e3806",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: corner",
-"im": [
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/corner.webp?c2b89e3806",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: eraser",
-"im": [
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/eraser.webp?c2b89e3806",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/latest_front.webp?c2b89e3806",
-"t": "Level 0"
-},
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/lod1_front.webp?c2b89e3806",
-"t": "Level 1"
-},
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/lod2_front.webp?c2b89e3806",
-"t": "Level 2"
-},
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/lod3_front.webp?c2b89e3806",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/wire0_front.webp?c2b89e3806",
-"t": "Level 0"
-},
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/wire1_front.webp?c2b89e3806",
-"t": "Level 1"
-},
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/wire2_front.webp?c2b89e3806",
-"t": "Level 2"
-},
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/wire3_front.webp?c2b89e3806",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Back, levels of detail, near to far",
-"im": [
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/latest_back.webp?c2b89e3806",
-"t": "Level 0"
-},
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/lod1_back.webp?c2b89e3806",
-"t": "Level 1"
-},
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/lod2_back.webp?c2b89e3806",
-"t": "Level 2"
-},
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/lod3_back.webp?c2b89e3806",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Back, wireframes, near to far",
-"im": [
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/wire0_back.webp?c2b89e3806",
-"t": "Level 0"
-},
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/wire1_back.webp?c2b89e3806",
-"t": "Level 1"
-},
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/wire2_back.webp?c2b89e3806",
-"t": "Level 2"
-},
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/wire3_back.webp?c2b89e3806",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, levels of detail, near to far",
-"im": [
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/latest_side.webp?c2b89e3806",
-"t": "Level 0"
-},
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/lod1_side.webp?c2b89e3806",
-"t": "Level 1"
-},
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/lod2_side.webp?c2b89e3806",
-"t": "Level 2"
-},
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/lod3_side.webp?c2b89e3806",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, wireframes, near to far",
-"im": [
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/wire0_side.webp?c2b89e3806",
-"t": "Level 0"
-},
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/wire1_side.webp?c2b89e3806",
-"t": "Level 1"
-},
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/wire2_side.webp?c2b89e3806",
-"t": "Level 2"
-},
-{
-"u": "pics/9-security-and-visitors/big-whiteboard/wire3_side.webp?c2b89e3806",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Big whiteboard",
-"page": "https://commons.wikimedia.org/wiki/File:Blank_whiteboard.JPG",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Blank_whiteboard.JPG?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Blank_whiteboard.JPG"
-}
-]
-},
-{
-"t": "Big whiteboard",
-"page": "https://commons.wikimedia.org/wiki/File:Batatinha_quando_nasce.JPG",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Batatinha_quando_nasce.JPG?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Batatinha_quando_nasce.JPG"
-}
-]
-},
-{
-"t": "Big whiteboard",
-"page": "https://commons.wikimedia.org/wiki/File:Board1.JPG",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Board1.JPG?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Board1.JPG"
-}
-]
-},
-{
-"t": "Big whiteboard",
-"page": "https://commons.wikimedia.org/wiki/File:Attendance_figure_on_whiteboard_in_Camden_Yards_press_box_for_April_29,_2015,_White_Sox_game.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Attendance_figure_on_whiteboard_in_Camden_Yards_press_box_for_April_29%2C_2015%2C_White_Sox_game.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Attendance_figure_on_whiteboard_in_Camden_Yards_press_box_for_April_29%2C_2015%2C_White_Sox_game.jpg"
-}
-]
-},
-{
-"t": "Big whiteboard",
-"page": "https://commons.wikimedia.org/wiki/File:Colored_whiteboard_markers.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Colored_whiteboard_markers.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Colored_whiteboard_markers.jpg"
-}
-]
-}
-]
-},
-{
 "what": "9-security-and-visitors/door-keypad",
 "name": "Door keypad",
 "place": "Security and visitors",
@@ -21190,6 +19460,1736 @@ window.MODELS=[
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/Side_Chair_%28France%29%2C_possibly_ca._1650_%28CH_18205159%29.jpg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Side_Chair_%28France%29%2C_possibly_ca._1650_%28CH_18205159%29.jpg"
+}
+]
+}
+]
+},
+{
+"what": "11-yard/yard-park-fence",
+"name": "Yard park fence",
+"place": "Yard",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/113",
+"triangles": [
+3132,
+956,
+276,
+152
+],
+"note": "",
+"rev": "6bc21623c5",
+"updated": "2026-12-24T14:54Z",
+"thumb": "pics/11-yard/yard-park-fence/latest_front.webp?6bc21623c5",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/sheet-look.webp?671636c85c",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/sheet-all.webp?e8dbe8392e",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/original_front.webp?6bc21623c5",
+"t": "Original"
+},
+{
+"u": "pics/11-yard/yard-park-fence/latest_front.webp?6bc21623c5",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/original_side.webp?6bc21623c5",
+"t": "Original"
+},
+{
+"u": "pics/11-yard/yard-park-fence/latest_side.webp?6bc21623c5",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/original_top.webp?6bc21623c5",
+"t": "Original"
+},
+{
+"u": "pics/11-yard/yard-park-fence/latest_top.webp?6bc21623c5",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/corner.webp?6bc21623c5",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: weld",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/weld.webp?6bc21623c5",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: upper",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/upper.webp?6bc21623c5",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: legweld",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/legweld.webp?6bc21623c5",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rail",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/rail.webp?6bc21623c5",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/latest_front.webp?6bc21623c5",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/yard-park-fence/lod1_front.webp?6bc21623c5",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/yard-park-fence/lod2_front.webp?6bc21623c5",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/yard-park-fence/lod3_front.webp?6bc21623c5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/wire0_front.webp?6bc21623c5",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/yard-park-fence/wire1_front.webp?6bc21623c5",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/yard-park-fence/wire2_front.webp?6bc21623c5",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/yard-park-fence/wire3_front.webp?6bc21623c5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/latest_side.webp?6bc21623c5",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/yard-park-fence/lod1_side.webp?6bc21623c5",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/yard-park-fence/lod2_side.webp?6bc21623c5",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/yard-park-fence/lod3_side.webp?6bc21623c5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/wire0_side.webp?6bc21623c5",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/yard-park-fence/wire1_side.webp?6bc21623c5",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/yard-park-fence/wire2_side.webp?6bc21623c5",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/yard-park-fence/wire3_side.webp?6bc21623c5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/latest_top.webp?6bc21623c5",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/yard-park-fence/lod1_top.webp?6bc21623c5",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/yard-park-fence/lod2_top.webp?6bc21623c5",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/yard-park-fence/lod3_top.webp?6bc21623c5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/wire0_top.webp?6bc21623c5",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/yard-park-fence/wire1_top.webp?6bc21623c5",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/yard-park-fence/wire2_top.webp?6bc21623c5",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/yard-park-fence/wire3_top.webp?6bc21623c5",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Yard park fence",
+"page": "https://commons.wikimedia.org/wiki/File:Basic_kee_klamp.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Basic_kee_klamp.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Basic_kee_klamp.jpg"
+}
+]
+},
+{
+"t": "Yard park fence",
+"page": "https://commons.wikimedia.org/wiki/File:Calles_del_centro_de_Xalapa,_estado_de_Veracruz_37.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Calles_del_centro_de_Xalapa%2C_estado_de_Veracruz_37.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Calles_del_centro_de_Xalapa%2C_estado_de_Veracruz_37.jpg"
+}
+]
+},
+{
+"t": "Yard park fence",
+"page": "https://commons.wikimedia.org/wiki/File:A_big_pen_for_a_little_animal_(2833092598).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/A_big_pen_for_a_little_animal_%282833092598%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/A_big_pen_for_a_little_animal_%282833092598%29.jpg"
+}
+]
+}
+]
+},
+{
+"what": "14-docks/dock-railing",
+"name": "Dock railing",
+"place": "Docks",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/117",
+"triangles": [
+7840,
+2224,
+612,
+240
+],
+"note": "",
+"rev": "839b6436c6",
+"updated": "2026-12-24T08:58Z",
+"thumb": "pics/14-docks/dock-railing/latest_front.webp?839b6436c6",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/sheet-look.webp?d8c3a6f945",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/sheet-all.webp?33065bca0a",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/original_front.webp?839b6436c6",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/dock-railing/latest_front.webp?839b6436c6",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/original_side.webp?839b6436c6",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/dock-railing/latest_side.webp?839b6436c6",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/original_top.webp?839b6436c6",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/dock-railing/latest_top.webp?839b6436c6",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: cup",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/cup.webp?839b6436c6",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rope",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/rope.webp?839b6436c6",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: post",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/post.webp?839b6436c6",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: capend",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/capend.webp?839b6436c6",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: mouth",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/mouth.webp?839b6436c6",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/latest_front.webp?839b6436c6",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/dock-railing/lod1_front.webp?839b6436c6",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/dock-railing/lod2_front.webp?839b6436c6",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/dock-railing/lod3_front.webp?839b6436c6",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/wire0_front.webp?839b6436c6",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/dock-railing/wire1_front.webp?839b6436c6",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/dock-railing/wire2_front.webp?839b6436c6",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/dock-railing/wire3_front.webp?839b6436c6",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/latest_side.webp?839b6436c6",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/dock-railing/lod1_side.webp?839b6436c6",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/dock-railing/lod2_side.webp?839b6436c6",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/dock-railing/lod3_side.webp?839b6436c6",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/wire0_side.webp?839b6436c6",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/dock-railing/wire1_side.webp?839b6436c6",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/dock-railing/wire2_side.webp?839b6436c6",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/dock-railing/wire3_side.webp?839b6436c6",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/latest_top.webp?839b6436c6",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/dock-railing/lod1_top.webp?839b6436c6",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/dock-railing/lod2_top.webp?839b6436c6",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/dock-railing/lod3_top.webp?839b6436c6",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/wire0_top.webp?839b6436c6",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/dock-railing/wire1_top.webp?839b6436c6",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/dock-railing/wire2_top.webp?839b6436c6",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/dock-railing/wire3_top.webp?839b6436c6",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Dock railing",
+"page": "https://commons.wikimedia.org/wiki/File:Shoreham-by-Sea_houseboat,_Riverside_Moorings,_West_Sussex_01.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Shoreham-by-Sea_houseboat%2C_Riverside_Moorings%2C_West_Sussex_01.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Shoreham-by-Sea_houseboat%2C_Riverside_Moorings%2C_West_Sussex_01.jpg"
+}
+]
+},
+{
+"t": "Dock railing",
+"page": "https://commons.wikimedia.org/wiki/File:Camino_de_cuerdas.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Camino_de_cuerdas.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Camino_de_cuerdas.JPG"
+}
+]
+},
+{
+"t": "Dock railing",
+"page": "https://commons.wikimedia.org/wiki/File:2024-03-07_Dauerausstellung_des_Alpinen_Museums_M%C3%BCnchen_44.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2024-03-07_Dauerausstellung_des_Alpinen_Museums_M%C3%BCnchen_44.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2024-03-07_Dauerausstellung_des_Alpinen_Museums_M%C3%BCnchen_44.jpg"
+}
+]
+}
+]
+},
+{
+"what": "14-docks/portable-toilet",
+"name": "Portable toilet",
+"place": "Docks",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/118",
+"triangles": [
+7401,
+3471,
+1309,
+418
+],
+"note": "",
+"rev": "468b57f035",
+"updated": "2026-12-24T07:40Z",
+"thumb": "pics/14-docks/portable-toilet/latest_front.webp?468b57f035",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/sheet-look.webp?900d6c5b56",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/sheet-all.webp?22d10c8ba5",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/original_front.webp?468b57f035",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/portable-toilet/latest_front.webp?468b57f035",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/original_back.webp?468b57f035",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/portable-toilet/latest_back.webp?468b57f035",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/original_side.webp?468b57f035",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/portable-toilet/latest_side.webp?468b57f035",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: dial",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/dial.webp?468b57f035",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: hinge",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/hinge.webp?468b57f035",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: sign",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/sign.webp?468b57f035",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: louver",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/louver.webp?468b57f035",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: roof",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/roof.webp?468b57f035",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/latest_front.webp?468b57f035",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/portable-toilet/lod1_front.webp?468b57f035",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/portable-toilet/lod2_front.webp?468b57f035",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/portable-toilet/lod3_front.webp?468b57f035",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/wire0_front.webp?468b57f035",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/portable-toilet/wire1_front.webp?468b57f035",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/portable-toilet/wire2_front.webp?468b57f035",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/portable-toilet/wire3_front.webp?468b57f035",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/latest_back.webp?468b57f035",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/portable-toilet/lod1_back.webp?468b57f035",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/portable-toilet/lod2_back.webp?468b57f035",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/portable-toilet/lod3_back.webp?468b57f035",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/wire0_back.webp?468b57f035",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/portable-toilet/wire1_back.webp?468b57f035",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/portable-toilet/wire2_back.webp?468b57f035",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/portable-toilet/wire3_back.webp?468b57f035",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/latest_side.webp?468b57f035",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/portable-toilet/lod1_side.webp?468b57f035",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/portable-toilet/lod2_side.webp?468b57f035",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/portable-toilet/lod3_side.webp?468b57f035",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/wire0_side.webp?468b57f035",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/portable-toilet/wire1_side.webp?468b57f035",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/portable-toilet/wire2_side.webp?468b57f035",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/portable-toilet/wire3_side.webp?468b57f035",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Portable toilet",
+"page": "https://commons.wikimedia.org/wiki/File:(Hurricane_Katrina)_Algiers,_LA.,_10-29-2005_--_A_line_of_portable_toilets_at_a_Base_Camp._Base_camps_were_set_up_in_various_locations_around_New_orleans_for_rescue_workers_and_volu_-_DPLA_-_d3fabd2fe611d6f60636f9b80c50b152.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Hurricane_Katrina%29_Algiers%2C_LA.%2C_10-29-2005_--_A_line_of_portable_toilets_at_a_Base_Camp._Base_camps_were_set_up_in_various_locations_around_New_orleans_for_rescue_workers_and_volu_-_DPLA_-_d3fabd2fe611d6f60636f9b80c50b152.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Hurricane_Katrina%29_Algiers%2C_LA.%2C_10-29-2005_--_A_line_of_portable_toilets_at_a_Base_Camp._Base_camps_were_set_up_in_various_locations_around_New_orleans_for_rescue_workers_and_volu_-_DPLA_-_d3fabd2fe611d6f60636f9b80c50b152.jpg"
+}
+]
+},
+{
+"t": "Portable toilet",
+"page": "https://www.satelliteindustries.com/products/tufway.php",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Portable toilet",
+"page": "https://commons.wikimedia.org/wiki/File:Custer_Johns_1_(21107421).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Custer_Johns_1_%2821107421%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Custer_Johns_1_%2821107421%29.jpg"
+}
+]
+},
+{
+"t": "Portable toilet",
+"page": "https://commons.wikimedia.org/wiki/File:Aloha_bitch_(1088932218).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Aloha_bitch_%281088932218%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Aloha_bitch_%281088932218%29.jpg"
+}
+]
+},
+{
+"t": "Portable toilet",
+"page": "https://commons.wikimedia.org/wiki/File:Bagnochimicointerno.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bagnochimicointerno.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bagnochimicointerno.jpg"
+}
+]
+},
+{
+"t": "Portable toilet",
+"page": "https://commons.wikimedia.org/wiki/File:Codfish_Hollow_2017-4_(36218717323).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Codfish_Hollow_2017-4_%2836218717323%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Codfish_Hollow_2017-4_%2836218717323%29.jpg"
+}
+]
+},
+{
+"t": "Portable toilet",
+"page": "https://commons.wikimedia.org/wiki/File:Cycle_Oregon_2012_(7996056398).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Cycle_Oregon_2012_%287996056398%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Cycle_Oregon_2012_%287996056398%29.jpg"
+}
+]
+},
+{
+"t": "Portable toilet",
+"page": "https://commons.wikimedia.org/wiki/File:Higienizacao-de-toalete-portatil.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Higienizacao-de-toalete-portatil.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Higienizacao-de-toalete-portatil.jpg"
+}
+]
+},
+{
+"t": "Portable toilet",
+"page": "https://commons.wikimedia.org/wiki/File:Piss_shit_(125686618).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Piss_shit_%28125686618%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Piss_shit_%28125686618%29.jpg"
+}
+]
+}
+]
+},
+{
+"what": "14-docks/shipping-container",
+"name": "Shipping container",
+"place": "Docks",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/116",
+"triangles": [
+5656,
+2912,
+1592,
+700
+],
+"note": "",
+"rev": "1b166b2e6b",
+"updated": "2026-12-24T10:09Z",
+"thumb": "pics/14-docks/shipping-container/latest_front.webp?1b166b2e6b",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/sheet-look.webp?661607ec16",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/sheet-all.webp?3352e51b3d",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/original_front.webp?1b166b2e6b",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/shipping-container/latest_front.webp?1b166b2e6b",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/original_side.webp?1b166b2e6b",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/shipping-container/latest_side.webp?1b166b2e6b",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/original_top.webp?1b166b2e6b",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/shipping-container/latest_top.webp?1b166b2e6b",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: doors",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/doors.webp?1b166b2e6b",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: lock",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/lock.webp?1b166b2e6b",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/corner.webp?1b166b2e6b",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rivets",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/rivets.webp?1b166b2e6b",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/latest_front.webp?1b166b2e6b",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/shipping-container/lod1_front.webp?1b166b2e6b",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/shipping-container/lod2_front.webp?1b166b2e6b",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/shipping-container/lod3_front.webp?1b166b2e6b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/wire0_front.webp?1b166b2e6b",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/shipping-container/wire1_front.webp?1b166b2e6b",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/shipping-container/wire2_front.webp?1b166b2e6b",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/shipping-container/wire3_front.webp?1b166b2e6b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/latest_side.webp?1b166b2e6b",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/shipping-container/lod1_side.webp?1b166b2e6b",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/shipping-container/lod2_side.webp?1b166b2e6b",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/shipping-container/lod3_side.webp?1b166b2e6b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/wire0_side.webp?1b166b2e6b",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/shipping-container/wire1_side.webp?1b166b2e6b",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/shipping-container/wire2_side.webp?1b166b2e6b",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/shipping-container/wire3_side.webp?1b166b2e6b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/latest_top.webp?1b166b2e6b",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/shipping-container/lod1_top.webp?1b166b2e6b",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/shipping-container/lod2_top.webp?1b166b2e6b",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/shipping-container/lod3_top.webp?1b166b2e6b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/wire0_top.webp?1b166b2e6b",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/shipping-container/wire1_top.webp?1b166b2e6b",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/shipping-container/wire2_top.webp?1b166b2e6b",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/shipping-container/wire3_top.webp?1b166b2e6b",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Shipping container",
+"page": "https://commons.wikimedia.org/wiki/File:Container_%E3%80%90_22%3F%3F_%E3%80%91_IPCU-081265_%E3%80%90_Container_pictures_taken_in_Japan_%E3%80%91.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Container_%E3%80%90_22%3F%3F_%E3%80%91_IPCU-081265_%E3%80%90_Container_pictures_taken_in_Japan_%E3%80%91.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Container_%E3%80%90_22%3F%3F_%E3%80%91_IPCU-081265_%E3%80%90_Container_pictures_taken_in_Japan_%E3%80%91.jpg"
+}
+]
+},
+{
+"t": "Shipping container",
+"page": "https://commons.wikimedia.org/wiki/File:Container_%E3%80%90_20ft_%E3%80%91_%EF%BC%9D_KTKU_001002(4)_%E3%80%90_Marine_container_only_for_Japan_Domestic_%E3%80%91.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Container_%E3%80%90_20ft_%E3%80%91_%EF%BC%9D_KTKU_001002%284%29_%E3%80%90_Marine_container_only_for_Japan_Domestic_%E3%80%91.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Container_%E3%80%90_20ft_%E3%80%91_%EF%BC%9D_KTKU_001002%284%29_%E3%80%90_Marine_container_only_for_Japan_Domestic_%E3%80%91.jpg"
+}
+]
+}
+]
+},
+{
+"what": "15-warden-garden/picket-fence",
+"name": "Picket fence",
+"place": "Warden garden",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/115",
+"triangles": [
+370,
+214,
+214,
+214
+],
+"note": "",
+"rev": "a8e63e7271",
+"updated": "2026-12-24T12:10Z",
+"thumb": "pics/15-warden-garden/picket-fence/latest_front.webp?a8e63e7271",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/sheet-look.webp?eb33765e38",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/sheet-all.webp?8779c86fbc",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/original_front.webp?a8e63e7271",
+"t": "Original"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/latest_front.webp?a8e63e7271",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/original_side.webp?a8e63e7271",
+"t": "Original"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/latest_side.webp?a8e63e7271",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/original_top.webp?a8e63e7271",
+"t": "Original"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/latest_top.webp?a8e63e7271",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: points",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/points.webp?a8e63e7271",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: broken",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/broken.webp?a8e63e7271",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: cap",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/cap.webp?a8e63e7271",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: nails",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/nails.webp?a8e63e7271",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: feet",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/feet.webp?a8e63e7271",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/latest_front.webp?a8e63e7271",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/lod1_front.webp?a8e63e7271",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/lod2_front.webp?a8e63e7271",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/lod3_front.webp?a8e63e7271",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/wire0_front.webp?a8e63e7271",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/wire1_front.webp?a8e63e7271",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/wire2_front.webp?a8e63e7271",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/wire3_front.webp?a8e63e7271",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/latest_side.webp?a8e63e7271",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/lod1_side.webp?a8e63e7271",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/lod2_side.webp?a8e63e7271",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/lod3_side.webp?a8e63e7271",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/wire0_side.webp?a8e63e7271",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/wire1_side.webp?a8e63e7271",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/wire2_side.webp?a8e63e7271",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/wire3_side.webp?a8e63e7271",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/latest_top.webp?a8e63e7271",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/lod1_top.webp?a8e63e7271",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/lod2_top.webp?a8e63e7271",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/lod3_top.webp?a8e63e7271",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/wire0_top.webp?a8e63e7271",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/wire1_top.webp?a8e63e7271",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/wire2_top.webp?a8e63e7271",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/wire3_top.webp?a8e63e7271",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Picket fence",
+"page": "https://commons.wikimedia.org/wiki/File:CarrolltonMailboxDogs.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/CarrolltonMailboxDogs.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/CarrolltonMailboxDogs.jpg"
+}
+]
+},
+{
+"t": "Picket fence",
+"page": "https://commons.wikimedia.org/wiki/File:A_bundle_of_snapdragon_flowers,_Stanfield,_Oregon.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/A_bundle_of_snapdragon_flowers%2C_Stanfield%2C_Oregon.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/A_bundle_of_snapdragon_flowers%2C_Stanfield%2C_Oregon.jpg"
+}
+]
+},
+{
+"t": "Picket fence",
+"page": "https://commons.wikimedia.org/wiki/File:HFF%21_(14928646235).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/HFF%21_%2814928646235%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/HFF%21_%2814928646235%29.jpg"
+}
+]
+}
+]
+},
+{
+"what": "9-security-and-visitors/big-whiteboard",
+"name": "Big whiteboard",
+"place": "Security and visitors",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/114",
+"triangles": [
+828,
+432,
+236,
+92
+],
+"note": "",
+"rev": "c2b89e3806",
+"updated": "2026-12-24T14:10Z",
+"thumb": "pics/9-security-and-visitors/big-whiteboard/latest_front.webp?c2b89e3806",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/sheet-look.webp?a21bfb44dd",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/sheet-all.webp?de3c09253d",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/original_front.webp?c2b89e3806",
+"t": "Original"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/latest_front.webp?c2b89e3806",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/original_back.webp?c2b89e3806",
+"t": "Original"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/latest_back.webp?c2b89e3806",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/original_side.webp?c2b89e3806",
+"t": "Original"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/latest_side.webp?c2b89e3806",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: words",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/words.webp?c2b89e3806",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: drawing",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/drawing.webp?c2b89e3806",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: tray",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/tray.webp?c2b89e3806",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/corner.webp?c2b89e3806",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: eraser",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/eraser.webp?c2b89e3806",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/latest_front.webp?c2b89e3806",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/lod1_front.webp?c2b89e3806",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/lod2_front.webp?c2b89e3806",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/lod3_front.webp?c2b89e3806",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/wire0_front.webp?c2b89e3806",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/wire1_front.webp?c2b89e3806",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/wire2_front.webp?c2b89e3806",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/wire3_front.webp?c2b89e3806",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/latest_back.webp?c2b89e3806",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/lod1_back.webp?c2b89e3806",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/lod2_back.webp?c2b89e3806",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/lod3_back.webp?c2b89e3806",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/wire0_back.webp?c2b89e3806",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/wire1_back.webp?c2b89e3806",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/wire2_back.webp?c2b89e3806",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/wire3_back.webp?c2b89e3806",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/latest_side.webp?c2b89e3806",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/lod1_side.webp?c2b89e3806",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/lod2_side.webp?c2b89e3806",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/lod3_side.webp?c2b89e3806",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/wire0_side.webp?c2b89e3806",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/wire1_side.webp?c2b89e3806",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/wire2_side.webp?c2b89e3806",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/wire3_side.webp?c2b89e3806",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Big whiteboard",
+"page": "https://commons.wikimedia.org/wiki/File:Blank_whiteboard.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Blank_whiteboard.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Blank_whiteboard.JPG"
+}
+]
+},
+{
+"t": "Big whiteboard",
+"page": "https://commons.wikimedia.org/wiki/File:Batatinha_quando_nasce.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Batatinha_quando_nasce.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Batatinha_quando_nasce.JPG"
+}
+]
+},
+{
+"t": "Big whiteboard",
+"page": "https://commons.wikimedia.org/wiki/File:Board1.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Board1.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Board1.JPG"
+}
+]
+},
+{
+"t": "Big whiteboard",
+"page": "https://commons.wikimedia.org/wiki/File:Attendance_figure_on_whiteboard_in_Camden_Yards_press_box_for_April_29,_2015,_White_Sox_game.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Attendance_figure_on_whiteboard_in_Camden_Yards_press_box_for_April_29%2C_2015%2C_White_Sox_game.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Attendance_figure_on_whiteboard_in_Camden_Yards_press_box_for_April_29%2C_2015%2C_White_Sox_game.jpg"
+}
+]
+},
+{
+"t": "Big whiteboard",
+"page": "https://commons.wikimedia.org/wiki/File:Colored_whiteboard_markers.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Colored_whiteboard_markers.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Colored_whiteboard_markers.jpg"
 }
 ]
 }
