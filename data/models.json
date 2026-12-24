@@ -13185,6 +13185,365 @@
 ]
 },
 {
+"what": "18-coal-tunnel/train-bumper",
+"name": "Train bumper",
+"place": "Coal tunnel",
+"status": "review",
+"pr": "",
+"triangles": [
+6824,
+1714,
+674,
+400
+],
+"note": "New. Same size, beams, braces, bolt places, two-lipped rubber block, orange yellow paint and SRR stencil as the old model. New: real steel beam sections, hex bolts with washers, foot plates, welds, rounded and worn rubber, rust at edges and beam ends. The plan also asked for ULTOR on the rubber and clamps on a rail; those are left out, because the game's model has neither.",
+"rev": "5f8f4ca8a8",
+"updated": "2026-12-24T15:43Z",
+"thumb": "pics/18-coal-tunnel/train-bumper/latest_front.webp?5f8f4ca8a8",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/sheet-look.webp?87587fddf2",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/sheet-all.webp?cbdb3deec6",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/original_front.webp?5f8f4ca8a8",
+"t": "Original"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/latest_front.webp?5f8f4ca8a8",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/original_back.webp?5f8f4ca8a8",
+"t": "Original"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/latest_back.webp?5f8f4ca8a8",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/original_side.webp?5f8f4ca8a8",
+"t": "Original"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/latest_side.webp?5f8f4ca8a8",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: head",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/head.webp?5f8f4ca8a8",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: pad",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/pad.webp?5f8f4ca8a8",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/foot.webp?5f8f4ca8a8",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: bolts",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/bolts.webp?5f8f4ca8a8",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: stencil",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/stencil.webp?5f8f4ca8a8",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/latest_front.webp?5f8f4ca8a8",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/lod1_front.webp?5f8f4ca8a8",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/lod2_front.webp?5f8f4ca8a8",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/lod3_front.webp?5f8f4ca8a8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/wire0_front.webp?5f8f4ca8a8",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/wire1_front.webp?5f8f4ca8a8",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/wire2_front.webp?5f8f4ca8a8",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/wire3_front.webp?5f8f4ca8a8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/latest_back.webp?5f8f4ca8a8",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/lod1_back.webp?5f8f4ca8a8",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/lod2_back.webp?5f8f4ca8a8",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/lod3_back.webp?5f8f4ca8a8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/wire0_back.webp?5f8f4ca8a8",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/wire1_back.webp?5f8f4ca8a8",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/wire2_back.webp?5f8f4ca8a8",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/wire3_back.webp?5f8f4ca8a8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/latest_side.webp?5f8f4ca8a8",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/lod1_side.webp?5f8f4ca8a8",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/lod2_side.webp?5f8f4ca8a8",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/lod3_side.webp?5f8f4ca8a8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/wire0_side.webp?5f8f4ca8a8",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/wire1_side.webp?5f8f4ca8a8",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/wire2_side.webp?5f8f4ca8a8",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/wire3_side.webp?5f8f4ca8a8",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Train bumper",
+"page": "https://commons.wikimedia.org/wiki/File:Bumper_Block_at_Greenport_-_July_2024.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bumper_Block_at_Greenport_-_July_2024.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bumper_Block_at_Greenport_-_July_2024.jpg"
+}
+]
+},
+{
+"t": "Train bumper",
+"page": "https://commons.wikimedia.org/wiki/File:URBEX_AND_TRAINS_25.10.13_(10479421473).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/URBEX_AND_TRAINS_25.10.13_%2810479421473%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/URBEX_AND_TRAINS_25.10.13_%2810479421473%29.jpg"
+}
+]
+},
+{
+"t": "Train bumper",
+"page": "https://commons.wikimedia.org/wiki/File:At_Greenport,_Long_Island_2018_25.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/At_Greenport%2C_Long_Island_2018_25.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/At_Greenport%2C_Long_Island_2018_25.jpg"
+}
+]
+},
+{
+"t": "Train bumper",
+"page": "https://commons.wikimedia.org/wiki/File:Kraj_krnjeg_kolosjeka_V%C5%BD.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Kraj_krnjeg_kolosjeka_V%C5%BD.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Kraj_krnjeg_kolosjeka_V%C5%BD.jpg"
+}
+]
+},
+{
+"t": "Train bumper",
+"page": "https://commons.wikimedia.org/wiki/File:Buffer_stops_(41557426045).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Buffer_stops_%2841557426045%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Buffer_stops_%2841557426045%29.jpg"
+}
+]
+},
+{
+"t": "Support beams",
+"page": "https://commons.wikimedia.org/wiki/File:I-beam_raw_material_at_WP_Welding_3.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/I-beam_raw_material_at_WP_Welding_3.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/I-beam_raw_material_at_WP_Welding_3.jpg"
+}
+]
+},
+{
+"t": "Train bumper",
+"page": "https://commons.wikimedia.org/wiki/File:23rd_Street_station_3987_02.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/23rd_Street_station_3987_02.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/23rd_Street_station_3987_02.JPG"
+}
+]
+},
+{
+"t": "Train bumper",
+"page": "https://commons.wikimedia.org/wiki/File:S%C3%B6gel_-_H%C3%BCmmlinger_Ring_-_Schwertransport-Unfall_33_ies.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%B6gel_-_H%C3%BCmmlinger_Ring_-_Schwertransport-Unfall_33_ies.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%B6gel_-_H%C3%BCmmlinger_Ring_-_Schwertransport-Unfall_33_ies.jpg"
+}
+]
+},
+{
+"t": "Coal pipes",
+"page": "https://commons.wikimedia.org/wiki/File:Simple_Unnoticable_Everyday_Details_(60243064).jpeg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Simple_Unnoticable_Everyday_Details_%2860243064%29.jpeg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Simple_Unnoticable_Everyday_Details_%2860243064%29.jpeg"
+}
+]
+},
+{
+"t": "Tunnel track",
+"page": "https://commons.wikimedia.org/wiki/File:Two_Types_of_Rail_Fastening_Systems.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Two_Types_of_Rail_Fastening_Systems.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Two_Types_of_Rail_Fastening_Systems.jpg"
+}
+]
+},
+{
+"t": "Coal pipes",
+"page": "https://commons.wikimedia.org/wiki/File:2008-06-18_Structural_bolts.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2008-06-18_Structural_bolts.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2008-06-18_Structural_bolts.jpg"
+}
+]
+}
+]
+},
+{
 "what": "18-coal-tunnel/warning-sign",
 "name": "Warning sign",
 "place": "Coal tunnel",
