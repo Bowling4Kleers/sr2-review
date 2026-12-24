@@ -4481,123 +4481,6 @@
 ]
 },
 {
-"what": "12-staff-and-kitchen/dolly",
-"name": "Dolly",
-"place": "Staff and kitchen",
-"status": "review",
-"pr": "",
-"triangles": [
-5808,
-2692,
-1468,
-492
-],
-"note": "",
-"rev": "e58c76be6a",
-"updated": "2026-12-24T20:17Z",
-"thumb": "pics/12-staff-and-kitchen/dolly/wheel.webp?e58c76be6a",
-"proof": [
-{
-"t": "Overview: original beside new, and all four levels",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/dolly/sheet-look.webp?14d5f77aaf",
-"t": ""
-}
-]
-},
-{
-"t": "All close-ups",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/dolly/sheet-all.webp?2a1def8fe8",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: wheel",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/dolly/wheel.webp?e58c76be6a",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: toe",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/dolly/toe.webp?e58c76be6a",
-"t": ""
-}
-]
-}
-],
-"refs": [
-{
-"t": "Dolly",
-"page": "https://commons.wikimedia.org/wiki/File:Great_Swamp_Greenhouse_photos_Cart_to_move_heavy_plants_and_trees.JPG",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Swamp_Greenhouse_photos_Cart_to_move_heavy_plants_and_trees.JPG?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Swamp_Greenhouse_photos_Cart_to_move_heavy_plants_and_trees.JPG"
-}
-]
-},
-{
-"t": "Dolly",
-"page": "https://commons.wikimedia.org/wiki/File:Diet_Pepsi_B%26P_hand_truck.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Diet_Pepsi_B%26P_hand_truck.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Diet_Pepsi_B%26P_hand_truck.jpg"
-}
-]
-},
-{
-"t": "Dolly",
-"page": "https://commons.wikimedia.org/wiki/File:Hand-truck.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Hand-truck.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Hand-truck.jpg"
-}
-]
-},
-{
-"t": "Dolly",
-"page": "https://commons.wikimedia.org/wiki/File:Atelier_artisanal_de_l%27Huilerie_Beaujolaise_8_(Beaujeu,_2019).jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Atelier_artisanal_de_l%27Huilerie_Beaujolaise_8_%28Beaujeu%2C_2019%29.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Atelier_artisanal_de_l%27Huilerie_Beaujolaise_8_%28Beaujeu%2C_2019%29.jpg"
-}
-]
-},
-{
-"t": "Dolly",
-"page": "https://commons.wikimedia.org/wiki/File:Hand_truck_2.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Hand_truck_2.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Hand_truck_2.jpg"
-}
-]
-},
-{
-"t": "Dolly",
-"page": "https://commons.wikimedia.org/wiki/File:Hand_truck_San_Francisco.JPG",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Hand_truck_San_Francisco.JPG?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Hand_truck_San_Francisco.JPG"
-}
-]
-}
-]
-},
-{
 "what": "12-staff-and-kitchen/hanging-shelf",
 "name": "Hanging shelf",
 "place": "Staff and kitchen",
@@ -5360,240 +5243,6 @@
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/ASTRONAUT_CONRAD%2C_CHARLES_-_SKYLAB-II_-_JSC.jpg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/ASTRONAUT_CONRAD%2C_CHARLES_-_SKYLAB-II_-_JSC.jpg"
-}
-]
-}
-]
-},
-{
-"what": "12-staff-and-kitchen/wall-calendar",
-"name": "Wall calendar",
-"place": "Staff and kitchen",
-"status": "review",
-"pr": "",
-"triangles": [
-436,
-206,
-154,
-108
-],
-"note": "Your feedback: the written notes are gone. Six days have hand drawn rings now, three red and three black, each a little different. The rest is unchanged.",
-"rev": "73cab6a11a",
-"updated": "2026-12-24T20:01Z",
-"thumb": "pics/12-staff-and-kitchen/wall-calendar/latest_front.webp?73cab6a11a",
-"proof": [
-{
-"t": "Overview: original beside new, and all four levels",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/sheet-look.webp?7537309708",
-"t": ""
-}
-]
-},
-{
-"t": "All close-ups",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/sheet-all.webp?460eea4070",
-"t": ""
-}
-]
-},
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/original_front.webp?73cab6a11a",
-"t": "Original"
-},
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/latest_front.webp?73cab6a11a",
-"t": "New"
-}
-]
-},
-{
-"t": "Side, original and new",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/original_side.webp?73cab6a11a",
-"t": "Original"
-},
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/latest_side.webp?73cab6a11a",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: photo",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/photo.webp?73cab6a11a",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: month",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/month.webp?73cab6a11a",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: notes",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/notes.webp?73cab6a11a",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: nail",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/nail.webp?73cab6a11a",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: curl",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/curl.webp?73cab6a11a",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/latest_front.webp?73cab6a11a",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/lod1_front.webp?73cab6a11a",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/lod2_front.webp?73cab6a11a",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/lod3_front.webp?73cab6a11a",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/wire0_front.webp?73cab6a11a",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/wire1_front.webp?73cab6a11a",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/wire2_front.webp?73cab6a11a",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/wire3_front.webp?73cab6a11a",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, levels of detail, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/latest_side.webp?73cab6a11a",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/lod1_side.webp?73cab6a11a",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/lod2_side.webp?73cab6a11a",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/lod3_side.webp?73cab6a11a",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, wireframes, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/wire0_side.webp?73cab6a11a",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/wire1_side.webp?73cab6a11a",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/wire2_side.webp?73cab6a11a",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/wall-calendar/wire3_side.webp?73cab6a11a",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Wall calendar",
-"page": "https://commons.wikimedia.org/wiki/File:2011-03-05_The_little_guy%27s_special_day.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2011-03-05_The_little_guy%27s_special_day.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2011-03-05_The_little_guy%27s_special_day.jpg"
-}
-]
-},
-{
-"t": "Wall calendar",
-"page": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%A3%87%E5%A4%A7%E7%9C%BE%E5%BB%9F%E6%96%B0%E7%AB%B9%E5%B8%82%E5%AF%BA%E5%BB%9F%E7%99%BB%E8%A8%98%E8%AD%89%E8%88%87%E6%97%A5%E6%9B%86.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%8D%97%E5%A3%87%E5%A4%A7%E7%9C%BE%E5%BB%9F%E6%96%B0%E7%AB%B9%E5%B8%82%E5%AF%BA%E5%BB%9F%E7%99%BB%E8%A8%98%E8%AD%89%E8%88%87%E6%97%A5%E6%9B%86.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%8D%97%E5%A3%87%E5%A4%A7%E7%9C%BE%E5%BB%9F%E6%96%B0%E7%AB%B9%E5%B8%82%E5%AF%BA%E5%BB%9F%E7%99%BB%E8%A8%98%E8%AD%89%E8%88%87%E6%97%A5%E6%9B%86.jpg"
-}
-]
-},
-{
-"t": "Wall calendar",
-"page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%92%8C%E5%AF%BF%E5%8F%B8_(3233003236).jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%A4%A7%E5%92%8C%E5%AF%BF%E5%8F%B8_%283233003236%29.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%A4%A7%E5%92%8C%E5%AF%BF%E5%8F%B8_%283233003236%29.jpg"
-}
-]
-},
-{
-"t": "Wall calendar",
-"page": "https://commons.wikimedia.org/wiki/File:Friday,_the_13th_in_a_Kalender.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Friday%2C_the_13th_in_a_Kalender.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Friday%2C_the_13th_in_a_Kalender.jpg"
 }
 ]
 }
@@ -10707,6 +10356,441 @@
 ]
 },
 {
+"what": "18-coal-tunnel/coal-cart",
+"name": "Coal cart",
+"place": "Coal tunnel",
+"status": "review",
+"pr": "",
+"triangles": [
+9434,
+3126,
+1390,
+586
+],
+"note": "",
+"rev": "6e001f8a39",
+"updated": "2026-12-24T20:29Z",
+"thumb": "pics/18-coal-tunnel/coal-cart/latest_front.webp?6e001f8a39",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/18-coal-tunnel/coal-cart/sheet-look.webp?a670c16cd7",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/18-coal-tunnel/coal-cart/sheet-all.webp?ff03169cfe",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/18-coal-tunnel/coal-cart/original_front.webp?6e001f8a39",
+"t": "Original"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/latest_front.webp?6e001f8a39",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/18-coal-tunnel/coal-cart/original_side.webp?6e001f8a39",
+"t": "Original"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/latest_side.webp?6e001f8a39",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/18-coal-tunnel/coal-cart/original_top.webp?6e001f8a39",
+"t": "Original"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/latest_top.webp?6e001f8a39",
+"t": "New"
+}
+]
+},
+{
+"t": "Under, original and new",
+"im": [
+{
+"u": "pics/18-coal-tunnel/coal-cart/original_under.webp?6e001f8a39",
+"t": "Original"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/latest_under.webp?6e001f8a39",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "pics/18-coal-tunnel/coal-cart/corner.webp?6e001f8a39",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: ledge",
+"im": [
+{
+"u": "pics/18-coal-tunnel/coal-cart/ledge.webp?6e001f8a39",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: heap",
+"im": [
+{
+"u": "pics/18-coal-tunnel/coal-cart/heap.webp?6e001f8a39",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: castor",
+"im": [
+{
+"u": "pics/18-coal-tunnel/coal-cart/castor.webp?6e001f8a39",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/coal-cart/latest_front.webp?6e001f8a39",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/lod1_front.webp?6e001f8a39",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/lod2_front.webp?6e001f8a39",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/lod3_front.webp?6e001f8a39",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/coal-cart/wire0_front.webp?6e001f8a39",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/wire1_front.webp?6e001f8a39",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/wire2_front.webp?6e001f8a39",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/wire3_front.webp?6e001f8a39",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/coal-cart/latest_side.webp?6e001f8a39",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/lod1_side.webp?6e001f8a39",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/lod2_side.webp?6e001f8a39",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/lod3_side.webp?6e001f8a39",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/coal-cart/wire0_side.webp?6e001f8a39",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/wire1_side.webp?6e001f8a39",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/wire2_side.webp?6e001f8a39",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/wire3_side.webp?6e001f8a39",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/coal-cart/latest_top.webp?6e001f8a39",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/lod1_top.webp?6e001f8a39",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/lod2_top.webp?6e001f8a39",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/lod3_top.webp?6e001f8a39",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/coal-cart/wire0_top.webp?6e001f8a39",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/wire1_top.webp?6e001f8a39",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/wire2_top.webp?6e001f8a39",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/wire3_top.webp?6e001f8a39",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, levels of detail, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/coal-cart/latest_under.webp?6e001f8a39",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/lod1_under.webp?6e001f8a39",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/lod2_under.webp?6e001f8a39",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/lod3_under.webp?6e001f8a39",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, wireframes, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/coal-cart/wire0_under.webp?6e001f8a39",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/wire1_under.webp?6e001f8a39",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/wire2_under.webp?6e001f8a39",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/coal-cart/wire3_under.webp?6e001f8a39",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Coal cart",
+"page": "https://commons.wikimedia.org/wiki/File:20210804_25_Halfway,_Oregon.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/20210804_25_Halfway%2C_Oregon.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/20210804_25_Halfway%2C_Oregon.jpg"
+}
+]
+},
+{
+"t": "Coal cart",
+"page": "https://commons.wikimedia.org/wiki/File:2023-08-11_Hunt_Bottrop_01.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2023-08-11_Hunt_Bottrop_01.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2023-08-11_Hunt_Bottrop_01.jpg"
+}
+]
+},
+{
+"t": "Coal cart",
+"page": "https://commons.wikimedia.org/wiki/File:D%C5%AFln%C3%AD_vozy_v_are%C3%A1lu_Dolu_%C4%8CSA,_Karvin%C3%A1,_2026-10-21_(3).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C5%AFln%C3%AD_vozy_v_are%C3%A1lu_Dolu_%C4%8CSA%2C_Karvin%C3%A1%2C_2026-10-21_%283%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C5%AFln%C3%AD_vozy_v_are%C3%A1lu_Dolu_%C4%8CSA%2C_Karvin%C3%A1%2C_2026-10-21_%283%29.jpg"
+}
+]
+},
+{
+"t": "Coal cart",
+"page": "https://commons.wikimedia.org/wiki/File:(1)_vagoneta.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/%281%29_vagoneta.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/%281%29_vagoneta.jpg"
+}
+]
+},
+{
+"t": "Coal cart",
+"page": "https://commons.wikimedia.org/wiki/File:Coal_Miner.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Coal_Miner.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Coal_Miner.JPG"
+}
+]
+},
+{
+"t": "Coal cart",
+"page": "https://commons.wikimedia.org/wiki/File:D%C5%AFl_Lazy,_Orlov%C3%A1_(2021)_24.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C5%AFl_Lazy%2C_Orlov%C3%A1_%282021%29_24.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C5%AFl_Lazy%2C_Orlov%C3%A1_%282021%29_24.jpg"
+}
+]
+},
+{
+"t": "Coal pipes",
+"page": "https://commons.wikimedia.org/wiki/File:BG_Nagle_23.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/BG_Nagle_23.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/BG_Nagle_23.jpg"
+}
+]
+},
+{
+"t": "Coal cart",
+"page": "https://commons.wikimedia.org/wiki/File:D%C5%AFl_Lazy,_Orlov%C3%A1_(2021)_23.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C5%AFl_Lazy%2C_Orlov%C3%A1_%282021%29_23.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C5%AFl_Lazy%2C_Orlov%C3%A1_%282021%29_23.jpg"
+}
+]
+},
+{
+"t": "Coal cart",
+"page": "https://commons.wikimedia.org/wiki/File:D%C5%AFl_Lazy,_Orlov%C3%A1_(2021)_22.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C5%AFl_Lazy%2C_Orlov%C3%A1_%282021%29_22.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C5%AFl_Lazy%2C_Orlov%C3%A1_%282021%29_22.jpg"
+}
+]
+},
+{
+"t": "Train bumper",
+"page": "https://commons.wikimedia.org/wiki/File:URBEX_AND_TRAINS_25.10.13_(10479421473).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/URBEX_AND_TRAINS_25.10.13_%2810479421473%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/URBEX_AND_TRAINS_25.10.13_%2810479421473%29.jpg"
+}
+]
+},
+{
+"t": "Tunnel track",
+"page": "https://commons.wikimedia.org/wiki/File:Two_Types_of_Rail_Fastening_Systems.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Two_Types_of_Rail_Fastening_Systems.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Two_Types_of_Rail_Fastening_Systems.jpg"
+}
+]
+},
+{
+"t": "Tunnel track",
+"page": "https://commons.wikimedia.org/wiki/File:DK-1912-NJ-8G_060515-5746_pkl.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/DK-1912-NJ-8G_060515-5746_pkl.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/DK-1912-NJ-8G_060515-5746_pkl.jpg"
+}
+]
+},
+{
+"t": "Coal cart",
+"page": "https://commons.wikimedia.org/wiki/File:Klinknagel_Waalbrug_Nijmegen_-_Vrijheidsmuseum_Groesbeek_1.2.1408_0001.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Klinknagel_Waalbrug_Nijmegen_-_Vrijheidsmuseum_Groesbeek_1.2.1408_0001.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Klinknagel_Waalbrug_Nijmegen_-_Vrijheidsmuseum_Groesbeek_1.2.1408_0001.jpg"
+}
+]
+},
+{
+"t": "Coal cart",
+"page": "https://commons.wikimedia.org/wiki/File:ForthRivet.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/ForthRivet.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/ForthRivet.JPG"
+}
+]
+}
+]
+},
+{
 "what": "18-coal-tunnel/steel-exterior-door",
 "name": "Steel exterior door",
 "place": "Coal tunnel",
@@ -14277,202 +14361,6 @@
 ]
 },
 {
-"what": "8-cell-block/cell-sign",
-"name": "Cell sign",
-"place": "Cell block",
-"status": "review",
-"pr": "",
-"triangles": [
-1308,
-708,
-252,
-164
-],
-"note": "",
-"rev": "85910fcb1c",
-"updated": "2026-12-24T20:17Z",
-"thumb": "pics/8-cell-block/cell-sign/latest_front.webp?85910fcb1c",
-"proof": [
-{
-"t": "Overview: original beside new, and all four levels",
-"im": [
-{
-"u": "pics/8-cell-block/cell-sign/sheet-look.webp?3253954425",
-"t": ""
-}
-]
-},
-{
-"t": "All close-ups",
-"im": [
-{
-"u": "pics/8-cell-block/cell-sign/sheet-all.webp?7d364249d6",
-"t": ""
-}
-]
-},
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/8-cell-block/cell-sign/original_front.webp?85910fcb1c",
-"t": "Original"
-},
-{
-"u": "pics/8-cell-block/cell-sign/latest_front.webp?85910fcb1c",
-"t": "New"
-}
-]
-},
-{
-"t": "Side, original and new",
-"im": [
-{
-"u": "pics/8-cell-block/cell-sign/original_side.webp?85910fcb1c",
-"t": "Original"
-},
-{
-"u": "pics/8-cell-block/cell-sign/latest_side.webp?85910fcb1c",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: straight",
-"im": [
-{
-"u": "pics/8-cell-block/cell-sign/straight.webp?85910fcb1c",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: corner",
-"im": [
-{
-"u": "pics/8-cell-block/cell-sign/corner.webp?85910fcb1c",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: rear bolt",
-"im": [
-{
-"u": "pics/8-cell-block/cell-sign/rear_bolt.webp?85910fcb1c",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/8-cell-block/cell-sign/latest_front.webp?85910fcb1c",
-"t": "Level 0"
-},
-{
-"u": "pics/8-cell-block/cell-sign/lod1_front.webp?85910fcb1c",
-"t": "Level 1"
-},
-{
-"u": "pics/8-cell-block/cell-sign/lod2_front.webp?85910fcb1c",
-"t": "Level 2"
-},
-{
-"u": "pics/8-cell-block/cell-sign/lod3_front.webp?85910fcb1c",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/8-cell-block/cell-sign/wire0_front.webp?85910fcb1c",
-"t": "Level 0"
-},
-{
-"u": "pics/8-cell-block/cell-sign/wire1_front.webp?85910fcb1c",
-"t": "Level 1"
-},
-{
-"u": "pics/8-cell-block/cell-sign/wire2_front.webp?85910fcb1c",
-"t": "Level 2"
-},
-{
-"u": "pics/8-cell-block/cell-sign/wire3_front.webp?85910fcb1c",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, levels of detail, near to far",
-"im": [
-{
-"u": "pics/8-cell-block/cell-sign/latest_side.webp?85910fcb1c",
-"t": "Level 0"
-},
-{
-"u": "pics/8-cell-block/cell-sign/lod1_side.webp?85910fcb1c",
-"t": "Level 1"
-},
-{
-"u": "pics/8-cell-block/cell-sign/lod2_side.webp?85910fcb1c",
-"t": "Level 2"
-},
-{
-"u": "pics/8-cell-block/cell-sign/lod3_side.webp?85910fcb1c",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, wireframes, near to far",
-"im": [
-{
-"u": "pics/8-cell-block/cell-sign/wire0_side.webp?85910fcb1c",
-"t": "Level 0"
-},
-{
-"u": "pics/8-cell-block/cell-sign/wire1_side.webp?85910fcb1c",
-"t": "Level 1"
-},
-{
-"u": "pics/8-cell-block/cell-sign/wire2_side.webp?85910fcb1c",
-"t": "Level 2"
-},
-{
-"u": "pics/8-cell-block/cell-sign/wire3_side.webp?85910fcb1c",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Painted steel sign with stencilled lettering, 1983",
-"page": "https://commons.wikimedia.org/wiki/File:1983_construction_sign_Korean_Berri_or_Ju'aymah_Gas_Plant_natural_color.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/1983_construction_sign_Korean_Berri_or_Ju%27aymah_Gas_Plant_natural_color.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/1983_construction_sign_Korean_Berri_or_Ju%27aymah_Gas_Plant_natural_color.jpg"
-}
-]
-},
-{
-"t": "Cell front in Alcatraz main prison",
-"page": "https://commons.wikimedia.org/wiki/File:San_Francisco_(CA,_USA),_Alcatraz,_Main_Prison_--_2022_--_3142.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/San_Francisco_%28CA%2C_USA%29%2C_Alcatraz%2C_Main_Prison_--_2022_--_3142.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/San_Francisco_%28CA%2C_USA%29%2C_Alcatraz%2C_Main_Prison_--_2022_--_3142.jpg"
-}
-]
-}
-]
-},
-{
 "what": "8-cell-block/cell-toilet",
 "name": "Cell toilet",
 "place": "Cell block",
@@ -14480,20 +14368,20 @@
 "pr": "",
 "triangles": [
 7990,
-2370,
+2466,
 992,
-498
+490
 ],
 "note": "",
-"rev": "efb41fc4ec",
-"updated": "2026-12-24T05:37Z",
-"thumb": "pics/8-cell-block/cell-toilet/latest_front.webp?efb41fc4ec",
+"rev": "5ed2a3fb10",
+"updated": "2026-12-24T20:29Z",
+"thumb": "pics/8-cell-block/cell-toilet/latest_front.webp?5ed2a3fb10",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/8-cell-block/cell-toilet/sheet-look.webp?4708ac3da1",
+"u": "pics/8-cell-block/cell-toilet/sheet-look.webp?628320ef38",
 "t": ""
 }
 ]
@@ -14502,7 +14390,7 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/8-cell-block/cell-toilet/sheet-all.webp?7118eab327",
+"u": "pics/8-cell-block/cell-toilet/sheet-all.webp?f203fa3996",
 "t": ""
 }
 ]
@@ -14511,11 +14399,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/cell-toilet/original_front.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/original_front.webp?5ed2a3fb10",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/latest_front.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/latest_front.webp?5ed2a3fb10",
 "t": "New"
 }
 ]
@@ -14524,11 +14412,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/cell-toilet/original_back.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/original_back.webp?5ed2a3fb10",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/latest_back.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/latest_back.webp?5ed2a3fb10",
 "t": "New"
 }
 ]
@@ -14537,11 +14425,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/cell-toilet/original_side.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/original_side.webp?5ed2a3fb10",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/latest_side.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/latest_side.webp?5ed2a3fb10",
 "t": "New"
 }
 ]
@@ -14550,7 +14438,7 @@
 "t": "Close-up: above",
 "im": [
 {
-"u": "pics/8-cell-block/cell-toilet/above.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/above.webp?5ed2a3fb10",
 "t": ""
 }
 ]
@@ -14559,7 +14447,7 @@
 "t": "Close-up: bowl",
 "im": [
 {
-"u": "pics/8-cell-block/cell-toilet/bowl.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/bowl.webp?5ed2a3fb10",
 "t": ""
 }
 ]
@@ -14568,19 +14456,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-toilet/latest_front.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/latest_front.webp?5ed2a3fb10",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/lod1_front.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/lod1_front.webp?5ed2a3fb10",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/lod2_front.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/lod2_front.webp?5ed2a3fb10",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/lod3_front.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/lod3_front.webp?5ed2a3fb10",
 "t": "Level 3"
 }
 ]
@@ -14589,19 +14477,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-toilet/wire0_front.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/wire0_front.webp?5ed2a3fb10",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/wire1_front.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/wire1_front.webp?5ed2a3fb10",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/wire2_front.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/wire2_front.webp?5ed2a3fb10",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/wire3_front.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/wire3_front.webp?5ed2a3fb10",
 "t": "Level 3"
 }
 ]
@@ -14610,19 +14498,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-toilet/latest_back.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/latest_back.webp?5ed2a3fb10",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/lod1_back.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/lod1_back.webp?5ed2a3fb10",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/lod2_back.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/lod2_back.webp?5ed2a3fb10",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/lod3_back.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/lod3_back.webp?5ed2a3fb10",
 "t": "Level 3"
 }
 ]
@@ -14631,19 +14519,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-toilet/wire0_back.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/wire0_back.webp?5ed2a3fb10",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/wire1_back.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/wire1_back.webp?5ed2a3fb10",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/wire2_back.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/wire2_back.webp?5ed2a3fb10",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/wire3_back.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/wire3_back.webp?5ed2a3fb10",
 "t": "Level 3"
 }
 ]
@@ -14652,19 +14540,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-toilet/latest_side.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/latest_side.webp?5ed2a3fb10",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/lod1_side.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/lod1_side.webp?5ed2a3fb10",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/lod2_side.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/lod2_side.webp?5ed2a3fb10",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/lod3_side.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/lod3_side.webp?5ed2a3fb10",
 "t": "Level 3"
 }
 ]
@@ -14673,19 +14561,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-toilet/wire0_side.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/wire0_side.webp?5ed2a3fb10",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/wire1_side.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/wire1_side.webp?5ed2a3fb10",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/wire2_side.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/wire2_side.webp?5ed2a3fb10",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/wire3_side.webp?efb41fc4ec",
+"u": "pics/8-cell-block/cell-toilet/wire3_side.webp?5ed2a3fb10",
 "t": "Level 3"
 }
 ]
@@ -14775,7 +14663,7 @@
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/sheet-look.webp?30deac55c0",
+"u": "pics/8-cell-block/junk-mattress/sheet-look.webp?a728c34ade",
 "t": ""
 }
 ]
@@ -14784,7 +14672,7 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/sheet-all.webp?959c65a75c",
+"u": "pics/8-cell-block/junk-mattress/sheet-all.webp?50e490ea3f",
 "t": ""
 }
 ]
@@ -17367,6 +17255,553 @@
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/Side_Chair_%28France%29%2C_possibly_ca._1650_%28CH_18205159%29.jpg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Side_Chair_%28France%29%2C_possibly_ca._1650_%28CH_18205159%29.jpg"
+}
+]
+}
+]
+},
+{
+"what": "12-staff-and-kitchen/dolly",
+"name": "Dolly",
+"place": "Staff and kitchen",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/147",
+"triangles": [
+5808,
+2692,
+1468,
+492
+],
+"note": "",
+"rev": "e58c76be6a",
+"updated": "2026-12-24T20:17Z",
+"thumb": "pics/12-staff-and-kitchen/dolly/wheel.webp?e58c76be6a",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/dolly/sheet-look.webp?14d5f77aaf",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/dolly/sheet-all.webp?2a1def8fe8",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: wheel",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/dolly/wheel.webp?e58c76be6a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: toe",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/dolly/toe.webp?e58c76be6a",
+"t": ""
+}
+]
+}
+],
+"refs": [
+{
+"t": "Dolly",
+"page": "https://commons.wikimedia.org/wiki/File:Great_Swamp_Greenhouse_photos_Cart_to_move_heavy_plants_and_trees.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Swamp_Greenhouse_photos_Cart_to_move_heavy_plants_and_trees.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Swamp_Greenhouse_photos_Cart_to_move_heavy_plants_and_trees.JPG"
+}
+]
+},
+{
+"t": "Dolly",
+"page": "https://commons.wikimedia.org/wiki/File:Diet_Pepsi_B%26P_hand_truck.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Diet_Pepsi_B%26P_hand_truck.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Diet_Pepsi_B%26P_hand_truck.jpg"
+}
+]
+},
+{
+"t": "Dolly",
+"page": "https://commons.wikimedia.org/wiki/File:Hand-truck.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Hand-truck.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Hand-truck.jpg"
+}
+]
+},
+{
+"t": "Dolly",
+"page": "https://commons.wikimedia.org/wiki/File:Atelier_artisanal_de_l%27Huilerie_Beaujolaise_8_(Beaujeu,_2019).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Atelier_artisanal_de_l%27Huilerie_Beaujolaise_8_%28Beaujeu%2C_2019%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Atelier_artisanal_de_l%27Huilerie_Beaujolaise_8_%28Beaujeu%2C_2019%29.jpg"
+}
+]
+},
+{
+"t": "Dolly",
+"page": "https://commons.wikimedia.org/wiki/File:Hand_truck_2.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Hand_truck_2.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Hand_truck_2.jpg"
+}
+]
+},
+{
+"t": "Dolly",
+"page": "https://commons.wikimedia.org/wiki/File:Hand_truck_San_Francisco.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Hand_truck_San_Francisco.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Hand_truck_San_Francisco.JPG"
+}
+]
+}
+]
+},
+{
+"what": "12-staff-and-kitchen/wall-calendar",
+"name": "Wall calendar",
+"place": "Staff and kitchen",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/148",
+"triangles": [
+436,
+206,
+154,
+108
+],
+"note": "",
+"rev": "73cab6a11a",
+"updated": "2026-12-24T20:01Z",
+"thumb": "pics/12-staff-and-kitchen/wall-calendar/latest_front.webp?73cab6a11a",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/sheet-look.webp?7537309708",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/sheet-all.webp?460eea4070",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/original_front.webp?73cab6a11a",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/latest_front.webp?73cab6a11a",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/original_side.webp?73cab6a11a",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/latest_side.webp?73cab6a11a",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: photo",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/photo.webp?73cab6a11a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: month",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/month.webp?73cab6a11a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: notes",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/notes.webp?73cab6a11a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: nail",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/nail.webp?73cab6a11a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: curl",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/curl.webp?73cab6a11a",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/latest_front.webp?73cab6a11a",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/lod1_front.webp?73cab6a11a",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/lod2_front.webp?73cab6a11a",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/lod3_front.webp?73cab6a11a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/wire0_front.webp?73cab6a11a",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/wire1_front.webp?73cab6a11a",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/wire2_front.webp?73cab6a11a",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/wire3_front.webp?73cab6a11a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/latest_side.webp?73cab6a11a",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/lod1_side.webp?73cab6a11a",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/lod2_side.webp?73cab6a11a",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/lod3_side.webp?73cab6a11a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/wire0_side.webp?73cab6a11a",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/wire1_side.webp?73cab6a11a",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/wire2_side.webp?73cab6a11a",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/wire3_side.webp?73cab6a11a",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Wall calendar",
+"page": "https://commons.wikimedia.org/wiki/File:2011-03-05_The_little_guy%27s_special_day.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2011-03-05_The_little_guy%27s_special_day.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2011-03-05_The_little_guy%27s_special_day.jpg"
+}
+]
+},
+{
+"t": "Wall calendar",
+"page": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%A3%87%E5%A4%A7%E7%9C%BE%E5%BB%9F%E6%96%B0%E7%AB%B9%E5%B8%82%E5%AF%BA%E5%BB%9F%E7%99%BB%E8%A8%98%E8%AD%89%E8%88%87%E6%97%A5%E6%9B%86.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%8D%97%E5%A3%87%E5%A4%A7%E7%9C%BE%E5%BB%9F%E6%96%B0%E7%AB%B9%E5%B8%82%E5%AF%BA%E5%BB%9F%E7%99%BB%E8%A8%98%E8%AD%89%E8%88%87%E6%97%A5%E6%9B%86.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%8D%97%E5%A3%87%E5%A4%A7%E7%9C%BE%E5%BB%9F%E6%96%B0%E7%AB%B9%E5%B8%82%E5%AF%BA%E5%BB%9F%E7%99%BB%E8%A8%98%E8%AD%89%E8%88%87%E6%97%A5%E6%9B%86.jpg"
+}
+]
+},
+{
+"t": "Wall calendar",
+"page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%92%8C%E5%AF%BF%E5%8F%B8_(3233003236).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%A4%A7%E5%92%8C%E5%AF%BF%E5%8F%B8_%283233003236%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%A4%A7%E5%92%8C%E5%AF%BF%E5%8F%B8_%283233003236%29.jpg"
+}
+]
+},
+{
+"t": "Wall calendar",
+"page": "https://commons.wikimedia.org/wiki/File:Friday,_the_13th_in_a_Kalender.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Friday%2C_the_13th_in_a_Kalender.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Friday%2C_the_13th_in_a_Kalender.jpg"
+}
+]
+}
+]
+},
+{
+"what": "8-cell-block/cell-sign",
+"name": "Cell sign",
+"place": "Cell block",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/146",
+"triangles": [
+1308,
+708,
+252,
+164
+],
+"note": "",
+"rev": "85910fcb1c",
+"updated": "2026-12-24T20:17Z",
+"thumb": "pics/8-cell-block/cell-sign/latest_front.webp?85910fcb1c",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/8-cell-block/cell-sign/sheet-look.webp?3253954425",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/8-cell-block/cell-sign/sheet-all.webp?7d364249d6",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/8-cell-block/cell-sign/original_front.webp?85910fcb1c",
+"t": "Original"
+},
+{
+"u": "pics/8-cell-block/cell-sign/latest_front.webp?85910fcb1c",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/8-cell-block/cell-sign/original_side.webp?85910fcb1c",
+"t": "Original"
+},
+{
+"u": "pics/8-cell-block/cell-sign/latest_side.webp?85910fcb1c",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: straight",
+"im": [
+{
+"u": "pics/8-cell-block/cell-sign/straight.webp?85910fcb1c",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "pics/8-cell-block/cell-sign/corner.webp?85910fcb1c",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rear bolt",
+"im": [
+{
+"u": "pics/8-cell-block/cell-sign/rear_bolt.webp?85910fcb1c",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/8-cell-block/cell-sign/latest_front.webp?85910fcb1c",
+"t": "Level 0"
+},
+{
+"u": "pics/8-cell-block/cell-sign/lod1_front.webp?85910fcb1c",
+"t": "Level 1"
+},
+{
+"u": "pics/8-cell-block/cell-sign/lod2_front.webp?85910fcb1c",
+"t": "Level 2"
+},
+{
+"u": "pics/8-cell-block/cell-sign/lod3_front.webp?85910fcb1c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/8-cell-block/cell-sign/wire0_front.webp?85910fcb1c",
+"t": "Level 0"
+},
+{
+"u": "pics/8-cell-block/cell-sign/wire1_front.webp?85910fcb1c",
+"t": "Level 1"
+},
+{
+"u": "pics/8-cell-block/cell-sign/wire2_front.webp?85910fcb1c",
+"t": "Level 2"
+},
+{
+"u": "pics/8-cell-block/cell-sign/wire3_front.webp?85910fcb1c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/8-cell-block/cell-sign/latest_side.webp?85910fcb1c",
+"t": "Level 0"
+},
+{
+"u": "pics/8-cell-block/cell-sign/lod1_side.webp?85910fcb1c",
+"t": "Level 1"
+},
+{
+"u": "pics/8-cell-block/cell-sign/lod2_side.webp?85910fcb1c",
+"t": "Level 2"
+},
+{
+"u": "pics/8-cell-block/cell-sign/lod3_side.webp?85910fcb1c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/8-cell-block/cell-sign/wire0_side.webp?85910fcb1c",
+"t": "Level 0"
+},
+{
+"u": "pics/8-cell-block/cell-sign/wire1_side.webp?85910fcb1c",
+"t": "Level 1"
+},
+{
+"u": "pics/8-cell-block/cell-sign/wire2_side.webp?85910fcb1c",
+"t": "Level 2"
+},
+{
+"u": "pics/8-cell-block/cell-sign/wire3_side.webp?85910fcb1c",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Painted steel sign with stencilled lettering, 1983",
+"page": "https://commons.wikimedia.org/wiki/File:1983_construction_sign_Korean_Berri_or_Ju'aymah_Gas_Plant_natural_color.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/1983_construction_sign_Korean_Berri_or_Ju%27aymah_Gas_Plant_natural_color.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/1983_construction_sign_Korean_Berri_or_Ju%27aymah_Gas_Plant_natural_color.jpg"
+}
+]
+},
+{
+"t": "Cell front in Alcatraz main prison",
+"page": "https://commons.wikimedia.org/wiki/File:San_Francisco_(CA,_USA),_Alcatraz,_Main_Prison_--_2022_--_3142.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/San_Francisco_%28CA%2C_USA%29%2C_Alcatraz%2C_Main_Prison_--_2022_--_3142.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/San_Francisco_%28CA%2C_USA%29%2C_Alcatraz%2C_Main_Prison_--_2022_--_3142.jpg"
 }
 ]
 }
