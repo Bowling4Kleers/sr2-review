@@ -2186,28 +2186,28 @@
 "what": "11-yard/pull-up-bar",
 "name": "Pull up bar",
 "place": "Yard",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
-1456,
-200,
-76,
+1276,
+660,
+292,
 72
 ],
-"note": "Still to repair for the updated rules: lists of cables and print missing or wrong, far levels differ from the near one.",
-"rev": "de2f36fc18",
-"updated": "2026-12-24T01:09Z",
-"thumb": "pics/11-yard/pull-up-bar/latest_front.webp?de2f36fc18",
+"note": "",
+"rev": "5a856cb2f1",
+"updated": "2026-12-24T03:30Z",
+"thumb": "pics/11-yard/pull-up-bar/latest_front.webp?5a856cb2f1",
 "proof": [
 {
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/11-yard/pull-up-bar/original_front.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/original_front.webp?5a856cb2f1",
 "t": "Original"
 },
 {
-"u": "pics/11-yard/pull-up-bar/latest_front.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/latest_front.webp?5a856cb2f1",
 "t": "New"
 }
 ]
@@ -2216,11 +2216,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/11-yard/pull-up-bar/original_back.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/original_back.webp?5a856cb2f1",
 "t": "Original"
 },
 {
-"u": "pics/11-yard/pull-up-bar/latest_back.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/latest_back.webp?5a856cb2f1",
 "t": "New"
 }
 ]
@@ -2229,11 +2229,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/11-yard/pull-up-bar/original_side.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/original_side.webp?5a856cb2f1",
 "t": "Original"
 },
 {
-"u": "pics/11-yard/pull-up-bar/latest_side.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/latest_side.webp?5a856cb2f1",
 "t": "New"
 }
 ]
@@ -2242,7 +2242,7 @@
 "t": "Close-up: joint",
 "im": [
 {
-"u": "pics/11-yard/pull-up-bar/joint.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/joint.webp?5a856cb2f1",
 "t": ""
 }
 ]
@@ -2251,7 +2251,7 @@
 "t": "Close-up: bolt",
 "im": [
 {
-"u": "pics/11-yard/pull-up-bar/bolt.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/bolt.webp?5a856cb2f1",
 "t": ""
 }
 ]
@@ -2260,7 +2260,7 @@
 "t": "Close-up: grip",
 "im": [
 {
-"u": "pics/11-yard/pull-up-bar/grip.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/grip.webp?5a856cb2f1",
 "t": ""
 }
 ]
@@ -2269,19 +2269,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/11-yard/pull-up-bar/latest_front.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/latest_front.webp?5a856cb2f1",
 "t": "Level 0"
 },
 {
-"u": "pics/11-yard/pull-up-bar/lod1_front.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/lod1_front.webp?5a856cb2f1",
 "t": "Level 1"
 },
 {
-"u": "pics/11-yard/pull-up-bar/lod2_front.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/lod2_front.webp?5a856cb2f1",
 "t": "Level 2"
 },
 {
-"u": "pics/11-yard/pull-up-bar/lod3_front.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/lod3_front.webp?5a856cb2f1",
 "t": "Level 3"
 }
 ]
@@ -2290,19 +2290,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/11-yard/pull-up-bar/wire0_front.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/wire0_front.webp?5a856cb2f1",
 "t": "Level 0"
 },
 {
-"u": "pics/11-yard/pull-up-bar/wire1_front.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/wire1_front.webp?5a856cb2f1",
 "t": "Level 1"
 },
 {
-"u": "pics/11-yard/pull-up-bar/wire2_front.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/wire2_front.webp?5a856cb2f1",
 "t": "Level 2"
 },
 {
-"u": "pics/11-yard/pull-up-bar/wire3_front.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/wire3_front.webp?5a856cb2f1",
 "t": "Level 3"
 }
 ]
@@ -2311,19 +2311,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/11-yard/pull-up-bar/latest_back.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/latest_back.webp?5a856cb2f1",
 "t": "Level 0"
 },
 {
-"u": "pics/11-yard/pull-up-bar/lod1_back.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/lod1_back.webp?5a856cb2f1",
 "t": "Level 1"
 },
 {
-"u": "pics/11-yard/pull-up-bar/lod2_back.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/lod2_back.webp?5a856cb2f1",
 "t": "Level 2"
 },
 {
-"u": "pics/11-yard/pull-up-bar/lod3_back.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/lod3_back.webp?5a856cb2f1",
 "t": "Level 3"
 }
 ]
@@ -2332,19 +2332,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/11-yard/pull-up-bar/wire0_back.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/wire0_back.webp?5a856cb2f1",
 "t": "Level 0"
 },
 {
-"u": "pics/11-yard/pull-up-bar/wire1_back.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/wire1_back.webp?5a856cb2f1",
 "t": "Level 1"
 },
 {
-"u": "pics/11-yard/pull-up-bar/wire2_back.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/wire2_back.webp?5a856cb2f1",
 "t": "Level 2"
 },
 {
-"u": "pics/11-yard/pull-up-bar/wire3_back.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/wire3_back.webp?5a856cb2f1",
 "t": "Level 3"
 }
 ]
@@ -2353,19 +2353,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/11-yard/pull-up-bar/latest_side.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/latest_side.webp?5a856cb2f1",
 "t": "Level 0"
 },
 {
-"u": "pics/11-yard/pull-up-bar/lod1_side.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/lod1_side.webp?5a856cb2f1",
 "t": "Level 1"
 },
 {
-"u": "pics/11-yard/pull-up-bar/lod2_side.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/lod2_side.webp?5a856cb2f1",
 "t": "Level 2"
 },
 {
-"u": "pics/11-yard/pull-up-bar/lod3_side.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/lod3_side.webp?5a856cb2f1",
 "t": "Level 3"
 }
 ]
@@ -2374,19 +2374,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/11-yard/pull-up-bar/wire0_side.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/wire0_side.webp?5a856cb2f1",
 "t": "Level 0"
 },
 {
-"u": "pics/11-yard/pull-up-bar/wire1_side.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/wire1_side.webp?5a856cb2f1",
 "t": "Level 1"
 },
 {
-"u": "pics/11-yard/pull-up-bar/wire2_side.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/wire2_side.webp?5a856cb2f1",
 "t": "Level 2"
 },
 {
-"u": "pics/11-yard/pull-up-bar/wire3_side.webp?de2f36fc18",
+"u": "pics/11-yard/pull-up-bar/wire3_side.webp?5a856cb2f1",
 "t": "Level 3"
 }
 ]
@@ -9609,28 +9609,28 @@
 "what": "8-cell-block/prison-picnic-table",
 "name": "Prison picnic table",
 "place": "Cell block",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
 6764,
 2316,
-716,
-372
+844,
+436
 ],
-"note": "Still to repair for the updated rules: small gaps or loose parts, far levels differ from the near one.",
-"rev": "83adf46239",
-"updated": "2026-12-24T01:09Z",
-"thumb": "pics/8-cell-block/prison-picnic-table/latest_front.webp?83adf46239",
+"note": "",
+"rev": "8ac72d7371",
+"updated": "2026-12-24T03:30Z",
+"thumb": "pics/8-cell-block/prison-picnic-table/latest_front.webp?8ac72d7371",
 "proof": [
 {
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/prison-picnic-table/original_front.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/original_front.webp?8ac72d7371",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/prison-picnic-table/latest_front.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/latest_front.webp?8ac72d7371",
 "t": "New"
 }
 ]
@@ -9639,11 +9639,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/prison-picnic-table/original_back.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/original_back.webp?8ac72d7371",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/prison-picnic-table/latest_back.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/latest_back.webp?8ac72d7371",
 "t": "New"
 }
 ]
@@ -9652,11 +9652,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/prison-picnic-table/original_side.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/original_side.webp?8ac72d7371",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/prison-picnic-table/latest_side.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/latest_side.webp?8ac72d7371",
 "t": "New"
 }
 ]
@@ -9665,7 +9665,7 @@
 "t": "Close-up: carving",
 "im": [
 {
-"u": "pics/8-cell-block/prison-picnic-table/carving.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/carving.webp?8ac72d7371",
 "t": ""
 }
 ]
@@ -9674,19 +9674,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/prison-picnic-table/latest_front.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/latest_front.webp?8ac72d7371",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/prison-picnic-table/lod1_front.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/lod1_front.webp?8ac72d7371",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/prison-picnic-table/lod2_front.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/lod2_front.webp?8ac72d7371",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/prison-picnic-table/lod3_front.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/lod3_front.webp?8ac72d7371",
 "t": "Level 3"
 }
 ]
@@ -9695,19 +9695,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/prison-picnic-table/wire0_front.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/wire0_front.webp?8ac72d7371",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/prison-picnic-table/wire1_front.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/wire1_front.webp?8ac72d7371",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/prison-picnic-table/wire2_front.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/wire2_front.webp?8ac72d7371",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/prison-picnic-table/wire3_front.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/wire3_front.webp?8ac72d7371",
 "t": "Level 3"
 }
 ]
@@ -9716,19 +9716,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/prison-picnic-table/latest_back.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/latest_back.webp?8ac72d7371",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/prison-picnic-table/lod1_back.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/lod1_back.webp?8ac72d7371",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/prison-picnic-table/lod2_back.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/lod2_back.webp?8ac72d7371",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/prison-picnic-table/lod3_back.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/lod3_back.webp?8ac72d7371",
 "t": "Level 3"
 }
 ]
@@ -9737,19 +9737,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/prison-picnic-table/wire0_back.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/wire0_back.webp?8ac72d7371",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/prison-picnic-table/wire1_back.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/wire1_back.webp?8ac72d7371",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/prison-picnic-table/wire2_back.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/wire2_back.webp?8ac72d7371",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/prison-picnic-table/wire3_back.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/wire3_back.webp?8ac72d7371",
 "t": "Level 3"
 }
 ]
@@ -9758,19 +9758,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/prison-picnic-table/latest_side.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/latest_side.webp?8ac72d7371",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/prison-picnic-table/lod1_side.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/lod1_side.webp?8ac72d7371",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/prison-picnic-table/lod2_side.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/lod2_side.webp?8ac72d7371",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/prison-picnic-table/lod3_side.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/lod3_side.webp?8ac72d7371",
 "t": "Level 3"
 }
 ]
@@ -9779,19 +9779,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/prison-picnic-table/wire0_side.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/wire0_side.webp?8ac72d7371",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/prison-picnic-table/wire1_side.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/wire1_side.webp?8ac72d7371",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/prison-picnic-table/wire2_side.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/wire2_side.webp?8ac72d7371",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/prison-picnic-table/wire3_side.webp?83adf46239",
+"u": "pics/8-cell-block/prison-picnic-table/wire3_side.webp?8ac72d7371",
 "t": "Level 3"
 }
 ]
