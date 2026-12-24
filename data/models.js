@@ -1024,6 +1024,280 @@ window.MODELS=[
 ]
 },
 {
+"what": "10-prison-services/power-box",
+"name": "Power box",
+"place": "Prison services",
+"status": "review",
+"pr": "",
+"triangles": [
+5246,
+1979,
+990,
+452
+],
+"note": "New. Same size, outline, pointed door, dark blue paint, pale pipes and CAUTION ear protection sign as the old model. New: round pipes with smooth bends, couplings and wall and floor flanges, real hinges, handle and lock, and a wall bracket that holds the lower pipe. The plan asked for a grey box with a 480 volt triangle and a P-3 plate; those are left out, because the game's box is blue and has the ear protection sign.",
+"rev": "91432e9c14",
+"updated": "2026-12-24T15:20Z",
+"thumb": "pics/10-prison-services/power-box/latest_front.webp?91432e9c14",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/10-prison-services/power-box/sheet-look.webp?d35132ba30",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/10-prison-services/power-box/sheet-all.webp?749e9cd7a3",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/10-prison-services/power-box/original_front.webp?91432e9c14",
+"t": "Original"
+},
+{
+"u": "pics/10-prison-services/power-box/latest_front.webp?91432e9c14",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/10-prison-services/power-box/original_side.webp?91432e9c14",
+"t": "Original"
+},
+{
+"u": "pics/10-prison-services/power-box/latest_side.webp?91432e9c14",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: box",
+"im": [
+{
+"u": "pics/10-prison-services/power-box/box.webp?91432e9c14",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: door",
+"im": [
+{
+"u": "pics/10-prison-services/power-box/door.webp?91432e9c14",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: sign",
+"im": [
+{
+"u": "pics/10-prison-services/power-box/sign.webp?91432e9c14",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: hinge",
+"im": [
+{
+"u": "pics/10-prison-services/power-box/hinge.webp?91432e9c14",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: elbow",
+"im": [
+{
+"u": "pics/10-prison-services/power-box/elbow.webp?91432e9c14",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/power-box/latest_front.webp?91432e9c14",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/power-box/lod1_front.webp?91432e9c14",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/power-box/lod2_front.webp?91432e9c14",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/power-box/lod3_front.webp?91432e9c14",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/power-box/wire0_front.webp?91432e9c14",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/power-box/wire1_front.webp?91432e9c14",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/power-box/wire2_front.webp?91432e9c14",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/power-box/wire3_front.webp?91432e9c14",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/power-box/latest_side.webp?91432e9c14",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/power-box/lod1_side.webp?91432e9c14",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/power-box/lod2_side.webp?91432e9c14",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/power-box/lod3_side.webp?91432e9c14",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/power-box/wire0_side.webp?91432e9c14",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/power-box/wire1_side.webp?91432e9c14",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/power-box/wire2_side.webp?91432e9c14",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/power-box/wire3_side.webp?91432e9c14",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Power box",
+"page": "https://commons.wikimedia.org/wiki/File:EU-EE-TLN-PT-Telliskivi-old_Soviet_fuse_box.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/EU-EE-TLN-PT-Telliskivi-old_Soviet_fuse_box.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/EU-EE-TLN-PT-Telliskivi-old_Soviet_fuse_box.JPG"
+}
+]
+},
+{
+"t": "Power box",
+"page": "https://commons.wikimedia.org/wiki/File:Dv%C3%AD%C5%99ka_elektrosk%C5%99%C3%ADn%C4%9B,_brou%C5%A1en%C3%AD.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Dv%C3%AD%C5%99ka_elektrosk%C5%99%C3%ADn%C4%9B%2C_brou%C5%A1en%C3%AD.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Dv%C3%AD%C5%99ka_elektrosk%C5%99%C3%ADn%C4%9B%2C_brou%C5%A1en%C3%AD.jpg"
+}
+]
+},
+{
+"t": "Power box",
+"page": "https://commons.wikimedia.org/wiki/File:Conduit_busduct.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Conduit_busduct.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Conduit_busduct.jpg"
+}
+]
+},
+{
+"t": "Power box",
+"page": "https://commons.wikimedia.org/wiki/File:Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Electrical_Technician_(49060099151).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Electrical_Technician_%2849060099151%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Electrical_Technician_%2849060099151%29.jpg"
+}
+]
+},
+{
+"t": "Power box",
+"page": "https://commons.wikimedia.org/wiki/File:Antarctica_electrical_panel,_wired.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Antarctica_electrical_panel%2C_wired.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Antarctica_electrical_panel%2C_wired.jpg"
+}
+]
+},
+{
+"t": "Power box",
+"page": "https://commons.wikimedia.org/wiki/File:Conduit_and_damper_penetrations.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Conduit_and_damper_penetrations.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Conduit_and_damper_penetrations.jpg"
+}
+]
+},
+{
+"t": "Power box",
+"page": "https://commons.wikimedia.org/wiki/File:Electrical_panel_and_subpanel_with_cover_removed_from_subpanel.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Electrical_panel_and_subpanel_with_cover_removed_from_subpanel.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Electrical_panel_and_subpanel_with_cover_removed_from_subpanel.jpg"
+}
+]
+},
+{
+"t": "Power box",
+"page": "https://commons.wikimedia.org/wiki/File:1114131404a_01.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/1114131404a_01.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/1114131404a_01.jpg"
+}
+]
+}
+]
+},
+{
 "what": "10-prison-services/valve-wheel",
 "name": "Valve wheel",
 "place": "Prison services",
