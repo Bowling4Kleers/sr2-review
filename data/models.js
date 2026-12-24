@@ -4913,6 +4913,257 @@ window.MODELS=[
 ]
 },
 {
+"what": "14-docks/boat-winch",
+"name": "Boat winch",
+"place": "Docks",
+"status": "review",
+"pr": "",
+"triangles": [
+10912,
+3852,
+404,
+196
+],
+"note": "New. Plates, foot angles, wedges and drum have the size of the game's model, and the steel follows its picture: grey at the top, brown under the bearing block, small orange chips. What was only painted there is real now: the panel edge, the bearing block with the shaft end, the slots in the feet, and the 18 turns of thick wire rope as one spiral. Rivets are added. The plan suggested a cast name on the plates; left out, since the game's model has none.",
+"rev": "b66e4002cf",
+"updated": "2026-12-24T09:39Z",
+"thumb": "pics/14-docks/boat-winch/latest_front.webp?b66e4002cf",
+"proof": [
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/original_front.webp?b66e4002cf",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/boat-winch/latest_front.webp?b66e4002cf",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/original_side.webp?b66e4002cf",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/boat-winch/latest_side.webp?b66e4002cf",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/original_top.webp?b66e4002cf",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/boat-winch/latest_top.webp?b66e4002cf",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: rope",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/rope.webp?b66e4002cf",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: flange",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/flange.webp?b66e4002cf",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: hub",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/hub.webp?b66e4002cf",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/foot.webp?b66e4002cf",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: plate",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/plate.webp?b66e4002cf",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/latest_front.webp?b66e4002cf",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/boat-winch/lod1_front.webp?b66e4002cf",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/boat-winch/lod2_front.webp?b66e4002cf",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/boat-winch/lod3_front.webp?b66e4002cf",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/wire0_front.webp?b66e4002cf",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/boat-winch/wire1_front.webp?b66e4002cf",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/boat-winch/wire2_front.webp?b66e4002cf",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/boat-winch/wire3_front.webp?b66e4002cf",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/latest_side.webp?b66e4002cf",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/boat-winch/lod1_side.webp?b66e4002cf",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/boat-winch/lod2_side.webp?b66e4002cf",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/boat-winch/lod3_side.webp?b66e4002cf",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/wire0_side.webp?b66e4002cf",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/boat-winch/wire1_side.webp?b66e4002cf",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/boat-winch/wire2_side.webp?b66e4002cf",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/boat-winch/wire3_side.webp?b66e4002cf",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/latest_top.webp?b66e4002cf",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/boat-winch/lod1_top.webp?b66e4002cf",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/boat-winch/lod2_top.webp?b66e4002cf",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/boat-winch/lod3_top.webp?b66e4002cf",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/wire0_top.webp?b66e4002cf",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/boat-winch/wire1_top.webp?b66e4002cf",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/boat-winch/wire2_top.webp?b66e4002cf",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/boat-winch/wire3_top.webp?b66e4002cf",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Boat winch",
+"page": "https://commons.wikimedia.org/wiki/File:Baggerwerkzaamheden_op_de_Langwarder_Wielen_(in_2018)_68.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Baggerwerkzaamheden_op_de_Langwarder_Wielen_%28in_2018%29_68.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Baggerwerkzaamheden_op_de_Langwarder_Wielen_%28in_2018%29_68.jpg"
+}
+]
+},
+{
+"t": "Boat winch",
+"page": "https://commons.wikimedia.org/wiki/File:Bad_Bentheim_-_Romberg_-_Bornhalmsche_Kuhle_05_ies.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bad_Bentheim_-_Romberg_-_Bornhalmsche_Kuhle_05_ies.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bad_Bentheim_-_Romberg_-_Bornhalmsche_Kuhle_05_ies.jpg"
+}
+]
+}
+]
+},
+{
 "what": "14-docks/dock-railing",
 "name": "Dock railing",
 "place": "Docks",
