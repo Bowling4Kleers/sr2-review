@@ -15029,6 +15029,170 @@
 ]
 },
 {
+"what": "18-coal-tunnel/tunnel-gate",
+"name": "Tunnel gate",
+"place": "Coal tunnel",
+"status": "fixing",
+"pr": "",
+"triangles": [
+7594,
+2606,
+510,
+298
+],
+"note": "New. Shape is ready; white patches on the upper bars are being repainted.",
+"rev": "68e8e1d049",
+"updated": "2026-12-24T17:42Z",
+"thumb": "pics/18-coal-tunnel/tunnel-gate/break.webp?68e8e1d049",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/sheet-look.webp?730c7cfe11",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/sheet-all.webp?8d08c6378f",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: break",
+"im": [
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/break.webp?68e8e1d049",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: crossing",
+"im": [
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/crossing.webp?68e8e1d049",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: arch",
+"im": [
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/arch.webp?68e8e1d049",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/foot.webp?68e8e1d049",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: lockend",
+"im": [
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/lockend.webp?68e8e1d049",
+"t": ""
+}
+]
+}
+],
+"refs": [
+{
+"t": "Tunnel gate",
+"page": "https://commons.wikimedia.org/wiki/File:Copped_Hall_cellar_gate,_Epping,_Essex,_England_01.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Copped_Hall_cellar_gate%2C_Epping%2C_Essex%2C_England_01.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Copped_Hall_cellar_gate%2C_Epping%2C_Essex%2C_England_01.jpg"
+}
+]
+},
+{
+"t": "Tunnel gate",
+"page": "https://commons.wikimedia.org/wiki/File:Copped_Hall_cellar_gate,_Epping,_Essex,_England_02.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Copped_Hall_cellar_gate%2C_Epping%2C_Essex%2C_England_02.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Copped_Hall_cellar_gate%2C_Epping%2C_Essex%2C_England_02.jpg"
+}
+]
+},
+{
+"t": "Tunnel gate",
+"page": "https://commons.wikimedia.org/wiki/File:Adit_at_New_World_Mine_Site_-_Gallatin_National_Forest_(3763641290).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Adit_at_New_World_Mine_Site_-_Gallatin_National_Forest_%283763641290%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Adit_at_New_World_Mine_Site_-_Gallatin_National_Forest_%283763641290%29.jpg"
+}
+]
+},
+{
+"t": "Tunnel gate",
+"page": "https://commons.wikimedia.org/wiki/File:Crunwere_Church,_Llanteg_-_geograph.org.uk_-_1427221.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Crunwere_Church%2C_Llanteg_-_geograph.org.uk_-_1427221.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Crunwere_Church%2C_Llanteg_-_geograph.org.uk_-_1427221.jpg"
+}
+]
+},
+{
+"t": "Tunnel gate",
+"page": "https://commons.wikimedia.org/wiki/File:The_Fix_(186287877).jpeg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Fix_%28186287877%29.jpeg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Fix_%28186287877%29.jpeg"
+}
+]
+},
+{
+"t": "Tunnel gate",
+"page": "https://commons.wikimedia.org/wiki/File:Cast_iron_church_gate_hinge_at_Monkton_Kent_England.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Cast_iron_church_gate_hinge_at_Monkton_Kent_England.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Cast_iron_church_gate_hinge_at_Monkton_Kent_England.jpg"
+}
+]
+},
+{
+"t": "Coal cart",
+"page": "https://commons.wikimedia.org/wiki/File:Klinknagel_Waalbrug_Nijmegen_-_Vrijheidsmuseum_Groesbeek_1.2.1408_0001.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Klinknagel_Waalbrug_Nijmegen_-_Vrijheidsmuseum_Groesbeek_1.2.1408_0001.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Klinknagel_Waalbrug_Nijmegen_-_Vrijheidsmuseum_Groesbeek_1.2.1408_0001.jpg"
+}
+]
+},
+{
+"t": "Coal cart",
+"page": "https://commons.wikimedia.org/wiki/File:ForthRivet.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/ForthRivet.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/ForthRivet.JPG"
+}
+]
+}
+]
+},
+{
 "what": "18-coal-tunnel/warning-sign",
 "name": "Warning sign",
 "place": "Coal tunnel",
@@ -15249,6 +15413,305 @@
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%B6gel_-_H%C3%BCmmlinger_Ring_-_Schwertransport-Unfall_33_ies.jpg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%B6gel_-_H%C3%BCmmlinger_Ring_-_Schwertransport-Unfall_33_ies.jpg"
+}
+]
+}
+]
+},
+{
+"what": "19-cell-block-building/door-awning",
+"name": "Door awning",
+"place": "Cell block building",
+"status": "review",
+"pr": "",
+"triangles": [
+5074,
+2756,
+1502,
+440
+],
+"note": "New. The sheet metal hood that hangs over six doors of the cell block. Same width, depth, curve, ribs and lap in the middle as the old model. New: real corrugated sheets with rounded ribs instead of painted ones, screws with lead washers, a folded strip along the wall, rivets, and an open underside with two angle bars and wall bolts, because players mostly see it from below. The old underside was a flat closed plate. Old zinc with darker valleys and thin rust at the edges. Not made: the support struts of the plan, because the old model has none and they would need a wall to hold on to. The doors below belong to the building.",
+"rev": "63848c116a",
+"updated": "2026-12-24T17:42Z",
+"thumb": "pics/19-cell-block-building/door-awning/latest_front.webp?63848c116a",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/sheet-look.webp?b5daaef12c",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/sheet-all.webp?c04547e4d1",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/original_front.webp?63848c116a",
+"t": "Original"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/latest_front.webp?63848c116a",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/original_back.webp?63848c116a",
+"t": "Original"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/latest_back.webp?63848c116a",
+"t": "New"
+}
+]
+},
+{
+"t": "Under, original and new",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/original_under.webp?63848c116a",
+"t": "Original"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/latest_under.webp?63848c116a",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: lap",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/lap.webp?63848c116a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/corner.webp?63848c116a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: wall",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/wall.webp?63848c116a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: inside",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/inside.webp?63848c116a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: screw",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/screw.webp?63848c116a",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/latest_front.webp?63848c116a",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/lod1_front.webp?63848c116a",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/lod2_front.webp?63848c116a",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/lod3_front.webp?63848c116a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/wire0_front.webp?63848c116a",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/wire1_front.webp?63848c116a",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/wire2_front.webp?63848c116a",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/wire3_front.webp?63848c116a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/latest_back.webp?63848c116a",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/lod1_back.webp?63848c116a",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/lod2_back.webp?63848c116a",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/lod3_back.webp?63848c116a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/wire0_back.webp?63848c116a",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/wire1_back.webp?63848c116a",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/wire2_back.webp?63848c116a",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/wire3_back.webp?63848c116a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, levels of detail, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/latest_under.webp?63848c116a",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/lod1_under.webp?63848c116a",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/lod2_under.webp?63848c116a",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/lod3_under.webp?63848c116a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, wireframes, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/wire0_under.webp?63848c116a",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/wire1_under.webp?63848c116a",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/wire2_under.webp?63848c116a",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/wire3_under.webp?63848c116a",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Door awning",
+"page": "https://commons.wikimedia.org/wiki/File:Kaltes_Blech_(87615833).jpeg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaltes_Blech_%2887615833%29.jpeg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaltes_Blech_%2887615833%29.jpeg"
+}
+]
+},
+{
+"t": "Door awning",
+"page": "https://commons.wikimedia.org/wiki/File:Amager_koblingsstation_hans_chr._hansen_7.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Amager_koblingsstation_hans_chr._hansen_7.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Amager_koblingsstation_hans_chr._hansen_7.jpg"
+}
+]
+},
+{
+"t": "Door awning",
+"page": "https://commons.wikimedia.org/wiki/File:Corrugated_iron_(AM_2016.25.1-11).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Corrugated_iron_%28AM_2016.25.1-11%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Corrugated_iron_%28AM_2016.25.1-11%29.jpg"
+}
+]
+},
+{
+"t": "Door awning",
+"page": "https://commons.wikimedia.org/wiki/File:Corrugated_iron_(AM_2016.25.1-3).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Corrugated_iron_%28AM_2016.25.1-3%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Corrugated_iron_%28AM_2016.25.1-3%29.jpg"
+}
+]
+},
+{
+"t": "Door awning",
+"page": "https://commons.wikimedia.org/wiki/File:Corrugated_rusty_roof_1.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Corrugated_rusty_roof_1.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Corrugated_rusty_roof_1.jpg"
 }
 ]
 }
