@@ -6161,7 +6161,7 @@ window.MODELS=[
 "what": "8-cell-block/ceiling-light-box",
 "name": "Ceiling light box",
 "place": "Cell block",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
 2658,
@@ -6170,15 +6170,15 @@ window.MODELS=[
 341
 ],
 "note": "Your feedback: the grating becomes dark iron.",
-"rev": "e067c5e512",
-"updated": "2026-12-24T20:49Z",
-"thumb": "pics/8-cell-block/ceiling-light-box/latest_front.webp?e067c5e512",
+"rev": "4ee2c7a771",
+"updated": "2026-12-24T20:59Z",
+"thumb": "pics/8-cell-block/ceiling-light-box/latest_front.webp?4ee2c7a771",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/sheet-look.webp?180e418db6",
+"u": "pics/8-cell-block/ceiling-light-box/sheet-look.webp?c73f20e859",
 "t": ""
 }
 ]
@@ -6187,7 +6187,7 @@ window.MODELS=[
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/sheet-all.webp?cad113c92b",
+"u": "pics/8-cell-block/ceiling-light-box/sheet-all.webp?33dcbbc849",
 "t": ""
 }
 ]
@@ -6196,11 +6196,11 @@ window.MODELS=[
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/original_front.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/original_front.webp?4ee2c7a771",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/latest_front.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/latest_front.webp?4ee2c7a771",
 "t": "New"
 }
 ]
@@ -6209,11 +6209,11 @@ window.MODELS=[
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/original_side.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/original_side.webp?4ee2c7a771",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/latest_side.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/latest_side.webp?4ee2c7a771",
 "t": "New"
 }
 ]
@@ -6222,11 +6222,11 @@ window.MODELS=[
 "t": "Under, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/original_under.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/original_under.webp?4ee2c7a771",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/latest_under.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/latest_under.webp?4ee2c7a771",
 "t": "New"
 }
 ]
@@ -6235,7 +6235,7 @@ window.MODELS=[
 "t": "Close-up: corner",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/corner.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/corner.webp?4ee2c7a771",
 "t": ""
 }
 ]
@@ -6244,7 +6244,7 @@ window.MODELS=[
 "t": "Close-up: end",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/end.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/end.webp?4ee2c7a771",
 "t": ""
 }
 ]
@@ -6253,7 +6253,7 @@ window.MODELS=[
 "t": "Close-up: middle",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/middle.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/middle.webp?4ee2c7a771",
 "t": ""
 }
 ]
@@ -6262,7 +6262,7 @@ window.MODELS=[
 "t": "Close-up: opening",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/opening.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/opening.webp?4ee2c7a771",
 "t": ""
 }
 ]
@@ -6271,19 +6271,19 @@ window.MODELS=[
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/latest_front.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/latest_front.webp?4ee2c7a771",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/lod1_front.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/lod1_front.webp?4ee2c7a771",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/lod2_front.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/lod2_front.webp?4ee2c7a771",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/lod3_front.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/lod3_front.webp?4ee2c7a771",
 "t": "Level 3"
 }
 ]
@@ -6292,19 +6292,19 @@ window.MODELS=[
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/wire0_front.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/wire0_front.webp?4ee2c7a771",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/wire1_front.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/wire1_front.webp?4ee2c7a771",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/wire2_front.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/wire2_front.webp?4ee2c7a771",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/wire3_front.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/wire3_front.webp?4ee2c7a771",
 "t": "Level 3"
 }
 ]
@@ -6313,19 +6313,19 @@ window.MODELS=[
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/latest_side.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/latest_side.webp?4ee2c7a771",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/lod1_side.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/lod1_side.webp?4ee2c7a771",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/lod2_side.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/lod2_side.webp?4ee2c7a771",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/lod3_side.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/lod3_side.webp?4ee2c7a771",
 "t": "Level 3"
 }
 ]
@@ -6334,19 +6334,19 @@ window.MODELS=[
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/wire0_side.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/wire0_side.webp?4ee2c7a771",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/wire1_side.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/wire1_side.webp?4ee2c7a771",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/wire2_side.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/wire2_side.webp?4ee2c7a771",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/wire3_side.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/wire3_side.webp?4ee2c7a771",
 "t": "Level 3"
 }
 ]
@@ -6355,19 +6355,19 @@ window.MODELS=[
 "t": "Under, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/latest_under.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/latest_under.webp?4ee2c7a771",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/lod1_under.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/lod1_under.webp?4ee2c7a771",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/lod2_under.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/lod2_under.webp?4ee2c7a771",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/lod3_under.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/lod3_under.webp?4ee2c7a771",
 "t": "Level 3"
 }
 ]
@@ -6376,19 +6376,19 @@ window.MODELS=[
 "t": "Under, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/wire0_under.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/wire0_under.webp?4ee2c7a771",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/wire1_under.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/wire1_under.webp?4ee2c7a771",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/wire2_under.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/wire2_under.webp?4ee2c7a771",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/wire3_under.webp?e067c5e512",
+"u": "pics/8-cell-block/ceiling-light-box/wire3_under.webp?4ee2c7a771",
 "t": "Level 3"
 }
 ]
@@ -6772,24 +6772,24 @@ window.MODELS=[
 "what": "8-cell-block/junk-mattress",
 "name": "Junk mattress",
 "place": "Cell block",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
-11740,
-4872,
-2196,
-508
+6364,
+1784,
+958,
+334
 ],
-"note": "Your feedback: the round marks become places where the padding is worn through and the springs show.",
-"rev": "1dd6f0d633",
-"updated": "2026-12-24T05:37Z",
-"thumb": "pics/8-cell-block/junk-mattress/latest_front.webp?1dd6f0d633",
+"note": "Your feedback: the burnt hole is gone. The middle is now thin, dirty, worn cloth with the springs pressing through as rings, some faint and some strong. At eleven places the cloth is torn and the rusty spring shows. The rings are fewer and clearer than in the old picture.",
+"rev": "2a807fd992",
+"updated": "2026-12-24T20:59Z",
+"thumb": "pics/8-cell-block/junk-mattress/latest_front.webp?2a807fd992",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/sheet-look.webp?c39733468b",
+"u": "pics/8-cell-block/junk-mattress/sheet-look.webp?646b867c62",
 "t": ""
 }
 ]
@@ -6798,7 +6798,7 @@ window.MODELS=[
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/sheet-all.webp?4f7ac314f9",
+"u": "pics/8-cell-block/junk-mattress/sheet-all.webp?8aef6184ed",
 "t": ""
 }
 ]
@@ -6807,11 +6807,11 @@ window.MODELS=[
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/original_front.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/original_front.webp?2a807fd992",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/latest_front.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/latest_front.webp?2a807fd992",
 "t": "New"
 }
 ]
@@ -6820,11 +6820,11 @@ window.MODELS=[
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/original_back.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/original_back.webp?2a807fd992",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/latest_back.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/latest_back.webp?2a807fd992",
 "t": "New"
 }
 ]
@@ -6833,11 +6833,11 @@ window.MODELS=[
 "t": "Top, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/original_top.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/original_top.webp?2a807fd992",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/latest_top.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/latest_top.webp?2a807fd992",
 "t": "New"
 }
 ]
@@ -6846,7 +6846,7 @@ window.MODELS=[
 "t": "Close-up: springs",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/springs.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/springs.webp?2a807fd992",
 "t": ""
 }
 ]
@@ -6855,7 +6855,7 @@ window.MODELS=[
 "t": "Close-up: edge",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/edge.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/edge.webp?2a807fd992",
 "t": ""
 }
 ]
@@ -6864,7 +6864,7 @@ window.MODELS=[
 "t": "Close-up: point",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/point.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/point.webp?2a807fd992",
 "t": ""
 }
 ]
@@ -6873,7 +6873,7 @@ window.MODELS=[
 "t": "Close-up: corner",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/corner.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/corner.webp?2a807fd992",
 "t": ""
 }
 ]
@@ -6882,19 +6882,19 @@ window.MODELS=[
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/latest_front.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/latest_front.webp?2a807fd992",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/lod1_front.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/lod1_front.webp?2a807fd992",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/lod2_front.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/lod2_front.webp?2a807fd992",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/lod3_front.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/lod3_front.webp?2a807fd992",
 "t": "Level 3"
 }
 ]
@@ -6903,19 +6903,19 @@ window.MODELS=[
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/wire0_front.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/wire0_front.webp?2a807fd992",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/wire1_front.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/wire1_front.webp?2a807fd992",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/wire2_front.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/wire2_front.webp?2a807fd992",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/wire3_front.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/wire3_front.webp?2a807fd992",
 "t": "Level 3"
 }
 ]
@@ -6924,19 +6924,19 @@ window.MODELS=[
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/latest_back.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/latest_back.webp?2a807fd992",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/lod1_back.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/lod1_back.webp?2a807fd992",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/lod2_back.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/lod2_back.webp?2a807fd992",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/lod3_back.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/lod3_back.webp?2a807fd992",
 "t": "Level 3"
 }
 ]
@@ -6945,19 +6945,19 @@ window.MODELS=[
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/wire0_back.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/wire0_back.webp?2a807fd992",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/wire1_back.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/wire1_back.webp?2a807fd992",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/wire2_back.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/wire2_back.webp?2a807fd992",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/wire3_back.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/wire3_back.webp?2a807fd992",
 "t": "Level 3"
 }
 ]
@@ -6966,19 +6966,19 @@ window.MODELS=[
 "t": "Top, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/latest_top.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/latest_top.webp?2a807fd992",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/lod1_top.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/lod1_top.webp?2a807fd992",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/lod2_top.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/lod2_top.webp?2a807fd992",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/lod3_top.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/lod3_top.webp?2a807fd992",
 "t": "Level 3"
 }
 ]
@@ -6987,19 +6987,19 @@ window.MODELS=[
 "t": "Top, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/wire0_top.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/wire0_top.webp?2a807fd992",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/wire1_top.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/wire1_top.webp?2a807fd992",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/wire2_top.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/wire2_top.webp?2a807fd992",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/wire3_top.webp?1dd6f0d633",
+"u": "pics/8-cell-block/junk-mattress/wire3_top.webp?2a807fd992",
 "t": "Level 3"
 }
 ]
