@@ -5610,6 +5610,307 @@
 ]
 },
 {
+"what": "14-docks/propane-shelf",
+"name": "Propane shelf",
+"place": "Docks",
+"status": "review",
+"pr": "",
+"triangles": [
+16316,
+5300,
+2252,
+900
+],
+"note": "New. Rack, decks, dividers and the place of all eight bottles follow the game's model, in its colors and with about its amount of rust. The FLAMMABLE 3 sign is on the game's bottles too. Added from photos: foot rings, weld line, round shoulders, a cut down valve. New: small wood wedges, so the lying bottles do not roll. Two painted bottles serve all eight, each turned another way.",
+"rev": "a1e458e100",
+"updated": "2026-12-24T08:11Z",
+"thumb": "pics/14-docks/propane-shelf/latest_front.webp?a1e458e100",
+"proof": [
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/original_front.webp?a1e458e100",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/propane-shelf/latest_front.webp?a1e458e100",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/original_back.webp?a1e458e100",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/propane-shelf/latest_back.webp?a1e458e100",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/original_side.webp?a1e458e100",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/propane-shelf/latest_side.webp?a1e458e100",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: bottle",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/bottle.webp?a1e458e100",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: lying",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/lying.webp?a1e458e100",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: sign",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/sign.webp?a1e458e100",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: valve",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/valve.webp?a1e458e100",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/foot.webp?a1e458e100",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/latest_front.webp?a1e458e100",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/propane-shelf/lod1_front.webp?a1e458e100",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/propane-shelf/lod2_front.webp?a1e458e100",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/propane-shelf/lod3_front.webp?a1e458e100",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/wire0_front.webp?a1e458e100",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/propane-shelf/wire1_front.webp?a1e458e100",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/propane-shelf/wire2_front.webp?a1e458e100",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/propane-shelf/wire3_front.webp?a1e458e100",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/latest_back.webp?a1e458e100",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/propane-shelf/lod1_back.webp?a1e458e100",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/propane-shelf/lod2_back.webp?a1e458e100",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/propane-shelf/lod3_back.webp?a1e458e100",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/wire0_back.webp?a1e458e100",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/propane-shelf/wire1_back.webp?a1e458e100",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/propane-shelf/wire2_back.webp?a1e458e100",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/propane-shelf/wire3_back.webp?a1e458e100",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/latest_side.webp?a1e458e100",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/propane-shelf/lod1_side.webp?a1e458e100",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/propane-shelf/lod2_side.webp?a1e458e100",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/propane-shelf/lod3_side.webp?a1e458e100",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/wire0_side.webp?a1e458e100",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/propane-shelf/wire1_side.webp?a1e458e100",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/propane-shelf/wire2_side.webp?a1e458e100",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/propane-shelf/wire3_side.webp?a1e458e100",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Propane shelf",
+"page": "https://commons.wikimedia.org/wiki/File:Copped_Hall_walled_Kitchen_Garden,_plant_pot_rack,_Epping,_Essex,_England.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Copped_Hall_walled_Kitchen_Garden%2C_plant_pot_rack%2C_Epping%2C_Essex%2C_England.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Copped_Hall_walled_Kitchen_Garden%2C_plant_pot_rack%2C_Epping%2C_Essex%2C_England.jpg"
+}
+]
+},
+{
+"t": "Propane shelf",
+"page": "https://earth911.com/how-to-recycle/recycling-mystery-propane-tanks/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Propane shelf",
+"page": "https://earth911.com/how-to-recycle/recycling-mystery-propane-tanks/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Propane shelf",
+"page": "https://commons.wikimedia.org/wiki/File:Garden_paraphernalia_at_Copped_Hall_kitchen_walled_garden,_Essex,_England_1.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Garden_paraphernalia_at_Copped_Hall_kitchen_walled_garden%2C_Essex%2C_England_1.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Garden_paraphernalia_at_Copped_Hall_kitchen_walled_garden%2C_Essex%2C_England_1.jpg"
+}
+]
+},
+{
+"t": "Propane shelf",
+"page": "https://www.propane101.com/images/DamagedPropaneCylinders/propanecylinderpitting.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Propane shelf",
+"page": "https://www.propane101.com/images/DamagedPropaneCylinders/propanecylinderpitting.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Propane shelf",
+"page": "https://www.agrisupply.com/100lb-lp-propane-cylinder/p/37095A",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Propane shelf",
+"page": "https://www.agrisupply.com/100lb-lp-propane-cylinder/p/37095A",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Propane shelf",
+"page": "https://commons.wikimedia.org/wiki/File:Propane_tank_20lb.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Propane_tank_20lb.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Propane_tank_20lb.jpg"
+}
+]
+},
+{
+"t": "Propane shelf",
+"page": "https://commons.wikimedia.org/wiki/File:Propane_cylinder_valve_001.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Propane_cylinder_valve_001.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Propane_cylinder_valve_001.jpg"
+}
+]
+}
+]
+},
+{
 "what": "14-docks/rusty-dumpster",
 "name": "Rusty dumpster",
 "place": "Docks",
