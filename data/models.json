@@ -2345,6 +2345,275 @@
 ]
 },
 {
+"what": "11-yard/hockey-stick-and-puck",
+"name": "Hockey stick and puck",
+"place": "Yard",
+"status": "review",
+"pr": "",
+"triangles": [
+1264,
+468,
+204,
+172
+],
+"note": "New. Same outline, blade curve and colours as the old model, with the game's own CROSS CHECK logo three times on each face. New: the four slots go right through the blade, two screws hold it to the shaft, and the grip is wound tape. The group's entry holds only this stick: there is no puck in the game model, and the brown PUCKMASTER stick from the plan is a separate object (SR2-35630).",
+"rev": "3d8621361a",
+"updated": "2026-12-24T13:23Z",
+"thumb": "pics/11-yard/hockey-stick-and-puck/latest_front.webp?3d8621361a",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/sheet-look.webp?610ff8206d",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/sheet-all.webp?82a223ed45",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/original_front.webp?3d8621361a",
+"t": "Original"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/latest_front.webp?3d8621361a",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/original_side.webp?3d8621361a",
+"t": "Original"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/latest_side.webp?3d8621361a",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/original_top.webp?3d8621361a",
+"t": "Original"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/latest_top.webp?3d8621361a",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: blade",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/blade.webp?3d8621361a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: heel",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/heel.webp?3d8621361a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: slots",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/slots.webp?3d8621361a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: logo",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/logo.webp?3d8621361a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: grip",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/grip.webp?3d8621361a",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/latest_front.webp?3d8621361a",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/lod1_front.webp?3d8621361a",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/lod2_front.webp?3d8621361a",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/lod3_front.webp?3d8621361a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/wire0_front.webp?3d8621361a",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/wire1_front.webp?3d8621361a",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/wire2_front.webp?3d8621361a",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/wire3_front.webp?3d8621361a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/latest_side.webp?3d8621361a",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/lod1_side.webp?3d8621361a",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/lod2_side.webp?3d8621361a",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/lod3_side.webp?3d8621361a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/wire0_side.webp?3d8621361a",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/wire1_side.webp?3d8621361a",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/wire2_side.webp?3d8621361a",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/wire3_side.webp?3d8621361a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/latest_top.webp?3d8621361a",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/lod1_top.webp?3d8621361a",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/lod2_top.webp?3d8621361a",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/lod3_top.webp?3d8621361a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/wire0_top.webp?3d8621361a",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/wire1_top.webp?3d8621361a",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/wire2_top.webp?3d8621361a",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/wire3_top.webp?3d8621361a",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Hockey stick and puck",
+"page": "https://commons.wikimedia.org/wiki/File:122_365_Off_Season_(5682887224).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/122_365_Off_Season_%285682887224%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/122_365_Off_Season_%285682887224%29.jpg"
+}
+]
+},
+{
+"t": "Hockey stick and puck",
+"page": "https://commons.wikimedia.org/wiki/File:2_ice_hockey_sticks.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2_ice_hockey_sticks.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2_ice_hockey_sticks.jpg"
+}
+]
+}
+]
+},
+{
 "what": "11-yard/pull-up-bar",
 "name": "Pull up bar",
 "place": "Yard",
