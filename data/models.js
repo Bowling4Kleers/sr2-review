@@ -4269,6 +4269,285 @@ window.MODELS=[
 ]
 },
 {
+"what": "11-yard/yard-park-fence",
+"name": "Yard park fence",
+"place": "Yard",
+"status": "review",
+"pr": "",
+"triangles": [
+3132,
+956,
+276,
+152
+],
+"note": "New. Same length, height, rail and leg thickness, uneven bar places and dull warm grey as the old model. New: round tubes with smooth bends and real weld beads, a little brown at the welds and feet. This is the fence section only; the concrete feet are separate objects in the game and are not remade. The plan's dent and rust patches are left out, because 32 sections stand in rows.",
+"rev": "6bc21623c5",
+"updated": "2026-12-24T14:54Z",
+"thumb": "pics/11-yard/yard-park-fence/latest_front.webp?6bc21623c5",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/sheet-look.webp?671636c85c",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/sheet-all.webp?e8dbe8392e",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/original_front.webp?6bc21623c5",
+"t": "Original"
+},
+{
+"u": "pics/11-yard/yard-park-fence/latest_front.webp?6bc21623c5",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/original_side.webp?6bc21623c5",
+"t": "Original"
+},
+{
+"u": "pics/11-yard/yard-park-fence/latest_side.webp?6bc21623c5",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/original_top.webp?6bc21623c5",
+"t": "Original"
+},
+{
+"u": "pics/11-yard/yard-park-fence/latest_top.webp?6bc21623c5",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/corner.webp?6bc21623c5",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: weld",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/weld.webp?6bc21623c5",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: upper",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/upper.webp?6bc21623c5",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: legweld",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/legweld.webp?6bc21623c5",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rail",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/rail.webp?6bc21623c5",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/latest_front.webp?6bc21623c5",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/yard-park-fence/lod1_front.webp?6bc21623c5",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/yard-park-fence/lod2_front.webp?6bc21623c5",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/yard-park-fence/lod3_front.webp?6bc21623c5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/wire0_front.webp?6bc21623c5",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/yard-park-fence/wire1_front.webp?6bc21623c5",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/yard-park-fence/wire2_front.webp?6bc21623c5",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/yard-park-fence/wire3_front.webp?6bc21623c5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/latest_side.webp?6bc21623c5",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/yard-park-fence/lod1_side.webp?6bc21623c5",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/yard-park-fence/lod2_side.webp?6bc21623c5",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/yard-park-fence/lod3_side.webp?6bc21623c5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/wire0_side.webp?6bc21623c5",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/yard-park-fence/wire1_side.webp?6bc21623c5",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/yard-park-fence/wire2_side.webp?6bc21623c5",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/yard-park-fence/wire3_side.webp?6bc21623c5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/latest_top.webp?6bc21623c5",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/yard-park-fence/lod1_top.webp?6bc21623c5",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/yard-park-fence/lod2_top.webp?6bc21623c5",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/yard-park-fence/lod3_top.webp?6bc21623c5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/wire0_top.webp?6bc21623c5",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/yard-park-fence/wire1_top.webp?6bc21623c5",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/yard-park-fence/wire2_top.webp?6bc21623c5",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/yard-park-fence/wire3_top.webp?6bc21623c5",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Yard park fence",
+"page": "https://commons.wikimedia.org/wiki/File:Basic_kee_klamp.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Basic_kee_klamp.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Basic_kee_klamp.jpg"
+}
+]
+},
+{
+"t": "Yard park fence",
+"page": "https://commons.wikimedia.org/wiki/File:Calles_del_centro_de_Xalapa,_estado_de_Veracruz_37.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Calles_del_centro_de_Xalapa%2C_estado_de_Veracruz_37.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Calles_del_centro_de_Xalapa%2C_estado_de_Veracruz_37.jpg"
+}
+]
+},
+{
+"t": "Yard park fence",
+"page": "https://commons.wikimedia.org/wiki/File:A_big_pen_for_a_little_animal_(2833092598).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/A_big_pen_for_a_little_animal_%282833092598%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/A_big_pen_for_a_little_animal_%282833092598%29.jpg"
+}
+]
+}
+]
+},
+{
 "what": "12-staff-and-kitchen/coat-rack",
 "name": "Coat rack",
 "place": "Staff and kitchen",
