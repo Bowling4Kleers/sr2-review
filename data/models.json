@@ -5496,7 +5496,7 @@
 "what": "16-fences-gates-and-street/concrete-barrier",
 "name": "Concrete barrier",
 "place": "Fences gates and street",
-"status": "review",
+"status": "fixing",
 "pr": "",
 "triangles": [
 1812,
@@ -5504,7 +5504,7 @@
 112,
 36
 ],
-"note": "",
+"note": "Still to repair for the updated rules: wrong shading on some edges at the far levels.",
 "rev": "66c42359fb",
 "updated": "2026-12-24T01:09Z",
 "thumb": "pics/16-fences-gates-and-street/concrete-barrier/latest_front.webp?66c42359fb",
@@ -8002,7 +8002,7 @@
 "what": "8-cell-block/ceiling-light-box",
 "name": "Ceiling light box",
 "place": "Cell block",
-"status": "review",
+"status": "fixing",
 "pr": "",
 "triangles": [
 2658,
@@ -8010,7 +8010,7 @@
 535,
 341
 ],
-"note": "Your feedback: hard plastic instead of concrete.",
+"note": "Your feedback: hard plastic instead of concrete. Still to repair for the updated rules: wrong shading on some edges at the far levels.",
 "rev": "9e7cca08b6",
 "updated": "2026-12-24T01:09Z",
 "thumb": "pics/8-cell-block/ceiling-light-box/latest_front.webp?9e7cca08b6",
@@ -9103,28 +9103,28 @@
 "what": "8-cell-block/cell-fluorescent",
 "name": "Cell fluorescent",
 "place": "Cell block",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
 2372,
-448,
+420,
 118,
 62
 ],
-"note": "Still to repair for the updated rules: surface too even.",
-"rev": "efcd0894cc",
-"updated": "2026-12-24T01:09Z",
-"thumb": "pics/8-cell-block/cell-fluorescent/latest_front.webp?efcd0894cc",
+"note": "",
+"rev": "2062f2a0ce",
+"updated": "2026-12-24T03:00Z",
+"thumb": "pics/8-cell-block/cell-fluorescent/latest_front.webp?2062f2a0ce",
 "proof": [
 {
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/cell-fluorescent/original_front.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/original_front.webp?2062f2a0ce",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/cell-fluorescent/latest_front.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/latest_front.webp?2062f2a0ce",
 "t": "New"
 }
 ]
@@ -9133,11 +9133,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/cell-fluorescent/original_side.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/original_side.webp?2062f2a0ce",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/cell-fluorescent/latest_side.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/latest_side.webp?2062f2a0ce",
 "t": "New"
 }
 ]
@@ -9146,11 +9146,11 @@
 "t": "Under, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/cell-fluorescent/original_under.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/original_under.webp?2062f2a0ce",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/cell-fluorescent/latest_under.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/latest_under.webp?2062f2a0ce",
 "t": "New"
 }
 ]
@@ -9159,7 +9159,7 @@
 "t": "Close-up: corner",
 "im": [
 {
-"u": "pics/8-cell-block/cell-fluorescent/corner.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/corner.webp?2062f2a0ce",
 "t": ""
 }
 ]
@@ -9168,7 +9168,7 @@
 "t": "Close-up: glass",
 "im": [
 {
-"u": "pics/8-cell-block/cell-fluorescent/glass.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/glass.webp?2062f2a0ce",
 "t": ""
 }
 ]
@@ -9177,7 +9177,7 @@
 "t": "Close-up: end",
 "im": [
 {
-"u": "pics/8-cell-block/cell-fluorescent/end.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/end.webp?2062f2a0ce",
 "t": ""
 }
 ]
@@ -9186,7 +9186,7 @@
 "t": "Close-up: screw",
 "im": [
 {
-"u": "pics/8-cell-block/cell-fluorescent/screw.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/screw.webp?2062f2a0ce",
 "t": ""
 }
 ]
@@ -9195,19 +9195,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-fluorescent/latest_front.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/latest_front.webp?2062f2a0ce",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-fluorescent/lod1_front.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/lod1_front.webp?2062f2a0ce",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-fluorescent/lod2_front.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/lod2_front.webp?2062f2a0ce",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-fluorescent/lod3_front.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/lod3_front.webp?2062f2a0ce",
 "t": "Level 3"
 }
 ]
@@ -9216,19 +9216,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-fluorescent/wire0_front.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/wire0_front.webp?2062f2a0ce",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-fluorescent/wire1_front.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/wire1_front.webp?2062f2a0ce",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-fluorescent/wire2_front.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/wire2_front.webp?2062f2a0ce",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-fluorescent/wire3_front.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/wire3_front.webp?2062f2a0ce",
 "t": "Level 3"
 }
 ]
@@ -9237,19 +9237,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-fluorescent/latest_side.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/latest_side.webp?2062f2a0ce",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-fluorescent/lod1_side.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/lod1_side.webp?2062f2a0ce",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-fluorescent/lod2_side.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/lod2_side.webp?2062f2a0ce",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-fluorescent/lod3_side.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/lod3_side.webp?2062f2a0ce",
 "t": "Level 3"
 }
 ]
@@ -9258,19 +9258,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-fluorescent/wire0_side.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/wire0_side.webp?2062f2a0ce",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-fluorescent/wire1_side.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/wire1_side.webp?2062f2a0ce",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-fluorescent/wire2_side.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/wire2_side.webp?2062f2a0ce",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-fluorescent/wire3_side.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/wire3_side.webp?2062f2a0ce",
 "t": "Level 3"
 }
 ]
@@ -9279,19 +9279,19 @@
 "t": "Under, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-fluorescent/latest_under.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/latest_under.webp?2062f2a0ce",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-fluorescent/lod1_under.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/lod1_under.webp?2062f2a0ce",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-fluorescent/lod2_under.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/lod2_under.webp?2062f2a0ce",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-fluorescent/lod3_under.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/lod3_under.webp?2062f2a0ce",
 "t": "Level 3"
 }
 ]
@@ -9300,19 +9300,19 @@
 "t": "Under, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-fluorescent/wire0_under.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/wire0_under.webp?2062f2a0ce",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-fluorescent/wire1_under.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/wire1_under.webp?2062f2a0ce",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-fluorescent/wire2_under.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/wire2_under.webp?2062f2a0ce",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-fluorescent/wire3_under.webp?efcd0894cc",
+"u": "pics/8-cell-block/cell-fluorescent/wire3_under.webp?2062f2a0ce",
 "t": "Level 3"
 }
 ]
@@ -11265,24 +11265,24 @@
 "pr": "",
 "triangles": [
 6586,
-2458,
-656,
-223
+2418,
+700,
+380
 ],
-"note": "Still to repair for the updated rules: far levels differ from the near one.",
-"rev": "f5a9cd3c28",
-"updated": "2026-12-24T01:09Z",
-"thumb": "pics/9-security-and-visitors/emergency-switch/latest_front.webp?f5a9cd3c28",
+"note": "Still to repair for the updated rules: wrong shading on some edges at the far levels.",
+"rev": "bbf92c5d6e",
+"updated": "2026-12-24T03:00Z",
+"thumb": "pics/9-security-and-visitors/emergency-switch/latest_front.webp?bbf92c5d6e",
 "proof": [
 {
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/9-security-and-visitors/emergency-switch/original_front.webp?f5a9cd3c28",
+"u": "pics/9-security-and-visitors/emergency-switch/original_front.webp?bbf92c5d6e",
 "t": "Original"
 },
 {
-"u": "pics/9-security-and-visitors/emergency-switch/latest_front.webp?f5a9cd3c28",
+"u": "pics/9-security-and-visitors/emergency-switch/latest_front.webp?bbf92c5d6e",
 "t": "New"
 }
 ]
@@ -11291,11 +11291,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/9-security-and-visitors/emergency-switch/original_side.webp?f5a9cd3c28",
+"u": "pics/9-security-and-visitors/emergency-switch/original_side.webp?bbf92c5d6e",
 "t": "Original"
 },
 {
-"u": "pics/9-security-and-visitors/emergency-switch/latest_side.webp?f5a9cd3c28",
+"u": "pics/9-security-and-visitors/emergency-switch/latest_side.webp?bbf92c5d6e",
 "t": "New"
 }
 ]
@@ -11304,7 +11304,7 @@
 "t": "Close-up: dial",
 "im": [
 {
-"u": "pics/9-security-and-visitors/emergency-switch/dial.webp?f5a9cd3c28",
+"u": "pics/9-security-and-visitors/emergency-switch/dial.webp?bbf92c5d6e",
 "t": ""
 }
 ]
@@ -11313,19 +11313,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/emergency-switch/latest_front.webp?f5a9cd3c28",
+"u": "pics/9-security-and-visitors/emergency-switch/latest_front.webp?bbf92c5d6e",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/emergency-switch/lod1_front.webp?f5a9cd3c28",
+"u": "pics/9-security-and-visitors/emergency-switch/lod1_front.webp?bbf92c5d6e",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/emergency-switch/lod2_front.webp?f5a9cd3c28",
+"u": "pics/9-security-and-visitors/emergency-switch/lod2_front.webp?bbf92c5d6e",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/emergency-switch/lod3_front.webp?f5a9cd3c28",
+"u": "pics/9-security-and-visitors/emergency-switch/lod3_front.webp?bbf92c5d6e",
 "t": "Level 3"
 }
 ]
@@ -11334,19 +11334,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/emergency-switch/wire0_front.webp?f5a9cd3c28",
+"u": "pics/9-security-and-visitors/emergency-switch/wire0_front.webp?bbf92c5d6e",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/emergency-switch/wire1_front.webp?f5a9cd3c28",
+"u": "pics/9-security-and-visitors/emergency-switch/wire1_front.webp?bbf92c5d6e",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/emergency-switch/wire2_front.webp?f5a9cd3c28",
+"u": "pics/9-security-and-visitors/emergency-switch/wire2_front.webp?bbf92c5d6e",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/emergency-switch/wire3_front.webp?f5a9cd3c28",
+"u": "pics/9-security-and-visitors/emergency-switch/wire3_front.webp?bbf92c5d6e",
 "t": "Level 3"
 }
 ]
@@ -11355,19 +11355,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/emergency-switch/latest_side.webp?f5a9cd3c28",
+"u": "pics/9-security-and-visitors/emergency-switch/latest_side.webp?bbf92c5d6e",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/emergency-switch/lod1_side.webp?f5a9cd3c28",
+"u": "pics/9-security-and-visitors/emergency-switch/lod1_side.webp?bbf92c5d6e",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/emergency-switch/lod2_side.webp?f5a9cd3c28",
+"u": "pics/9-security-and-visitors/emergency-switch/lod2_side.webp?bbf92c5d6e",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/emergency-switch/lod3_side.webp?f5a9cd3c28",
+"u": "pics/9-security-and-visitors/emergency-switch/lod3_side.webp?bbf92c5d6e",
 "t": "Level 3"
 }
 ]
@@ -11376,19 +11376,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/emergency-switch/wire0_side.webp?f5a9cd3c28",
+"u": "pics/9-security-and-visitors/emergency-switch/wire0_side.webp?bbf92c5d6e",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/emergency-switch/wire1_side.webp?f5a9cd3c28",
+"u": "pics/9-security-and-visitors/emergency-switch/wire1_side.webp?bbf92c5d6e",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/emergency-switch/wire2_side.webp?f5a9cd3c28",
+"u": "pics/9-security-and-visitors/emergency-switch/wire2_side.webp?bbf92c5d6e",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/emergency-switch/wire3_side.webp?f5a9cd3c28",
+"u": "pics/9-security-and-visitors/emergency-switch/wire3_side.webp?bbf92c5d6e",
 "t": "Level 3"
 }
 ]
@@ -11455,24 +11455,24 @@
 "pr": "",
 "triangles": [
 1476,
-622,
-210,
-66
+584,
+322,
+146
 ],
-"note": "Still to repair for the updated rules: far levels differ from the near one.",
-"rev": "6ec9cfe0b0",
-"updated": "2026-12-24T01:09Z",
-"thumb": "pics/9-security-and-visitors/hanging-sign/latest_front.webp?6ec9cfe0b0",
+"note": "Still to repair for the updated rules: wrong shading on some edges at the far levels.",
+"rev": "aa9669ca38",
+"updated": "2026-12-24T03:00Z",
+"thumb": "pics/9-security-and-visitors/hanging-sign/latest_front.webp?aa9669ca38",
 "proof": [
 {
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/9-security-and-visitors/hanging-sign/original_front.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/original_front.webp?aa9669ca38",
 "t": "Original"
 },
 {
-"u": "pics/9-security-and-visitors/hanging-sign/latest_front.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/latest_front.webp?aa9669ca38",
 "t": "New"
 }
 ]
@@ -11481,11 +11481,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/9-security-and-visitors/hanging-sign/original_back.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/original_back.webp?aa9669ca38",
 "t": "Original"
 },
 {
-"u": "pics/9-security-and-visitors/hanging-sign/latest_back.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/latest_back.webp?aa9669ca38",
 "t": "New"
 }
 ]
@@ -11494,11 +11494,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/9-security-and-visitors/hanging-sign/original_side.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/original_side.webp?aa9669ca38",
 "t": "Original"
 },
 {
-"u": "pics/9-security-and-visitors/hanging-sign/latest_side.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/latest_side.webp?aa9669ca38",
 "t": "New"
 }
 ]
@@ -11507,7 +11507,7 @@
 "t": "Close-up: board",
 "im": [
 {
-"u": "pics/9-security-and-visitors/hanging-sign/board.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/board.webp?aa9669ca38",
 "t": ""
 }
 ]
@@ -11516,7 +11516,7 @@
 "t": "Close-up: letters",
 "im": [
 {
-"u": "pics/9-security-and-visitors/hanging-sign/letters.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/letters.webp?aa9669ca38",
 "t": ""
 }
 ]
@@ -11525,7 +11525,7 @@
 "t": "Close-up: corner",
 "im": [
 {
-"u": "pics/9-security-and-visitors/hanging-sign/corner.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/corner.webp?aa9669ca38",
 "t": ""
 }
 ]
@@ -11534,19 +11534,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/hanging-sign/latest_front.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/latest_front.webp?aa9669ca38",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/hanging-sign/lod1_front.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/lod1_front.webp?aa9669ca38",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/hanging-sign/lod2_front.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/lod2_front.webp?aa9669ca38",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/hanging-sign/lod3_front.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/lod3_front.webp?aa9669ca38",
 "t": "Level 3"
 }
 ]
@@ -11555,19 +11555,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/hanging-sign/wire0_front.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/wire0_front.webp?aa9669ca38",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/hanging-sign/wire1_front.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/wire1_front.webp?aa9669ca38",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/hanging-sign/wire2_front.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/wire2_front.webp?aa9669ca38",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/hanging-sign/wire3_front.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/wire3_front.webp?aa9669ca38",
 "t": "Level 3"
 }
 ]
@@ -11576,19 +11576,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/hanging-sign/latest_back.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/latest_back.webp?aa9669ca38",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/hanging-sign/lod1_back.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/lod1_back.webp?aa9669ca38",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/hanging-sign/lod2_back.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/lod2_back.webp?aa9669ca38",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/hanging-sign/lod3_back.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/lod3_back.webp?aa9669ca38",
 "t": "Level 3"
 }
 ]
@@ -11597,19 +11597,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/hanging-sign/wire0_back.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/wire0_back.webp?aa9669ca38",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/hanging-sign/wire1_back.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/wire1_back.webp?aa9669ca38",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/hanging-sign/wire2_back.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/wire2_back.webp?aa9669ca38",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/hanging-sign/wire3_back.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/wire3_back.webp?aa9669ca38",
 "t": "Level 3"
 }
 ]
@@ -11618,19 +11618,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/hanging-sign/latest_side.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/latest_side.webp?aa9669ca38",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/hanging-sign/lod1_side.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/lod1_side.webp?aa9669ca38",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/hanging-sign/lod2_side.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/lod2_side.webp?aa9669ca38",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/hanging-sign/lod3_side.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/lod3_side.webp?aa9669ca38",
 "t": "Level 3"
 }
 ]
@@ -11639,19 +11639,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/hanging-sign/wire0_side.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/wire0_side.webp?aa9669ca38",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/hanging-sign/wire1_side.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/wire1_side.webp?aa9669ca38",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/hanging-sign/wire2_side.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/wire2_side.webp?aa9669ca38",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/hanging-sign/wire3_side.webp?6ec9cfe0b0",
+"u": "pics/9-security-and-visitors/hanging-sign/wire3_side.webp?aa9669ca38",
 "t": "Level 3"
 }
 ]
