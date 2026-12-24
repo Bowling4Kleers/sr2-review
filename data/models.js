@@ -10620,6 +10620,286 @@ window.MODELS=[
 ]
 },
 {
+"what": "15-warden-garden/sod-roll",
+"name": "Sod roll",
+"place": "Warden garden",
+"status": "review",
+"pr": "",
+"triangles": [
+2216,
+264,
+264,
+56
+],
+"note": "New. Same size as the old model, with its brown soil outside and dark green rings on the ends. New: the rings are one real spiral of soil and grass, round instead of nine-sided, with a loose cut end near the ground. The grass is painted, so no blades stick out, and the plan's loose crumbs on the ground are left out.",
+"rev": "1a49d7d3cb",
+"updated": "2026-12-24T12:56Z",
+"thumb": "pics/15-warden-garden/sod-roll/latest_front.webp?1a49d7d3cb",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/sheet-look.webp?465f2128d7",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/sheet-all.webp?85ca63153a",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/original_front.webp?1a49d7d3cb",
+"t": "Original"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/latest_front.webp?1a49d7d3cb",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/original_side.webp?1a49d7d3cb",
+"t": "Original"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/latest_side.webp?1a49d7d3cb",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/original_top.webp?1a49d7d3cb",
+"t": "Original"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/latest_top.webp?1a49d7d3cb",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: end",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/end.webp?1a49d7d3cb",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: spiral",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/spiral.webp?1a49d7d3cb",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: skin",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/skin.webp?1a49d7d3cb",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: cut",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/cut.webp?1a49d7d3cb",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/latest_front.webp?1a49d7d3cb",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/lod1_front.webp?1a49d7d3cb",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/lod2_front.webp?1a49d7d3cb",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/lod3_front.webp?1a49d7d3cb",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/wire0_front.webp?1a49d7d3cb",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/wire1_front.webp?1a49d7d3cb",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/wire2_front.webp?1a49d7d3cb",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/wire3_front.webp?1a49d7d3cb",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/latest_side.webp?1a49d7d3cb",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/lod1_side.webp?1a49d7d3cb",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/lod2_side.webp?1a49d7d3cb",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/lod3_side.webp?1a49d7d3cb",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/wire0_side.webp?1a49d7d3cb",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/wire1_side.webp?1a49d7d3cb",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/wire2_side.webp?1a49d7d3cb",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/wire3_side.webp?1a49d7d3cb",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/latest_top.webp?1a49d7d3cb",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/lod1_top.webp?1a49d7d3cb",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/lod2_top.webp?1a49d7d3cb",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/lod3_top.webp?1a49d7d3cb",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/wire0_top.webp?1a49d7d3cb",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/wire1_top.webp?1a49d7d3cb",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/wire2_top.webp?1a49d7d3cb",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/wire3_top.webp?1a49d7d3cb",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Sod roll",
+"page": "https://commons.wikimedia.org/wiki/File:Sod_-_Arlington,_MA.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Sod_-_Arlington%2C_MA.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Sod_-_Arlington%2C_MA.jpg"
+}
+]
+},
+{
+"t": "Sod roll",
+"page": "https://commons.wikimedia.org/wiki/File:Exeter_Turf_05.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Exeter_Turf_05.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Exeter_Turf_05.jpg"
+}
+]
+},
+{
+"t": "Sod roll",
+"page": "https://commons.wikimedia.org/wiki/File:Tj%C3%B6rnin_in_Reykjav%C3%ADk_with_turf,_1988.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Tj%C3%B6rnin_in_Reykjav%C3%ADk_with_turf%2C_1988.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Tj%C3%B6rnin_in_Reykjav%C3%ADk_with_turf%2C_1988.jpg"
+}
+]
+},
+{
+"t": "Sod roll",
+"page": "https://commons.wikimedia.org/wiki/File:Champa.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Champa.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Champa.jpg"
+}
+]
+}
+]
+},
+{
 "what": "16-fences-gates-and-street/barrier-pole",
 "name": "Barrier pole",
 "place": "Fences gates and street",
