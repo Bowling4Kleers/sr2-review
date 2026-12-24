@@ -5294,6 +5294,317 @@
 ]
 },
 {
+"what": "14-docks/rusty-dumpster",
+"name": "Rusty dumpster",
+"place": "Docks",
+"status": "review",
+"pr": "",
+"triangles": [
+2472,
+894,
+402,
+352
+],
+"note": "New. Box, slope, lids and fork pockets follow the game's dumpster. Added from photos: pressed lines in the walls, ribs in the lids, grips, skids and a drain plug. No lettering, because the game's has none and three of them stand together. The game keeps the lids as separate objects; ours are separate parts, ready to split.",
+"rev": "7668617a71",
+"updated": "2026-12-24T06:59Z",
+"thumb": "pics/14-docks/rusty-dumpster/latest_front.webp?7668617a71",
+"proof": [
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/original_front.webp?7668617a71",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/latest_front.webp?7668617a71",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/original_back.webp?7668617a71",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/latest_back.webp?7668617a71",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/original_side.webp?7668617a71",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/latest_side.webp?7668617a71",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: pocket",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/pocket.webp?7668617a71",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: hinge",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/hinge.webp?7668617a71",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rim",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/rim.webp?7668617a71",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/corner.webp?7668617a71",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: drain",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/drain.webp?7668617a71",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/latest_front.webp?7668617a71",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/lod1_front.webp?7668617a71",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/lod2_front.webp?7668617a71",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/lod3_front.webp?7668617a71",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/wire0_front.webp?7668617a71",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/wire1_front.webp?7668617a71",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/wire2_front.webp?7668617a71",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/wire3_front.webp?7668617a71",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/latest_back.webp?7668617a71",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/lod1_back.webp?7668617a71",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/lod2_back.webp?7668617a71",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/lod3_back.webp?7668617a71",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/wire0_back.webp?7668617a71",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/wire1_back.webp?7668617a71",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/wire2_back.webp?7668617a71",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/wire3_back.webp?7668617a71",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/latest_side.webp?7668617a71",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/lod1_side.webp?7668617a71",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/lod2_side.webp?7668617a71",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/lod3_side.webp?7668617a71",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/wire0_side.webp?7668617a71",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/wire1_side.webp?7668617a71",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/wire2_side.webp?7668617a71",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/wire3_side.webp?7668617a71",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Rusty dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:20261022_-_2_dumpsters_at_Lackland_AFB.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/20261022_-_2_dumpsters_at_Lackland_AFB.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/20261022_-_2_dumpsters_at_Lackland_AFB.jpg"
+}
+]
+},
+{
+"t": "Rusty dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:2008-07-04_NCSSM_dumpsters.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2008-07-04_NCSSM_dumpsters.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2008-07-04_NCSSM_dumpsters.jpg"
+}
+]
+},
+{
+"t": "Rusty dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:Blue_dumpster_in_the_alley_behind_Capitol_Hill_Presbyterian_Church_1.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_dumpster_in_the_alley_behind_Capitol_Hill_Presbyterian_Church_1.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_dumpster_in_the_alley_behind_Capitol_Hill_Presbyterian_Church_1.jpg"
+}
+]
+},
+{
+"t": "Rusty dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:Bright_green_dumpster,_Jefferson_City.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bright_green_dumpster%2C_Jefferson_City.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bright_green_dumpster%2C_Jefferson_City.jpg"
+}
+]
+},
+{
+"t": "Rusty dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:Blue_dumpster.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_dumpster.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_dumpster.jpg"
+}
+]
+},
+{
+"t": "Rusty dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:Big_red_dumpster_behind_Steve%27s_Auto_Body.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Big_red_dumpster_behind_Steve%27s_Auto_Body.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Big_red_dumpster_behind_Steve%27s_Auto_Body.jpg"
+}
+]
+},
+{
+"t": "Rusty dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:Deer_Carcass_Waste_Dumpster_-_Wisconsin_Department_of_Natural_Resources_(52846784750).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Deer_Carcass_Waste_Dumpster_-_Wisconsin_Department_of_Natural_Resources_%2852846784750%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Deer_Carcass_Waste_Dumpster_-_Wisconsin_Department_of_Natural_Resources_%2852846784750%29.jpg"
+}
+]
+},
+{
+"t": "Rusty dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:American_Education_in_Dumpster.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/American_Education_in_Dumpster.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/American_Education_in_Dumpster.jpg"
+}
+]
+}
+]
+},
+{
 "what": "14-docks/steel-barrel",
 "name": "Steel barrel",
 "place": "Docks",
