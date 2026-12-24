@@ -7326,6 +7326,248 @@ window.MODELS=[
 ]
 },
 {
+"what": "14-docks/shipping-container",
+"name": "Shipping container",
+"place": "Docks",
+"status": "review",
+"pr": "",
+"triangles": [
+5656,
+2912,
+1592,
+700
+],
+"note": "New. Size, sunk side fields, rails, fork channels, lock rods, handles and the brown clips sit where the game's model has them. Doors, hinges, seams and side rivets were only painted there and have depth now; the corner castings with their holes are added after photos. The grey is the game's own. The faint unreadable print on one door is left out, because ten of these stand on the dock.",
+"rev": "1b166b2e6b",
+"updated": "2026-12-24T10:09Z",
+"thumb": "pics/14-docks/shipping-container/latest_front.webp?1b166b2e6b",
+"proof": [
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/original_front.webp?1b166b2e6b",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/shipping-container/latest_front.webp?1b166b2e6b",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/original_side.webp?1b166b2e6b",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/shipping-container/latest_side.webp?1b166b2e6b",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/original_top.webp?1b166b2e6b",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/shipping-container/latest_top.webp?1b166b2e6b",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: doors",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/doors.webp?1b166b2e6b",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: lock",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/lock.webp?1b166b2e6b",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/corner.webp?1b166b2e6b",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rivets",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/rivets.webp?1b166b2e6b",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/latest_front.webp?1b166b2e6b",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/shipping-container/lod1_front.webp?1b166b2e6b",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/shipping-container/lod2_front.webp?1b166b2e6b",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/shipping-container/lod3_front.webp?1b166b2e6b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/wire0_front.webp?1b166b2e6b",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/shipping-container/wire1_front.webp?1b166b2e6b",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/shipping-container/wire2_front.webp?1b166b2e6b",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/shipping-container/wire3_front.webp?1b166b2e6b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/latest_side.webp?1b166b2e6b",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/shipping-container/lod1_side.webp?1b166b2e6b",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/shipping-container/lod2_side.webp?1b166b2e6b",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/shipping-container/lod3_side.webp?1b166b2e6b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/wire0_side.webp?1b166b2e6b",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/shipping-container/wire1_side.webp?1b166b2e6b",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/shipping-container/wire2_side.webp?1b166b2e6b",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/shipping-container/wire3_side.webp?1b166b2e6b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/latest_top.webp?1b166b2e6b",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/shipping-container/lod1_top.webp?1b166b2e6b",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/shipping-container/lod2_top.webp?1b166b2e6b",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/shipping-container/lod3_top.webp?1b166b2e6b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/wire0_top.webp?1b166b2e6b",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/shipping-container/wire1_top.webp?1b166b2e6b",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/shipping-container/wire2_top.webp?1b166b2e6b",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/shipping-container/wire3_top.webp?1b166b2e6b",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Shipping container",
+"page": "https://commons.wikimedia.org/wiki/File:Container_%E3%80%90_22%3F%3F_%E3%80%91_IPCU-081265_%E3%80%90_Container_pictures_taken_in_Japan_%E3%80%91.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Container_%E3%80%90_22%3F%3F_%E3%80%91_IPCU-081265_%E3%80%90_Container_pictures_taken_in_Japan_%E3%80%91.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Container_%E3%80%90_22%3F%3F_%E3%80%91_IPCU-081265_%E3%80%90_Container_pictures_taken_in_Japan_%E3%80%91.jpg"
+}
+]
+},
+{
+"t": "Shipping container",
+"page": "https://commons.wikimedia.org/wiki/File:Container_%E3%80%90_20ft_%E3%80%91_%EF%BC%9D_KTKU_001002(4)_%E3%80%90_Marine_container_only_for_Japan_Domestic_%E3%80%91.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Container_%E3%80%90_20ft_%E3%80%91_%EF%BC%9D_KTKU_001002%284%29_%E3%80%90_Marine_container_only_for_Japan_Domestic_%E3%80%91.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Container_%E3%80%90_20ft_%E3%80%91_%EF%BC%9D_KTKU_001002%284%29_%E3%80%90_Marine_container_only_for_Japan_Domestic_%E3%80%91.jpg"
+}
+]
+}
+]
+},
+{
 "what": "14-docks/steel-barrel",
 "name": "Steel barrel",
 "place": "Docks",
