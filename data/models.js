@@ -4311,6 +4311,302 @@ window.MODELS=[
 ]
 },
 {
+"what": "13-operating-room-and-evidence/weapon-crate",
+"name": "Weapon crate",
+"place": "Operating room and evidence",
+"status": "review",
+"pr": "",
+"triangles": [
+7738,
+1746,
+950,
+462
+],
+"note": "New. Outline, ribs, flutes, end panels, colors and lettering follow the game's crate. Latches and black handles are added; the game's crate has none, so say so if you want them gone.",
+"rev": "c4ecd6b163",
+"updated": "2026-12-24T06:26Z",
+"thumb": "pics/13-operating-room-and-evidence/weapon-crate/latest_front.webp?c4ecd6b163",
+"proof": [
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/original_front.webp?c4ecd6b163",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/latest_front.webp?c4ecd6b163",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/original_back.webp?c4ecd6b163",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/latest_back.webp?c4ecd6b163",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/original_side.webp?c4ecd6b163",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/latest_side.webp?c4ecd6b163",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: lid",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/lid.webp?c4ecd6b163",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: latch",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/latch.webp?c4ecd6b163",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: end",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/end.webp?c4ecd6b163",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: handle",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/handle.webp?c4ecd6b163",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/corner.webp?c4ecd6b163",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/latest_front.webp?c4ecd6b163",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/lod1_front.webp?c4ecd6b163",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/lod2_front.webp?c4ecd6b163",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/lod3_front.webp?c4ecd6b163",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/wire0_front.webp?c4ecd6b163",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/wire1_front.webp?c4ecd6b163",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/wire2_front.webp?c4ecd6b163",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/wire3_front.webp?c4ecd6b163",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/latest_back.webp?c4ecd6b163",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/lod1_back.webp?c4ecd6b163",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/lod2_back.webp?c4ecd6b163",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/lod3_back.webp?c4ecd6b163",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/wire0_back.webp?c4ecd6b163",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/wire1_back.webp?c4ecd6b163",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/wire2_back.webp?c4ecd6b163",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/wire3_back.webp?c4ecd6b163",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/latest_side.webp?c4ecd6b163",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/lod1_side.webp?c4ecd6b163",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/lod2_side.webp?c4ecd6b163",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/lod3_side.webp?c4ecd6b163",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/wire0_side.webp?c4ecd6b163",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/wire1_side.webp?c4ecd6b163",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/wire2_side.webp?c4ecd6b163",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/wire3_side.webp?c4ecd6b163",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Crate",
+"page": "https://www.chicago-hvac.com/product/pelican-hardigg-al2221-1205-roto-molded-single-lid-transit-case-22-5x21-06x17-06-id/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Crate",
+"page": "https://thunderheadoutfitters.com/hardigg-transit-case-19/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Crate",
+"page": "https://www.chicago-hvac.com/product/pelican-hardigg-al2221-1205-roto-molded-single-lid-transit-case-22-5x21-06x17-06-id/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Crate",
+"page": "https://www.chicago-hvac.com/product/pelican-hardigg-al2221-1205-roto-molded-single-lid-transit-case-22-5x21-06x17-06-id/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Crate",
+"page": "https://store.sankyutech.com.my/cPVuArEu",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Crate",
+"page": "https://thunderheadoutfitters.com/hardigg-transit-case-19/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Crate",
+"page": "https://www.chicago-hvac.com/product/pelican-hardigg-al2221-1205-roto-molded-single-lid-transit-case-22-5x21-06x17-06-id/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Crate",
+"page": "https://store.sankyutech.com.my/cPVuArEu",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Crate",
+"page": "https://www.chicago-hvac.com/product/pelican-hardigg-al2221-1205-roto-molded-single-lid-transit-case-22-5x21-06x17-06-id/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Crate",
+"page": "https://www.chicago-hvac.com/product/pelican-hardigg-al2221-1205-roto-molded-single-lid-transit-case-22-5x21-06x17-06-id/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Crate",
+"page": "https://www.chicago-hvac.com/product/pelican-hardigg-al2221-1205-roto-molded-single-lid-transit-case-22-5x21-06x17-06-id/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Crate",
+"page": "https://www.chicago-hvac.com/product/pelican-hardigg-al2221-1205-roto-molded-single-lid-transit-case-22-5x21-06x17-06-id/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Crate",
+"page": "https://thunderheadoutfitters.com/hardigg-transit-case-19/",
+"msg": "This photo is only on its own website and cannot be shown here."
+}
+]
+},
+{
 "what": "14-docks/ground-light-inset",
 "name": "Ground light inset",
 "place": "Docks",
