@@ -5333,7 +5333,7 @@
 "what": "16-fences-gates-and-street/pole-transformer",
 "name": "Pole transformer",
 "place": "Fences gates and street",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
 7976,
@@ -5341,16 +5341,16 @@
 1350,
 496
 ],
-"note": "New. The paint is still being finished.",
-"rev": "c043448a69",
-"updated": "2026-12-24T20:45Z",
-"thumb": "pics/16-fences-gates-and-street/pole-transformer/lid.webp?c043448a69",
+"note": "New. Same height, width, gray color and places of the two insulators as the old model, with the large rust patches on the side of the pole. New: a round tank with a lid and clamp ring instead of eight flat sides, porcelain insulators with round skirts, three smaller terminals, two hangers toward the pole, lifting lugs, a valve and a blank metal plate. No numbers, because 14 of them stand in the game. The rust covers a little less than on the old model.",
+"rev": "cdde2d509b",
+"updated": "2026-12-24T20:54Z",
+"thumb": "pics/16-fences-gates-and-street/pole-transformer/latest_front.webp?cdde2d509b",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/pole-transformer/sheet-look.webp?4a4c3cb474",
+"u": "pics/16-fences-gates-and-street/pole-transformer/sheet-look.webp?016a564a46",
 "t": ""
 }
 ]
@@ -5359,8 +5359,47 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/pole-transformer/sheet-all.webp?c02759415b",
+"u": "pics/16-fences-gates-and-street/pole-transformer/sheet-all.webp?f67581208e",
 "t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/original_front.webp?cdde2d509b",
+"t": "Original"
+},
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/latest_front.webp?cdde2d509b",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/original_back.webp?cdde2d509b",
+"t": "Original"
+},
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/latest_back.webp?cdde2d509b",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/original_side.webp?cdde2d509b",
+"t": "Original"
+},
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/latest_side.webp?cdde2d509b",
+"t": "New"
 }
 ]
 },
@@ -5368,7 +5407,7 @@
 "t": "Close-up: lid",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/pole-transformer/lid.webp?c043448a69",
+"u": "pics/16-fences-gates-and-street/pole-transformer/lid.webp?cdde2d509b",
 "t": ""
 }
 ]
@@ -5377,7 +5416,7 @@
 "t": "Close-up: bushing",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/pole-transformer/bushing.webp?c043448a69",
+"u": "pics/16-fences-gates-and-street/pole-transformer/bushing.webp?cdde2d509b",
 "t": ""
 }
 ]
@@ -5386,7 +5425,7 @@
 "t": "Close-up: terminals",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/pole-transformer/terminals.webp?c043448a69",
+"u": "pics/16-fences-gates-and-street/pole-transformer/terminals.webp?cdde2d509b",
 "t": ""
 }
 ]
@@ -5395,8 +5434,134 @@
 "t": "Close-up: hangers",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/pole-transformer/hangers.webp?c043448a69",
+"u": "pics/16-fences-gates-and-street/pole-transformer/hangers.webp?cdde2d509b",
 "t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/latest_front.webp?cdde2d509b",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/lod1_front.webp?cdde2d509b",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/lod2_front.webp?cdde2d509b",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/lod3_front.webp?cdde2d509b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/wire0_front.webp?cdde2d509b",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/wire1_front.webp?cdde2d509b",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/wire2_front.webp?cdde2d509b",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/wire3_front.webp?cdde2d509b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/latest_back.webp?cdde2d509b",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/lod1_back.webp?cdde2d509b",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/lod2_back.webp?cdde2d509b",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/lod3_back.webp?cdde2d509b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/wire0_back.webp?cdde2d509b",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/wire1_back.webp?cdde2d509b",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/wire2_back.webp?cdde2d509b",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/wire3_back.webp?cdde2d509b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/latest_side.webp?cdde2d509b",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/lod1_side.webp?cdde2d509b",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/lod2_side.webp?cdde2d509b",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/lod3_side.webp?cdde2d509b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/wire0_side.webp?cdde2d509b",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/wire1_side.webp?cdde2d509b",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/wire2_side.webp?cdde2d509b",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/pole-transformer/wire3_side.webp?cdde2d509b",
+"t": "Level 3"
 }
 ]
 }
@@ -6306,7 +6471,7 @@
 "what": "8-cell-block/cell-bunk-bed",
 "name": "Cell bunk bed",
 "place": "Cell block",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
 5900,
@@ -6314,16 +6479,16 @@
 1008,
 448
 ],
-"note": "Your feedback: grayer, darker sheets and lighter pillows.",
-"rev": "41bcecb722",
-"updated": "2026-12-24T05:37Z",
-"thumb": "pics/8-cell-block/cell-bunk-bed/latest_front.webp?41bcecb722",
+"note": "Your feedback: the sheets are darker and grayer. The pillows are a little lighter too, as in the game, because they were darker than the sheets before.",
+"rev": "b406ff1f91",
+"updated": "2026-12-24T20:54Z",
+"thumb": "pics/8-cell-block/cell-bunk-bed/latest_front.webp?b406ff1f91",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/8-cell-block/cell-bunk-bed/sheet-look.webp?1a2ccb9f39",
+"u": "pics/8-cell-block/cell-bunk-bed/sheet-look.webp?4363508d05",
 "t": ""
 }
 ]
@@ -6332,7 +6497,7 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/8-cell-block/cell-bunk-bed/sheet-all.webp?da564aff43",
+"u": "pics/8-cell-block/cell-bunk-bed/sheet-all.webp?c79e8336f4",
 "t": ""
 }
 ]
@@ -6341,11 +6506,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/cell-bunk-bed/original_front.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/original_front.webp?b406ff1f91",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/latest_front.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/latest_front.webp?b406ff1f91",
 "t": "New"
 }
 ]
@@ -6354,11 +6519,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/cell-bunk-bed/original_back.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/original_back.webp?b406ff1f91",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/latest_back.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/latest_back.webp?b406ff1f91",
 "t": "New"
 }
 ]
@@ -6367,11 +6532,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/cell-bunk-bed/original_side.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/original_side.webp?b406ff1f91",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/latest_side.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/latest_side.webp?b406ff1f91",
 "t": "New"
 }
 ]
@@ -6380,7 +6545,7 @@
 "t": "Close-up: end",
 "im": [
 {
-"u": "pics/8-cell-block/cell-bunk-bed/end.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/end.webp?b406ff1f91",
 "t": ""
 }
 ]
@@ -6389,7 +6554,7 @@
 "t": "Close-up: pillow",
 "im": [
 {
-"u": "pics/8-cell-block/cell-bunk-bed/pillow.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/pillow.webp?b406ff1f91",
 "t": ""
 }
 ]
@@ -6398,7 +6563,7 @@
 "t": "Close-up: sheet",
 "im": [
 {
-"u": "pics/8-cell-block/cell-bunk-bed/sheet.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/sheet.webp?b406ff1f91",
 "t": ""
 }
 ]
@@ -6407,19 +6572,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-bunk-bed/latest_front.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/latest_front.webp?b406ff1f91",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/lod1_front.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/lod1_front.webp?b406ff1f91",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/lod2_front.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/lod2_front.webp?b406ff1f91",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/lod3_front.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/lod3_front.webp?b406ff1f91",
 "t": "Level 3"
 }
 ]
@@ -6428,19 +6593,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-bunk-bed/wire0_front.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/wire0_front.webp?b406ff1f91",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/wire1_front.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/wire1_front.webp?b406ff1f91",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/wire2_front.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/wire2_front.webp?b406ff1f91",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/wire3_front.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/wire3_front.webp?b406ff1f91",
 "t": "Level 3"
 }
 ]
@@ -6449,19 +6614,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-bunk-bed/latest_back.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/latest_back.webp?b406ff1f91",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/lod1_back.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/lod1_back.webp?b406ff1f91",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/lod2_back.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/lod2_back.webp?b406ff1f91",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/lod3_back.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/lod3_back.webp?b406ff1f91",
 "t": "Level 3"
 }
 ]
@@ -6470,19 +6635,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-bunk-bed/wire0_back.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/wire0_back.webp?b406ff1f91",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/wire1_back.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/wire1_back.webp?b406ff1f91",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/wire2_back.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/wire2_back.webp?b406ff1f91",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/wire3_back.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/wire3_back.webp?b406ff1f91",
 "t": "Level 3"
 }
 ]
@@ -6491,19 +6656,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-bunk-bed/latest_side.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/latest_side.webp?b406ff1f91",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/lod1_side.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/lod1_side.webp?b406ff1f91",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/lod2_side.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/lod2_side.webp?b406ff1f91",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/lod3_side.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/lod3_side.webp?b406ff1f91",
 "t": "Level 3"
 }
 ]
@@ -6512,19 +6677,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-bunk-bed/wire0_side.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/wire0_side.webp?b406ff1f91",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/wire1_side.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/wire1_side.webp?b406ff1f91",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/wire2_side.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/wire2_side.webp?b406ff1f91",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/wire3_side.webp?41bcecb722",
+"u": "pics/8-cell-block/cell-bunk-bed/wire3_side.webp?b406ff1f91",
 "t": "Level 3"
 }
 ]
