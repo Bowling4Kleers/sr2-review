@@ -8691,6 +8691,330 @@ window.MODELS=[
 ]
 },
 {
+"what": "9-security-and-visitors/main-power-door",
+"name": "Main power door",
+"place": "Security and visitors",
+"status": "review",
+"pr": "",
+"triangles": [
+11066,
+4587,
+1783,
+668
+],
+"note": "New. Same size and place as the old power unit, with the grille, plates, sign and four floor pipes where they were. New: one smooth fold at the front edge, raised end frames, louvers with real depth, round pipes with bolted two part flanges, a glossy ampere meter with a needle. Dark green enamel with rust at the edges, rusty brown pipes. The old plate's text was unreadable, so its words are new: DANGER, HIGH VOLTAGE, MAIN DOOR POWER UNIT, AUTHORIZED PERSONNEL ONLY, DISCONNECT BEFORE SERVICE.",
+"rev": "430b32bf6b",
+"updated": "2026-12-24T21:28Z",
+"thumb": "pics/9-security-and-visitors/main-power-door/latest_front.webp?430b32bf6b",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/9-security-and-visitors/main-power-door/sheet-look.webp?1fe686ab32",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/9-security-and-visitors/main-power-door/sheet-all.webp?0415b08a04",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/9-security-and-visitors/main-power-door/original_front.webp?430b32bf6b",
+"t": "Original"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/latest_front.webp?430b32bf6b",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/9-security-and-visitors/main-power-door/original_back.webp?430b32bf6b",
+"t": "Original"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/latest_back.webp?430b32bf6b",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/9-security-and-visitors/main-power-door/original_side.webp?430b32bf6b",
+"t": "Original"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/latest_side.webp?430b32bf6b",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/9-security-and-visitors/main-power-door/original_top.webp?430b32bf6b",
+"t": "Original"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/latest_top.webp?430b32bf6b",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: grille",
+"im": [
+{
+"u": "pics/9-security-and-visitors/main-power-door/grille.webp?430b32bf6b",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: notice",
+"im": [
+{
+"u": "pics/9-security-and-visitors/main-power-door/notice.webp?430b32bf6b",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: meter",
+"im": [
+{
+"u": "pics/9-security-and-visitors/main-power-door/meter.webp?430b32bf6b",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: end",
+"im": [
+{
+"u": "pics/9-security-and-visitors/main-power-door/end.webp?430b32bf6b",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: flange",
+"im": [
+{
+"u": "pics/9-security-and-visitors/main-power-door/flange.webp?430b32bf6b",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/main-power-door/latest_front.webp?430b32bf6b",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/lod1_front.webp?430b32bf6b",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/lod2_front.webp?430b32bf6b",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/lod3_front.webp?430b32bf6b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/main-power-door/wire0_front.webp?430b32bf6b",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/wire1_front.webp?430b32bf6b",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/wire2_front.webp?430b32bf6b",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/wire3_front.webp?430b32bf6b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/main-power-door/latest_back.webp?430b32bf6b",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/lod1_back.webp?430b32bf6b",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/lod2_back.webp?430b32bf6b",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/lod3_back.webp?430b32bf6b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/main-power-door/wire0_back.webp?430b32bf6b",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/wire1_back.webp?430b32bf6b",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/wire2_back.webp?430b32bf6b",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/wire3_back.webp?430b32bf6b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/main-power-door/latest_side.webp?430b32bf6b",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/lod1_side.webp?430b32bf6b",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/lod2_side.webp?430b32bf6b",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/lod3_side.webp?430b32bf6b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/main-power-door/wire0_side.webp?430b32bf6b",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/wire1_side.webp?430b32bf6b",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/wire2_side.webp?430b32bf6b",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/wire3_side.webp?430b32bf6b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/main-power-door/latest_top.webp?430b32bf6b",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/lod1_top.webp?430b32bf6b",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/lod2_top.webp?430b32bf6b",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/lod3_top.webp?430b32bf6b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/main-power-door/wire0_top.webp?430b32bf6b",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/wire1_top.webp?430b32bf6b",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/wire2_top.webp?430b32bf6b",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/main-power-door/wire3_top.webp?430b32bf6b",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Main power door",
+"page": "https://hobby-machinist.com/threads/lincoln-sa-200-project.8485",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Main power door",
+"page": "https://www.pakutaso.com/en/20230547130post-46120.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Main power door",
+"page": "https://hobby-machinist.com/threads/lincoln-sa-200-project.8485",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Main power door",
+"page": "https://www.ecmweb.com/violations/illustrated-catastrophes-rusty-box-and-exposed-live-parts",
+"msg": "This photo is only on its own website and cannot be shown here."
+}
+]
+},
+{
 "what": "9-security-and-visitors/prison-bar-stool",
 "name": "Prison bar stool",
 "place": "Security and visitors",
