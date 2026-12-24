@@ -2955,6 +2955,277 @@
 ]
 },
 {
+"what": "11-yard/wood-post-and-cinder-block",
+"name": "Wood post and cinder block",
+"place": "Yard",
+"status": "review",
+"pr": "",
+"triangles": [
+679,
+302,
+158,
+93
+],
+"note": "New. Two separate pieces in one file: the block has the old model's size, ears and openings, now with rounded tapered openings, rough edges and one broken ear. The post lies flat, as in the game's yard (the plan said leaning), with drying cracks, a rotten end and three bent nails that are new. Colors follow the game's pictures. The same post also belongs to the prop plywood-and-post.",
+"rev": "0924858dea",
+"updated": "2026-12-24T10:32Z",
+"thumb": "pics/11-yard/wood-post-and-cinder-block/latest_front.webp?0924858dea",
+"proof": [
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/original_front.webp?0924858dea",
+"t": "Original"
+},
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/latest_front.webp?0924858dea",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/original_side.webp?0924858dea",
+"t": "Original"
+},
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/latest_side.webp?0924858dea",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/original_top.webp?0924858dea",
+"t": "Original"
+},
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/latest_top.webp?0924858dea",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: block",
+"im": [
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/block.webp?0924858dea",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: ear",
+"im": [
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/ear.webp?0924858dea",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rot",
+"im": [
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/rot.webp?0924858dea",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: nail",
+"im": [
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/nail.webp?0924858dea",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: wood",
+"im": [
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/wood.webp?0924858dea",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/latest_front.webp?0924858dea",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/lod1_front.webp?0924858dea",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/lod2_front.webp?0924858dea",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/lod3_front.webp?0924858dea",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/wire0_front.webp?0924858dea",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/wire1_front.webp?0924858dea",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/wire2_front.webp?0924858dea",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/wire3_front.webp?0924858dea",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/latest_side.webp?0924858dea",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/lod1_side.webp?0924858dea",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/lod2_side.webp?0924858dea",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/lod3_side.webp?0924858dea",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/wire0_side.webp?0924858dea",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/wire1_side.webp?0924858dea",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/wire2_side.webp?0924858dea",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/wire3_side.webp?0924858dea",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/latest_top.webp?0924858dea",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/lod1_top.webp?0924858dea",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/lod2_top.webp?0924858dea",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/lod3_top.webp?0924858dea",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/wire0_top.webp?0924858dea",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/wire1_top.webp?0924858dea",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/wire2_top.webp?0924858dea",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/wire3_top.webp?0924858dea",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Wood post and cinder block",
+"page": "https://commons.wikimedia.org/wiki/File:Block_mortar_and_cast_concrete.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Block_mortar_and_cast_concrete.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Block_mortar_and_cast_concrete.JPG"
+}
+]
+},
+{
+"t": "Wood post and cinder block",
+"page": "https://commons.wikimedia.org/wiki/File:Temporary_fence_with_cinder_blocks_and_boards_outdoors_at_a_home_store.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Temporary_fence_with_cinder_blocks_and_boards_outdoors_at_a_home_store.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Temporary_fence_with_cinder_blocks_and_boards_outdoors_at_a_home_store.JPG"
+}
+]
+},
+{
+"t": "Wood post and cinder block",
+"page": "https://commons.wikimedia.org/wiki/File:Berastegiko_elizpea_009.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Berastegiko_elizpea_009.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Berastegiko_elizpea_009.jpg"
+}
+]
+},
+{
+"t": "Wood post and cinder block",
+"page": "https://commons.wikimedia.org/wiki/File:Wooden_post.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Wooden_post.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Wooden_post.jpg"
+}
+]
+}
+]
+},
+{
 "what": "11-yard/wooden-barrel",
 "name": "Wooden barrel",
 "place": "Yard",
