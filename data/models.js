@@ -531,315 +531,6 @@ window.MODELS=[
 ]
 },
 {
-"what": "10-prison-services/exhaust-fan",
-"name": "Exhaust fan",
-"place": "Prison services",
-"status": "review",
-"pr": "",
-"triangles": [
-7734,
-2034,
-866,
-462
-],
-"note": "New. Same place, turn and colors as the old model: dark brown body, pale gray blades. New: round canopy and motor housing instead of six and twelve sides, a real gap above and below the turning ring, steel blades with a pressed panel and rounded corners, shaped blade irons with screws, a collar with pins on the rod. Old enamel with grease streaks and a little rust. No text, because six of them hang in the prison. Question: blades and body are one mesh now. Should they be two, so the blades can turn on their own?",
-"rev": "f03685e2b3",
-"updated": "2026-12-24T17:07Z",
-"thumb": "pics/10-prison-services/exhaust-fan/latest_front.webp?f03685e2b3",
-"proof": [
-{
-"t": "Overview: original beside new, and all four levels",
-"im": [
-{
-"u": "pics/10-prison-services/exhaust-fan/sheet-look.webp?317eef66cf",
-"t": ""
-}
-]
-},
-{
-"t": "All close-ups",
-"im": [
-{
-"u": "pics/10-prison-services/exhaust-fan/sheet-all.webp?c1bd5a6203",
-"t": ""
-}
-]
-},
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/10-prison-services/exhaust-fan/original_front.webp?f03685e2b3",
-"t": "Original"
-},
-{
-"u": "pics/10-prison-services/exhaust-fan/latest_front.webp?f03685e2b3",
-"t": "New"
-}
-]
-},
-{
-"t": "Back, original and new",
-"im": [
-{
-"u": "pics/10-prison-services/exhaust-fan/original_back.webp?f03685e2b3",
-"t": "Original"
-},
-{
-"u": "pics/10-prison-services/exhaust-fan/latest_back.webp?f03685e2b3",
-"t": "New"
-}
-]
-},
-{
-"t": "Under, original and new",
-"im": [
-{
-"u": "pics/10-prison-services/exhaust-fan/original_under.webp?f03685e2b3",
-"t": "Original"
-},
-{
-"u": "pics/10-prison-services/exhaust-fan/latest_under.webp?f03685e2b3",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: motor",
-"im": [
-{
-"u": "pics/10-prison-services/exhaust-fan/motor.webp?f03685e2b3",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: motorlow",
-"im": [
-{
-"u": "pics/10-prison-services/exhaust-fan/motorlow.webp?f03685e2b3",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: iron",
-"im": [
-{
-"u": "pics/10-prison-services/exhaust-fan/iron.webp?f03685e2b3",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: tip",
-"im": [
-{
-"u": "pics/10-prison-services/exhaust-fan/tip.webp?f03685e2b3",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: canopy",
-"im": [
-{
-"u": "pics/10-prison-services/exhaust-fan/canopy.webp?f03685e2b3",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/10-prison-services/exhaust-fan/latest_front.webp?f03685e2b3",
-"t": "Level 0"
-},
-{
-"u": "pics/10-prison-services/exhaust-fan/lod1_front.webp?f03685e2b3",
-"t": "Level 1"
-},
-{
-"u": "pics/10-prison-services/exhaust-fan/lod2_front.webp?f03685e2b3",
-"t": "Level 2"
-},
-{
-"u": "pics/10-prison-services/exhaust-fan/lod3_front.webp?f03685e2b3",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/10-prison-services/exhaust-fan/wire0_front.webp?f03685e2b3",
-"t": "Level 0"
-},
-{
-"u": "pics/10-prison-services/exhaust-fan/wire1_front.webp?f03685e2b3",
-"t": "Level 1"
-},
-{
-"u": "pics/10-prison-services/exhaust-fan/wire2_front.webp?f03685e2b3",
-"t": "Level 2"
-},
-{
-"u": "pics/10-prison-services/exhaust-fan/wire3_front.webp?f03685e2b3",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Back, levels of detail, near to far",
-"im": [
-{
-"u": "pics/10-prison-services/exhaust-fan/latest_back.webp?f03685e2b3",
-"t": "Level 0"
-},
-{
-"u": "pics/10-prison-services/exhaust-fan/lod1_back.webp?f03685e2b3",
-"t": "Level 1"
-},
-{
-"u": "pics/10-prison-services/exhaust-fan/lod2_back.webp?f03685e2b3",
-"t": "Level 2"
-},
-{
-"u": "pics/10-prison-services/exhaust-fan/lod3_back.webp?f03685e2b3",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Back, wireframes, near to far",
-"im": [
-{
-"u": "pics/10-prison-services/exhaust-fan/wire0_back.webp?f03685e2b3",
-"t": "Level 0"
-},
-{
-"u": "pics/10-prison-services/exhaust-fan/wire1_back.webp?f03685e2b3",
-"t": "Level 1"
-},
-{
-"u": "pics/10-prison-services/exhaust-fan/wire2_back.webp?f03685e2b3",
-"t": "Level 2"
-},
-{
-"u": "pics/10-prison-services/exhaust-fan/wire3_back.webp?f03685e2b3",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Under, levels of detail, near to far",
-"im": [
-{
-"u": "pics/10-prison-services/exhaust-fan/latest_under.webp?f03685e2b3",
-"t": "Level 0"
-},
-{
-"u": "pics/10-prison-services/exhaust-fan/lod1_under.webp?f03685e2b3",
-"t": "Level 1"
-},
-{
-"u": "pics/10-prison-services/exhaust-fan/lod2_under.webp?f03685e2b3",
-"t": "Level 2"
-},
-{
-"u": "pics/10-prison-services/exhaust-fan/lod3_under.webp?f03685e2b3",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Under, wireframes, near to far",
-"im": [
-{
-"u": "pics/10-prison-services/exhaust-fan/wire0_under.webp?f03685e2b3",
-"t": "Level 0"
-},
-{
-"u": "pics/10-prison-services/exhaust-fan/wire1_under.webp?f03685e2b3",
-"t": "Level 1"
-},
-{
-"u": "pics/10-prison-services/exhaust-fan/wire2_under.webp?f03685e2b3",
-"t": "Level 2"
-},
-{
-"u": "pics/10-prison-services/exhaust-fan/wire3_under.webp?f03685e2b3",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Exhaust fan",
-"page": "https://commons.wikimedia.org/wiki/File:Ceiling_in_old_disused_mechanical_workshop.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceiling_in_old_disused_mechanical_workshop.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceiling_in_old_disused_mechanical_workshop.jpg"
-}
-]
-},
-{
-"t": "Exhaust fan",
-"page": "https://commons.wikimedia.org/wiki/File:A_picture_from_China_every_day_133.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/A_picture_from_China_every_day_133.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/A_picture_from_China_every_day_133.jpg"
-}
-]
-},
-{
-"t": "Exhaust fan",
-"page": "https://commons.wikimedia.org/wiki/File:A_ceiling_fan;.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/A_ceiling_fan%3B.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/A_ceiling_fan%3B.jpg"
-}
-]
-},
-{
-"t": "Exhaust fan",
-"page": "https://commons.wikimedia.org/wiki/File:Fan_2024.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Fan_2024.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Fan_2024.jpg"
-}
-]
-},
-{
-"t": "Exhaust fan",
-"page": "https://commons.wikimedia.org/wiki/File:Ceiling_Fan.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceiling_Fan.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceiling_Fan.jpg"
-}
-]
-},
-{
-"t": "Exhaust fan",
-"page": "https://commons.wikimedia.org/wiki/File:Ceiling_fan_in_india_(1962).JPG",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceiling_fan_in_india_%281962%29.JPG?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceiling_fan_in_india_%281962%29.JPG"
-}
-]
-}
-]
-},
-{
 "what": "10-prison-services/fire-alarm-pull-station",
 "name": "Fire alarm pull station",
 "place": "Prison services",
@@ -2928,275 +2619,6 @@ window.MODELS=[
 ]
 },
 {
-"what": "11-yard/hockey-stick-and-puck",
-"name": "Hockey stick and puck",
-"place": "Yard",
-"status": "review",
-"pr": "",
-"triangles": [
-1264,
-468,
-204,
-172
-],
-"note": "New. Same outline, blade curve and colours as the old model, with the game's own CROSS CHECK logo three times on each face. New: the four slots go right through the blade, two screws hold it to the shaft, and the grip is wound tape. The group's entry holds only this stick: there is no puck in the game model, and the brown PUCKMASTER stick from the plan is a separate object (SR2-35630).",
-"rev": "3d8621361a",
-"updated": "2026-12-24T13:23Z",
-"thumb": "pics/11-yard/hockey-stick-and-puck/latest_front.webp?3d8621361a",
-"proof": [
-{
-"t": "Overview: original beside new, and all four levels",
-"im": [
-{
-"u": "pics/11-yard/hockey-stick-and-puck/sheet-look.webp?610ff8206d",
-"t": ""
-}
-]
-},
-{
-"t": "All close-ups",
-"im": [
-{
-"u": "pics/11-yard/hockey-stick-and-puck/sheet-all.webp?82a223ed45",
-"t": ""
-}
-]
-},
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/11-yard/hockey-stick-and-puck/original_front.webp?3d8621361a",
-"t": "Original"
-},
-{
-"u": "pics/11-yard/hockey-stick-and-puck/latest_front.webp?3d8621361a",
-"t": "New"
-}
-]
-},
-{
-"t": "Side, original and new",
-"im": [
-{
-"u": "pics/11-yard/hockey-stick-and-puck/original_side.webp?3d8621361a",
-"t": "Original"
-},
-{
-"u": "pics/11-yard/hockey-stick-and-puck/latest_side.webp?3d8621361a",
-"t": "New"
-}
-]
-},
-{
-"t": "Top, original and new",
-"im": [
-{
-"u": "pics/11-yard/hockey-stick-and-puck/original_top.webp?3d8621361a",
-"t": "Original"
-},
-{
-"u": "pics/11-yard/hockey-stick-and-puck/latest_top.webp?3d8621361a",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: blade",
-"im": [
-{
-"u": "pics/11-yard/hockey-stick-and-puck/blade.webp?3d8621361a",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: heel",
-"im": [
-{
-"u": "pics/11-yard/hockey-stick-and-puck/heel.webp?3d8621361a",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: slots",
-"im": [
-{
-"u": "pics/11-yard/hockey-stick-and-puck/slots.webp?3d8621361a",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: logo",
-"im": [
-{
-"u": "pics/11-yard/hockey-stick-and-puck/logo.webp?3d8621361a",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: grip",
-"im": [
-{
-"u": "pics/11-yard/hockey-stick-and-puck/grip.webp?3d8621361a",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/11-yard/hockey-stick-and-puck/latest_front.webp?3d8621361a",
-"t": "Level 0"
-},
-{
-"u": "pics/11-yard/hockey-stick-and-puck/lod1_front.webp?3d8621361a",
-"t": "Level 1"
-},
-{
-"u": "pics/11-yard/hockey-stick-and-puck/lod2_front.webp?3d8621361a",
-"t": "Level 2"
-},
-{
-"u": "pics/11-yard/hockey-stick-and-puck/lod3_front.webp?3d8621361a",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/11-yard/hockey-stick-and-puck/wire0_front.webp?3d8621361a",
-"t": "Level 0"
-},
-{
-"u": "pics/11-yard/hockey-stick-and-puck/wire1_front.webp?3d8621361a",
-"t": "Level 1"
-},
-{
-"u": "pics/11-yard/hockey-stick-and-puck/wire2_front.webp?3d8621361a",
-"t": "Level 2"
-},
-{
-"u": "pics/11-yard/hockey-stick-and-puck/wire3_front.webp?3d8621361a",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, levels of detail, near to far",
-"im": [
-{
-"u": "pics/11-yard/hockey-stick-and-puck/latest_side.webp?3d8621361a",
-"t": "Level 0"
-},
-{
-"u": "pics/11-yard/hockey-stick-and-puck/lod1_side.webp?3d8621361a",
-"t": "Level 1"
-},
-{
-"u": "pics/11-yard/hockey-stick-and-puck/lod2_side.webp?3d8621361a",
-"t": "Level 2"
-},
-{
-"u": "pics/11-yard/hockey-stick-and-puck/lod3_side.webp?3d8621361a",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, wireframes, near to far",
-"im": [
-{
-"u": "pics/11-yard/hockey-stick-and-puck/wire0_side.webp?3d8621361a",
-"t": "Level 0"
-},
-{
-"u": "pics/11-yard/hockey-stick-and-puck/wire1_side.webp?3d8621361a",
-"t": "Level 1"
-},
-{
-"u": "pics/11-yard/hockey-stick-and-puck/wire2_side.webp?3d8621361a",
-"t": "Level 2"
-},
-{
-"u": "pics/11-yard/hockey-stick-and-puck/wire3_side.webp?3d8621361a",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Top, levels of detail, near to far",
-"im": [
-{
-"u": "pics/11-yard/hockey-stick-and-puck/latest_top.webp?3d8621361a",
-"t": "Level 0"
-},
-{
-"u": "pics/11-yard/hockey-stick-and-puck/lod1_top.webp?3d8621361a",
-"t": "Level 1"
-},
-{
-"u": "pics/11-yard/hockey-stick-and-puck/lod2_top.webp?3d8621361a",
-"t": "Level 2"
-},
-{
-"u": "pics/11-yard/hockey-stick-and-puck/lod3_top.webp?3d8621361a",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Top, wireframes, near to far",
-"im": [
-{
-"u": "pics/11-yard/hockey-stick-and-puck/wire0_top.webp?3d8621361a",
-"t": "Level 0"
-},
-{
-"u": "pics/11-yard/hockey-stick-and-puck/wire1_top.webp?3d8621361a",
-"t": "Level 1"
-},
-{
-"u": "pics/11-yard/hockey-stick-and-puck/wire2_top.webp?3d8621361a",
-"t": "Level 2"
-},
-{
-"u": "pics/11-yard/hockey-stick-and-puck/wire3_top.webp?3d8621361a",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Hockey stick and puck",
-"page": "https://commons.wikimedia.org/wiki/File:122_365_Off_Season_(5682887224).jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/122_365_Off_Season_%285682887224%29.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/122_365_Off_Season_%285682887224%29.jpg"
-}
-]
-},
-{
-"t": "Hockey stick and puck",
-"page": "https://commons.wikimedia.org/wiki/File:2_ice_hockey_sticks.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2_ice_hockey_sticks.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2_ice_hockey_sticks.jpg"
-}
-]
-}
-]
-},
-{
 "what": "11-yard/pull-up-bar",
 "name": "Pull up bar",
 "place": "Yard",
@@ -4594,7 +4016,7 @@ window.MODELS=[
 428,
 304
 ],
-"note": "New. Same size, arch and square rusty bars as the old model, with its olive grey stone and the rust stains on the sill. New: nine separate wedge stones on a two piece sill with mortar joints, a worn groove for the water, a little moss, and lead collars at the feet of the bars. This is the version with the sill (19 in the game). The version without it (SR2-33226) is not made yet. The plan's tunnel and wall stains are left out, because they are not part of this object.",
+"note": "Your feedback, one question before the remake: the game's own texture for this frame is called stone trim, and only the bars are rusty metal. Should the frame become steel, or plain stone in one smooth piece like the old model, without the separate blocks? Same size, arch and square rusty bars as the old model, with its olive grey stone and the rust stains on the sill. New: nine separate wedge stones on a two piece sill with mortar joints, a worn groove for the water, a little moss, and lead collars at the feet of the bars. This is the version with the sill (19 in the game). The version without it (SR2-33226) is not made yet. The plan's tunnel and wall stains are left out, because they are not part of this object.",
 "rev": "cf8bb51b10",
 "updated": "2026-12-24T13:36Z",
 "thumb": "pics/11-yard/yard-drain/latest_front.webp?cf8bb51b10",
@@ -4846,305 +4268,6 @@ window.MODELS=[
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/ARC_DE_MIG_PUNT_ADOVELLAT_-_IB-001.png?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/ARC_DE_MIG_PUNT_ADOVELLAT_-_IB-001.png"
-}
-]
-}
-]
-},
-{
-"what": "12-staff-and-kitchen/book-shelf",
-"name": "Book shelf",
-"place": "Staff and kitchen",
-"status": "review",
-"pr": "",
-"triangles": [
-1322,
-370,
-266,
-242
-],
-"note": "New. Same size, turn, four boards, waved rail and ledge, end caps, plinth and warm brown as the old model, with the empty recess behind the back. New: the wave is a smooth curve, fluted half columns, real wood grain, lines along the shelf edges, holes for shelf pins, and a nailed back of upright boards. The plan asked for a waved top board and sagging shelves; both are left out, because the game's top is straight and its books stand on straight shelves.",
-"rev": "6e4f9399c4",
-"updated": "2026-12-24T16:08Z",
-"thumb": "pics/12-staff-and-kitchen/book-shelf/latest_front.webp?6e4f9399c4",
-"proof": [
-{
-"t": "Overview: original beside new, and all four levels",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/sheet-look.webp?1284c49f83",
-"t": ""
-}
-]
-},
-{
-"t": "All close-ups",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/sheet-all.webp?ea65dd6a8e",
-"t": ""
-}
-]
-},
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/original_front.webp?6e4f9399c4",
-"t": "Original"
-},
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/latest_front.webp?6e4f9399c4",
-"t": "New"
-}
-]
-},
-{
-"t": "Back, original and new",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/original_back.webp?6e4f9399c4",
-"t": "Original"
-},
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/latest_back.webp?6e4f9399c4",
-"t": "New"
-}
-]
-},
-{
-"t": "Side, original and new",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/original_side.webp?6e4f9399c4",
-"t": "Original"
-},
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/latest_side.webp?6e4f9399c4",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: rail",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/rail.webp?6e4f9399c4",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: ledge",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/ledge.webp?6e4f9399c4",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: shelf",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/shelf.webp?6e4f9399c4",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: plinth",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/plinth.webp?6e4f9399c4",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: recess",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/recess.webp?6e4f9399c4",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/latest_front.webp?6e4f9399c4",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/lod1_front.webp?6e4f9399c4",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/lod2_front.webp?6e4f9399c4",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/lod3_front.webp?6e4f9399c4",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/wire0_front.webp?6e4f9399c4",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/wire1_front.webp?6e4f9399c4",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/wire2_front.webp?6e4f9399c4",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/wire3_front.webp?6e4f9399c4",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Back, levels of detail, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/latest_back.webp?6e4f9399c4",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/lod1_back.webp?6e4f9399c4",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/lod2_back.webp?6e4f9399c4",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/lod3_back.webp?6e4f9399c4",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Back, wireframes, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/wire0_back.webp?6e4f9399c4",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/wire1_back.webp?6e4f9399c4",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/wire2_back.webp?6e4f9399c4",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/wire3_back.webp?6e4f9399c4",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, levels of detail, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/latest_side.webp?6e4f9399c4",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/lod1_side.webp?6e4f9399c4",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/lod2_side.webp?6e4f9399c4",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/lod3_side.webp?6e4f9399c4",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, wireframes, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/wire0_side.webp?6e4f9399c4",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/wire1_side.webp?6e4f9399c4",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/wire2_side.webp?6e4f9399c4",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/book-shelf/wire3_side.webp?6e4f9399c4",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Book shelf",
-"page": "https://commons.wikimedia.org/wiki/File:America,_Massachusetts,_probably_Boston,_18th_century_-_Chest_of_Drawers_-_1989.75_-_Cleveland_Museum_of_Art.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/America%2C_Massachusetts%2C_probably_Boston%2C_18th_century_-_Chest_of_Drawers_-_1989.75_-_Cleveland_Museum_of_Art.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/America%2C_Massachusetts%2C_probably_Boston%2C_18th_century_-_Chest_of_Drawers_-_1989.75_-_Cleveland_Museum_of_Art.jpg"
-}
-]
-},
-{
-"t": "Book shelf",
-"page": "https://commons.wikimedia.org/wiki/File:Bibus.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bibus.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bibus.jpg"
-}
-]
-},
-{
-"t": "Book shelf",
-"page": "https://commons.wikimedia.org/wiki/File:Bookcase_(AM_2000.55.1-2).jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bookcase_%28AM_2000.55.1-2%29.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bookcase_%28AM_2000.55.1-2%29.jpg"
-}
-]
-},
-{
-"t": "Book shelf",
-"page": "https://commons.wikimedia.org/wiki/File:Bookcase_(AM_2000.55.1-4).jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bookcase_%28AM_2000.55.1-4%29.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bookcase_%28AM_2000.55.1-4%29.jpg"
-}
-]
-},
-{
-"t": "Book shelf",
-"page": "https://commons.wikimedia.org/wiki/File:American_sideboard,_late_18th_century,_Honolulu_Museum_of_Art,_3407.1.JPG",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/American_sideboard%2C_late_18th_century%2C_Honolulu_Museum_of_Art%2C_3407.1.JPG?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/American_sideboard%2C_late_18th_century%2C_Honolulu_Museum_of_Art%2C_3407.1.JPG"
 }
 ]
 }
@@ -5634,266 +4757,6 @@ window.MODELS=[
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/Hand_truck_San_Francisco.JPG?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Hand_truck_San_Francisco.JPG"
-}
-]
-}
-]
-},
-{
-"what": "12-staff-and-kitchen/filing-rack",
-"name": "Filing rack",
-"place": "Staff and kitchen",
-"status": "review",
-"pr": "",
-"triangles": [
-740,
-260,
-108,
-70
-],
-"note": "New. Outline, foot strips, slight turn and paper size follow the old model. New are round corners and rims, a paper stack in uneven bundles and a loose top sheet with a curled corner. The old page has three blocks of blurry typed lines; here they are readable, neutral office text without names or numbers. Several of these trays stand on desks, all with the same page, as in the game. The plan's label on the side is left out.",
-"rev": "9c311f710c",
-"updated": "2026-12-24T11:34Z",
-"thumb": "pics/12-staff-and-kitchen/filing-rack/latest_front.webp?9c311f710c",
-"proof": [
-{
-"t": "Overview: original beside new, and all four levels",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/sheet-look.webp?75b2a47a84",
-"t": ""
-}
-]
-},
-{
-"t": "All close-ups",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/sheet-all.webp?fa8ae5a955",
-"t": ""
-}
-]
-},
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/original_front.webp?9c311f710c",
-"t": "Original"
-},
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/latest_front.webp?9c311f710c",
-"t": "New"
-}
-]
-},
-{
-"t": "Side, original and new",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/original_side.webp?9c311f710c",
-"t": "Original"
-},
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/latest_side.webp?9c311f710c",
-"t": "New"
-}
-]
-},
-{
-"t": "Top, original and new",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/original_top.webp?9c311f710c",
-"t": "Original"
-},
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/latest_top.webp?9c311f710c",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: typed",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/typed.webp?9c311f710c",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: lip",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/lip.webp?9c311f710c",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: stack",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/stack.webp?9c311f710c",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: rim",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/rim.webp?9c311f710c",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/latest_front.webp?9c311f710c",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/lod1_front.webp?9c311f710c",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/lod2_front.webp?9c311f710c",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/lod3_front.webp?9c311f710c",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/wire0_front.webp?9c311f710c",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/wire1_front.webp?9c311f710c",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/wire2_front.webp?9c311f710c",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/wire3_front.webp?9c311f710c",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, levels of detail, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/latest_side.webp?9c311f710c",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/lod1_side.webp?9c311f710c",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/lod2_side.webp?9c311f710c",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/lod3_side.webp?9c311f710c",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, wireframes, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/wire0_side.webp?9c311f710c",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/wire1_side.webp?9c311f710c",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/wire2_side.webp?9c311f710c",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/wire3_side.webp?9c311f710c",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Top, levels of detail, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/latest_top.webp?9c311f710c",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/lod1_top.webp?9c311f710c",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/lod2_top.webp?9c311f710c",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/lod3_top.webp?9c311f710c",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Top, wireframes, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/wire0_top.webp?9c311f710c",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/wire1_top.webp?9c311f710c",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/wire2_top.webp?9c311f710c",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/filing-rack/wire3_top.webp?9c311f710c",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Filing rack",
-"page": "https://commons.wikimedia.org/wiki/File:Bandejas_de_correo.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bandejas_de_correo.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bandejas_de_correo.jpg"
-}
-]
-},
-{
-"t": "Filing rack",
-"page": "https://commons.wikimedia.org/wiki/File:Stapel_-_Akten.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Stapel_-_Akten.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Stapel_-_Akten.jpg"
 }
 ]
 }
@@ -6679,16 +5542,16 @@ window.MODELS=[
 154,
 108
 ],
-"note": "New. Same size, picture layout, September grid and red ring as the old model, which was a flat box. New: a board hung on a nail, a crimped tin strip, staples, and loose sheets that bow away from the wall. The landscape is painted new after the old one. The old handwriting cannot be read, so the notes use the plan's words (payday, INSPECTION, Dr. appt, court). The plan also asked for a Darfillinx Bank name; it is left out, because it cannot be read on the old model and its artwork was not found.",
-"rev": "f13d539e86",
-"updated": "2026-12-24T16:39Z",
-"thumb": "pics/12-staff-and-kitchen/wall-calendar/latest_front.webp?f13d539e86",
+"note": "Your feedback: the written notes are gone. Six days have hand drawn rings now, three red and three black, each a little different. The rest is unchanged.",
+"rev": "73cab6a11a",
+"updated": "2026-12-24T20:01Z",
+"thumb": "pics/12-staff-and-kitchen/wall-calendar/latest_front.webp?73cab6a11a",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/sheet-look.webp?a7759801a5",
+"u": "pics/12-staff-and-kitchen/wall-calendar/sheet-look.webp?7537309708",
 "t": ""
 }
 ]
@@ -6697,7 +5560,7 @@ window.MODELS=[
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/sheet-all.webp?bb4ccc88f8",
+"u": "pics/12-staff-and-kitchen/wall-calendar/sheet-all.webp?460eea4070",
 "t": ""
 }
 ]
@@ -6706,11 +5569,11 @@ window.MODELS=[
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/original_front.webp?f13d539e86",
+"u": "pics/12-staff-and-kitchen/wall-calendar/original_front.webp?73cab6a11a",
 "t": "Original"
 },
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/latest_front.webp?f13d539e86",
+"u": "pics/12-staff-and-kitchen/wall-calendar/latest_front.webp?73cab6a11a",
 "t": "New"
 }
 ]
@@ -6719,11 +5582,11 @@ window.MODELS=[
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/original_side.webp?f13d539e86",
+"u": "pics/12-staff-and-kitchen/wall-calendar/original_side.webp?73cab6a11a",
 "t": "Original"
 },
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/latest_side.webp?f13d539e86",
+"u": "pics/12-staff-and-kitchen/wall-calendar/latest_side.webp?73cab6a11a",
 "t": "New"
 }
 ]
@@ -6732,7 +5595,7 @@ window.MODELS=[
 "t": "Close-up: photo",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/photo.webp?f13d539e86",
+"u": "pics/12-staff-and-kitchen/wall-calendar/photo.webp?73cab6a11a",
 "t": ""
 }
 ]
@@ -6741,7 +5604,7 @@ window.MODELS=[
 "t": "Close-up: month",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/month.webp?f13d539e86",
+"u": "pics/12-staff-and-kitchen/wall-calendar/month.webp?73cab6a11a",
 "t": ""
 }
 ]
@@ -6750,7 +5613,7 @@ window.MODELS=[
 "t": "Close-up: notes",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/notes.webp?f13d539e86",
+"u": "pics/12-staff-and-kitchen/wall-calendar/notes.webp?73cab6a11a",
 "t": ""
 }
 ]
@@ -6759,7 +5622,7 @@ window.MODELS=[
 "t": "Close-up: nail",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/nail.webp?f13d539e86",
+"u": "pics/12-staff-and-kitchen/wall-calendar/nail.webp?73cab6a11a",
 "t": ""
 }
 ]
@@ -6768,7 +5631,7 @@ window.MODELS=[
 "t": "Close-up: curl",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/curl.webp?f13d539e86",
+"u": "pics/12-staff-and-kitchen/wall-calendar/curl.webp?73cab6a11a",
 "t": ""
 }
 ]
@@ -6777,19 +5640,19 @@ window.MODELS=[
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/latest_front.webp?f13d539e86",
+"u": "pics/12-staff-and-kitchen/wall-calendar/latest_front.webp?73cab6a11a",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/lod1_front.webp?f13d539e86",
+"u": "pics/12-staff-and-kitchen/wall-calendar/lod1_front.webp?73cab6a11a",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/lod2_front.webp?f13d539e86",
+"u": "pics/12-staff-and-kitchen/wall-calendar/lod2_front.webp?73cab6a11a",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/lod3_front.webp?f13d539e86",
+"u": "pics/12-staff-and-kitchen/wall-calendar/lod3_front.webp?73cab6a11a",
 "t": "Level 3"
 }
 ]
@@ -6798,19 +5661,19 @@ window.MODELS=[
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/wire0_front.webp?f13d539e86",
+"u": "pics/12-staff-and-kitchen/wall-calendar/wire0_front.webp?73cab6a11a",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/wire1_front.webp?f13d539e86",
+"u": "pics/12-staff-and-kitchen/wall-calendar/wire1_front.webp?73cab6a11a",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/wire2_front.webp?f13d539e86",
+"u": "pics/12-staff-and-kitchen/wall-calendar/wire2_front.webp?73cab6a11a",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/wire3_front.webp?f13d539e86",
+"u": "pics/12-staff-and-kitchen/wall-calendar/wire3_front.webp?73cab6a11a",
 "t": "Level 3"
 }
 ]
@@ -6819,19 +5682,19 @@ window.MODELS=[
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/latest_side.webp?f13d539e86",
+"u": "pics/12-staff-and-kitchen/wall-calendar/latest_side.webp?73cab6a11a",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/lod1_side.webp?f13d539e86",
+"u": "pics/12-staff-and-kitchen/wall-calendar/lod1_side.webp?73cab6a11a",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/lod2_side.webp?f13d539e86",
+"u": "pics/12-staff-and-kitchen/wall-calendar/lod2_side.webp?73cab6a11a",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/lod3_side.webp?f13d539e86",
+"u": "pics/12-staff-and-kitchen/wall-calendar/lod3_side.webp?73cab6a11a",
 "t": "Level 3"
 }
 ]
@@ -6840,19 +5703,19 @@ window.MODELS=[
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/wire0_side.webp?f13d539e86",
+"u": "pics/12-staff-and-kitchen/wall-calendar/wire0_side.webp?73cab6a11a",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/wire1_side.webp?f13d539e86",
+"u": "pics/12-staff-and-kitchen/wall-calendar/wire1_side.webp?73cab6a11a",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/wire2_side.webp?f13d539e86",
+"u": "pics/12-staff-and-kitchen/wall-calendar/wire2_side.webp?73cab6a11a",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/wall-calendar/wire3_side.webp?f13d539e86",
+"u": "pics/12-staff-and-kitchen/wall-calendar/wire3_side.webp?73cab6a11a",
 "t": "Level 3"
 }
 ]
@@ -6902,834 +5765,6 @@ window.MODELS=[
 ]
 },
 {
-"what": "12-staff-and-kitchen/wooden-desk",
-"name": "Wooden desk",
-"place": "Staff and kitchen",
-"status": "review",
-"pr": "",
-"triangles": [
-5258,
-1266,
-492,
-242
-],
-"note": "New. Grey steel desk with a cherry laminate top. Pulls under the label frames are added; the game's desk has only frames and latches. Label cards are blank.",
-"rev": "46562adce5",
-"updated": "2026-12-24T05:45Z",
-"thumb": "pics/12-staff-and-kitchen/wooden-desk/latest_front.webp?46562adce5",
-"proof": [
-{
-"t": "Overview: original beside new, and all four levels",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/sheet-look.webp?85323a09f5",
-"t": ""
-}
-]
-},
-{
-"t": "All close-ups",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/sheet-all.webp?1a9fbc5473",
-"t": ""
-}
-]
-},
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/original_front.webp?46562adce5",
-"t": "Original"
-},
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/latest_front.webp?46562adce5",
-"t": "New"
-}
-]
-},
-{
-"t": "Back, original and new",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/original_back.webp?46562adce5",
-"t": "Original"
-},
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/latest_back.webp?46562adce5",
-"t": "New"
-}
-]
-},
-{
-"t": "Side, original and new",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/original_side.webp?46562adce5",
-"t": "Original"
-},
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/latest_side.webp?46562adce5",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: drawers",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/drawers.webp?46562adce5",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: hardware",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/hardware.webp?46562adce5",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: middle",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/middle.webp?46562adce5",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: corner",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/corner.webp?46562adce5",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/latest_front.webp?46562adce5",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/lod1_front.webp?46562adce5",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/lod2_front.webp?46562adce5",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/lod3_front.webp?46562adce5",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/wire0_front.webp?46562adce5",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/wire1_front.webp?46562adce5",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/wire2_front.webp?46562adce5",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/wire3_front.webp?46562adce5",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Back, levels of detail, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/latest_back.webp?46562adce5",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/lod1_back.webp?46562adce5",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/lod2_back.webp?46562adce5",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/lod3_back.webp?46562adce5",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Back, wireframes, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/wire0_back.webp?46562adce5",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/wire1_back.webp?46562adce5",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/wire2_back.webp?46562adce5",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/wire3_back.webp?46562adce5",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, levels of detail, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/latest_side.webp?46562adce5",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/lod1_side.webp?46562adce5",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/lod2_side.webp?46562adce5",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/lod3_side.webp?46562adce5",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, wireframes, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/wire0_side.webp?46562adce5",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/wire1_side.webp?46562adce5",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/wire2_side.webp?46562adce5",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/wooden-desk/wire3_side.webp?46562adce5",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Wooden desk",
-"page": "https://commons.wikimedia.org/wiki/File:ASE_file_cabinet.JPG",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/ASE_file_cabinet.JPG?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/ASE_file_cabinet.JPG"
-}
-]
-},
-{
-"t": "Wooden desk",
-"page": "https://commons.wikimedia.org/wiki/File:Daniel_Ellsberg_psychiatrist_filing_cabinet.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel_Ellsberg_psychiatrist_filing_cabinet.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel_Ellsberg_psychiatrist_filing_cabinet.jpg"
-}
-]
-}
-]
-},
-{
-"what": "13-operating-room-and-evidence/gun-case",
-"name": "Gun case",
-"place": "Operating room and evidence",
-"status": "review",
-"pr": "",
-"triangles": [
-4156,
-730,
-364,
-240
-],
-"note": "New. The empty, open rifle case from the evidence room. The game stores base and lid as two models; here they are joined exactly as they stand in the level. Size, foam pattern, latches, handle, dark corners and ribbed back follow the old model. New: real foam bumps up close, rounded edges, catches on the base, hinges and two folding stays. No lettering or brand.",
-"rev": "417afb990c",
-"updated": "2026-12-24T12:40Z",
-"thumb": "pics/13-operating-room-and-evidence/gun-case/latest_front.webp?417afb990c",
-"proof": [
-{
-"t": "Overview: original beside new, and all four levels",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/sheet-look.webp?b814c0d815",
-"t": ""
-}
-]
-},
-{
-"t": "All close-ups",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/sheet-all.webp?0b2555bcb2",
-"t": ""
-}
-]
-},
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/original_front.webp?417afb990c",
-"t": "Original"
-},
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/latest_front.webp?417afb990c",
-"t": "New"
-}
-]
-},
-{
-"t": "Side, original and new",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/original_side.webp?417afb990c",
-"t": "Original"
-},
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/latest_side.webp?417afb990c",
-"t": "New"
-}
-]
-},
-{
-"t": "Top, original and new",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/original_top.webp?417afb990c",
-"t": "Original"
-},
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/latest_top.webp?417afb990c",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: foam",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/foam.webp?417afb990c",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: latches",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/latches.webp?417afb990c",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: handle",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/handle.webp?417afb990c",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: corner",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/corner.webp?417afb990c",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: skin",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/skin.webp?417afb990c",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/latest_front.webp?417afb990c",
-"t": "Level 0"
-},
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/lod1_front.webp?417afb990c",
-"t": "Level 1"
-},
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/lod2_front.webp?417afb990c",
-"t": "Level 2"
-},
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/lod3_front.webp?417afb990c",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/wire0_front.webp?417afb990c",
-"t": "Level 0"
-},
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/wire1_front.webp?417afb990c",
-"t": "Level 1"
-},
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/wire2_front.webp?417afb990c",
-"t": "Level 2"
-},
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/wire3_front.webp?417afb990c",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, levels of detail, near to far",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/latest_side.webp?417afb990c",
-"t": "Level 0"
-},
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/lod1_side.webp?417afb990c",
-"t": "Level 1"
-},
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/lod2_side.webp?417afb990c",
-"t": "Level 2"
-},
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/lod3_side.webp?417afb990c",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, wireframes, near to far",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/wire0_side.webp?417afb990c",
-"t": "Level 0"
-},
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/wire1_side.webp?417afb990c",
-"t": "Level 1"
-},
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/wire2_side.webp?417afb990c",
-"t": "Level 2"
-},
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/wire3_side.webp?417afb990c",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Top, levels of detail, near to far",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/latest_top.webp?417afb990c",
-"t": "Level 0"
-},
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/lod1_top.webp?417afb990c",
-"t": "Level 1"
-},
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/lod2_top.webp?417afb990c",
-"t": "Level 2"
-},
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/lod3_top.webp?417afb990c",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Top, wireframes, near to far",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/wire0_top.webp?417afb990c",
-"t": "Level 0"
-},
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/wire1_top.webp?417afb990c",
-"t": "Level 1"
-},
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/wire2_top.webp?417afb990c",
-"t": "Level 2"
-},
-{
-"u": "pics/13-operating-room-and-evidence/gun-case/wire3_top.webp?417afb990c",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Gun case",
-"page": "https://commons.wikimedia.org/wiki/File:UNIVOX_Hi-flier_(phase_3).jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/UNIVOX_Hi-flier_%28phase_3%29.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/UNIVOX_Hi-flier_%28phase_3%29.jpg"
-}
-]
-},
-{
-"t": "Gun case",
-"page": "https://commons.wikimedia.org/wiki/File:Zero_Halliburton_1.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Zero_Halliburton_1.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Zero_Halliburton_1.jpg"
-}
-]
-},
-{
-"t": "Gun case",
-"page": "https://commons.wikimedia.org/wiki/File:Zero_Halliburton_close-up.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Zero_Halliburton_close-up.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Zero_Halliburton_close-up.jpg"
-}
-]
-},
-{
-"t": "Gun case",
-"page": "https://commons.wikimedia.org/wiki/File:Butterflyverschluss.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Butterflyverschluss.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Butterflyverschluss.jpg"
-}
-]
-},
-{
-"t": "Gun case",
-"page": "https://commons.wikimedia.org/wiki/File:Ensoniq_Mirage_(with_cable).jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ensoniq_Mirage_%28with_cable%29.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ensoniq_Mirage_%28with_cable%29.jpg"
-}
-]
-}
-]
-},
-{
-"what": "13-operating-room-and-evidence/plywood-and-post",
-"name": "Plywood and post",
-"place": "Operating room and evidence",
-"status": "review",
-"pr": "",
-"triangles": [
-898,
-340,
-94,
-30
-],
-"note": "New. Two separate pieces in one file, both lying flat. The sheet has the old model's size and pinkish brown color; new are seven visible layers, one broken corner, two torn spots, small knots and four rusty nails. The post is the one from wood-post-and-cinder-block, because the game uses the same mesh for both: changes to one go to both. The plan's faded stamp on the back is left out, the game shows no print.",
-"rev": "cc3ef80e0b",
-"updated": "2026-12-24T11:02Z",
-"thumb": "pics/13-operating-room-and-evidence/plywood-and-post/latest_front.webp?cc3ef80e0b",
-"proof": [
-{
-"t": "Overview: original beside new, and all four levels",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/sheet-look.webp?c9819728b1",
-"t": ""
-}
-]
-},
-{
-"t": "All close-ups",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/sheet-all.webp?0ea7bd04d2",
-"t": ""
-}
-]
-},
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/original_front.webp?cc3ef80e0b",
-"t": "Original"
-},
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/latest_front.webp?cc3ef80e0b",
-"t": "New"
-}
-]
-},
-{
-"t": "Side, original and new",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/original_side.webp?cc3ef80e0b",
-"t": "Original"
-},
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/latest_side.webp?cc3ef80e0b",
-"t": "New"
-}
-]
-},
-{
-"t": "Top, original and new",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/original_top.webp?cc3ef80e0b",
-"t": "Original"
-},
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/latest_top.webp?cc3ef80e0b",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: corner",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/corner.webp?cc3ef80e0b",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: layers",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/layers.webp?cc3ef80e0b",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: torn",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/torn.webp?cc3ef80e0b",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: grain",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/grain.webp?cc3ef80e0b",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: rot",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/rot.webp?cc3ef80e0b",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/latest_front.webp?cc3ef80e0b",
-"t": "Level 0"
-},
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod1_front.webp?cc3ef80e0b",
-"t": "Level 1"
-},
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod2_front.webp?cc3ef80e0b",
-"t": "Level 2"
-},
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod3_front.webp?cc3ef80e0b",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire0_front.webp?cc3ef80e0b",
-"t": "Level 0"
-},
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire1_front.webp?cc3ef80e0b",
-"t": "Level 1"
-},
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire2_front.webp?cc3ef80e0b",
-"t": "Level 2"
-},
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire3_front.webp?cc3ef80e0b",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, levels of detail, near to far",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/latest_side.webp?cc3ef80e0b",
-"t": "Level 0"
-},
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod1_side.webp?cc3ef80e0b",
-"t": "Level 1"
-},
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod2_side.webp?cc3ef80e0b",
-"t": "Level 2"
-},
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod3_side.webp?cc3ef80e0b",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, wireframes, near to far",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire0_side.webp?cc3ef80e0b",
-"t": "Level 0"
-},
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire1_side.webp?cc3ef80e0b",
-"t": "Level 1"
-},
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire2_side.webp?cc3ef80e0b",
-"t": "Level 2"
-},
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire3_side.webp?cc3ef80e0b",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Top, levels of detail, near to far",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/latest_top.webp?cc3ef80e0b",
-"t": "Level 0"
-},
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod1_top.webp?cc3ef80e0b",
-"t": "Level 1"
-},
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod2_top.webp?cc3ef80e0b",
-"t": "Level 2"
-},
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod3_top.webp?cc3ef80e0b",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Top, wireframes, near to far",
-"im": [
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire0_top.webp?cc3ef80e0b",
-"t": "Level 0"
-},
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire1_top.webp?cc3ef80e0b",
-"t": "Level 1"
-},
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire2_top.webp?cc3ef80e0b",
-"t": "Level 2"
-},
-{
-"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire3_top.webp?cc3ef80e0b",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Plywood and post",
-"page": "https://commons.wikimedia.org/wiki/File:Birch_plywood.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Birch_plywood.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Birch_plywood.jpg"
-}
-]
-},
-{
-"t": "Plywood and post",
-"page": "https://commons.wikimedia.org/wiki/File:Dodge_Grand_Caravan_(RT)_with_4x8_foot_plywood_inside.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Dodge_Grand_Caravan_%28RT%29_with_4x8_foot_plywood_inside.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Dodge_Grand_Caravan_%28RT%29_with_4x8_foot_plywood_inside.jpg"
-}
-]
-}
-]
-},
-{
 "what": "13-operating-room-and-evidence/weapon-crate",
 "name": "Weapon crate",
 "place": "Operating room and evidence",
@@ -7741,7 +5776,7 @@ window.MODELS=[
 950,
 462
 ],
-"note": "New. Outline, ribs, flutes, end panels, colors and lettering follow the game's crate. Latches and black handles are added; the game's crate has none, so say so if you want them gone.",
+"note": "Your feedback: checked, and the crate is never opened as far as the game's files show. It is one closed piece, stands once in the evidence room, and has no separate lid (the gun case next to it does have one). So it stays as it is, with the latches. Approve it if that is fine.",
 "rev": "c4ecd6b163",
 "updated": "2026-12-24T06:26Z",
 "thumb": "pics/13-operating-room-and-evidence/weapon-crate/latest_front.webp?c4ecd6b163",
@@ -8040,275 +6075,6 @@ window.MODELS=[
 "t": "Crate",
 "page": "https://thunderheadoutfitters.com/hardigg-transit-case-19/",
 "msg": "This photo is only on its own website and cannot be shown here."
-}
-]
-},
-{
-"what": "14-docks/boat-winch",
-"name": "Boat winch",
-"place": "Docks",
-"status": "review",
-"pr": "",
-"triangles": [
-10912,
-3852,
-404,
-196
-],
-"note": "New. Plates, foot angles, wedges and drum have the size of the game's model, and the steel follows its picture: grey at the top, brown under the bearing block, small orange chips. What was only painted there is real now: the panel edge, the bearing block with the shaft end, the slots in the feet, and the 18 turns of thick wire rope as one spiral. Rivets are added. The plan suggested a cast name on the plates; left out, since the game's model has none.",
-"rev": "b66e4002cf",
-"updated": "2026-12-24T09:39Z",
-"thumb": "pics/14-docks/boat-winch/latest_front.webp?b66e4002cf",
-"proof": [
-{
-"t": "Overview: original beside new, and all four levels",
-"im": [
-{
-"u": "pics/14-docks/boat-winch/sheet-look.webp?15ad31862d",
-"t": ""
-}
-]
-},
-{
-"t": "All close-ups",
-"im": [
-{
-"u": "pics/14-docks/boat-winch/sheet-all.webp?81d4b8d533",
-"t": ""
-}
-]
-},
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/14-docks/boat-winch/original_front.webp?b66e4002cf",
-"t": "Original"
-},
-{
-"u": "pics/14-docks/boat-winch/latest_front.webp?b66e4002cf",
-"t": "New"
-}
-]
-},
-{
-"t": "Side, original and new",
-"im": [
-{
-"u": "pics/14-docks/boat-winch/original_side.webp?b66e4002cf",
-"t": "Original"
-},
-{
-"u": "pics/14-docks/boat-winch/latest_side.webp?b66e4002cf",
-"t": "New"
-}
-]
-},
-{
-"t": "Top, original and new",
-"im": [
-{
-"u": "pics/14-docks/boat-winch/original_top.webp?b66e4002cf",
-"t": "Original"
-},
-{
-"u": "pics/14-docks/boat-winch/latest_top.webp?b66e4002cf",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: rope",
-"im": [
-{
-"u": "pics/14-docks/boat-winch/rope.webp?b66e4002cf",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: flange",
-"im": [
-{
-"u": "pics/14-docks/boat-winch/flange.webp?b66e4002cf",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: hub",
-"im": [
-{
-"u": "pics/14-docks/boat-winch/hub.webp?b66e4002cf",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: foot",
-"im": [
-{
-"u": "pics/14-docks/boat-winch/foot.webp?b66e4002cf",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: plate",
-"im": [
-{
-"u": "pics/14-docks/boat-winch/plate.webp?b66e4002cf",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/14-docks/boat-winch/latest_front.webp?b66e4002cf",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/boat-winch/lod1_front.webp?b66e4002cf",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/boat-winch/lod2_front.webp?b66e4002cf",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/boat-winch/lod3_front.webp?b66e4002cf",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/14-docks/boat-winch/wire0_front.webp?b66e4002cf",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/boat-winch/wire1_front.webp?b66e4002cf",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/boat-winch/wire2_front.webp?b66e4002cf",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/boat-winch/wire3_front.webp?b66e4002cf",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, levels of detail, near to far",
-"im": [
-{
-"u": "pics/14-docks/boat-winch/latest_side.webp?b66e4002cf",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/boat-winch/lod1_side.webp?b66e4002cf",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/boat-winch/lod2_side.webp?b66e4002cf",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/boat-winch/lod3_side.webp?b66e4002cf",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, wireframes, near to far",
-"im": [
-{
-"u": "pics/14-docks/boat-winch/wire0_side.webp?b66e4002cf",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/boat-winch/wire1_side.webp?b66e4002cf",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/boat-winch/wire2_side.webp?b66e4002cf",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/boat-winch/wire3_side.webp?b66e4002cf",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Top, levels of detail, near to far",
-"im": [
-{
-"u": "pics/14-docks/boat-winch/latest_top.webp?b66e4002cf",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/boat-winch/lod1_top.webp?b66e4002cf",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/boat-winch/lod2_top.webp?b66e4002cf",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/boat-winch/lod3_top.webp?b66e4002cf",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Top, wireframes, near to far",
-"im": [
-{
-"u": "pics/14-docks/boat-winch/wire0_top.webp?b66e4002cf",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/boat-winch/wire1_top.webp?b66e4002cf",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/boat-winch/wire2_top.webp?b66e4002cf",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/boat-winch/wire3_top.webp?b66e4002cf",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Boat winch",
-"page": "https://commons.wikimedia.org/wiki/File:Baggerwerkzaamheden_op_de_Langwarder_Wielen_(in_2018)_68.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Baggerwerkzaamheden_op_de_Langwarder_Wielen_%28in_2018%29_68.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Baggerwerkzaamheden_op_de_Langwarder_Wielen_%28in_2018%29_68.jpg"
-}
-]
-},
-{
-"t": "Boat winch",
-"page": "https://commons.wikimedia.org/wiki/File:Bad_Bentheim_-_Romberg_-_Bornhalmsche_Kuhle_05_ies.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bad_Bentheim_-_Romberg_-_Bornhalmsche_Kuhle_05_ies.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bad_Bentheim_-_Romberg_-_Bornhalmsche_Kuhle_05_ies.jpg"
-}
-]
 }
 ]
 },
@@ -9647,654 +7413,6 @@ window.MODELS=[
 ]
 },
 {
-"what": "14-docks/propane-shelf",
-"name": "Propane shelf",
-"place": "Docks",
-"status": "review",
-"pr": "",
-"triangles": [
-16316,
-5300,
-2252,
-900
-],
-"note": "New. Rack, decks, dividers and the place of all eight bottles follow the game's model, in its colors and with about its amount of rust. The FLAMMABLE 3 sign is on the game's bottles too. Added from photos: foot rings, weld line, round shoulders, a cut down valve. New: small wood wedges, so the lying bottles do not roll. Two painted bottles serve all eight, each turned another way.",
-"rev": "a1e458e100",
-"updated": "2026-12-24T08:11Z",
-"thumb": "pics/14-docks/propane-shelf/latest_front.webp?a1e458e100",
-"proof": [
-{
-"t": "Overview: original beside new, and all four levels",
-"im": [
-{
-"u": "pics/14-docks/propane-shelf/sheet-look.webp?da9eaab01a",
-"t": ""
-}
-]
-},
-{
-"t": "All close-ups",
-"im": [
-{
-"u": "pics/14-docks/propane-shelf/sheet-all.webp?34e02ae726",
-"t": ""
-}
-]
-},
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/14-docks/propane-shelf/original_front.webp?a1e458e100",
-"t": "Original"
-},
-{
-"u": "pics/14-docks/propane-shelf/latest_front.webp?a1e458e100",
-"t": "New"
-}
-]
-},
-{
-"t": "Back, original and new",
-"im": [
-{
-"u": "pics/14-docks/propane-shelf/original_back.webp?a1e458e100",
-"t": "Original"
-},
-{
-"u": "pics/14-docks/propane-shelf/latest_back.webp?a1e458e100",
-"t": "New"
-}
-]
-},
-{
-"t": "Side, original and new",
-"im": [
-{
-"u": "pics/14-docks/propane-shelf/original_side.webp?a1e458e100",
-"t": "Original"
-},
-{
-"u": "pics/14-docks/propane-shelf/latest_side.webp?a1e458e100",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: bottle",
-"im": [
-{
-"u": "pics/14-docks/propane-shelf/bottle.webp?a1e458e100",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: lying",
-"im": [
-{
-"u": "pics/14-docks/propane-shelf/lying.webp?a1e458e100",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: sign",
-"im": [
-{
-"u": "pics/14-docks/propane-shelf/sign.webp?a1e458e100",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: valve",
-"im": [
-{
-"u": "pics/14-docks/propane-shelf/valve.webp?a1e458e100",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: foot",
-"im": [
-{
-"u": "pics/14-docks/propane-shelf/foot.webp?a1e458e100",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/14-docks/propane-shelf/latest_front.webp?a1e458e100",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/propane-shelf/lod1_front.webp?a1e458e100",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/propane-shelf/lod2_front.webp?a1e458e100",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/propane-shelf/lod3_front.webp?a1e458e100",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/14-docks/propane-shelf/wire0_front.webp?a1e458e100",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/propane-shelf/wire1_front.webp?a1e458e100",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/propane-shelf/wire2_front.webp?a1e458e100",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/propane-shelf/wire3_front.webp?a1e458e100",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Back, levels of detail, near to far",
-"im": [
-{
-"u": "pics/14-docks/propane-shelf/latest_back.webp?a1e458e100",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/propane-shelf/lod1_back.webp?a1e458e100",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/propane-shelf/lod2_back.webp?a1e458e100",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/propane-shelf/lod3_back.webp?a1e458e100",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Back, wireframes, near to far",
-"im": [
-{
-"u": "pics/14-docks/propane-shelf/wire0_back.webp?a1e458e100",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/propane-shelf/wire1_back.webp?a1e458e100",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/propane-shelf/wire2_back.webp?a1e458e100",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/propane-shelf/wire3_back.webp?a1e458e100",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, levels of detail, near to far",
-"im": [
-{
-"u": "pics/14-docks/propane-shelf/latest_side.webp?a1e458e100",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/propane-shelf/lod1_side.webp?a1e458e100",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/propane-shelf/lod2_side.webp?a1e458e100",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/propane-shelf/lod3_side.webp?a1e458e100",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, wireframes, near to far",
-"im": [
-{
-"u": "pics/14-docks/propane-shelf/wire0_side.webp?a1e458e100",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/propane-shelf/wire1_side.webp?a1e458e100",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/propane-shelf/wire2_side.webp?a1e458e100",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/propane-shelf/wire3_side.webp?a1e458e100",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Propane shelf",
-"page": "https://commons.wikimedia.org/wiki/File:Copped_Hall_walled_Kitchen_Garden,_plant_pot_rack,_Epping,_Essex,_England.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Copped_Hall_walled_Kitchen_Garden%2C_plant_pot_rack%2C_Epping%2C_Essex%2C_England.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Copped_Hall_walled_Kitchen_Garden%2C_plant_pot_rack%2C_Epping%2C_Essex%2C_England.jpg"
-}
-]
-},
-{
-"t": "Propane shelf",
-"page": "https://earth911.com/how-to-recycle/recycling-mystery-propane-tanks/",
-"msg": "This photo is only on its own website and cannot be shown here."
-},
-{
-"t": "Propane shelf",
-"page": "https://earth911.com/how-to-recycle/recycling-mystery-propane-tanks/",
-"msg": "This photo is only on its own website and cannot be shown here."
-},
-{
-"t": "Propane shelf",
-"page": "https://commons.wikimedia.org/wiki/File:Garden_paraphernalia_at_Copped_Hall_kitchen_walled_garden,_Essex,_England_1.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Garden_paraphernalia_at_Copped_Hall_kitchen_walled_garden%2C_Essex%2C_England_1.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Garden_paraphernalia_at_Copped_Hall_kitchen_walled_garden%2C_Essex%2C_England_1.jpg"
-}
-]
-},
-{
-"t": "Propane shelf",
-"page": "https://www.propane101.com/images/DamagedPropaneCylinders/propanecylinderpitting.html",
-"msg": "This photo is only on its own website and cannot be shown here."
-},
-{
-"t": "Propane shelf",
-"page": "https://www.propane101.com/images/DamagedPropaneCylinders/propanecylinderpitting.html",
-"msg": "This photo is only on its own website and cannot be shown here."
-},
-{
-"t": "Propane shelf",
-"page": "https://www.agrisupply.com/100lb-lp-propane-cylinder/p/37095A",
-"msg": "This photo is only on its own website and cannot be shown here."
-},
-{
-"t": "Propane shelf",
-"page": "https://www.agrisupply.com/100lb-lp-propane-cylinder/p/37095A",
-"msg": "This photo is only on its own website and cannot be shown here."
-},
-{
-"t": "Propane shelf",
-"page": "https://commons.wikimedia.org/wiki/File:Propane_tank_20lb.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Propane_tank_20lb.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Propane_tank_20lb.jpg"
-}
-]
-},
-{
-"t": "Propane shelf",
-"page": "https://commons.wikimedia.org/wiki/File:Propane_cylinder_valve_001.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Propane_cylinder_valve_001.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Propane_cylinder_valve_001.jpg"
-}
-]
-}
-]
-},
-{
-"what": "14-docks/rusty-dumpster",
-"name": "Rusty dumpster",
-"place": "Docks",
-"status": "review",
-"pr": "",
-"triangles": [
-2472,
-894,
-402,
-352
-],
-"note": "New. Box, slope, lids and fork pockets follow the game's dumpster. Added from photos: pressed lines in the walls, ribs in the lids, grips, skids and a drain plug. No lettering, because the game's has none and three of them stand together. The game keeps the lids as separate objects; ours are separate parts, ready to split.",
-"rev": "7668617a71",
-"updated": "2026-12-24T06:59Z",
-"thumb": "pics/14-docks/rusty-dumpster/latest_front.webp?7668617a71",
-"proof": [
-{
-"t": "Overview: original beside new, and all four levels",
-"im": [
-{
-"u": "pics/14-docks/rusty-dumpster/sheet-look.webp?84437a50f5",
-"t": ""
-}
-]
-},
-{
-"t": "All close-ups",
-"im": [
-{
-"u": "pics/14-docks/rusty-dumpster/sheet-all.webp?a1c18daeef",
-"t": ""
-}
-]
-},
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/14-docks/rusty-dumpster/original_front.webp?7668617a71",
-"t": "Original"
-},
-{
-"u": "pics/14-docks/rusty-dumpster/latest_front.webp?7668617a71",
-"t": "New"
-}
-]
-},
-{
-"t": "Back, original and new",
-"im": [
-{
-"u": "pics/14-docks/rusty-dumpster/original_back.webp?7668617a71",
-"t": "Original"
-},
-{
-"u": "pics/14-docks/rusty-dumpster/latest_back.webp?7668617a71",
-"t": "New"
-}
-]
-},
-{
-"t": "Side, original and new",
-"im": [
-{
-"u": "pics/14-docks/rusty-dumpster/original_side.webp?7668617a71",
-"t": "Original"
-},
-{
-"u": "pics/14-docks/rusty-dumpster/latest_side.webp?7668617a71",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: pocket",
-"im": [
-{
-"u": "pics/14-docks/rusty-dumpster/pocket.webp?7668617a71",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: hinge",
-"im": [
-{
-"u": "pics/14-docks/rusty-dumpster/hinge.webp?7668617a71",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: rim",
-"im": [
-{
-"u": "pics/14-docks/rusty-dumpster/rim.webp?7668617a71",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: corner",
-"im": [
-{
-"u": "pics/14-docks/rusty-dumpster/corner.webp?7668617a71",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: drain",
-"im": [
-{
-"u": "pics/14-docks/rusty-dumpster/drain.webp?7668617a71",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/14-docks/rusty-dumpster/latest_front.webp?7668617a71",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/rusty-dumpster/lod1_front.webp?7668617a71",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/rusty-dumpster/lod2_front.webp?7668617a71",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/rusty-dumpster/lod3_front.webp?7668617a71",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/14-docks/rusty-dumpster/wire0_front.webp?7668617a71",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/rusty-dumpster/wire1_front.webp?7668617a71",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/rusty-dumpster/wire2_front.webp?7668617a71",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/rusty-dumpster/wire3_front.webp?7668617a71",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Back, levels of detail, near to far",
-"im": [
-{
-"u": "pics/14-docks/rusty-dumpster/latest_back.webp?7668617a71",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/rusty-dumpster/lod1_back.webp?7668617a71",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/rusty-dumpster/lod2_back.webp?7668617a71",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/rusty-dumpster/lod3_back.webp?7668617a71",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Back, wireframes, near to far",
-"im": [
-{
-"u": "pics/14-docks/rusty-dumpster/wire0_back.webp?7668617a71",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/rusty-dumpster/wire1_back.webp?7668617a71",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/rusty-dumpster/wire2_back.webp?7668617a71",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/rusty-dumpster/wire3_back.webp?7668617a71",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, levels of detail, near to far",
-"im": [
-{
-"u": "pics/14-docks/rusty-dumpster/latest_side.webp?7668617a71",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/rusty-dumpster/lod1_side.webp?7668617a71",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/rusty-dumpster/lod2_side.webp?7668617a71",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/rusty-dumpster/lod3_side.webp?7668617a71",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, wireframes, near to far",
-"im": [
-{
-"u": "pics/14-docks/rusty-dumpster/wire0_side.webp?7668617a71",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/rusty-dumpster/wire1_side.webp?7668617a71",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/rusty-dumpster/wire2_side.webp?7668617a71",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/rusty-dumpster/wire3_side.webp?7668617a71",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Rusty dumpster",
-"page": "https://commons.wikimedia.org/wiki/File:20261022_-_2_dumpsters_at_Lackland_AFB.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/20261022_-_2_dumpsters_at_Lackland_AFB.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/20261022_-_2_dumpsters_at_Lackland_AFB.jpg"
-}
-]
-},
-{
-"t": "Rusty dumpster",
-"page": "https://commons.wikimedia.org/wiki/File:2008-07-04_NCSSM_dumpsters.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2008-07-04_NCSSM_dumpsters.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2008-07-04_NCSSM_dumpsters.jpg"
-}
-]
-},
-{
-"t": "Rusty dumpster",
-"page": "https://commons.wikimedia.org/wiki/File:Blue_dumpster_in_the_alley_behind_Capitol_Hill_Presbyterian_Church_1.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_dumpster_in_the_alley_behind_Capitol_Hill_Presbyterian_Church_1.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_dumpster_in_the_alley_behind_Capitol_Hill_Presbyterian_Church_1.jpg"
-}
-]
-},
-{
-"t": "Rusty dumpster",
-"page": "https://commons.wikimedia.org/wiki/File:Bright_green_dumpster,_Jefferson_City.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bright_green_dumpster%2C_Jefferson_City.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bright_green_dumpster%2C_Jefferson_City.jpg"
-}
-]
-},
-{
-"t": "Rusty dumpster",
-"page": "https://commons.wikimedia.org/wiki/File:Blue_dumpster.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_dumpster.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_dumpster.jpg"
-}
-]
-},
-{
-"t": "Rusty dumpster",
-"page": "https://commons.wikimedia.org/wiki/File:Big_red_dumpster_behind_Steve%27s_Auto_Body.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Big_red_dumpster_behind_Steve%27s_Auto_Body.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Big_red_dumpster_behind_Steve%27s_Auto_Body.jpg"
-}
-]
-},
-{
-"t": "Rusty dumpster",
-"page": "https://commons.wikimedia.org/wiki/File:Deer_Carcass_Waste_Dumpster_-_Wisconsin_Department_of_Natural_Resources_(52846784750).jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Deer_Carcass_Waste_Dumpster_-_Wisconsin_Department_of_Natural_Resources_%2852846784750%29.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Deer_Carcass_Waste_Dumpster_-_Wisconsin_Department_of_Natural_Resources_%2852846784750%29.jpg"
-}
-]
-},
-{
-"t": "Rusty dumpster",
-"page": "https://commons.wikimedia.org/wiki/File:American_Education_in_Dumpster.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/American_Education_in_Dumpster.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/American_Education_in_Dumpster.jpg"
-}
-]
-}
-]
-},
-{
 "what": "14-docks/small-boat",
 "name": "Small boat",
 "place": "Docks",
@@ -10846,275 +7964,6 @@ window.MODELS=[
 ]
 },
 {
-"what": "14-docks/traffic-signal",
-"name": "Traffic signal",
-"place": "Docks",
-"status": "review",
-"pr": "",
-"triangles": [
-832,
-392,
-128,
-100
-],
-"note": "New. The list calls it a traffic signal, but the game's model is a yellow bend sign. Plate outline, chevron, post size and colors follow the old model. New: a thin metal plate instead of a thick board, an open channel post, two bolts with nuts, and one lower corner bent forward a little. The round holes in the post are painted, as in the game. The plan's date stamp on the back is left out.",
-"rev": "e31d2d0eab",
-"updated": "2026-12-24T11:58Z",
-"thumb": "pics/14-docks/traffic-signal/latest_front.webp?e31d2d0eab",
-"proof": [
-{
-"t": "Overview: original beside new, and all four levels",
-"im": [
-{
-"u": "pics/14-docks/traffic-signal/sheet-look.webp?dcfe73e274",
-"t": ""
-}
-]
-},
-{
-"t": "All close-ups",
-"im": [
-{
-"u": "pics/14-docks/traffic-signal/sheet-all.webp?d5da3dd2bf",
-"t": ""
-}
-]
-},
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/14-docks/traffic-signal/original_front.webp?e31d2d0eab",
-"t": "Original"
-},
-{
-"u": "pics/14-docks/traffic-signal/latest_front.webp?e31d2d0eab",
-"t": "New"
-}
-]
-},
-{
-"t": "Side, original and new",
-"im": [
-{
-"u": "pics/14-docks/traffic-signal/original_side.webp?e31d2d0eab",
-"t": "Original"
-},
-{
-"u": "pics/14-docks/traffic-signal/latest_side.webp?e31d2d0eab",
-"t": "New"
-}
-]
-},
-{
-"t": "Top, original and new",
-"im": [
-{
-"u": "pics/14-docks/traffic-signal/original_top.webp?e31d2d0eab",
-"t": "Original"
-},
-{
-"u": "pics/14-docks/traffic-signal/latest_top.webp?e31d2d0eab",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: face",
-"im": [
-{
-"u": "pics/14-docks/traffic-signal/face.webp?e31d2d0eab",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: bent",
-"im": [
-{
-"u": "pics/14-docks/traffic-signal/bent.webp?e31d2d0eab",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: bolt",
-"im": [
-{
-"u": "pics/14-docks/traffic-signal/bolt.webp?e31d2d0eab",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: nut",
-"im": [
-{
-"u": "pics/14-docks/traffic-signal/nut.webp?e31d2d0eab",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: holes",
-"im": [
-{
-"u": "pics/14-docks/traffic-signal/holes.webp?e31d2d0eab",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/14-docks/traffic-signal/latest_front.webp?e31d2d0eab",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/traffic-signal/lod1_front.webp?e31d2d0eab",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/traffic-signal/lod2_front.webp?e31d2d0eab",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/traffic-signal/lod3_front.webp?e31d2d0eab",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/14-docks/traffic-signal/wire0_front.webp?e31d2d0eab",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/traffic-signal/wire1_front.webp?e31d2d0eab",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/traffic-signal/wire2_front.webp?e31d2d0eab",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/traffic-signal/wire3_front.webp?e31d2d0eab",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, levels of detail, near to far",
-"im": [
-{
-"u": "pics/14-docks/traffic-signal/latest_side.webp?e31d2d0eab",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/traffic-signal/lod1_side.webp?e31d2d0eab",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/traffic-signal/lod2_side.webp?e31d2d0eab",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/traffic-signal/lod3_side.webp?e31d2d0eab",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, wireframes, near to far",
-"im": [
-{
-"u": "pics/14-docks/traffic-signal/wire0_side.webp?e31d2d0eab",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/traffic-signal/wire1_side.webp?e31d2d0eab",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/traffic-signal/wire2_side.webp?e31d2d0eab",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/traffic-signal/wire3_side.webp?e31d2d0eab",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Top, levels of detail, near to far",
-"im": [
-{
-"u": "pics/14-docks/traffic-signal/latest_top.webp?e31d2d0eab",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/traffic-signal/lod1_top.webp?e31d2d0eab",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/traffic-signal/lod2_top.webp?e31d2d0eab",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/traffic-signal/lod3_top.webp?e31d2d0eab",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Top, wireframes, near to far",
-"im": [
-{
-"u": "pics/14-docks/traffic-signal/wire0_top.webp?e31d2d0eab",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/traffic-signal/wire1_top.webp?e31d2d0eab",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/traffic-signal/wire2_top.webp?e31d2d0eab",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/traffic-signal/wire3_top.webp?e31d2d0eab",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Traffic signal",
-"page": "https://commons.wikimedia.org/wiki/File:2022-07-29_15_40_36_View_south_along_Delaware_State_Route_491_(Hickman_Road)_just_north_of_Delaware_State_Route_92_(Naamans_Road)_in_Claymont,_New_Castle_County,_Delaware.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2022-07-29_15_40_36_View_south_along_Delaware_State_Route_491_%28Hickman_Road%29_just_north_of_Delaware_State_Route_92_%28Naamans_Road%29_in_Claymont%2C_New_Castle_County%2C_Delaware.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2022-07-29_15_40_36_View_south_along_Delaware_State_Route_491_%28Hickman_Road%29_just_north_of_Delaware_State_Route_92_%28Naamans_Road%29_in_Claymont%2C_New_Castle_County%2C_Delaware.jpg"
-}
-]
-},
-{
-"t": "Traffic signal",
-"page": "https://commons.wikimedia.org/wiki/File:Curve_warning_brown_background.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Curve_warning_brown_background.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Curve_warning_brown_background.jpg"
-}
-]
-}
-]
-},
-{
 "what": "14-docks/wood-pallet",
 "name": "Wood pallet",
 "place": "Docks",
@@ -11655,286 +8504,6 @@ window.MODELS=[
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/Garden_chair._Metal_and_wood._Have_a_Seat_in_Oy-Mittelberg%2C_Bavaria%2C_Germany.jpeg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Garden_chair._Metal_and_wood._Have_a_Seat_in_Oy-Mittelberg%2C_Bavaria%2C_Germany.jpeg"
-}
-]
-}
-]
-},
-{
-"what": "15-warden-garden/sod-roll",
-"name": "Sod roll",
-"place": "Warden garden",
-"status": "review",
-"pr": "",
-"triangles": [
-2216,
-264,
-264,
-56
-],
-"note": "New. Same size as the old model, with its brown soil outside and dark green rings on the ends. New: the rings are one real spiral of soil and grass, round instead of nine-sided, with a loose cut end near the ground. The grass is painted, so no blades stick out, and the plan's loose crumbs on the ground are left out.",
-"rev": "1a49d7d3cb",
-"updated": "2026-12-24T12:56Z",
-"thumb": "pics/15-warden-garden/sod-roll/latest_front.webp?1a49d7d3cb",
-"proof": [
-{
-"t": "Overview: original beside new, and all four levels",
-"im": [
-{
-"u": "pics/15-warden-garden/sod-roll/sheet-look.webp?465f2128d7",
-"t": ""
-}
-]
-},
-{
-"t": "All close-ups",
-"im": [
-{
-"u": "pics/15-warden-garden/sod-roll/sheet-all.webp?85ca63153a",
-"t": ""
-}
-]
-},
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/15-warden-garden/sod-roll/original_front.webp?1a49d7d3cb",
-"t": "Original"
-},
-{
-"u": "pics/15-warden-garden/sod-roll/latest_front.webp?1a49d7d3cb",
-"t": "New"
-}
-]
-},
-{
-"t": "Side, original and new",
-"im": [
-{
-"u": "pics/15-warden-garden/sod-roll/original_side.webp?1a49d7d3cb",
-"t": "Original"
-},
-{
-"u": "pics/15-warden-garden/sod-roll/latest_side.webp?1a49d7d3cb",
-"t": "New"
-}
-]
-},
-{
-"t": "Top, original and new",
-"im": [
-{
-"u": "pics/15-warden-garden/sod-roll/original_top.webp?1a49d7d3cb",
-"t": "Original"
-},
-{
-"u": "pics/15-warden-garden/sod-roll/latest_top.webp?1a49d7d3cb",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: end",
-"im": [
-{
-"u": "pics/15-warden-garden/sod-roll/end.webp?1a49d7d3cb",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: spiral",
-"im": [
-{
-"u": "pics/15-warden-garden/sod-roll/spiral.webp?1a49d7d3cb",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: skin",
-"im": [
-{
-"u": "pics/15-warden-garden/sod-roll/skin.webp?1a49d7d3cb",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: cut",
-"im": [
-{
-"u": "pics/15-warden-garden/sod-roll/cut.webp?1a49d7d3cb",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/15-warden-garden/sod-roll/latest_front.webp?1a49d7d3cb",
-"t": "Level 0"
-},
-{
-"u": "pics/15-warden-garden/sod-roll/lod1_front.webp?1a49d7d3cb",
-"t": "Level 1"
-},
-{
-"u": "pics/15-warden-garden/sod-roll/lod2_front.webp?1a49d7d3cb",
-"t": "Level 2"
-},
-{
-"u": "pics/15-warden-garden/sod-roll/lod3_front.webp?1a49d7d3cb",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/15-warden-garden/sod-roll/wire0_front.webp?1a49d7d3cb",
-"t": "Level 0"
-},
-{
-"u": "pics/15-warden-garden/sod-roll/wire1_front.webp?1a49d7d3cb",
-"t": "Level 1"
-},
-{
-"u": "pics/15-warden-garden/sod-roll/wire2_front.webp?1a49d7d3cb",
-"t": "Level 2"
-},
-{
-"u": "pics/15-warden-garden/sod-roll/wire3_front.webp?1a49d7d3cb",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, levels of detail, near to far",
-"im": [
-{
-"u": "pics/15-warden-garden/sod-roll/latest_side.webp?1a49d7d3cb",
-"t": "Level 0"
-},
-{
-"u": "pics/15-warden-garden/sod-roll/lod1_side.webp?1a49d7d3cb",
-"t": "Level 1"
-},
-{
-"u": "pics/15-warden-garden/sod-roll/lod2_side.webp?1a49d7d3cb",
-"t": "Level 2"
-},
-{
-"u": "pics/15-warden-garden/sod-roll/lod3_side.webp?1a49d7d3cb",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, wireframes, near to far",
-"im": [
-{
-"u": "pics/15-warden-garden/sod-roll/wire0_side.webp?1a49d7d3cb",
-"t": "Level 0"
-},
-{
-"u": "pics/15-warden-garden/sod-roll/wire1_side.webp?1a49d7d3cb",
-"t": "Level 1"
-},
-{
-"u": "pics/15-warden-garden/sod-roll/wire2_side.webp?1a49d7d3cb",
-"t": "Level 2"
-},
-{
-"u": "pics/15-warden-garden/sod-roll/wire3_side.webp?1a49d7d3cb",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Top, levels of detail, near to far",
-"im": [
-{
-"u": "pics/15-warden-garden/sod-roll/latest_top.webp?1a49d7d3cb",
-"t": "Level 0"
-},
-{
-"u": "pics/15-warden-garden/sod-roll/lod1_top.webp?1a49d7d3cb",
-"t": "Level 1"
-},
-{
-"u": "pics/15-warden-garden/sod-roll/lod2_top.webp?1a49d7d3cb",
-"t": "Level 2"
-},
-{
-"u": "pics/15-warden-garden/sod-roll/lod3_top.webp?1a49d7d3cb",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Top, wireframes, near to far",
-"im": [
-{
-"u": "pics/15-warden-garden/sod-roll/wire0_top.webp?1a49d7d3cb",
-"t": "Level 0"
-},
-{
-"u": "pics/15-warden-garden/sod-roll/wire1_top.webp?1a49d7d3cb",
-"t": "Level 1"
-},
-{
-"u": "pics/15-warden-garden/sod-roll/wire2_top.webp?1a49d7d3cb",
-"t": "Level 2"
-},
-{
-"u": "pics/15-warden-garden/sod-roll/wire3_top.webp?1a49d7d3cb",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Sod roll",
-"page": "https://commons.wikimedia.org/wiki/File:Sod_-_Arlington,_MA.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Sod_-_Arlington%2C_MA.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Sod_-_Arlington%2C_MA.jpg"
-}
-]
-},
-{
-"t": "Sod roll",
-"page": "https://commons.wikimedia.org/wiki/File:Exeter_Turf_05.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Exeter_Turf_05.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Exeter_Turf_05.jpg"
-}
-]
-},
-{
-"t": "Sod roll",
-"page": "https://commons.wikimedia.org/wiki/File:Tj%C3%B6rnin_in_Reykjav%C3%ADk_with_turf,_1988.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Tj%C3%B6rnin_in_Reykjav%C3%ADk_with_turf%2C_1988.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Tj%C3%B6rnin_in_Reykjav%C3%ADk_with_turf%2C_1988.jpg"
-}
-]
-},
-{
-"t": "Sod roll",
-"page": "https://commons.wikimedia.org/wiki/File:Champa.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Champa.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Champa.jpg"
 }
 ]
 }
@@ -14024,315 +10593,6 @@ window.MODELS=[
 ]
 },
 {
-"what": "16-fences-gates-and-street/utility-pole",
-"name": "Utility pole",
-"place": "Fences gates and street",
-"status": "review",
-"pr": "",
-"triangles": [
-10580,
-4676,
-2184,
-664
-],
-"note": "New. Version C, which stands 20 times along the roads. Same height, arms, colors and places as the old model, and the insulators end at the height of the old pins, because the game's power lines end there. New: a round, slightly tapered trunk with drying cracks, staples and year rings, brown insulators on steel pins, braces and bolts, a half round cable cover on its three concrete blocks, open transformer hangers, a ground wire and gravel in the collar. Number plates and brand marks of the plan are left out, because the pole repeats. Version B, which stands 13 times, is not made yet.",
-"rev": "57070b0408",
-"updated": "2026-12-24T16:55Z",
-"thumb": "pics/16-fences-gates-and-street/utility-pole/latest_front.webp?57070b0408",
-"proof": [
-{
-"t": "Overview: original beside new, and all four levels",
-"im": [
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/sheet-look.webp?e0133417ed",
-"t": ""
-}
-]
-},
-{
-"t": "All close-ups",
-"im": [
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/sheet-all.webp?a9632d5eeb",
-"t": ""
-}
-]
-},
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/original_front.webp?57070b0408",
-"t": "Original"
-},
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/latest_front.webp?57070b0408",
-"t": "New"
-}
-]
-},
-{
-"t": "Side, original and new",
-"im": [
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/original_side.webp?57070b0408",
-"t": "Original"
-},
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/latest_side.webp?57070b0408",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: arms",
-"im": [
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/arms.webp?57070b0408",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: foot",
-"im": [
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/foot.webp?57070b0408",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: insulator",
-"im": [
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/insulator.webp?57070b0408",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: brace",
-"im": [
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/brace.webp?57070b0408",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: hanger",
-"im": [
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/hanger.webp?57070b0408",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/latest_front.webp?57070b0408",
-"t": "Level 0"
-},
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/lod1_front.webp?57070b0408",
-"t": "Level 1"
-},
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/lod2_front.webp?57070b0408",
-"t": "Level 2"
-},
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/lod3_front.webp?57070b0408",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/wire0_front.webp?57070b0408",
-"t": "Level 0"
-},
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/wire1_front.webp?57070b0408",
-"t": "Level 1"
-},
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/wire2_front.webp?57070b0408",
-"t": "Level 2"
-},
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/wire3_front.webp?57070b0408",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, levels of detail, near to far",
-"im": [
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/latest_side.webp?57070b0408",
-"t": "Level 0"
-},
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/lod1_side.webp?57070b0408",
-"t": "Level 1"
-},
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/lod2_side.webp?57070b0408",
-"t": "Level 2"
-},
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/lod3_side.webp?57070b0408",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, wireframes, near to far",
-"im": [
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/wire0_side.webp?57070b0408",
-"t": "Level 0"
-},
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/wire1_side.webp?57070b0408",
-"t": "Level 1"
-},
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/wire2_side.webp?57070b0408",
-"t": "Level 2"
-},
-{
-"u": "pics/16-fences-gates-and-street/utility-pole/wire3_side.webp?57070b0408",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Utility pole",
-"page": "https://commons.wikimedia.org/wiki/File:Utility_pole_1637574.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Utility_pole_1637574.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Utility_pole_1637574.jpg"
-}
-]
-},
-{
-"t": "Utility pole",
-"page": "https://commons.wikimedia.org/wiki/File:Dead-end_pole.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Dead-end_pole.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Dead-end_pole.jpg"
-}
-]
-},
-{
-"t": "Utility pole",
-"page": "https://en.wikipedia.org/wiki/Utility_pole",
-"msg": "This photo is only on its own website and cannot be shown here."
-},
-{
-"t": "Utility pole",
-"page": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
-"msg": "This photo is only on its own website and cannot be shown here."
-},
-{
-"t": "Utility pole",
-"page": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
-"msg": "This photo is only on its own website and cannot be shown here."
-},
-{
-"t": "Utility pole",
-"page": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
-"msg": "This photo is only on its own website and cannot be shown here."
-},
-{
-"t": "Utility pole",
-"page": "https://en.wikipedia.org/wiki/Utility_pole",
-"msg": "This photo is only on its own website and cannot be shown here."
-},
-{
-"t": "Utility pole",
-"page": "https://commons.wikimedia.org/wiki/File:Endmast_Masttrafo.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Endmast_Masttrafo.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Endmast_Masttrafo.jpg"
-}
-]
-},
-{
-"t": "Utility pole",
-"page": "https://en.wikipedia.org/wiki/Utility_pole",
-"msg": "This photo is only on its own website and cannot be shown here."
-},
-{
-"t": "Utility pole",
-"page": "https://commons.wikimedia.org/wiki/File:Pole-and-Nails-4756.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Pole-and-Nails-4756.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Pole-and-Nails-4756.jpg"
-}
-]
-},
-{
-"t": "Utility pole",
-"page": "https://en.wikipedia.org/wiki/Utility_pole",
-"msg": "This photo is only on its own website and cannot be shown here."
-},
-{
-"t": "Utility pole",
-"page": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
-"msg": "This photo is only on its own website and cannot be shown here."
-},
-{
-"t": "Utility pole",
-"page": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
-"msg": "This photo is only on its own website and cannot be shown here."
-},
-{
-"t": "Utility pole",
-"page": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
-"msg": "This photo is only on its own website and cannot be shown here."
-},
-{
-"t": "Utility pole",
-"page": "https://www.tpub.com/ceb/40.htm",
-"msg": "This photo is only on its own website and cannot be shown here."
-},
-{
-"t": "Utility pole",
-"page": "https://en.wikipedia.org/wiki/Utility_pole",
-"msg": "This photo is only on its own website and cannot be shown here."
-},
-{
-"t": "Pole transformer",
-"page": "https://maddox.com/products-and-services/polemount",
-"msg": "This photo is only on its own website and cannot be shown here."
-},
-{
-"t": "Pole transformer",
-"page": "https://maddox.com/products-and-services/polemount",
-"msg": "This photo is only on its own website and cannot be shown here."
-},
-{
-"t": "Street lamp post",
-"page": "https://www.ledlightingsupply.com/blog/the-complete-guide-to-light-pole-maintenance",
-"msg": "This photo is only on its own website and cannot be shown here."
-}
-]
-},
-{
 "what": "18-coal-tunnel/steel-exterior-door",
 "name": "Steel exterior door",
 "place": "Coal tunnel",
@@ -14670,365 +10930,6 @@ window.MODELS=[
 ]
 },
 {
-"what": "18-coal-tunnel/train-bumper",
-"name": "Train bumper",
-"place": "Coal tunnel",
-"status": "review",
-"pr": "",
-"triangles": [
-6824,
-1714,
-674,
-400
-],
-"note": "New. Same size, beams, braces, bolt places, two-lipped rubber block, orange yellow paint and SRR stencil as the old model. New: real steel beam sections, hex bolts with washers, foot plates, welds, rounded and worn rubber, rust at edges and beam ends. The plan also asked for ULTOR on the rubber and clamps on a rail; those are left out, because the game's model has neither.",
-"rev": "5f8f4ca8a8",
-"updated": "2026-12-24T15:43Z",
-"thumb": "pics/18-coal-tunnel/train-bumper/latest_front.webp?5f8f4ca8a8",
-"proof": [
-{
-"t": "Overview: original beside new, and all four levels",
-"im": [
-{
-"u": "pics/18-coal-tunnel/train-bumper/sheet-look.webp?87587fddf2",
-"t": ""
-}
-]
-},
-{
-"t": "All close-ups",
-"im": [
-{
-"u": "pics/18-coal-tunnel/train-bumper/sheet-all.webp?cbdb3deec6",
-"t": ""
-}
-]
-},
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/18-coal-tunnel/train-bumper/original_front.webp?5f8f4ca8a8",
-"t": "Original"
-},
-{
-"u": "pics/18-coal-tunnel/train-bumper/latest_front.webp?5f8f4ca8a8",
-"t": "New"
-}
-]
-},
-{
-"t": "Back, original and new",
-"im": [
-{
-"u": "pics/18-coal-tunnel/train-bumper/original_back.webp?5f8f4ca8a8",
-"t": "Original"
-},
-{
-"u": "pics/18-coal-tunnel/train-bumper/latest_back.webp?5f8f4ca8a8",
-"t": "New"
-}
-]
-},
-{
-"t": "Side, original and new",
-"im": [
-{
-"u": "pics/18-coal-tunnel/train-bumper/original_side.webp?5f8f4ca8a8",
-"t": "Original"
-},
-{
-"u": "pics/18-coal-tunnel/train-bumper/latest_side.webp?5f8f4ca8a8",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: head",
-"im": [
-{
-"u": "pics/18-coal-tunnel/train-bumper/head.webp?5f8f4ca8a8",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: pad",
-"im": [
-{
-"u": "pics/18-coal-tunnel/train-bumper/pad.webp?5f8f4ca8a8",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: foot",
-"im": [
-{
-"u": "pics/18-coal-tunnel/train-bumper/foot.webp?5f8f4ca8a8",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: bolts",
-"im": [
-{
-"u": "pics/18-coal-tunnel/train-bumper/bolts.webp?5f8f4ca8a8",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: stencil",
-"im": [
-{
-"u": "pics/18-coal-tunnel/train-bumper/stencil.webp?5f8f4ca8a8",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/18-coal-tunnel/train-bumper/latest_front.webp?5f8f4ca8a8",
-"t": "Level 0"
-},
-{
-"u": "pics/18-coal-tunnel/train-bumper/lod1_front.webp?5f8f4ca8a8",
-"t": "Level 1"
-},
-{
-"u": "pics/18-coal-tunnel/train-bumper/lod2_front.webp?5f8f4ca8a8",
-"t": "Level 2"
-},
-{
-"u": "pics/18-coal-tunnel/train-bumper/lod3_front.webp?5f8f4ca8a8",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/18-coal-tunnel/train-bumper/wire0_front.webp?5f8f4ca8a8",
-"t": "Level 0"
-},
-{
-"u": "pics/18-coal-tunnel/train-bumper/wire1_front.webp?5f8f4ca8a8",
-"t": "Level 1"
-},
-{
-"u": "pics/18-coal-tunnel/train-bumper/wire2_front.webp?5f8f4ca8a8",
-"t": "Level 2"
-},
-{
-"u": "pics/18-coal-tunnel/train-bumper/wire3_front.webp?5f8f4ca8a8",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Back, levels of detail, near to far",
-"im": [
-{
-"u": "pics/18-coal-tunnel/train-bumper/latest_back.webp?5f8f4ca8a8",
-"t": "Level 0"
-},
-{
-"u": "pics/18-coal-tunnel/train-bumper/lod1_back.webp?5f8f4ca8a8",
-"t": "Level 1"
-},
-{
-"u": "pics/18-coal-tunnel/train-bumper/lod2_back.webp?5f8f4ca8a8",
-"t": "Level 2"
-},
-{
-"u": "pics/18-coal-tunnel/train-bumper/lod3_back.webp?5f8f4ca8a8",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Back, wireframes, near to far",
-"im": [
-{
-"u": "pics/18-coal-tunnel/train-bumper/wire0_back.webp?5f8f4ca8a8",
-"t": "Level 0"
-},
-{
-"u": "pics/18-coal-tunnel/train-bumper/wire1_back.webp?5f8f4ca8a8",
-"t": "Level 1"
-},
-{
-"u": "pics/18-coal-tunnel/train-bumper/wire2_back.webp?5f8f4ca8a8",
-"t": "Level 2"
-},
-{
-"u": "pics/18-coal-tunnel/train-bumper/wire3_back.webp?5f8f4ca8a8",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, levels of detail, near to far",
-"im": [
-{
-"u": "pics/18-coal-tunnel/train-bumper/latest_side.webp?5f8f4ca8a8",
-"t": "Level 0"
-},
-{
-"u": "pics/18-coal-tunnel/train-bumper/lod1_side.webp?5f8f4ca8a8",
-"t": "Level 1"
-},
-{
-"u": "pics/18-coal-tunnel/train-bumper/lod2_side.webp?5f8f4ca8a8",
-"t": "Level 2"
-},
-{
-"u": "pics/18-coal-tunnel/train-bumper/lod3_side.webp?5f8f4ca8a8",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, wireframes, near to far",
-"im": [
-{
-"u": "pics/18-coal-tunnel/train-bumper/wire0_side.webp?5f8f4ca8a8",
-"t": "Level 0"
-},
-{
-"u": "pics/18-coal-tunnel/train-bumper/wire1_side.webp?5f8f4ca8a8",
-"t": "Level 1"
-},
-{
-"u": "pics/18-coal-tunnel/train-bumper/wire2_side.webp?5f8f4ca8a8",
-"t": "Level 2"
-},
-{
-"u": "pics/18-coal-tunnel/train-bumper/wire3_side.webp?5f8f4ca8a8",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Train bumper",
-"page": "https://commons.wikimedia.org/wiki/File:Bumper_Block_at_Greenport_-_July_2024.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bumper_Block_at_Greenport_-_July_2024.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bumper_Block_at_Greenport_-_July_2024.jpg"
-}
-]
-},
-{
-"t": "Train bumper",
-"page": "https://commons.wikimedia.org/wiki/File:URBEX_AND_TRAINS_25.10.13_(10479421473).jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/URBEX_AND_TRAINS_25.10.13_%2810479421473%29.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/URBEX_AND_TRAINS_25.10.13_%2810479421473%29.jpg"
-}
-]
-},
-{
-"t": "Train bumper",
-"page": "https://commons.wikimedia.org/wiki/File:At_Greenport,_Long_Island_2018_25.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/At_Greenport%2C_Long_Island_2018_25.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/At_Greenport%2C_Long_Island_2018_25.jpg"
-}
-]
-},
-{
-"t": "Train bumper",
-"page": "https://commons.wikimedia.org/wiki/File:Kraj_krnjeg_kolosjeka_V%C5%BD.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Kraj_krnjeg_kolosjeka_V%C5%BD.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Kraj_krnjeg_kolosjeka_V%C5%BD.jpg"
-}
-]
-},
-{
-"t": "Train bumper",
-"page": "https://commons.wikimedia.org/wiki/File:Buffer_stops_(41557426045).jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Buffer_stops_%2841557426045%29.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Buffer_stops_%2841557426045%29.jpg"
-}
-]
-},
-{
-"t": "Support beams",
-"page": "https://commons.wikimedia.org/wiki/File:I-beam_raw_material_at_WP_Welding_3.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/I-beam_raw_material_at_WP_Welding_3.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/I-beam_raw_material_at_WP_Welding_3.jpg"
-}
-]
-},
-{
-"t": "Train bumper",
-"page": "https://commons.wikimedia.org/wiki/File:23rd_Street_station_3987_02.JPG",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/23rd_Street_station_3987_02.JPG?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/23rd_Street_station_3987_02.JPG"
-}
-]
-},
-{
-"t": "Train bumper",
-"page": "https://commons.wikimedia.org/wiki/File:S%C3%B6gel_-_H%C3%BCmmlinger_Ring_-_Schwertransport-Unfall_33_ies.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%B6gel_-_H%C3%BCmmlinger_Ring_-_Schwertransport-Unfall_33_ies.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%B6gel_-_H%C3%BCmmlinger_Ring_-_Schwertransport-Unfall_33_ies.jpg"
-}
-]
-},
-{
-"t": "Coal pipes",
-"page": "https://commons.wikimedia.org/wiki/File:Simple_Unnoticable_Everyday_Details_(60243064).jpeg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Simple_Unnoticable_Everyday_Details_%2860243064%29.jpeg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Simple_Unnoticable_Everyday_Details_%2860243064%29.jpeg"
-}
-]
-},
-{
-"t": "Tunnel track",
-"page": "https://commons.wikimedia.org/wiki/File:Two_Types_of_Rail_Fastening_Systems.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Two_Types_of_Rail_Fastening_Systems.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Two_Types_of_Rail_Fastening_Systems.jpg"
-}
-]
-},
-{
-"t": "Coal pipes",
-"page": "https://commons.wikimedia.org/wiki/File:2008-06-18_Structural_bolts.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2008-06-18_Structural_bolts.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2008-06-18_Structural_bolts.jpg"
-}
-]
-}
-]
-},
-{
 "what": "18-coal-tunnel/tunnel-gate",
 "name": "Tunnel gate",
 "place": "Coal tunnel",
@@ -15041,9 +10942,9 @@ window.MODELS=[
 298
 ],
 "note": "New. Shape is ready; white patches on the upper bars are being repainted.",
-"rev": "68e8e1d049",
-"updated": "2026-12-24T17:42Z",
-"thumb": "pics/18-coal-tunnel/tunnel-gate/break.webp?68e8e1d049",
+"rev": "62ecdfeddc",
+"updated": "2026-12-24T20:01Z",
+"thumb": "pics/18-coal-tunnel/tunnel-gate/latest_front.webp?62ecdfeddc",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
@@ -15064,10 +10965,49 @@ window.MODELS=[
 ]
 },
 {
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/original_front.webp?62ecdfeddc",
+"t": "Original"
+},
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/latest_front.webp?62ecdfeddc",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/original_back.webp?62ecdfeddc",
+"t": "Original"
+},
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/latest_back.webp?62ecdfeddc",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/original_side.webp?62ecdfeddc",
+"t": "Original"
+},
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/latest_side.webp?62ecdfeddc",
+"t": "New"
+}
+]
+},
+{
 "t": "Close-up: break",
 "im": [
 {
-"u": "pics/18-coal-tunnel/tunnel-gate/break.webp?68e8e1d049",
+"u": "pics/18-coal-tunnel/tunnel-gate/break.webp?62ecdfeddc",
 "t": ""
 }
 ]
@@ -15076,7 +11016,7 @@ window.MODELS=[
 "t": "Close-up: crossing",
 "im": [
 {
-"u": "pics/18-coal-tunnel/tunnel-gate/crossing.webp?68e8e1d049",
+"u": "pics/18-coal-tunnel/tunnel-gate/crossing.webp?62ecdfeddc",
 "t": ""
 }
 ]
@@ -15085,7 +11025,7 @@ window.MODELS=[
 "t": "Close-up: arch",
 "im": [
 {
-"u": "pics/18-coal-tunnel/tunnel-gate/arch.webp?68e8e1d049",
+"u": "pics/18-coal-tunnel/tunnel-gate/arch.webp?62ecdfeddc",
 "t": ""
 }
 ]
@@ -15094,7 +11034,7 @@ window.MODELS=[
 "t": "Close-up: foot",
 "im": [
 {
-"u": "pics/18-coal-tunnel/tunnel-gate/foot.webp?68e8e1d049",
+"u": "pics/18-coal-tunnel/tunnel-gate/foot.webp?62ecdfeddc",
 "t": ""
 }
 ]
@@ -15103,8 +11043,134 @@ window.MODELS=[
 "t": "Close-up: lockend",
 "im": [
 {
-"u": "pics/18-coal-tunnel/tunnel-gate/lockend.webp?68e8e1d049",
+"u": "pics/18-coal-tunnel/tunnel-gate/lockend.webp?62ecdfeddc",
 "t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/latest_front.webp?62ecdfeddc",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/lod1_front.webp?62ecdfeddc",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/lod2_front.webp?62ecdfeddc",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/lod3_front.webp?62ecdfeddc",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/wire0_front.webp?62ecdfeddc",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/wire1_front.webp?62ecdfeddc",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/wire2_front.webp?62ecdfeddc",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/wire3_front.webp?62ecdfeddc",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/latest_back.webp?62ecdfeddc",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/lod1_back.webp?62ecdfeddc",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/lod2_back.webp?62ecdfeddc",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/lod3_back.webp?62ecdfeddc",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/wire0_back.webp?62ecdfeddc",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/wire1_back.webp?62ecdfeddc",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/wire2_back.webp?62ecdfeddc",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/wire3_back.webp?62ecdfeddc",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/latest_side.webp?62ecdfeddc",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/lod1_side.webp?62ecdfeddc",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/lod2_side.webp?62ecdfeddc",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/lod3_side.webp?62ecdfeddc",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/wire0_side.webp?62ecdfeddc",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/wire1_side.webp?62ecdfeddc",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/wire2_side.webp?62ecdfeddc",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/wire3_side.webp?62ecdfeddc",
+"t": "Level 3"
 }
 ]
 }
@@ -15413,305 +11479,6 @@ window.MODELS=[
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%B6gel_-_H%C3%BCmmlinger_Ring_-_Schwertransport-Unfall_33_ies.jpg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%B6gel_-_H%C3%BCmmlinger_Ring_-_Schwertransport-Unfall_33_ies.jpg"
-}
-]
-}
-]
-},
-{
-"what": "19-cell-block-building/door-awning",
-"name": "Door awning",
-"place": "Cell block building",
-"status": "review",
-"pr": "",
-"triangles": [
-5074,
-2756,
-1502,
-440
-],
-"note": "New. The sheet metal hood that hangs over six doors of the cell block. Same width, depth, curve, ribs and lap in the middle as the old model. New: real corrugated sheets with rounded ribs instead of painted ones, screws with lead washers, a folded strip along the wall, rivets, and an open underside with two angle bars and wall bolts, because players mostly see it from below. The old underside was a flat closed plate. Old zinc with darker valleys and thin rust at the edges. Not made: the support struts of the plan, because the old model has none and they would need a wall to hold on to. The doors below belong to the building.",
-"rev": "63848c116a",
-"updated": "2026-12-24T17:42Z",
-"thumb": "pics/19-cell-block-building/door-awning/latest_front.webp?63848c116a",
-"proof": [
-{
-"t": "Overview: original beside new, and all four levels",
-"im": [
-{
-"u": "pics/19-cell-block-building/door-awning/sheet-look.webp?b5daaef12c",
-"t": ""
-}
-]
-},
-{
-"t": "All close-ups",
-"im": [
-{
-"u": "pics/19-cell-block-building/door-awning/sheet-all.webp?c04547e4d1",
-"t": ""
-}
-]
-},
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/19-cell-block-building/door-awning/original_front.webp?63848c116a",
-"t": "Original"
-},
-{
-"u": "pics/19-cell-block-building/door-awning/latest_front.webp?63848c116a",
-"t": "New"
-}
-]
-},
-{
-"t": "Back, original and new",
-"im": [
-{
-"u": "pics/19-cell-block-building/door-awning/original_back.webp?63848c116a",
-"t": "Original"
-},
-{
-"u": "pics/19-cell-block-building/door-awning/latest_back.webp?63848c116a",
-"t": "New"
-}
-]
-},
-{
-"t": "Under, original and new",
-"im": [
-{
-"u": "pics/19-cell-block-building/door-awning/original_under.webp?63848c116a",
-"t": "Original"
-},
-{
-"u": "pics/19-cell-block-building/door-awning/latest_under.webp?63848c116a",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: lap",
-"im": [
-{
-"u": "pics/19-cell-block-building/door-awning/lap.webp?63848c116a",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: corner",
-"im": [
-{
-"u": "pics/19-cell-block-building/door-awning/corner.webp?63848c116a",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: wall",
-"im": [
-{
-"u": "pics/19-cell-block-building/door-awning/wall.webp?63848c116a",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: inside",
-"im": [
-{
-"u": "pics/19-cell-block-building/door-awning/inside.webp?63848c116a",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: screw",
-"im": [
-{
-"u": "pics/19-cell-block-building/door-awning/screw.webp?63848c116a",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/19-cell-block-building/door-awning/latest_front.webp?63848c116a",
-"t": "Level 0"
-},
-{
-"u": "pics/19-cell-block-building/door-awning/lod1_front.webp?63848c116a",
-"t": "Level 1"
-},
-{
-"u": "pics/19-cell-block-building/door-awning/lod2_front.webp?63848c116a",
-"t": "Level 2"
-},
-{
-"u": "pics/19-cell-block-building/door-awning/lod3_front.webp?63848c116a",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/19-cell-block-building/door-awning/wire0_front.webp?63848c116a",
-"t": "Level 0"
-},
-{
-"u": "pics/19-cell-block-building/door-awning/wire1_front.webp?63848c116a",
-"t": "Level 1"
-},
-{
-"u": "pics/19-cell-block-building/door-awning/wire2_front.webp?63848c116a",
-"t": "Level 2"
-},
-{
-"u": "pics/19-cell-block-building/door-awning/wire3_front.webp?63848c116a",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Back, levels of detail, near to far",
-"im": [
-{
-"u": "pics/19-cell-block-building/door-awning/latest_back.webp?63848c116a",
-"t": "Level 0"
-},
-{
-"u": "pics/19-cell-block-building/door-awning/lod1_back.webp?63848c116a",
-"t": "Level 1"
-},
-{
-"u": "pics/19-cell-block-building/door-awning/lod2_back.webp?63848c116a",
-"t": "Level 2"
-},
-{
-"u": "pics/19-cell-block-building/door-awning/lod3_back.webp?63848c116a",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Back, wireframes, near to far",
-"im": [
-{
-"u": "pics/19-cell-block-building/door-awning/wire0_back.webp?63848c116a",
-"t": "Level 0"
-},
-{
-"u": "pics/19-cell-block-building/door-awning/wire1_back.webp?63848c116a",
-"t": "Level 1"
-},
-{
-"u": "pics/19-cell-block-building/door-awning/wire2_back.webp?63848c116a",
-"t": "Level 2"
-},
-{
-"u": "pics/19-cell-block-building/door-awning/wire3_back.webp?63848c116a",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Under, levels of detail, near to far",
-"im": [
-{
-"u": "pics/19-cell-block-building/door-awning/latest_under.webp?63848c116a",
-"t": "Level 0"
-},
-{
-"u": "pics/19-cell-block-building/door-awning/lod1_under.webp?63848c116a",
-"t": "Level 1"
-},
-{
-"u": "pics/19-cell-block-building/door-awning/lod2_under.webp?63848c116a",
-"t": "Level 2"
-},
-{
-"u": "pics/19-cell-block-building/door-awning/lod3_under.webp?63848c116a",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Under, wireframes, near to far",
-"im": [
-{
-"u": "pics/19-cell-block-building/door-awning/wire0_under.webp?63848c116a",
-"t": "Level 0"
-},
-{
-"u": "pics/19-cell-block-building/door-awning/wire1_under.webp?63848c116a",
-"t": "Level 1"
-},
-{
-"u": "pics/19-cell-block-building/door-awning/wire2_under.webp?63848c116a",
-"t": "Level 2"
-},
-{
-"u": "pics/19-cell-block-building/door-awning/wire3_under.webp?63848c116a",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Door awning",
-"page": "https://commons.wikimedia.org/wiki/File:Kaltes_Blech_(87615833).jpeg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaltes_Blech_%2887615833%29.jpeg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaltes_Blech_%2887615833%29.jpeg"
-}
-]
-},
-{
-"t": "Door awning",
-"page": "https://commons.wikimedia.org/wiki/File:Amager_koblingsstation_hans_chr._hansen_7.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Amager_koblingsstation_hans_chr._hansen_7.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Amager_koblingsstation_hans_chr._hansen_7.jpg"
-}
-]
-},
-{
-"t": "Door awning",
-"page": "https://commons.wikimedia.org/wiki/File:Corrugated_iron_(AM_2016.25.1-11).jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Corrugated_iron_%28AM_2016.25.1-11%29.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Corrugated_iron_%28AM_2016.25.1-11%29.jpg"
-}
-]
-},
-{
-"t": "Door awning",
-"page": "https://commons.wikimedia.org/wiki/File:Corrugated_iron_(AM_2016.25.1-3).jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Corrugated_iron_%28AM_2016.25.1-3%29.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Corrugated_iron_%28AM_2016.25.1-3%29.jpg"
-}
-]
-},
-{
-"t": "Door awning",
-"page": "https://commons.wikimedia.org/wiki/File:Corrugated_rusty_roof_1.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Corrugated_rusty_roof_1.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Corrugated_rusty_roof_1.jpg"
 }
 ]
 }
@@ -21229,18 +16996,4679 @@ window.MODELS=[
 ]
 },
 {
+"what": "9-security-and-visitors/prison-bar-stool",
+"name": "Prison bar stool",
+"place": "Security and visitors",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/68",
+"triangles": [
+1988,
+636,
+276,
+244
+],
+"note": "",
+"rev": "9059d17329",
+"updated": "2026-12-24T05:21Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/9-security-and-visitors/prison-bar-stool/sheet-look.webp?b9eb2b2a3c",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/9-security-and-visitors/prison-bar-stool/sheet-all.webp?0c219be8e7",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: seat",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/seat.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/wire3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Prison bar stool",
+"page": "https://commons.wikimedia.org/wiki/File:Eliel_saarinen,_sedia,_helsinki_1907-08_ca.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Eliel_saarinen%2C_sedia%2C_helsinki_1907-08_ca.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Eliel_saarinen%2C_sedia%2C_helsinki_1907-08_ca.JPG"
+}
+]
+},
+{
+"t": "Prison bar stool",
+"page": "https://commons.wikimedia.org/wiki/File:French_Colonial_Side_Chair_with_Leather_Seat.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/French_Colonial_Side_Chair_with_Leather_Seat.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/French_Colonial_Side_Chair_with_Leather_Seat.jpg"
+}
+]
+},
+{
+"t": "Prison bar stool",
+"page": "https://commons.wikimedia.org/wiki/File:Blank_gelakte_beukenhouten_kleuterstoel_met_armleuningen_en_golfpatroon_in_de_rugleuning,_objectnr_8112.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Blank_gelakte_beukenhouten_kleuterstoel_met_armleuningen_en_golfpatroon_in_de_rugleuning%2C_objectnr_8112.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Blank_gelakte_beukenhouten_kleuterstoel_met_armleuningen_en_golfpatroon_in_de_rugleuning%2C_objectnr_8112.JPG"
+}
+]
+},
+{
+"t": "Prison bar stool",
+"page": "https://commons.wikimedia.org/wiki/File:Saint_Peter_church_in_Laurac_(11).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint_Peter_church_in_Laurac_%2811%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint_Peter_church_in_Laurac_%2811%29.jpg"
+}
+]
+},
+{
+"t": "Prison bar stool",
+"page": "https://commons.wikimedia.org/wiki/File:Side_Chair_(France),_possibly_ca._1650_(CH_18205159).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Side_Chair_%28France%29%2C_possibly_ca._1650_%28CH_18205159%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Side_Chair_%28France%29%2C_possibly_ca._1650_%28CH_18205159%29.jpg"
+}
+]
+}
+]
+},
+{
+"what": "10-prison-services/exhaust-fan",
+"name": "Exhaust fan",
+"place": "Prison services",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/130",
+"triangles": [
+7734,
+2034,
+866,
+462
+],
+"note": "",
+"rev": "f03685e2b3",
+"updated": "2026-12-24T17:07Z",
+"thumb": "pics/10-prison-services/exhaust-fan/latest_front.webp?f03685e2b3",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/sheet-look.webp?317eef66cf",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/sheet-all.webp?c1bd5a6203",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/original_front.webp?f03685e2b3",
+"t": "Original"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/latest_front.webp?f03685e2b3",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/original_back.webp?f03685e2b3",
+"t": "Original"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/latest_back.webp?f03685e2b3",
+"t": "New"
+}
+]
+},
+{
+"t": "Under, original and new",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/original_under.webp?f03685e2b3",
+"t": "Original"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/latest_under.webp?f03685e2b3",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: motor",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/motor.webp?f03685e2b3",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: motorlow",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/motorlow.webp?f03685e2b3",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: iron",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/iron.webp?f03685e2b3",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: tip",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/tip.webp?f03685e2b3",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: canopy",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/canopy.webp?f03685e2b3",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/latest_front.webp?f03685e2b3",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/lod1_front.webp?f03685e2b3",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/lod2_front.webp?f03685e2b3",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/lod3_front.webp?f03685e2b3",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/wire0_front.webp?f03685e2b3",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/wire1_front.webp?f03685e2b3",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/wire2_front.webp?f03685e2b3",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/wire3_front.webp?f03685e2b3",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/latest_back.webp?f03685e2b3",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/lod1_back.webp?f03685e2b3",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/lod2_back.webp?f03685e2b3",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/lod3_back.webp?f03685e2b3",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/wire0_back.webp?f03685e2b3",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/wire1_back.webp?f03685e2b3",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/wire2_back.webp?f03685e2b3",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/wire3_back.webp?f03685e2b3",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, levels of detail, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/latest_under.webp?f03685e2b3",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/lod1_under.webp?f03685e2b3",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/lod2_under.webp?f03685e2b3",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/lod3_under.webp?f03685e2b3",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, wireframes, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/wire0_under.webp?f03685e2b3",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/wire1_under.webp?f03685e2b3",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/wire2_under.webp?f03685e2b3",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/wire3_under.webp?f03685e2b3",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Exhaust fan",
+"page": "https://commons.wikimedia.org/wiki/File:Ceiling_in_old_disused_mechanical_workshop.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceiling_in_old_disused_mechanical_workshop.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceiling_in_old_disused_mechanical_workshop.jpg"
+}
+]
+},
+{
+"t": "Exhaust fan",
+"page": "https://commons.wikimedia.org/wiki/File:A_picture_from_China_every_day_133.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/A_picture_from_China_every_day_133.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/A_picture_from_China_every_day_133.jpg"
+}
+]
+},
+{
+"t": "Exhaust fan",
+"page": "https://commons.wikimedia.org/wiki/File:A_ceiling_fan;.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/A_ceiling_fan%3B.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/A_ceiling_fan%3B.jpg"
+}
+]
+},
+{
+"t": "Exhaust fan",
+"page": "https://commons.wikimedia.org/wiki/File:Fan_2024.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Fan_2024.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Fan_2024.jpg"
+}
+]
+},
+{
+"t": "Exhaust fan",
+"page": "https://commons.wikimedia.org/wiki/File:Ceiling_Fan.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceiling_Fan.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceiling_Fan.jpg"
+}
+]
+},
+{
+"t": "Exhaust fan",
+"page": "https://commons.wikimedia.org/wiki/File:Ceiling_fan_in_india_(1962).JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceiling_fan_in_india_%281962%29.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceiling_fan_in_india_%281962%29.JPG"
+}
+]
+}
+]
+},
+{
+"what": "11-yard/hockey-stick-and-puck",
+"name": "Hockey stick and puck",
+"place": "Yard",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/137",
+"triangles": [
+1264,
+468,
+204,
+172
+],
+"note": "",
+"rev": "3d8621361a",
+"updated": "2026-12-24T13:23Z",
+"thumb": "pics/11-yard/hockey-stick-and-puck/latest_front.webp?3d8621361a",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/sheet-look.webp?610ff8206d",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/sheet-all.webp?82a223ed45",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/original_front.webp?3d8621361a",
+"t": "Original"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/latest_front.webp?3d8621361a",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/original_side.webp?3d8621361a",
+"t": "Original"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/latest_side.webp?3d8621361a",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/original_top.webp?3d8621361a",
+"t": "Original"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/latest_top.webp?3d8621361a",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: blade",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/blade.webp?3d8621361a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: heel",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/heel.webp?3d8621361a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: slots",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/slots.webp?3d8621361a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: logo",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/logo.webp?3d8621361a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: grip",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/grip.webp?3d8621361a",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/latest_front.webp?3d8621361a",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/lod1_front.webp?3d8621361a",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/lod2_front.webp?3d8621361a",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/lod3_front.webp?3d8621361a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/wire0_front.webp?3d8621361a",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/wire1_front.webp?3d8621361a",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/wire2_front.webp?3d8621361a",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/wire3_front.webp?3d8621361a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/latest_side.webp?3d8621361a",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/lod1_side.webp?3d8621361a",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/lod2_side.webp?3d8621361a",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/lod3_side.webp?3d8621361a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/wire0_side.webp?3d8621361a",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/wire1_side.webp?3d8621361a",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/wire2_side.webp?3d8621361a",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/wire3_side.webp?3d8621361a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/latest_top.webp?3d8621361a",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/lod1_top.webp?3d8621361a",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/lod2_top.webp?3d8621361a",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/lod3_top.webp?3d8621361a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/wire0_top.webp?3d8621361a",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/wire1_top.webp?3d8621361a",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/wire2_top.webp?3d8621361a",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/hockey-stick-and-puck/wire3_top.webp?3d8621361a",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Hockey stick and puck",
+"page": "https://commons.wikimedia.org/wiki/File:122_365_Off_Season_(5682887224).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/122_365_Off_Season_%285682887224%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/122_365_Off_Season_%285682887224%29.jpg"
+}
+]
+},
+{
+"t": "Hockey stick and puck",
+"page": "https://commons.wikimedia.org/wiki/File:2_ice_hockey_sticks.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2_ice_hockey_sticks.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2_ice_hockey_sticks.jpg"
+}
+]
+}
+]
+},
+{
+"what": "12-staff-and-kitchen/book-shelf",
+"name": "Book shelf",
+"place": "Staff and kitchen",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/144",
+"triangles": [
+1322,
+370,
+266,
+242
+],
+"note": "",
+"rev": "6e4f9399c4",
+"updated": "2026-12-24T16:08Z",
+"thumb": "pics/12-staff-and-kitchen/book-shelf/latest_front.webp?6e4f9399c4",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/sheet-look.webp?1284c49f83",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/sheet-all.webp?ea65dd6a8e",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/original_front.webp?6e4f9399c4",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/latest_front.webp?6e4f9399c4",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/original_back.webp?6e4f9399c4",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/latest_back.webp?6e4f9399c4",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/original_side.webp?6e4f9399c4",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/latest_side.webp?6e4f9399c4",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: rail",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/rail.webp?6e4f9399c4",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: ledge",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/ledge.webp?6e4f9399c4",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: shelf",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/shelf.webp?6e4f9399c4",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: plinth",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/plinth.webp?6e4f9399c4",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: recess",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/recess.webp?6e4f9399c4",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/latest_front.webp?6e4f9399c4",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/lod1_front.webp?6e4f9399c4",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/lod2_front.webp?6e4f9399c4",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/lod3_front.webp?6e4f9399c4",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/wire0_front.webp?6e4f9399c4",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/wire1_front.webp?6e4f9399c4",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/wire2_front.webp?6e4f9399c4",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/wire3_front.webp?6e4f9399c4",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/latest_back.webp?6e4f9399c4",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/lod1_back.webp?6e4f9399c4",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/lod2_back.webp?6e4f9399c4",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/lod3_back.webp?6e4f9399c4",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/wire0_back.webp?6e4f9399c4",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/wire1_back.webp?6e4f9399c4",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/wire2_back.webp?6e4f9399c4",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/wire3_back.webp?6e4f9399c4",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/latest_side.webp?6e4f9399c4",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/lod1_side.webp?6e4f9399c4",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/lod2_side.webp?6e4f9399c4",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/lod3_side.webp?6e4f9399c4",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/wire0_side.webp?6e4f9399c4",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/wire1_side.webp?6e4f9399c4",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/wire2_side.webp?6e4f9399c4",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/wire3_side.webp?6e4f9399c4",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Book shelf",
+"page": "https://commons.wikimedia.org/wiki/File:America,_Massachusetts,_probably_Boston,_18th_century_-_Chest_of_Drawers_-_1989.75_-_Cleveland_Museum_of_Art.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/America%2C_Massachusetts%2C_probably_Boston%2C_18th_century_-_Chest_of_Drawers_-_1989.75_-_Cleveland_Museum_of_Art.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/America%2C_Massachusetts%2C_probably_Boston%2C_18th_century_-_Chest_of_Drawers_-_1989.75_-_Cleveland_Museum_of_Art.jpg"
+}
+]
+},
+{
+"t": "Book shelf",
+"page": "https://commons.wikimedia.org/wiki/File:Bibus.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bibus.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bibus.jpg"
+}
+]
+},
+{
+"t": "Book shelf",
+"page": "https://commons.wikimedia.org/wiki/File:Bookcase_(AM_2000.55.1-2).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bookcase_%28AM_2000.55.1-2%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bookcase_%28AM_2000.55.1-2%29.jpg"
+}
+]
+},
+{
+"t": "Book shelf",
+"page": "https://commons.wikimedia.org/wiki/File:Bookcase_(AM_2000.55.1-4).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bookcase_%28AM_2000.55.1-4%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bookcase_%28AM_2000.55.1-4%29.jpg"
+}
+]
+},
+{
+"t": "Book shelf",
+"page": "https://commons.wikimedia.org/wiki/File:American_sideboard,_late_18th_century,_Honolulu_Museum_of_Art,_3407.1.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/American_sideboard%2C_late_18th_century%2C_Honolulu_Museum_of_Art%2C_3407.1.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/American_sideboard%2C_late_18th_century%2C_Honolulu_Museum_of_Art%2C_3407.1.JPG"
+}
+]
+}
+]
+},
+{
+"what": "12-staff-and-kitchen/filing-rack",
+"name": "Filing rack",
+"place": "Staff and kitchen",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/139",
+"triangles": [
+740,
+260,
+108,
+70
+],
+"note": "",
+"rev": "9c311f710c",
+"updated": "2026-12-24T11:34Z",
+"thumb": "pics/12-staff-and-kitchen/filing-rack/latest_front.webp?9c311f710c",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/sheet-look.webp?75b2a47a84",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/sheet-all.webp?fa8ae5a955",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/original_front.webp?9c311f710c",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/latest_front.webp?9c311f710c",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/original_side.webp?9c311f710c",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/latest_side.webp?9c311f710c",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/original_top.webp?9c311f710c",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/latest_top.webp?9c311f710c",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: typed",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/typed.webp?9c311f710c",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: lip",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/lip.webp?9c311f710c",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: stack",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/stack.webp?9c311f710c",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rim",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/rim.webp?9c311f710c",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/latest_front.webp?9c311f710c",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/lod1_front.webp?9c311f710c",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/lod2_front.webp?9c311f710c",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/lod3_front.webp?9c311f710c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/wire0_front.webp?9c311f710c",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/wire1_front.webp?9c311f710c",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/wire2_front.webp?9c311f710c",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/wire3_front.webp?9c311f710c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/latest_side.webp?9c311f710c",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/lod1_side.webp?9c311f710c",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/lod2_side.webp?9c311f710c",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/lod3_side.webp?9c311f710c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/wire0_side.webp?9c311f710c",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/wire1_side.webp?9c311f710c",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/wire2_side.webp?9c311f710c",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/wire3_side.webp?9c311f710c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/latest_top.webp?9c311f710c",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/lod1_top.webp?9c311f710c",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/lod2_top.webp?9c311f710c",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/lod3_top.webp?9c311f710c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/wire0_top.webp?9c311f710c",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/wire1_top.webp?9c311f710c",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/wire2_top.webp?9c311f710c",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/wire3_top.webp?9c311f710c",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Filing rack",
+"page": "https://commons.wikimedia.org/wiki/File:Bandejas_de_correo.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bandejas_de_correo.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bandejas_de_correo.jpg"
+}
+]
+},
+{
+"t": "Filing rack",
+"page": "https://commons.wikimedia.org/wiki/File:Stapel_-_Akten.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Stapel_-_Akten.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Stapel_-_Akten.jpg"
+}
+]
+}
+]
+},
+{
+"what": "12-staff-and-kitchen/wooden-desk",
+"name": "Wooden desk",
+"place": "Staff and kitchen",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/141",
+"triangles": [
+5258,
+1266,
+492,
+242
+],
+"note": "",
+"rev": "46562adce5",
+"updated": "2026-12-24T05:45Z",
+"thumb": "pics/12-staff-and-kitchen/wooden-desk/latest_front.webp?46562adce5",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/sheet-look.webp?85323a09f5",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/sheet-all.webp?1a9fbc5473",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/original_front.webp?46562adce5",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/latest_front.webp?46562adce5",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/original_back.webp?46562adce5",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/latest_back.webp?46562adce5",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/original_side.webp?46562adce5",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/latest_side.webp?46562adce5",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: drawers",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/drawers.webp?46562adce5",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: hardware",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/hardware.webp?46562adce5",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: middle",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/middle.webp?46562adce5",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/corner.webp?46562adce5",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/latest_front.webp?46562adce5",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/lod1_front.webp?46562adce5",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/lod2_front.webp?46562adce5",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/lod3_front.webp?46562adce5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/wire0_front.webp?46562adce5",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/wire1_front.webp?46562adce5",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/wire2_front.webp?46562adce5",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/wire3_front.webp?46562adce5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/latest_back.webp?46562adce5",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/lod1_back.webp?46562adce5",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/lod2_back.webp?46562adce5",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/lod3_back.webp?46562adce5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/wire0_back.webp?46562adce5",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/wire1_back.webp?46562adce5",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/wire2_back.webp?46562adce5",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/wire3_back.webp?46562adce5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/latest_side.webp?46562adce5",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/lod1_side.webp?46562adce5",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/lod2_side.webp?46562adce5",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/lod3_side.webp?46562adce5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/wire0_side.webp?46562adce5",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/wire1_side.webp?46562adce5",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/wire2_side.webp?46562adce5",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/wire3_side.webp?46562adce5",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Wooden desk",
+"page": "https://commons.wikimedia.org/wiki/File:ASE_file_cabinet.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/ASE_file_cabinet.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/ASE_file_cabinet.JPG"
+}
+]
+},
+{
+"t": "Wooden desk",
+"page": "https://commons.wikimedia.org/wiki/File:Daniel_Ellsberg_psychiatrist_filing_cabinet.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel_Ellsberg_psychiatrist_filing_cabinet.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel_Ellsberg_psychiatrist_filing_cabinet.jpg"
+}
+]
+}
+]
+},
+{
+"what": "13-operating-room-and-evidence/gun-case",
+"name": "Gun case",
+"place": "Operating room and evidence",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/138",
+"triangles": [
+4156,
+730,
+364,
+240
+],
+"note": "",
+"rev": "417afb990c",
+"updated": "2026-12-24T12:40Z",
+"thumb": "pics/13-operating-room-and-evidence/gun-case/latest_front.webp?417afb990c",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/sheet-look.webp?b814c0d815",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/sheet-all.webp?0b2555bcb2",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/original_front.webp?417afb990c",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/latest_front.webp?417afb990c",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/original_side.webp?417afb990c",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/latest_side.webp?417afb990c",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/original_top.webp?417afb990c",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/latest_top.webp?417afb990c",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: foam",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/foam.webp?417afb990c",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: latches",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/latches.webp?417afb990c",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: handle",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/handle.webp?417afb990c",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/corner.webp?417afb990c",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: skin",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/skin.webp?417afb990c",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/latest_front.webp?417afb990c",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/lod1_front.webp?417afb990c",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/lod2_front.webp?417afb990c",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/lod3_front.webp?417afb990c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/wire0_front.webp?417afb990c",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/wire1_front.webp?417afb990c",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/wire2_front.webp?417afb990c",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/wire3_front.webp?417afb990c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/latest_side.webp?417afb990c",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/lod1_side.webp?417afb990c",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/lod2_side.webp?417afb990c",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/lod3_side.webp?417afb990c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/wire0_side.webp?417afb990c",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/wire1_side.webp?417afb990c",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/wire2_side.webp?417afb990c",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/wire3_side.webp?417afb990c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/latest_top.webp?417afb990c",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/lod1_top.webp?417afb990c",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/lod2_top.webp?417afb990c",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/lod3_top.webp?417afb990c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/wire0_top.webp?417afb990c",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/wire1_top.webp?417afb990c",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/wire2_top.webp?417afb990c",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/wire3_top.webp?417afb990c",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Gun case",
+"page": "https://commons.wikimedia.org/wiki/File:UNIVOX_Hi-flier_(phase_3).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/UNIVOX_Hi-flier_%28phase_3%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/UNIVOX_Hi-flier_%28phase_3%29.jpg"
+}
+]
+},
+{
+"t": "Gun case",
+"page": "https://commons.wikimedia.org/wiki/File:Zero_Halliburton_1.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Zero_Halliburton_1.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Zero_Halliburton_1.jpg"
+}
+]
+},
+{
+"t": "Gun case",
+"page": "https://commons.wikimedia.org/wiki/File:Zero_Halliburton_close-up.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Zero_Halliburton_close-up.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Zero_Halliburton_close-up.jpg"
+}
+]
+},
+{
+"t": "Gun case",
+"page": "https://commons.wikimedia.org/wiki/File:Butterflyverschluss.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Butterflyverschluss.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Butterflyverschluss.jpg"
+}
+]
+},
+{
+"t": "Gun case",
+"page": "https://commons.wikimedia.org/wiki/File:Ensoniq_Mirage_(with_cable).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ensoniq_Mirage_%28with_cable%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ensoniq_Mirage_%28with_cable%29.jpg"
+}
+]
+}
+]
+},
+{
+"what": "13-operating-room-and-evidence/plywood-and-post",
+"name": "Plywood and post",
+"place": "Operating room and evidence",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/134",
+"triangles": [
+898,
+340,
+94,
+30
+],
+"note": "",
+"rev": "cc3ef80e0b",
+"updated": "2026-12-24T11:02Z",
+"thumb": "pics/13-operating-room-and-evidence/plywood-and-post/latest_front.webp?cc3ef80e0b",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/sheet-look.webp?c9819728b1",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/sheet-all.webp?0ea7bd04d2",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/original_front.webp?cc3ef80e0b",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/latest_front.webp?cc3ef80e0b",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/original_side.webp?cc3ef80e0b",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/latest_side.webp?cc3ef80e0b",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/original_top.webp?cc3ef80e0b",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/latest_top.webp?cc3ef80e0b",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/corner.webp?cc3ef80e0b",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: layers",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/layers.webp?cc3ef80e0b",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: torn",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/torn.webp?cc3ef80e0b",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: grain",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/grain.webp?cc3ef80e0b",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rot",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/rot.webp?cc3ef80e0b",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/latest_front.webp?cc3ef80e0b",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod1_front.webp?cc3ef80e0b",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod2_front.webp?cc3ef80e0b",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod3_front.webp?cc3ef80e0b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire0_front.webp?cc3ef80e0b",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire1_front.webp?cc3ef80e0b",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire2_front.webp?cc3ef80e0b",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire3_front.webp?cc3ef80e0b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/latest_side.webp?cc3ef80e0b",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod1_side.webp?cc3ef80e0b",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod2_side.webp?cc3ef80e0b",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod3_side.webp?cc3ef80e0b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire0_side.webp?cc3ef80e0b",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire1_side.webp?cc3ef80e0b",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire2_side.webp?cc3ef80e0b",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire3_side.webp?cc3ef80e0b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/latest_top.webp?cc3ef80e0b",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod1_top.webp?cc3ef80e0b",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod2_top.webp?cc3ef80e0b",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod3_top.webp?cc3ef80e0b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire0_top.webp?cc3ef80e0b",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire1_top.webp?cc3ef80e0b",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire2_top.webp?cc3ef80e0b",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire3_top.webp?cc3ef80e0b",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Plywood and post",
+"page": "https://commons.wikimedia.org/wiki/File:Birch_plywood.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Birch_plywood.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Birch_plywood.jpg"
+}
+]
+},
+{
+"t": "Plywood and post",
+"page": "https://commons.wikimedia.org/wiki/File:Dodge_Grand_Caravan_(RT)_with_4x8_foot_plywood_inside.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Dodge_Grand_Caravan_%28RT%29_with_4x8_foot_plywood_inside.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Dodge_Grand_Caravan_%28RT%29_with_4x8_foot_plywood_inside.jpg"
+}
+]
+}
+]
+},
+{
+"what": "14-docks/boat-winch",
+"name": "Boat winch",
+"place": "Docks",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/135",
+"triangles": [
+10912,
+3852,
+404,
+196
+],
+"note": "",
+"rev": "b66e4002cf",
+"updated": "2026-12-24T09:39Z",
+"thumb": "pics/14-docks/boat-winch/latest_front.webp?b66e4002cf",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/sheet-look.webp?15ad31862d",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/sheet-all.webp?81d4b8d533",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/original_front.webp?b66e4002cf",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/boat-winch/latest_front.webp?b66e4002cf",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/original_side.webp?b66e4002cf",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/boat-winch/latest_side.webp?b66e4002cf",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/original_top.webp?b66e4002cf",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/boat-winch/latest_top.webp?b66e4002cf",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: rope",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/rope.webp?b66e4002cf",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: flange",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/flange.webp?b66e4002cf",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: hub",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/hub.webp?b66e4002cf",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/foot.webp?b66e4002cf",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: plate",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/plate.webp?b66e4002cf",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/latest_front.webp?b66e4002cf",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/boat-winch/lod1_front.webp?b66e4002cf",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/boat-winch/lod2_front.webp?b66e4002cf",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/boat-winch/lod3_front.webp?b66e4002cf",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/wire0_front.webp?b66e4002cf",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/boat-winch/wire1_front.webp?b66e4002cf",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/boat-winch/wire2_front.webp?b66e4002cf",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/boat-winch/wire3_front.webp?b66e4002cf",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/latest_side.webp?b66e4002cf",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/boat-winch/lod1_side.webp?b66e4002cf",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/boat-winch/lod2_side.webp?b66e4002cf",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/boat-winch/lod3_side.webp?b66e4002cf",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/wire0_side.webp?b66e4002cf",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/boat-winch/wire1_side.webp?b66e4002cf",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/boat-winch/wire2_side.webp?b66e4002cf",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/boat-winch/wire3_side.webp?b66e4002cf",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/latest_top.webp?b66e4002cf",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/boat-winch/lod1_top.webp?b66e4002cf",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/boat-winch/lod2_top.webp?b66e4002cf",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/boat-winch/lod3_top.webp?b66e4002cf",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/wire0_top.webp?b66e4002cf",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/boat-winch/wire1_top.webp?b66e4002cf",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/boat-winch/wire2_top.webp?b66e4002cf",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/boat-winch/wire3_top.webp?b66e4002cf",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Boat winch",
+"page": "https://commons.wikimedia.org/wiki/File:Baggerwerkzaamheden_op_de_Langwarder_Wielen_(in_2018)_68.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Baggerwerkzaamheden_op_de_Langwarder_Wielen_%28in_2018%29_68.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Baggerwerkzaamheden_op_de_Langwarder_Wielen_%28in_2018%29_68.jpg"
+}
+]
+},
+{
+"t": "Boat winch",
+"page": "https://commons.wikimedia.org/wiki/File:Bad_Bentheim_-_Romberg_-_Bornhalmsche_Kuhle_05_ies.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bad_Bentheim_-_Romberg_-_Bornhalmsche_Kuhle_05_ies.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bad_Bentheim_-_Romberg_-_Bornhalmsche_Kuhle_05_ies.jpg"
+}
+]
+}
+]
+},
+{
+"what": "14-docks/propane-shelf",
+"name": "Propane shelf",
+"place": "Docks",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/140",
+"triangles": [
+16316,
+5300,
+2252,
+900
+],
+"note": "",
+"rev": "a1e458e100",
+"updated": "2026-12-24T08:11Z",
+"thumb": "pics/14-docks/propane-shelf/latest_front.webp?a1e458e100",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/sheet-look.webp?da9eaab01a",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/sheet-all.webp?34e02ae726",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/original_front.webp?a1e458e100",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/propane-shelf/latest_front.webp?a1e458e100",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/original_back.webp?a1e458e100",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/propane-shelf/latest_back.webp?a1e458e100",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/original_side.webp?a1e458e100",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/propane-shelf/latest_side.webp?a1e458e100",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: bottle",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/bottle.webp?a1e458e100",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: lying",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/lying.webp?a1e458e100",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: sign",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/sign.webp?a1e458e100",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: valve",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/valve.webp?a1e458e100",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/foot.webp?a1e458e100",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/latest_front.webp?a1e458e100",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/propane-shelf/lod1_front.webp?a1e458e100",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/propane-shelf/lod2_front.webp?a1e458e100",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/propane-shelf/lod3_front.webp?a1e458e100",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/wire0_front.webp?a1e458e100",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/propane-shelf/wire1_front.webp?a1e458e100",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/propane-shelf/wire2_front.webp?a1e458e100",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/propane-shelf/wire3_front.webp?a1e458e100",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/latest_back.webp?a1e458e100",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/propane-shelf/lod1_back.webp?a1e458e100",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/propane-shelf/lod2_back.webp?a1e458e100",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/propane-shelf/lod3_back.webp?a1e458e100",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/wire0_back.webp?a1e458e100",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/propane-shelf/wire1_back.webp?a1e458e100",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/propane-shelf/wire2_back.webp?a1e458e100",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/propane-shelf/wire3_back.webp?a1e458e100",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/latest_side.webp?a1e458e100",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/propane-shelf/lod1_side.webp?a1e458e100",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/propane-shelf/lod2_side.webp?a1e458e100",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/propane-shelf/lod3_side.webp?a1e458e100",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/wire0_side.webp?a1e458e100",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/propane-shelf/wire1_side.webp?a1e458e100",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/propane-shelf/wire2_side.webp?a1e458e100",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/propane-shelf/wire3_side.webp?a1e458e100",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Propane shelf",
+"page": "https://commons.wikimedia.org/wiki/File:Copped_Hall_walled_Kitchen_Garden,_plant_pot_rack,_Epping,_Essex,_England.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Copped_Hall_walled_Kitchen_Garden%2C_plant_pot_rack%2C_Epping%2C_Essex%2C_England.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Copped_Hall_walled_Kitchen_Garden%2C_plant_pot_rack%2C_Epping%2C_Essex%2C_England.jpg"
+}
+]
+},
+{
+"t": "Propane shelf",
+"page": "https://earth911.com/how-to-recycle/recycling-mystery-propane-tanks/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Propane shelf",
+"page": "https://earth911.com/how-to-recycle/recycling-mystery-propane-tanks/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Propane shelf",
+"page": "https://commons.wikimedia.org/wiki/File:Garden_paraphernalia_at_Copped_Hall_kitchen_walled_garden,_Essex,_England_1.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Garden_paraphernalia_at_Copped_Hall_kitchen_walled_garden%2C_Essex%2C_England_1.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Garden_paraphernalia_at_Copped_Hall_kitchen_walled_garden%2C_Essex%2C_England_1.jpg"
+}
+]
+},
+{
+"t": "Propane shelf",
+"page": "https://www.propane101.com/images/DamagedPropaneCylinders/propanecylinderpitting.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Propane shelf",
+"page": "https://www.propane101.com/images/DamagedPropaneCylinders/propanecylinderpitting.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Propane shelf",
+"page": "https://www.agrisupply.com/100lb-lp-propane-cylinder/p/37095A",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Propane shelf",
+"page": "https://www.agrisupply.com/100lb-lp-propane-cylinder/p/37095A",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Propane shelf",
+"page": "https://commons.wikimedia.org/wiki/File:Propane_tank_20lb.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Propane_tank_20lb.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Propane_tank_20lb.jpg"
+}
+]
+},
+{
+"t": "Propane shelf",
+"page": "https://commons.wikimedia.org/wiki/File:Propane_cylinder_valve_001.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Propane_cylinder_valve_001.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Propane_cylinder_valve_001.jpg"
+}
+]
+}
+]
+},
+{
+"what": "14-docks/rusty-dumpster",
+"name": "Rusty dumpster",
+"place": "Docks",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/136",
+"triangles": [
+2472,
+894,
+402,
+352
+],
+"note": "",
+"rev": "7668617a71",
+"updated": "2026-12-24T06:59Z",
+"thumb": "pics/14-docks/rusty-dumpster/latest_front.webp?7668617a71",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/sheet-look.webp?84437a50f5",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/sheet-all.webp?a1c18daeef",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/original_front.webp?7668617a71",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/latest_front.webp?7668617a71",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/original_back.webp?7668617a71",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/latest_back.webp?7668617a71",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/original_side.webp?7668617a71",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/latest_side.webp?7668617a71",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: pocket",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/pocket.webp?7668617a71",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: hinge",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/hinge.webp?7668617a71",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rim",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/rim.webp?7668617a71",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/corner.webp?7668617a71",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: drain",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/drain.webp?7668617a71",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/latest_front.webp?7668617a71",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/lod1_front.webp?7668617a71",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/lod2_front.webp?7668617a71",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/lod3_front.webp?7668617a71",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/wire0_front.webp?7668617a71",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/wire1_front.webp?7668617a71",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/wire2_front.webp?7668617a71",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/wire3_front.webp?7668617a71",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/latest_back.webp?7668617a71",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/lod1_back.webp?7668617a71",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/lod2_back.webp?7668617a71",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/lod3_back.webp?7668617a71",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/wire0_back.webp?7668617a71",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/wire1_back.webp?7668617a71",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/wire2_back.webp?7668617a71",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/wire3_back.webp?7668617a71",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/latest_side.webp?7668617a71",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/lod1_side.webp?7668617a71",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/lod2_side.webp?7668617a71",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/lod3_side.webp?7668617a71",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/wire0_side.webp?7668617a71",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/wire1_side.webp?7668617a71",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/wire2_side.webp?7668617a71",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/rusty-dumpster/wire3_side.webp?7668617a71",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Rusty dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:20261022_-_2_dumpsters_at_Lackland_AFB.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/20261022_-_2_dumpsters_at_Lackland_AFB.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/20261022_-_2_dumpsters_at_Lackland_AFB.jpg"
+}
+]
+},
+{
+"t": "Rusty dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:2008-07-04_NCSSM_dumpsters.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2008-07-04_NCSSM_dumpsters.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2008-07-04_NCSSM_dumpsters.jpg"
+}
+]
+},
+{
+"t": "Rusty dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:Blue_dumpster_in_the_alley_behind_Capitol_Hill_Presbyterian_Church_1.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_dumpster_in_the_alley_behind_Capitol_Hill_Presbyterian_Church_1.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_dumpster_in_the_alley_behind_Capitol_Hill_Presbyterian_Church_1.jpg"
+}
+]
+},
+{
+"t": "Rusty dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:Bright_green_dumpster,_Jefferson_City.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bright_green_dumpster%2C_Jefferson_City.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bright_green_dumpster%2C_Jefferson_City.jpg"
+}
+]
+},
+{
+"t": "Rusty dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:Blue_dumpster.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_dumpster.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_dumpster.jpg"
+}
+]
+},
+{
+"t": "Rusty dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:Big_red_dumpster_behind_Steve%27s_Auto_Body.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Big_red_dumpster_behind_Steve%27s_Auto_Body.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Big_red_dumpster_behind_Steve%27s_Auto_Body.jpg"
+}
+]
+},
+{
+"t": "Rusty dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:Deer_Carcass_Waste_Dumpster_-_Wisconsin_Department_of_Natural_Resources_(52846784750).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Deer_Carcass_Waste_Dumpster_-_Wisconsin_Department_of_Natural_Resources_%2852846784750%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Deer_Carcass_Waste_Dumpster_-_Wisconsin_Department_of_Natural_Resources_%2852846784750%29.jpg"
+}
+]
+},
+{
+"t": "Rusty dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:American_Education_in_Dumpster.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/American_Education_in_Dumpster.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/American_Education_in_Dumpster.jpg"
+}
+]
+}
+]
+},
+{
+"what": "14-docks/traffic-signal",
+"name": "Traffic signal",
+"place": "Docks",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/133",
+"triangles": [
+832,
+392,
+128,
+100
+],
+"note": "",
+"rev": "e31d2d0eab",
+"updated": "2026-12-24T11:58Z",
+"thumb": "pics/14-docks/traffic-signal/latest_front.webp?e31d2d0eab",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/14-docks/traffic-signal/sheet-look.webp?dcfe73e274",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/14-docks/traffic-signal/sheet-all.webp?d5da3dd2bf",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/14-docks/traffic-signal/original_front.webp?e31d2d0eab",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/traffic-signal/latest_front.webp?e31d2d0eab",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/14-docks/traffic-signal/original_side.webp?e31d2d0eab",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/traffic-signal/latest_side.webp?e31d2d0eab",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/14-docks/traffic-signal/original_top.webp?e31d2d0eab",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/traffic-signal/latest_top.webp?e31d2d0eab",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: face",
+"im": [
+{
+"u": "pics/14-docks/traffic-signal/face.webp?e31d2d0eab",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: bent",
+"im": [
+{
+"u": "pics/14-docks/traffic-signal/bent.webp?e31d2d0eab",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: bolt",
+"im": [
+{
+"u": "pics/14-docks/traffic-signal/bolt.webp?e31d2d0eab",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: nut",
+"im": [
+{
+"u": "pics/14-docks/traffic-signal/nut.webp?e31d2d0eab",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: holes",
+"im": [
+{
+"u": "pics/14-docks/traffic-signal/holes.webp?e31d2d0eab",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/traffic-signal/latest_front.webp?e31d2d0eab",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/traffic-signal/lod1_front.webp?e31d2d0eab",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/traffic-signal/lod2_front.webp?e31d2d0eab",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/traffic-signal/lod3_front.webp?e31d2d0eab",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/traffic-signal/wire0_front.webp?e31d2d0eab",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/traffic-signal/wire1_front.webp?e31d2d0eab",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/traffic-signal/wire2_front.webp?e31d2d0eab",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/traffic-signal/wire3_front.webp?e31d2d0eab",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/traffic-signal/latest_side.webp?e31d2d0eab",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/traffic-signal/lod1_side.webp?e31d2d0eab",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/traffic-signal/lod2_side.webp?e31d2d0eab",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/traffic-signal/lod3_side.webp?e31d2d0eab",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/traffic-signal/wire0_side.webp?e31d2d0eab",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/traffic-signal/wire1_side.webp?e31d2d0eab",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/traffic-signal/wire2_side.webp?e31d2d0eab",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/traffic-signal/wire3_side.webp?e31d2d0eab",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/traffic-signal/latest_top.webp?e31d2d0eab",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/traffic-signal/lod1_top.webp?e31d2d0eab",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/traffic-signal/lod2_top.webp?e31d2d0eab",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/traffic-signal/lod3_top.webp?e31d2d0eab",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/traffic-signal/wire0_top.webp?e31d2d0eab",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/traffic-signal/wire1_top.webp?e31d2d0eab",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/traffic-signal/wire2_top.webp?e31d2d0eab",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/traffic-signal/wire3_top.webp?e31d2d0eab",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Traffic signal",
+"page": "https://commons.wikimedia.org/wiki/File:2022-07-29_15_40_36_View_south_along_Delaware_State_Route_491_(Hickman_Road)_just_north_of_Delaware_State_Route_92_(Naamans_Road)_in_Claymont,_New_Castle_County,_Delaware.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2022-07-29_15_40_36_View_south_along_Delaware_State_Route_491_%28Hickman_Road%29_just_north_of_Delaware_State_Route_92_%28Naamans_Road%29_in_Claymont%2C_New_Castle_County%2C_Delaware.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2022-07-29_15_40_36_View_south_along_Delaware_State_Route_491_%28Hickman_Road%29_just_north_of_Delaware_State_Route_92_%28Naamans_Road%29_in_Claymont%2C_New_Castle_County%2C_Delaware.jpg"
+}
+]
+},
+{
+"t": "Traffic signal",
+"page": "https://commons.wikimedia.org/wiki/File:Curve_warning_brown_background.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Curve_warning_brown_background.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Curve_warning_brown_background.jpg"
+}
+]
+}
+]
+},
+{
+"what": "15-warden-garden/sod-roll",
+"name": "Sod roll",
+"place": "Warden garden",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/132",
+"triangles": [
+2216,
+264,
+264,
+56
+],
+"note": "",
+"rev": "1a49d7d3cb",
+"updated": "2026-12-24T12:56Z",
+"thumb": "pics/15-warden-garden/sod-roll/latest_front.webp?1a49d7d3cb",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/sheet-look.webp?465f2128d7",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/sheet-all.webp?85ca63153a",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/original_front.webp?1a49d7d3cb",
+"t": "Original"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/latest_front.webp?1a49d7d3cb",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/original_side.webp?1a49d7d3cb",
+"t": "Original"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/latest_side.webp?1a49d7d3cb",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/original_top.webp?1a49d7d3cb",
+"t": "Original"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/latest_top.webp?1a49d7d3cb",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: end",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/end.webp?1a49d7d3cb",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: spiral",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/spiral.webp?1a49d7d3cb",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: skin",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/skin.webp?1a49d7d3cb",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: cut",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/cut.webp?1a49d7d3cb",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/latest_front.webp?1a49d7d3cb",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/lod1_front.webp?1a49d7d3cb",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/lod2_front.webp?1a49d7d3cb",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/lod3_front.webp?1a49d7d3cb",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/wire0_front.webp?1a49d7d3cb",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/wire1_front.webp?1a49d7d3cb",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/wire2_front.webp?1a49d7d3cb",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/wire3_front.webp?1a49d7d3cb",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/latest_side.webp?1a49d7d3cb",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/lod1_side.webp?1a49d7d3cb",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/lod2_side.webp?1a49d7d3cb",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/lod3_side.webp?1a49d7d3cb",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/wire0_side.webp?1a49d7d3cb",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/wire1_side.webp?1a49d7d3cb",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/wire2_side.webp?1a49d7d3cb",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/wire3_side.webp?1a49d7d3cb",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/latest_top.webp?1a49d7d3cb",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/lod1_top.webp?1a49d7d3cb",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/lod2_top.webp?1a49d7d3cb",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/lod3_top.webp?1a49d7d3cb",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/wire0_top.webp?1a49d7d3cb",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/wire1_top.webp?1a49d7d3cb",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/wire2_top.webp?1a49d7d3cb",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/sod-roll/wire3_top.webp?1a49d7d3cb",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Sod roll",
+"page": "https://commons.wikimedia.org/wiki/File:Sod_-_Arlington,_MA.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Sod_-_Arlington%2C_MA.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Sod_-_Arlington%2C_MA.jpg"
+}
+]
+},
+{
+"t": "Sod roll",
+"page": "https://commons.wikimedia.org/wiki/File:Exeter_Turf_05.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Exeter_Turf_05.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Exeter_Turf_05.jpg"
+}
+]
+},
+{
+"t": "Sod roll",
+"page": "https://commons.wikimedia.org/wiki/File:Tj%C3%B6rnin_in_Reykjav%C3%ADk_with_turf,_1988.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Tj%C3%B6rnin_in_Reykjav%C3%ADk_with_turf%2C_1988.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Tj%C3%B6rnin_in_Reykjav%C3%ADk_with_turf%2C_1988.jpg"
+}
+]
+},
+{
+"t": "Sod roll",
+"page": "https://commons.wikimedia.org/wiki/File:Champa.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Champa.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Champa.jpg"
+}
+]
+}
+]
+},
+{
+"what": "16-fences-gates-and-street/utility-pole",
+"name": "Utility pole",
+"place": "Fences gates and street",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/143",
+"triangles": [
+10580,
+4676,
+2184,
+664
+],
+"note": "",
+"rev": "57070b0408",
+"updated": "2026-12-24T16:55Z",
+"thumb": "pics/16-fences-gates-and-street/utility-pole/latest_front.webp?57070b0408",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/sheet-look.webp?e0133417ed",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/sheet-all.webp?a9632d5eeb",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/original_front.webp?57070b0408",
+"t": "Original"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/latest_front.webp?57070b0408",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/original_side.webp?57070b0408",
+"t": "Original"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/latest_side.webp?57070b0408",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: arms",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/arms.webp?57070b0408",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/foot.webp?57070b0408",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: insulator",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/insulator.webp?57070b0408",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: brace",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/brace.webp?57070b0408",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: hanger",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/hanger.webp?57070b0408",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/latest_front.webp?57070b0408",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/lod1_front.webp?57070b0408",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/lod2_front.webp?57070b0408",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/lod3_front.webp?57070b0408",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/wire0_front.webp?57070b0408",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/wire1_front.webp?57070b0408",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/wire2_front.webp?57070b0408",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/wire3_front.webp?57070b0408",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/latest_side.webp?57070b0408",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/lod1_side.webp?57070b0408",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/lod2_side.webp?57070b0408",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/lod3_side.webp?57070b0408",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/wire0_side.webp?57070b0408",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/wire1_side.webp?57070b0408",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/wire2_side.webp?57070b0408",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/wire3_side.webp?57070b0408",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Utility pole",
+"page": "https://commons.wikimedia.org/wiki/File:Utility_pole_1637574.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Utility_pole_1637574.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Utility_pole_1637574.jpg"
+}
+]
+},
+{
+"t": "Utility pole",
+"page": "https://commons.wikimedia.org/wiki/File:Dead-end_pole.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Dead-end_pole.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Dead-end_pole.jpg"
+}
+]
+},
+{
+"t": "Utility pole",
+"page": "https://en.wikipedia.org/wiki/Utility_pole",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://en.wikipedia.org/wiki/Utility_pole",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://commons.wikimedia.org/wiki/File:Endmast_Masttrafo.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Endmast_Masttrafo.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Endmast_Masttrafo.jpg"
+}
+]
+},
+{
+"t": "Utility pole",
+"page": "https://en.wikipedia.org/wiki/Utility_pole",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://commons.wikimedia.org/wiki/File:Pole-and-Nails-4756.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Pole-and-Nails-4756.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Pole-and-Nails-4756.jpg"
+}
+]
+},
+{
+"t": "Utility pole",
+"page": "https://en.wikipedia.org/wiki/Utility_pole",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://www.tpub.com/ceb/40.htm",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://en.wikipedia.org/wiki/Utility_pole",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Pole transformer",
+"page": "https://maddox.com/products-and-services/polemount",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Pole transformer",
+"page": "https://maddox.com/products-and-services/polemount",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Street lamp post",
+"page": "https://www.ledlightingsupply.com/blog/the-complete-guide-to-light-pole-maintenance",
+"msg": "This photo is only on its own website and cannot be shown here."
+}
+]
+},
+{
+"what": "18-coal-tunnel/train-bumper",
+"name": "Train bumper",
+"place": "Coal tunnel",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/131",
+"triangles": [
+6824,
+1714,
+674,
+400
+],
+"note": "",
+"rev": "5f8f4ca8a8",
+"updated": "2026-12-24T15:43Z",
+"thumb": "pics/18-coal-tunnel/train-bumper/latest_front.webp?5f8f4ca8a8",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/sheet-look.webp?87587fddf2",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/sheet-all.webp?cbdb3deec6",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/original_front.webp?5f8f4ca8a8",
+"t": "Original"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/latest_front.webp?5f8f4ca8a8",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/original_back.webp?5f8f4ca8a8",
+"t": "Original"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/latest_back.webp?5f8f4ca8a8",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/original_side.webp?5f8f4ca8a8",
+"t": "Original"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/latest_side.webp?5f8f4ca8a8",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: head",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/head.webp?5f8f4ca8a8",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: pad",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/pad.webp?5f8f4ca8a8",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/foot.webp?5f8f4ca8a8",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: bolts",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/bolts.webp?5f8f4ca8a8",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: stencil",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/stencil.webp?5f8f4ca8a8",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/latest_front.webp?5f8f4ca8a8",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/lod1_front.webp?5f8f4ca8a8",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/lod2_front.webp?5f8f4ca8a8",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/lod3_front.webp?5f8f4ca8a8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/wire0_front.webp?5f8f4ca8a8",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/wire1_front.webp?5f8f4ca8a8",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/wire2_front.webp?5f8f4ca8a8",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/wire3_front.webp?5f8f4ca8a8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/latest_back.webp?5f8f4ca8a8",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/lod1_back.webp?5f8f4ca8a8",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/lod2_back.webp?5f8f4ca8a8",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/lod3_back.webp?5f8f4ca8a8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/wire0_back.webp?5f8f4ca8a8",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/wire1_back.webp?5f8f4ca8a8",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/wire2_back.webp?5f8f4ca8a8",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/wire3_back.webp?5f8f4ca8a8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/latest_side.webp?5f8f4ca8a8",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/lod1_side.webp?5f8f4ca8a8",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/lod2_side.webp?5f8f4ca8a8",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/lod3_side.webp?5f8f4ca8a8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/wire0_side.webp?5f8f4ca8a8",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/wire1_side.webp?5f8f4ca8a8",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/wire2_side.webp?5f8f4ca8a8",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/train-bumper/wire3_side.webp?5f8f4ca8a8",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Train bumper",
+"page": "https://commons.wikimedia.org/wiki/File:Bumper_Block_at_Greenport_-_July_2024.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bumper_Block_at_Greenport_-_July_2024.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bumper_Block_at_Greenport_-_July_2024.jpg"
+}
+]
+},
+{
+"t": "Train bumper",
+"page": "https://commons.wikimedia.org/wiki/File:URBEX_AND_TRAINS_25.10.13_(10479421473).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/URBEX_AND_TRAINS_25.10.13_%2810479421473%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/URBEX_AND_TRAINS_25.10.13_%2810479421473%29.jpg"
+}
+]
+},
+{
+"t": "Train bumper",
+"page": "https://commons.wikimedia.org/wiki/File:At_Greenport,_Long_Island_2018_25.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/At_Greenport%2C_Long_Island_2018_25.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/At_Greenport%2C_Long_Island_2018_25.jpg"
+}
+]
+},
+{
+"t": "Train bumper",
+"page": "https://commons.wikimedia.org/wiki/File:Kraj_krnjeg_kolosjeka_V%C5%BD.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Kraj_krnjeg_kolosjeka_V%C5%BD.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Kraj_krnjeg_kolosjeka_V%C5%BD.jpg"
+}
+]
+},
+{
+"t": "Train bumper",
+"page": "https://commons.wikimedia.org/wiki/File:Buffer_stops_(41557426045).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Buffer_stops_%2841557426045%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Buffer_stops_%2841557426045%29.jpg"
+}
+]
+},
+{
+"t": "Support beams",
+"page": "https://commons.wikimedia.org/wiki/File:I-beam_raw_material_at_WP_Welding_3.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/I-beam_raw_material_at_WP_Welding_3.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/I-beam_raw_material_at_WP_Welding_3.jpg"
+}
+]
+},
+{
+"t": "Train bumper",
+"page": "https://commons.wikimedia.org/wiki/File:23rd_Street_station_3987_02.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/23rd_Street_station_3987_02.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/23rd_Street_station_3987_02.JPG"
+}
+]
+},
+{
+"t": "Train bumper",
+"page": "https://commons.wikimedia.org/wiki/File:S%C3%B6gel_-_H%C3%BCmmlinger_Ring_-_Schwertransport-Unfall_33_ies.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%B6gel_-_H%C3%BCmmlinger_Ring_-_Schwertransport-Unfall_33_ies.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%B6gel_-_H%C3%BCmmlinger_Ring_-_Schwertransport-Unfall_33_ies.jpg"
+}
+]
+},
+{
+"t": "Coal pipes",
+"page": "https://commons.wikimedia.org/wiki/File:Simple_Unnoticable_Everyday_Details_(60243064).jpeg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Simple_Unnoticable_Everyday_Details_%2860243064%29.jpeg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Simple_Unnoticable_Everyday_Details_%2860243064%29.jpeg"
+}
+]
+},
+{
+"t": "Tunnel track",
+"page": "https://commons.wikimedia.org/wiki/File:Two_Types_of_Rail_Fastening_Systems.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Two_Types_of_Rail_Fastening_Systems.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Two_Types_of_Rail_Fastening_Systems.jpg"
+}
+]
+},
+{
+"t": "Coal pipes",
+"page": "https://commons.wikimedia.org/wiki/File:2008-06-18_Structural_bolts.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2008-06-18_Structural_bolts.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2008-06-18_Structural_bolts.jpg"
+}
+]
+}
+]
+},
+{
+"what": "19-cell-block-building/door-awning",
+"name": "Door awning",
+"place": "Cell block building",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/129",
+"triangles": [
+5074,
+2756,
+1502,
+440
+],
+"note": "",
+"rev": "63848c116a",
+"updated": "2026-12-24T17:42Z",
+"thumb": "pics/19-cell-block-building/door-awning/latest_front.webp?63848c116a",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/sheet-look.webp?b5daaef12c",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/sheet-all.webp?c04547e4d1",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/original_front.webp?63848c116a",
+"t": "Original"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/latest_front.webp?63848c116a",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/original_back.webp?63848c116a",
+"t": "Original"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/latest_back.webp?63848c116a",
+"t": "New"
+}
+]
+},
+{
+"t": "Under, original and new",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/original_under.webp?63848c116a",
+"t": "Original"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/latest_under.webp?63848c116a",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: lap",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/lap.webp?63848c116a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/corner.webp?63848c116a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: wall",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/wall.webp?63848c116a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: inside",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/inside.webp?63848c116a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: screw",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/screw.webp?63848c116a",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/latest_front.webp?63848c116a",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/lod1_front.webp?63848c116a",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/lod2_front.webp?63848c116a",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/lod3_front.webp?63848c116a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/wire0_front.webp?63848c116a",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/wire1_front.webp?63848c116a",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/wire2_front.webp?63848c116a",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/wire3_front.webp?63848c116a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/latest_back.webp?63848c116a",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/lod1_back.webp?63848c116a",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/lod2_back.webp?63848c116a",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/lod3_back.webp?63848c116a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/wire0_back.webp?63848c116a",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/wire1_back.webp?63848c116a",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/wire2_back.webp?63848c116a",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/wire3_back.webp?63848c116a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, levels of detail, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/latest_under.webp?63848c116a",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/lod1_under.webp?63848c116a",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/lod2_under.webp?63848c116a",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/lod3_under.webp?63848c116a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, wireframes, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/wire0_under.webp?63848c116a",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/wire1_under.webp?63848c116a",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/wire2_under.webp?63848c116a",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/door-awning/wire3_under.webp?63848c116a",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Door awning",
+"page": "https://commons.wikimedia.org/wiki/File:Kaltes_Blech_(87615833).jpeg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaltes_Blech_%2887615833%29.jpeg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaltes_Blech_%2887615833%29.jpeg"
+}
+]
+},
+{
+"t": "Door awning",
+"page": "https://commons.wikimedia.org/wiki/File:Amager_koblingsstation_hans_chr._hansen_7.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Amager_koblingsstation_hans_chr._hansen_7.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Amager_koblingsstation_hans_chr._hansen_7.jpg"
+}
+]
+},
+{
+"t": "Door awning",
+"page": "https://commons.wikimedia.org/wiki/File:Corrugated_iron_(AM_2016.25.1-11).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Corrugated_iron_%28AM_2016.25.1-11%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Corrugated_iron_%28AM_2016.25.1-11%29.jpg"
+}
+]
+},
+{
+"t": "Door awning",
+"page": "https://commons.wikimedia.org/wiki/File:Corrugated_iron_(AM_2016.25.1-3).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Corrugated_iron_%28AM_2016.25.1-3%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Corrugated_iron_%28AM_2016.25.1-3%29.jpg"
+}
+]
+},
+{
+"t": "Door awning",
+"page": "https://commons.wikimedia.org/wiki/File:Corrugated_rusty_roof_1.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Corrugated_rusty_roof_1.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Corrugated_rusty_roof_1.jpg"
+}
+]
+}
+]
+},
+{
 "what": "9-security-and-visitors/police-bench",
 "name": "Police bench",
 "place": "Security and visitors",
-"status": "review",
-"pr": "",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/142",
 "triangles": [
 1028,
 308,
 172,
 132
 ],
-"note": "Your feedback: the carvings are drawn stroke by stroke as their own texture, no font. The previous texture is kept.",
+"note": "",
 "rev": "9cc5c4d9d7",
 "updated": "2026-12-24T05:21Z",
 "thumb": "pics/9-security-and-visitors/police-bench/latest_front.webp?9cc5c4d9d7",
@@ -21504,269 +21932,6 @@ window.MODELS=[
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/Church_pews.jpg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Church_pews.jpg"
-}
-]
-}
-]
-},
-{
-"what": "9-security-and-visitors/prison-bar-stool",
-"name": "Prison bar stool",
-"place": "Security and visitors",
-"status": "merged",
-"pr": "https://github.com/genesisdone/sr2-remodelling/pull/68",
-"triangles": [
-1988,
-636,
-276,
-244
-],
-"note": "",
-"rev": "9059d17329",
-"updated": "2026-12-24T05:21Z",
-"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/latest_front.webp",
-"proof": [
-{
-"t": "Overview: original beside new, and all four levels",
-"im": [
-{
-"u": "pics/9-security-and-visitors/prison-bar-stool/sheet-look.webp?b9eb2b2a3c",
-"t": ""
-}
-]
-},
-{
-"t": "All close-ups",
-"im": [
-{
-"u": "pics/9-security-and-visitors/prison-bar-stool/sheet-all.webp?0c219be8e7",
-"t": ""
-}
-]
-},
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/original_front.webp",
-"t": "Original"
-},
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/latest_front.webp",
-"t": "New"
-}
-]
-},
-{
-"t": "Back, original and new",
-"im": [
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/original_back.webp",
-"t": "Original"
-},
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/latest_back.webp",
-"t": "New"
-}
-]
-},
-{
-"t": "Side, original and new",
-"im": [
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/original_side.webp",
-"t": "Original"
-},
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/latest_side.webp",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: seat",
-"im": [
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/seat.webp",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/latest_front.webp",
-"t": "Level 0"
-},
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/lod1_front.webp",
-"t": "Level 1"
-},
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/lod2_front.webp",
-"t": "Level 2"
-},
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/lod3_front.webp",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/wire0_front.webp",
-"t": "Level 0"
-},
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/wire1_front.webp",
-"t": "Level 1"
-},
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/wire2_front.webp",
-"t": "Level 2"
-},
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/wire3_front.webp",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Back, levels of detail, near to far",
-"im": [
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/latest_back.webp",
-"t": "Level 0"
-},
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/lod1_back.webp",
-"t": "Level 1"
-},
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/lod2_back.webp",
-"t": "Level 2"
-},
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/lod3_back.webp",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Back, wireframes, near to far",
-"im": [
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/wire0_back.webp",
-"t": "Level 0"
-},
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/wire1_back.webp",
-"t": "Level 1"
-},
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/wire2_back.webp",
-"t": "Level 2"
-},
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/wire3_back.webp",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, levels of detail, near to far",
-"im": [
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/latest_side.webp",
-"t": "Level 0"
-},
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/lod1_side.webp",
-"t": "Level 1"
-},
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/lod2_side.webp",
-"t": "Level 2"
-},
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/lod3_side.webp",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, wireframes, near to far",
-"im": [
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/wire0_side.webp",
-"t": "Level 0"
-},
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/wire1_side.webp",
-"t": "Level 1"
-},
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/wire2_side.webp",
-"t": "Level 2"
-},
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/prison-bar-stool/wire3_side.webp",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Prison bar stool",
-"page": "https://commons.wikimedia.org/wiki/File:Eliel_saarinen,_sedia,_helsinki_1907-08_ca.JPG",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Eliel_saarinen%2C_sedia%2C_helsinki_1907-08_ca.JPG?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Eliel_saarinen%2C_sedia%2C_helsinki_1907-08_ca.JPG"
-}
-]
-},
-{
-"t": "Prison bar stool",
-"page": "https://commons.wikimedia.org/wiki/File:French_Colonial_Side_Chair_with_Leather_Seat.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/French_Colonial_Side_Chair_with_Leather_Seat.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/French_Colonial_Side_Chair_with_Leather_Seat.jpg"
-}
-]
-},
-{
-"t": "Prison bar stool",
-"page": "https://commons.wikimedia.org/wiki/File:Blank_gelakte_beukenhouten_kleuterstoel_met_armleuningen_en_golfpatroon_in_de_rugleuning,_objectnr_8112.JPG",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Blank_gelakte_beukenhouten_kleuterstoel_met_armleuningen_en_golfpatroon_in_de_rugleuning%2C_objectnr_8112.JPG?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Blank_gelakte_beukenhouten_kleuterstoel_met_armleuningen_en_golfpatroon_in_de_rugleuning%2C_objectnr_8112.JPG"
-}
-]
-},
-{
-"t": "Prison bar stool",
-"page": "https://commons.wikimedia.org/wiki/File:Saint_Peter_church_in_Laurac_(11).jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint_Peter_church_in_Laurac_%2811%29.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint_Peter_church_in_Laurac_%2811%29.jpg"
-}
-]
-},
-{
-"t": "Prison bar stool",
-"page": "https://commons.wikimedia.org/wiki/File:Side_Chair_(France),_possibly_ca._1650_(CH_18205159).jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Side_Chair_%28France%29%2C_possibly_ca._1650_%28CH_18205159%29.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Side_Chair_%28France%29%2C_possibly_ca._1650_%28CH_18205159%29.jpg"
 }
 ]
 }
