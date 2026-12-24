@@ -5333,7 +5333,7 @@
 "what": "16-fences-gates-and-street/pole-transformer",
 "name": "Pole transformer",
 "place": "Fences gates and street",
-"status": "review",
+"status": "fixing",
 "pr": "",
 "triangles": [
 7976,
@@ -5341,7 +5341,7 @@
 1350,
 496
 ],
-"note": "",
+"note": "New. The paint is still being finished.",
 "rev": "c043448a69",
 "updated": "2026-12-24T20:45Z",
 "thumb": "pics/16-fences-gates-and-street/pole-transformer/lid.webp?c043448a69",
@@ -5996,7 +5996,7 @@
 "what": "8-cell-block/ceiling-light-box",
 "name": "Ceiling light box",
 "place": "Cell block",
-"status": "review",
+"status": "fixing",
 "pr": "",
 "triangles": [
 2658,
