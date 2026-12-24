@@ -4072,28 +4072,28 @@ window.MODELS=[
 "what": "14-docks/ground-light-inset",
 "name": "Ground light inset",
 "place": "Docks",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
-2374,
-562,
-246,
-78
+2370,
+1028,
+432,
+192
 ],
-"note": "Still to repair for the updated rules: small gaps or loose parts, triangle use, lists of cables and print missing or wrong, bare spots at far levels, far levels differ from the near one.",
-"rev": "aa0bf5233e",
-"updated": "2026-12-24T03:57Z",
-"thumb": "pics/14-docks/ground-light-inset/latest_front.webp?aa0bf5233e",
+"note": "",
+"rev": "4cb9f3fd0d",
+"updated": "2026-12-24T05:40Z",
+"thumb": "pics/14-docks/ground-light-inset/latest_front.webp?4cb9f3fd0d",
 "proof": [
 {
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/14-docks/ground-light-inset/original_front.webp?aa0bf5233e",
+"u": "pics/14-docks/ground-light-inset/original_front.webp?4cb9f3fd0d",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/ground-light-inset/latest_front.webp?aa0bf5233e",
+"u": "pics/14-docks/ground-light-inset/latest_front.webp?4cb9f3fd0d",
 "t": "New"
 }
 ]
@@ -4102,11 +4102,11 @@ window.MODELS=[
 "t": "Top, original and new",
 "im": [
 {
-"u": "pics/14-docks/ground-light-inset/original_top.webp?aa0bf5233e",
+"u": "pics/14-docks/ground-light-inset/original_top.webp?4cb9f3fd0d",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/ground-light-inset/latest_top.webp?aa0bf5233e",
+"u": "pics/14-docks/ground-light-inset/latest_top.webp?4cb9f3fd0d",
 "t": "New"
 }
 ]
@@ -4115,7 +4115,7 @@ window.MODELS=[
 "t": "Close-up: rim",
 "im": [
 {
-"u": "pics/14-docks/ground-light-inset/rim.webp?aa0bf5233e",
+"u": "pics/14-docks/ground-light-inset/rim.webp?4cb9f3fd0d",
 "t": ""
 }
 ]
@@ -4124,7 +4124,7 @@ window.MODELS=[
 "t": "Close-up: dome",
 "im": [
 {
-"u": "pics/14-docks/ground-light-inset/dome.webp?aa0bf5233e",
+"u": "pics/14-docks/ground-light-inset/dome.webp?4cb9f3fd0d",
 "t": ""
 }
 ]
@@ -4133,19 +4133,19 @@ window.MODELS=[
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/ground-light-inset/latest_front.webp?aa0bf5233e",
+"u": "pics/14-docks/ground-light-inset/latest_front.webp?4cb9f3fd0d",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/ground-light-inset/lod1_front.webp?aa0bf5233e",
+"u": "pics/14-docks/ground-light-inset/lod1_front.webp?4cb9f3fd0d",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/ground-light-inset/lod2_front.webp?aa0bf5233e",
+"u": "pics/14-docks/ground-light-inset/lod2_front.webp?4cb9f3fd0d",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/ground-light-inset/lod3_front.webp?aa0bf5233e",
+"u": "pics/14-docks/ground-light-inset/lod3_front.webp?4cb9f3fd0d",
 "t": "Level 3"
 }
 ]
@@ -4154,19 +4154,19 @@ window.MODELS=[
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/ground-light-inset/wire0_front.webp?aa0bf5233e",
+"u": "pics/14-docks/ground-light-inset/wire0_front.webp?4cb9f3fd0d",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/ground-light-inset/wire1_front.webp?aa0bf5233e",
+"u": "pics/14-docks/ground-light-inset/wire1_front.webp?4cb9f3fd0d",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/ground-light-inset/wire2_front.webp?aa0bf5233e",
+"u": "pics/14-docks/ground-light-inset/wire2_front.webp?4cb9f3fd0d",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/ground-light-inset/wire3_front.webp?aa0bf5233e",
+"u": "pics/14-docks/ground-light-inset/wire3_front.webp?4cb9f3fd0d",
 "t": "Level 3"
 }
 ]
@@ -4175,19 +4175,19 @@ window.MODELS=[
 "t": "Top, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/ground-light-inset/latest_top.webp?aa0bf5233e",
+"u": "pics/14-docks/ground-light-inset/latest_top.webp?4cb9f3fd0d",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/ground-light-inset/lod1_top.webp?aa0bf5233e",
+"u": "pics/14-docks/ground-light-inset/lod1_top.webp?4cb9f3fd0d",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/ground-light-inset/lod2_top.webp?aa0bf5233e",
+"u": "pics/14-docks/ground-light-inset/lod2_top.webp?4cb9f3fd0d",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/ground-light-inset/lod3_top.webp?aa0bf5233e",
+"u": "pics/14-docks/ground-light-inset/lod3_top.webp?4cb9f3fd0d",
 "t": "Level 3"
 }
 ]
@@ -4196,19 +4196,19 @@ window.MODELS=[
 "t": "Top, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/ground-light-inset/wire0_top.webp?aa0bf5233e",
+"u": "pics/14-docks/ground-light-inset/wire0_top.webp?4cb9f3fd0d",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/ground-light-inset/wire1_top.webp?aa0bf5233e",
+"u": "pics/14-docks/ground-light-inset/wire1_top.webp?4cb9f3fd0d",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/ground-light-inset/wire2_top.webp?aa0bf5233e",
+"u": "pics/14-docks/ground-light-inset/wire2_top.webp?4cb9f3fd0d",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/ground-light-inset/wire3_top.webp?aa0bf5233e",
+"u": "pics/14-docks/ground-light-inset/wire3_top.webp?4cb9f3fd0d",
 "t": "Level 3"
 }
 ]
