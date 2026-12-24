@@ -3094,28 +3094,28 @@
 "what": "12-staff-and-kitchen/dolly",
 "name": "Dolly",
 "place": "Staff and kitchen",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
 5808,
-2700,
-828,
-408
+2692,
+1468,
+492
 ],
-"note": "Still to repair for the updated rules: small gaps or loose parts, far levels differ from the near one. Original picture corrected: the game's dolly is dark red, ours is bare grey metal.",
-"rev": "1b90d5698f",
-"updated": "2026-12-24T03:57Z",
-"thumb": "pics/12-staff-and-kitchen/dolly/latest_front.webp?1b90d5698f",
+"note": "",
+"rev": "0c0d1787e8",
+"updated": "2026-12-24T05:37Z",
+"thumb": "pics/12-staff-and-kitchen/dolly/latest_front.webp?0c0d1787e8",
 "proof": [
 {
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/dolly/original_front.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/original_front.webp?0c0d1787e8",
 "t": "Original"
 },
 {
-"u": "pics/12-staff-and-kitchen/dolly/latest_front.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/latest_front.webp?0c0d1787e8",
 "t": "New"
 }
 ]
@@ -3124,11 +3124,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/dolly/original_back.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/original_back.webp?0c0d1787e8",
 "t": "Original"
 },
 {
-"u": "pics/12-staff-and-kitchen/dolly/latest_back.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/latest_back.webp?0c0d1787e8",
 "t": "New"
 }
 ]
@@ -3137,11 +3137,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/dolly/original_side.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/original_side.webp?0c0d1787e8",
 "t": "Original"
 },
 {
-"u": "pics/12-staff-and-kitchen/dolly/latest_side.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/latest_side.webp?0c0d1787e8",
 "t": "New"
 }
 ]
@@ -3150,7 +3150,7 @@
 "t": "Close-up: wheel",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/dolly/wheel.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/wheel.webp?0c0d1787e8",
 "t": ""
 }
 ]
@@ -3159,7 +3159,7 @@
 "t": "Close-up: toe",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/dolly/toe.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/toe.webp?0c0d1787e8",
 "t": ""
 }
 ]
@@ -3168,19 +3168,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/dolly/latest_front.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/latest_front.webp?0c0d1787e8",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/dolly/lod1_front.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/lod1_front.webp?0c0d1787e8",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/dolly/lod2_front.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/lod2_front.webp?0c0d1787e8",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/dolly/lod3_front.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/lod3_front.webp?0c0d1787e8",
 "t": "Level 3"
 }
 ]
@@ -3189,19 +3189,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/dolly/wire0_front.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/wire0_front.webp?0c0d1787e8",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/dolly/wire1_front.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/wire1_front.webp?0c0d1787e8",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/dolly/wire2_front.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/wire2_front.webp?0c0d1787e8",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/dolly/wire3_front.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/wire3_front.webp?0c0d1787e8",
 "t": "Level 3"
 }
 ]
@@ -3210,19 +3210,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/dolly/latest_back.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/latest_back.webp?0c0d1787e8",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/dolly/lod1_back.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/lod1_back.webp?0c0d1787e8",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/dolly/lod2_back.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/lod2_back.webp?0c0d1787e8",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/dolly/lod3_back.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/lod3_back.webp?0c0d1787e8",
 "t": "Level 3"
 }
 ]
@@ -3231,19 +3231,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/dolly/wire0_back.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/wire0_back.webp?0c0d1787e8",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/dolly/wire1_back.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/wire1_back.webp?0c0d1787e8",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/dolly/wire2_back.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/wire2_back.webp?0c0d1787e8",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/dolly/wire3_back.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/wire3_back.webp?0c0d1787e8",
 "t": "Level 3"
 }
 ]
@@ -3252,19 +3252,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/dolly/latest_side.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/latest_side.webp?0c0d1787e8",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/dolly/lod1_side.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/lod1_side.webp?0c0d1787e8",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/dolly/lod2_side.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/lod2_side.webp?0c0d1787e8",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/dolly/lod3_side.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/lod3_side.webp?0c0d1787e8",
 "t": "Level 3"
 }
 ]
@@ -3273,19 +3273,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/dolly/wire0_side.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/wire0_side.webp?0c0d1787e8",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/dolly/wire1_side.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/wire1_side.webp?0c0d1787e8",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/dolly/wire2_side.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/wire2_side.webp?0c0d1787e8",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/dolly/wire3_side.webp?1b90d5698f",
+"u": "pics/12-staff-and-kitchen/dolly/wire3_side.webp?0c0d1787e8",
 "t": "Level 3"
 }
 ]
@@ -7239,28 +7239,28 @@
 "what": "8-cell-block/broken-security-camera",
 "name": "Broken security camera",
 "place": "Cell block",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
 5707,
-1591,
-547,
-117
+3077,
+1221,
+525
 ],
-"note": "Still to repair for the updated rules: far levels differ from the near one.",
-"rev": "50389548f4",
-"updated": "2026-12-24T03:57Z",
-"thumb": "pics/8-cell-block/broken-security-camera/latest_front.webp?50389548f4",
+"note": "",
+"rev": "a0006baa79",
+"updated": "2026-12-24T05:37Z",
+"thumb": "pics/8-cell-block/broken-security-camera/latest_front.webp?a0006baa79",
 "proof": [
 {
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/broken-security-camera/original_front.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/original_front.webp?a0006baa79",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/broken-security-camera/latest_front.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/latest_front.webp?a0006baa79",
 "t": "New"
 }
 ]
@@ -7269,11 +7269,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/broken-security-camera/original_side.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/original_side.webp?a0006baa79",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/broken-security-camera/latest_side.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/latest_side.webp?a0006baa79",
 "t": "New"
 }
 ]
@@ -7282,11 +7282,11 @@
 "t": "Under, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/broken-security-camera/original_under.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/original_under.webp?a0006baa79",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/broken-security-camera/latest_under.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/latest_under.webp?a0006baa79",
 "t": "New"
 }
 ]
@@ -7295,7 +7295,7 @@
 "t": "Close-up: break",
 "im": [
 {
-"u": "pics/8-cell-block/broken-security-camera/break.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/break.webp?a0006baa79",
 "t": ""
 }
 ]
@@ -7304,7 +7304,7 @@
 "t": "Close-up: lens",
 "im": [
 {
-"u": "pics/8-cell-block/broken-security-camera/lens.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/lens.webp?a0006baa79",
 "t": ""
 }
 ]
@@ -7313,19 +7313,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/broken-security-camera/latest_front.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/latest_front.webp?a0006baa79",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/broken-security-camera/lod1_front.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/lod1_front.webp?a0006baa79",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/broken-security-camera/lod2_front.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/lod2_front.webp?a0006baa79",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/broken-security-camera/lod3_front.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/lod3_front.webp?a0006baa79",
 "t": "Level 3"
 }
 ]
@@ -7334,19 +7334,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/broken-security-camera/wire0_front.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/wire0_front.webp?a0006baa79",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/broken-security-camera/wire1_front.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/wire1_front.webp?a0006baa79",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/broken-security-camera/wire2_front.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/wire2_front.webp?a0006baa79",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/broken-security-camera/wire3_front.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/wire3_front.webp?a0006baa79",
 "t": "Level 3"
 }
 ]
@@ -7355,19 +7355,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/broken-security-camera/latest_side.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/latest_side.webp?a0006baa79",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/broken-security-camera/lod1_side.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/lod1_side.webp?a0006baa79",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/broken-security-camera/lod2_side.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/lod2_side.webp?a0006baa79",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/broken-security-camera/lod3_side.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/lod3_side.webp?a0006baa79",
 "t": "Level 3"
 }
 ]
@@ -7376,19 +7376,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/broken-security-camera/wire0_side.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/wire0_side.webp?a0006baa79",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/broken-security-camera/wire1_side.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/wire1_side.webp?a0006baa79",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/broken-security-camera/wire2_side.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/wire2_side.webp?a0006baa79",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/broken-security-camera/wire3_side.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/wire3_side.webp?a0006baa79",
 "t": "Level 3"
 }
 ]
@@ -7397,19 +7397,19 @@
 "t": "Under, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/broken-security-camera/latest_under.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/latest_under.webp?a0006baa79",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/broken-security-camera/lod1_under.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/lod1_under.webp?a0006baa79",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/broken-security-camera/lod2_under.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/lod2_under.webp?a0006baa79",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/broken-security-camera/lod3_under.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/lod3_under.webp?a0006baa79",
 "t": "Level 3"
 }
 ]
@@ -7418,19 +7418,19 @@
 "t": "Under, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/broken-security-camera/wire0_under.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/wire0_under.webp?a0006baa79",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/broken-security-camera/wire1_under.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/wire1_under.webp?a0006baa79",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/broken-security-camera/wire2_under.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/wire2_under.webp?a0006baa79",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/broken-security-camera/wire3_under.webp?50389548f4",
+"u": "pics/8-cell-block/broken-security-camera/wire3_under.webp?a0006baa79",
 "t": "Level 3"
 }
 ]
@@ -8557,28 +8557,28 @@
 "what": "8-cell-block/cell-bunk-bed",
 "name": "Cell bunk bed",
 "place": "Cell block",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
 5900,
-2212,
-560,
-256
+2196,
+1008,
+448
 ],
-"note": "Still to repair for the updated rules: far levels differ from the near one.",
-"rev": "338d0302d4",
-"updated": "2026-12-24T03:57Z",
-"thumb": "pics/8-cell-block/cell-bunk-bed/latest_front.webp?338d0302d4",
+"note": "",
+"rev": "41bcecb722",
+"updated": "2026-12-24T05:37Z",
+"thumb": "pics/8-cell-block/cell-bunk-bed/latest_front.webp?41bcecb722",
 "proof": [
 {
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/cell-bunk-bed/original_front.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/original_front.webp?41bcecb722",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/latest_front.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/latest_front.webp?41bcecb722",
 "t": "New"
 }
 ]
@@ -8587,11 +8587,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/cell-bunk-bed/original_back.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/original_back.webp?41bcecb722",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/latest_back.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/latest_back.webp?41bcecb722",
 "t": "New"
 }
 ]
@@ -8600,11 +8600,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/cell-bunk-bed/original_side.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/original_side.webp?41bcecb722",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/latest_side.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/latest_side.webp?41bcecb722",
 "t": "New"
 }
 ]
@@ -8613,7 +8613,7 @@
 "t": "Close-up: end",
 "im": [
 {
-"u": "pics/8-cell-block/cell-bunk-bed/end.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/end.webp?41bcecb722",
 "t": ""
 }
 ]
@@ -8622,7 +8622,7 @@
 "t": "Close-up: pillow",
 "im": [
 {
-"u": "pics/8-cell-block/cell-bunk-bed/pillow.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/pillow.webp?41bcecb722",
 "t": ""
 }
 ]
@@ -8631,7 +8631,7 @@
 "t": "Close-up: sheet",
 "im": [
 {
-"u": "pics/8-cell-block/cell-bunk-bed/sheet.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/sheet.webp?41bcecb722",
 "t": ""
 }
 ]
@@ -8640,19 +8640,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-bunk-bed/latest_front.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/latest_front.webp?41bcecb722",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/lod1_front.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/lod1_front.webp?41bcecb722",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/lod2_front.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/lod2_front.webp?41bcecb722",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/lod3_front.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/lod3_front.webp?41bcecb722",
 "t": "Level 3"
 }
 ]
@@ -8661,19 +8661,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-bunk-bed/wire0_front.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/wire0_front.webp?41bcecb722",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/wire1_front.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/wire1_front.webp?41bcecb722",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/wire2_front.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/wire2_front.webp?41bcecb722",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/wire3_front.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/wire3_front.webp?41bcecb722",
 "t": "Level 3"
 }
 ]
@@ -8682,19 +8682,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-bunk-bed/latest_back.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/latest_back.webp?41bcecb722",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/lod1_back.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/lod1_back.webp?41bcecb722",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/lod2_back.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/lod2_back.webp?41bcecb722",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/lod3_back.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/lod3_back.webp?41bcecb722",
 "t": "Level 3"
 }
 ]
@@ -8703,19 +8703,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-bunk-bed/wire0_back.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/wire0_back.webp?41bcecb722",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/wire1_back.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/wire1_back.webp?41bcecb722",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/wire2_back.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/wire2_back.webp?41bcecb722",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/wire3_back.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/wire3_back.webp?41bcecb722",
 "t": "Level 3"
 }
 ]
@@ -8724,19 +8724,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-bunk-bed/latest_side.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/latest_side.webp?41bcecb722",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/lod1_side.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/lod1_side.webp?41bcecb722",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/lod2_side.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/lod2_side.webp?41bcecb722",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/lod3_side.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/lod3_side.webp?41bcecb722",
 "t": "Level 3"
 }
 ]
@@ -8745,19 +8745,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-bunk-bed/wire0_side.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/wire0_side.webp?41bcecb722",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/wire1_side.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/wire1_side.webp?41bcecb722",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/wire2_side.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/wire2_side.webp?41bcecb722",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-bunk-bed/wire3_side.webp?338d0302d4",
+"u": "pics/8-cell-block/cell-bunk-bed/wire3_side.webp?41bcecb722",
 "t": "Level 3"
 }
 ]
@@ -9553,28 +9553,28 @@
 "what": "8-cell-block/cell-toilet",
 "name": "Cell toilet",
 "place": "Cell block",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
 7990,
-2374,
-782,
-322
+2370,
+992,
+498
 ],
-"note": "Still to repair for the updated rules: small gaps or loose parts, far levels differ from the near one. Original picture corrected: the game's toilet has a black seat and dark grime, ours is cream with a cream seat.",
-"rev": "f0ee5e4f2b",
-"updated": "2026-12-24T03:57Z",
-"thumb": "pics/8-cell-block/cell-toilet/latest_front.webp?f0ee5e4f2b",
+"note": "",
+"rev": "efb41fc4ec",
+"updated": "2026-12-24T05:37Z",
+"thumb": "pics/8-cell-block/cell-toilet/latest_front.webp?efb41fc4ec",
 "proof": [
 {
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/cell-toilet/original_front.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/original_front.webp?efb41fc4ec",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/latest_front.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/latest_front.webp?efb41fc4ec",
 "t": "New"
 }
 ]
@@ -9583,11 +9583,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/cell-toilet/original_back.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/original_back.webp?efb41fc4ec",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/latest_back.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/latest_back.webp?efb41fc4ec",
 "t": "New"
 }
 ]
@@ -9596,11 +9596,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/cell-toilet/original_side.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/original_side.webp?efb41fc4ec",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/latest_side.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/latest_side.webp?efb41fc4ec",
 "t": "New"
 }
 ]
@@ -9609,7 +9609,7 @@
 "t": "Close-up: above",
 "im": [
 {
-"u": "pics/8-cell-block/cell-toilet/above.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/above.webp?efb41fc4ec",
 "t": ""
 }
 ]
@@ -9618,7 +9618,7 @@
 "t": "Close-up: bowl",
 "im": [
 {
-"u": "pics/8-cell-block/cell-toilet/bowl.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/bowl.webp?efb41fc4ec",
 "t": ""
 }
 ]
@@ -9627,19 +9627,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-toilet/latest_front.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/latest_front.webp?efb41fc4ec",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/lod1_front.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/lod1_front.webp?efb41fc4ec",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/lod2_front.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/lod2_front.webp?efb41fc4ec",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/lod3_front.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/lod3_front.webp?efb41fc4ec",
 "t": "Level 3"
 }
 ]
@@ -9648,19 +9648,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-toilet/wire0_front.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/wire0_front.webp?efb41fc4ec",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/wire1_front.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/wire1_front.webp?efb41fc4ec",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/wire2_front.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/wire2_front.webp?efb41fc4ec",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/wire3_front.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/wire3_front.webp?efb41fc4ec",
 "t": "Level 3"
 }
 ]
@@ -9669,19 +9669,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-toilet/latest_back.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/latest_back.webp?efb41fc4ec",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/lod1_back.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/lod1_back.webp?efb41fc4ec",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/lod2_back.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/lod2_back.webp?efb41fc4ec",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/lod3_back.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/lod3_back.webp?efb41fc4ec",
 "t": "Level 3"
 }
 ]
@@ -9690,19 +9690,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-toilet/wire0_back.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/wire0_back.webp?efb41fc4ec",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/wire1_back.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/wire1_back.webp?efb41fc4ec",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/wire2_back.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/wire2_back.webp?efb41fc4ec",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/wire3_back.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/wire3_back.webp?efb41fc4ec",
 "t": "Level 3"
 }
 ]
@@ -9711,19 +9711,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-toilet/latest_side.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/latest_side.webp?efb41fc4ec",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/lod1_side.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/lod1_side.webp?efb41fc4ec",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/lod2_side.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/lod2_side.webp?efb41fc4ec",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/lod3_side.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/lod3_side.webp?efb41fc4ec",
 "t": "Level 3"
 }
 ]
@@ -9732,19 +9732,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/cell-toilet/wire0_side.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/wire0_side.webp?efb41fc4ec",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/wire1_side.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/wire1_side.webp?efb41fc4ec",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/wire2_side.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/wire2_side.webp?efb41fc4ec",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/cell-toilet/wire3_side.webp?f0ee5e4f2b",
+"u": "pics/8-cell-block/cell-toilet/wire3_side.webp?efb41fc4ec",
 "t": "Level 3"
 }
 ]
@@ -9817,28 +9817,28 @@
 "what": "8-cell-block/junk-mattress",
 "name": "Junk mattress",
 "place": "Cell block",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
 11740,
-4868,
-1178,
-116
+4872,
+2196,
+508
 ],
-"note": "Still to repair for the updated rules: small gaps or loose parts, far levels differ from the near one.",
-"rev": "3434b99223",
-"updated": "2026-12-24T03:57Z",
-"thumb": "pics/8-cell-block/junk-mattress/latest_front.webp?3434b99223",
+"note": "",
+"rev": "1dd6f0d633",
+"updated": "2026-12-24T05:37Z",
+"thumb": "pics/8-cell-block/junk-mattress/latest_front.webp?1dd6f0d633",
 "proof": [
 {
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/original_front.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/original_front.webp?1dd6f0d633",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/latest_front.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/latest_front.webp?1dd6f0d633",
 "t": "New"
 }
 ]
@@ -9847,11 +9847,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/original_back.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/original_back.webp?1dd6f0d633",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/latest_back.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/latest_back.webp?1dd6f0d633",
 "t": "New"
 }
 ]
@@ -9860,11 +9860,11 @@
 "t": "Top, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/original_top.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/original_top.webp?1dd6f0d633",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/latest_top.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/latest_top.webp?1dd6f0d633",
 "t": "New"
 }
 ]
@@ -9873,7 +9873,7 @@
 "t": "Close-up: springs",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/springs.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/springs.webp?1dd6f0d633",
 "t": ""
 }
 ]
@@ -9882,7 +9882,7 @@
 "t": "Close-up: edge",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/edge.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/edge.webp?1dd6f0d633",
 "t": ""
 }
 ]
@@ -9891,7 +9891,7 @@
 "t": "Close-up: point",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/point.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/point.webp?1dd6f0d633",
 "t": ""
 }
 ]
@@ -9900,7 +9900,7 @@
 "t": "Close-up: corner",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/corner.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/corner.webp?1dd6f0d633",
 "t": ""
 }
 ]
@@ -9909,19 +9909,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/latest_front.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/latest_front.webp?1dd6f0d633",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/lod1_front.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/lod1_front.webp?1dd6f0d633",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/lod2_front.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/lod2_front.webp?1dd6f0d633",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/lod3_front.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/lod3_front.webp?1dd6f0d633",
 "t": "Level 3"
 }
 ]
@@ -9930,19 +9930,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/wire0_front.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/wire0_front.webp?1dd6f0d633",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/wire1_front.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/wire1_front.webp?1dd6f0d633",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/wire2_front.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/wire2_front.webp?1dd6f0d633",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/wire3_front.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/wire3_front.webp?1dd6f0d633",
 "t": "Level 3"
 }
 ]
@@ -9951,19 +9951,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/latest_back.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/latest_back.webp?1dd6f0d633",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/lod1_back.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/lod1_back.webp?1dd6f0d633",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/lod2_back.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/lod2_back.webp?1dd6f0d633",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/lod3_back.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/lod3_back.webp?1dd6f0d633",
 "t": "Level 3"
 }
 ]
@@ -9972,19 +9972,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/wire0_back.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/wire0_back.webp?1dd6f0d633",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/wire1_back.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/wire1_back.webp?1dd6f0d633",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/wire2_back.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/wire2_back.webp?1dd6f0d633",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/wire3_back.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/wire3_back.webp?1dd6f0d633",
 "t": "Level 3"
 }
 ]
@@ -9993,19 +9993,19 @@
 "t": "Top, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/latest_top.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/latest_top.webp?1dd6f0d633",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/lod1_top.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/lod1_top.webp?1dd6f0d633",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/lod2_top.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/lod2_top.webp?1dd6f0d633",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/lod3_top.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/lod3_top.webp?1dd6f0d633",
 "t": "Level 3"
 }
 ]
@@ -10014,19 +10014,19 @@
 "t": "Top, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/junk-mattress/wire0_top.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/wire0_top.webp?1dd6f0d633",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/wire1_top.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/wire1_top.webp?1dd6f0d633",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/wire2_top.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/wire2_top.webp?1dd6f0d633",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/junk-mattress/wire3_top.webp?3434b99223",
+"u": "pics/8-cell-block/junk-mattress/wire3_top.webp?1dd6f0d633",
 "t": "Level 3"
 }
 ]
