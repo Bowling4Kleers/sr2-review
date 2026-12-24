@@ -3,28 +3,28 @@
 "what": "10-prison-services/breaker-box",
 "name": "Breaker box",
 "place": "Prison services",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
 1747,
-666,
-160,
-67
+538,
+257,
+142
 ],
-"note": "Still to repair for the updated rules: lists of cables and print missing or wrong, far levels differ from the near one.",
-"rev": "b172a09bf2",
-"updated": "2026-12-24T01:09Z",
-"thumb": "pics/10-prison-services/breaker-box/latest_front.webp?b172a09bf2",
+"note": "",
+"rev": "edd4c89f66",
+"updated": "2026-12-24T03:24Z",
+"thumb": "pics/10-prison-services/breaker-box/latest_front.webp?edd4c89f66",
 "proof": [
 {
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/10-prison-services/breaker-box/original_front.webp?b172a09bf2",
+"u": "pics/10-prison-services/breaker-box/original_front.webp?edd4c89f66",
 "t": "Original"
 },
 {
-"u": "pics/10-prison-services/breaker-box/latest_front.webp?b172a09bf2",
+"u": "pics/10-prison-services/breaker-box/latest_front.webp?edd4c89f66",
 "t": "New"
 }
 ]
@@ -33,11 +33,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/10-prison-services/breaker-box/original_side.webp?b172a09bf2",
+"u": "pics/10-prison-services/breaker-box/original_side.webp?edd4c89f66",
 "t": "Original"
 },
 {
-"u": "pics/10-prison-services/breaker-box/latest_side.webp?b172a09bf2",
+"u": "pics/10-prison-services/breaker-box/latest_side.webp?edd4c89f66",
 "t": "New"
 }
 ]
@@ -46,7 +46,7 @@
 "t": "Close-up: door",
 "im": [
 {
-"u": "pics/10-prison-services/breaker-box/door.webp?b172a09bf2",
+"u": "pics/10-prison-services/breaker-box/door.webp?edd4c89f66",
 "t": ""
 }
 ]
@@ -55,19 +55,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/breaker-box/latest_front.webp?b172a09bf2",
+"u": "pics/10-prison-services/breaker-box/latest_front.webp?edd4c89f66",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/breaker-box/lod1_front.webp?b172a09bf2",
+"u": "pics/10-prison-services/breaker-box/lod1_front.webp?edd4c89f66",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/breaker-box/lod2_front.webp?b172a09bf2",
+"u": "pics/10-prison-services/breaker-box/lod2_front.webp?edd4c89f66",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/breaker-box/lod3_front.webp?b172a09bf2",
+"u": "pics/10-prison-services/breaker-box/lod3_front.webp?edd4c89f66",
 "t": "Level 3"
 }
 ]
@@ -76,19 +76,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/breaker-box/wire0_front.webp?b172a09bf2",
+"u": "pics/10-prison-services/breaker-box/wire0_front.webp?edd4c89f66",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/breaker-box/wire1_front.webp?b172a09bf2",
+"u": "pics/10-prison-services/breaker-box/wire1_front.webp?edd4c89f66",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/breaker-box/wire2_front.webp?b172a09bf2",
+"u": "pics/10-prison-services/breaker-box/wire2_front.webp?edd4c89f66",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/breaker-box/wire3_front.webp?b172a09bf2",
+"u": "pics/10-prison-services/breaker-box/wire3_front.webp?edd4c89f66",
 "t": "Level 3"
 }
 ]
@@ -97,19 +97,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/breaker-box/latest_side.webp?b172a09bf2",
+"u": "pics/10-prison-services/breaker-box/latest_side.webp?edd4c89f66",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/breaker-box/lod1_side.webp?b172a09bf2",
+"u": "pics/10-prison-services/breaker-box/lod1_side.webp?edd4c89f66",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/breaker-box/lod2_side.webp?b172a09bf2",
+"u": "pics/10-prison-services/breaker-box/lod2_side.webp?edd4c89f66",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/breaker-box/lod3_side.webp?b172a09bf2",
+"u": "pics/10-prison-services/breaker-box/lod3_side.webp?edd4c89f66",
 "t": "Level 3"
 }
 ]
@@ -118,19 +118,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/breaker-box/wire0_side.webp?b172a09bf2",
+"u": "pics/10-prison-services/breaker-box/wire0_side.webp?edd4c89f66",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/breaker-box/wire1_side.webp?b172a09bf2",
+"u": "pics/10-prison-services/breaker-box/wire1_side.webp?edd4c89f66",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/breaker-box/wire2_side.webp?b172a09bf2",
+"u": "pics/10-prison-services/breaker-box/wire2_side.webp?edd4c89f66",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/breaker-box/wire3_side.webp?b172a09bf2",
+"u": "pics/10-prison-services/breaker-box/wire3_side.webp?edd4c89f66",
 "t": "Level 3"
 }
 ]
@@ -3355,214 +3355,6 @@
 ]
 },
 {
-"what": "12-staff-and-kitchen/hanging-shelf",
-"name": "Hanging shelf",
-"place": "Staff and kitchen",
-"status": "review",
-"pr": "",
-"triangles": [
-2178,
-1066,
-361,
-292
-],
-"note": "",
-"rev": "cc53dc00fe",
-"updated": "2026-12-24T01:09Z",
-"thumb": "pics/12-staff-and-kitchen/hanging-shelf/latest_front.webp?cc53dc00fe",
-"proof": [
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/hanging-shelf/original_front.webp?cc53dc00fe",
-"t": "Original"
-},
-{
-"u": "pics/12-staff-and-kitchen/hanging-shelf/latest_front.webp?cc53dc00fe",
-"t": "New"
-}
-]
-},
-{
-"t": "Side, original and new",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/hanging-shelf/original_side.webp?cc53dc00fe",
-"t": "Original"
-},
-{
-"u": "pics/12-staff-and-kitchen/hanging-shelf/latest_side.webp?cc53dc00fe",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: bracket",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/hanging-shelf/bracket.webp?cc53dc00fe",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: chip",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/hanging-shelf/chip.webp?cc53dc00fe",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: edge",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/hanging-shelf/edge.webp?cc53dc00fe",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/hanging-shelf/latest_front.webp?cc53dc00fe",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/hanging-shelf/lod1_front.webp?cc53dc00fe",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/hanging-shelf/lod2_front.webp?cc53dc00fe",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/hanging-shelf/lod3_front.webp?cc53dc00fe",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/hanging-shelf/wire0_front.webp?cc53dc00fe",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/hanging-shelf/wire1_front.webp?cc53dc00fe",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/hanging-shelf/wire2_front.webp?cc53dc00fe",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/hanging-shelf/wire3_front.webp?cc53dc00fe",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, levels of detail, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/hanging-shelf/latest_side.webp?cc53dc00fe",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/hanging-shelf/lod1_side.webp?cc53dc00fe",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/hanging-shelf/lod2_side.webp?cc53dc00fe",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/hanging-shelf/lod3_side.webp?cc53dc00fe",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, wireframes, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/hanging-shelf/wire0_side.webp?cc53dc00fe",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/hanging-shelf/wire1_side.webp?cc53dc00fe",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/hanging-shelf/wire2_side.webp?cc53dc00fe",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/hanging-shelf/wire3_side.webp?cc53dc00fe",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Hanging shelf",
-"page": "https://commons.wikimedia.org/wiki/File:Gray_metallic_shelf_bracket_-_20_x_12_cm_-_C.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Gray_metallic_shelf_bracket_-_20_x_12_cm_-_C.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Gray_metallic_shelf_bracket_-_20_x_12_cm_-_C.jpg"
-}
-]
-},
-{
-"t": "Hanging shelf",
-"page": "https://commons.wikimedia.org/wiki/File:Gray_metallic_shelf_bracket_-_20_x_12_cm_-_D.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Gray_metallic_shelf_bracket_-_20_x_12_cm_-_D.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Gray_metallic_shelf_bracket_-_20_x_12_cm_-_D.jpg"
-}
-]
-},
-{
-"t": "Hanging shelf",
-"page": "https://commons.wikimedia.org/wiki/File:Gray_metallic_shelf_bracket_-_20_x_12_cm_-_E.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Gray_metallic_shelf_bracket_-_20_x_12_cm_-_E.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Gray_metallic_shelf_bracket_-_20_x_12_cm_-_E.jpg"
-}
-]
-},
-{
-"t": "Hanging shelf",
-"page": "https://commons.wikimedia.org/wiki/File:Gray_metallic_shelf_bracket_-_20_x_12_cm_-_F.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Gray_metallic_shelf_bracket_-_20_x_12_cm_-_F.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Gray_metallic_shelf_bracket_-_20_x_12_cm_-_F.jpg"
-}
-]
-},
-{
-"t": "Hanging shelf",
-"page": "https://commons.wikimedia.org/wiki/File:Shelve.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Shelve.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Shelve.jpg"
-}
-]
-}
-]
-},
-{
 "what": "12-staff-and-kitchen/roll-cart",
 "name": "Roll cart",
 "place": "Staff and kitchen",
@@ -3811,258 +3603,6 @@
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/Adafto.jpg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Adafto.jpg"
-}
-]
-}
-]
-},
-{
-"what": "12-staff-and-kitchen/tall-locker",
-"name": "Tall locker",
-"place": "Staff and kitchen",
-"status": "review",
-"pr": "",
-"triangles": [
-4896,
-1168,
-432,
-184
-],
-"note": "Your feedback: number plates and stickers removed.",
-"rev": "5415a383df",
-"updated": "2026-12-24T01:09Z",
-"thumb": "pics/12-staff-and-kitchen/tall-locker/latest_front.webp?5415a383df",
-"proof": [
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/original_front.webp?5415a383df",
-"t": "Original"
-},
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/latest_front.webp?5415a383df",
-"t": "New"
-}
-]
-},
-{
-"t": "Back, original and new",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/original_back.webp?5415a383df",
-"t": "Original"
-},
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/latest_back.webp?5415a383df",
-"t": "New"
-}
-]
-},
-{
-"t": "Side, original and new",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/original_side.webp?5415a383df",
-"t": "Original"
-},
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/latest_side.webp?5415a383df",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: louver",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/louver.webp?5415a383df",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: pull",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/pull.webp?5415a383df",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: hinge",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/hinge.webp?5415a383df",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: foot",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/foot.webp?5415a383df",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/latest_front.webp?5415a383df",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/lod1_front.webp?5415a383df",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/lod2_front.webp?5415a383df",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/lod3_front.webp?5415a383df",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/wire0_front.webp?5415a383df",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/wire1_front.webp?5415a383df",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/wire2_front.webp?5415a383df",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/wire3_front.webp?5415a383df",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Back, levels of detail, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/latest_back.webp?5415a383df",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/lod1_back.webp?5415a383df",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/lod2_back.webp?5415a383df",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/lod3_back.webp?5415a383df",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Back, wireframes, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/wire0_back.webp?5415a383df",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/wire1_back.webp?5415a383df",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/wire2_back.webp?5415a383df",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/wire3_back.webp?5415a383df",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, levels of detail, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/latest_side.webp?5415a383df",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/lod1_side.webp?5415a383df",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/lod2_side.webp?5415a383df",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/lod3_side.webp?5415a383df",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, wireframes, near to far",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/wire0_side.webp?5415a383df",
-"t": "Level 0"
-},
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/wire1_side.webp?5415a383df",
-"t": "Level 1"
-},
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/wire2_side.webp?5415a383df",
-"t": "Level 2"
-},
-{
-"u": "pics/12-staff-and-kitchen/tall-locker/wire3_side.webp?5415a383df",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Steel lockers",
-"page": "https://commons.wikimedia.org/wiki/File:BlueLockersCampusChiapas.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/BlueLockersCampusChiapas.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/BlueLockersCampusChiapas.jpg"
-}
-]
-},
-{
-"t": "Worn painted locker doors with padlock",
-"page": "https://commons.wikimedia.org/wiki/File:Boys_school_in_Perth.JPG",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Boys_school_in_Perth.JPG?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Boys_school_in_Perth.JPG"
-}
-]
-},
-{
-"t": "Tall steel lockers in an office",
-"page": "https://commons.wikimedia.org/wiki/File:ASTRONAUT_CONRAD,_CHARLES_-_SKYLAB-II_-_JSC.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/ASTRONAUT_CONRAD%2C_CHARLES_-_SKYLAB-II_-_JSC.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/ASTRONAUT_CONRAD%2C_CHARLES_-_SKYLAB-II_-_JSC.jpg"
 }
 ]
 }
@@ -10544,199 +10084,10 @@
 ]
 },
 {
-"what": "9-security-and-visitors/alarm-keypad",
-"name": "Alarm keypad",
-"place": "Security and visitors",
-"status": "review",
-"pr": "",
-"triangles": [
-4324,
-1268,
-352,
-286
-],
-"note": "Your feedback: numbers only. The * and # keys are still there.",
-"rev": "47d6cfb523",
-"updated": "2026-12-24T02:50Z",
-"thumb": "pics/9-security-and-visitors/alarm-keypad/latest_front.webp?47d6cfb523",
-"proof": [
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/9-security-and-visitors/alarm-keypad/original_front.webp?47d6cfb523",
-"t": "Original"
-},
-{
-"u": "pics/9-security-and-visitors/alarm-keypad/latest_front.webp?47d6cfb523",
-"t": "New"
-}
-]
-},
-{
-"t": "Side, original and new",
-"im": [
-{
-"u": "pics/9-security-and-visitors/alarm-keypad/original_side.webp?47d6cfb523",
-"t": "Original"
-},
-{
-"u": "pics/9-security-and-visitors/alarm-keypad/latest_side.webp?47d6cfb523",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: keys",
-"im": [
-{
-"u": "pics/9-security-and-visitors/alarm-keypad/keys.webp?47d6cfb523",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: lamps",
-"im": [
-{
-"u": "pics/9-security-and-visitors/alarm-keypad/lamps.webp?47d6cfb523",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/9-security-and-visitors/alarm-keypad/latest_front.webp?47d6cfb523",
-"t": "Level 0"
-},
-{
-"u": "pics/9-security-and-visitors/alarm-keypad/lod1_front.webp?47d6cfb523",
-"t": "Level 1"
-},
-{
-"u": "pics/9-security-and-visitors/alarm-keypad/lod2_front.webp?47d6cfb523",
-"t": "Level 2"
-},
-{
-"u": "pics/9-security-and-visitors/alarm-keypad/lod3_front.webp?47d6cfb523",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/9-security-and-visitors/alarm-keypad/wire0_front.webp?47d6cfb523",
-"t": "Level 0"
-},
-{
-"u": "pics/9-security-and-visitors/alarm-keypad/wire1_front.webp?47d6cfb523",
-"t": "Level 1"
-},
-{
-"u": "pics/9-security-and-visitors/alarm-keypad/wire2_front.webp?47d6cfb523",
-"t": "Level 2"
-},
-{
-"u": "pics/9-security-and-visitors/alarm-keypad/wire3_front.webp?47d6cfb523",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, levels of detail, near to far",
-"im": [
-{
-"u": "pics/9-security-and-visitors/alarm-keypad/latest_side.webp?47d6cfb523",
-"t": "Level 0"
-},
-{
-"u": "pics/9-security-and-visitors/alarm-keypad/lod1_side.webp?47d6cfb523",
-"t": "Level 1"
-},
-{
-"u": "pics/9-security-and-visitors/alarm-keypad/lod2_side.webp?47d6cfb523",
-"t": "Level 2"
-},
-{
-"u": "pics/9-security-and-visitors/alarm-keypad/lod3_side.webp?47d6cfb523",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Side, wireframes, near to far",
-"im": [
-{
-"u": "pics/9-security-and-visitors/alarm-keypad/wire0_side.webp?47d6cfb523",
-"t": "Level 0"
-},
-{
-"u": "pics/9-security-and-visitors/alarm-keypad/wire1_side.webp?47d6cfb523",
-"t": "Level 1"
-},
-{
-"u": "pics/9-security-and-visitors/alarm-keypad/wire2_side.webp?47d6cfb523",
-"t": "Level 2"
-},
-{
-"u": "pics/9-security-and-visitors/alarm-keypad/wire3_side.webp?47d6cfb523",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Alarm keypad",
-"page": "https://commons.wikimedia.org/wiki/File:Bewator_PP500-EM.JPG",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bewator_PP500-EM.JPG?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bewator_PP500-EM.JPG"
-}
-]
-},
-{
-"t": "Alarm keypad",
-"page": "https://commons.wikimedia.org/wiki/File:Clavier_02.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Clavier_02.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Clavier_02.jpg"
-}
-]
-},
-{
-"t": "Alarm keypad",
-"page": "https://commons.wikimedia.org/wiki/File:Barclays_chip_and_pin_machine.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Barclays_chip_and_pin_machine.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Barclays_chip_and_pin_machine.jpg"
-}
-]
-},
-{
-"t": "Alarm keypad",
-"page": "https://commons.wikimedia.org/wiki/File:Digicode_01.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Digicode_01.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Digicode_01.jpg"
-}
-]
-}
-]
-},
-{
 "what": "9-security-and-visitors/door-keypad",
 "name": "Door keypad",
 "place": "Security and visitors",
-"status": "review",
+"status": "fixing",
 "pr": "",
 "triangles": [
 2226,
@@ -10744,7 +10095,7 @@
 242,
 110
 ],
-"note": "",
+"note": "Your feedback: the bottom piece is a plastic or rubber shell for the wires, without rust. The keypad body stays. Being redone.",
 "rev": "206107631e",
 "updated": "2026-12-24T01:09Z",
 "thumb": "pics/9-security-and-visitors/door-keypad/latest_front.webp?206107631e",
@@ -10989,28 +10340,28 @@
 "what": "9-security-and-visitors/drinking-fountain",
 "name": "Drinking fountain",
 "place": "Security and visitors",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
 4694,
-1772,
-716,
-386
+1678,
+842,
+456
 ],
-"note": "Your feedback: side buttons are straight. Still to repair for the updated rules: far levels differ from the near one.",
-"rev": "8b55cd0397",
-"updated": "2026-12-24T01:09Z",
-"thumb": "pics/9-security-and-visitors/drinking-fountain/latest_front.webp?8b55cd0397",
+"note": "Your feedback: side buttons are straight.",
+"rev": "e8164e9232",
+"updated": "2026-12-24T03:24Z",
+"thumb": "pics/9-security-and-visitors/drinking-fountain/latest_front.webp?e8164e9232",
 "proof": [
 {
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/original_front.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/original_front.webp?e8164e9232",
 "t": "Original"
 },
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/latest_front.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/latest_front.webp?e8164e9232",
 "t": "New"
 }
 ]
@@ -11019,11 +10370,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/original_back.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/original_back.webp?e8164e9232",
 "t": "Original"
 },
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/latest_back.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/latest_back.webp?e8164e9232",
 "t": "New"
 }
 ]
@@ -11032,11 +10383,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/original_side.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/original_side.webp?e8164e9232",
 "t": "Original"
 },
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/latest_side.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/latest_side.webp?e8164e9232",
 "t": "New"
 }
 ]
@@ -11045,7 +10396,7 @@
 "t": "Close-up: bars",
 "im": [
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/bars.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/bars.webp?e8164e9232",
 "t": ""
 }
 ]
@@ -11054,7 +10405,7 @@
 "t": "Close-up: basin",
 "im": [
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/basin.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/basin.webp?e8164e9232",
 "t": ""
 }
 ]
@@ -11063,7 +10414,7 @@
 "t": "Close-up: bubbler",
 "im": [
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/bubbler.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/bubbler.webp?e8164e9232",
 "t": ""
 }
 ]
@@ -11072,7 +10423,7 @@
 "t": "Close-up: louvers",
 "im": [
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/louvers.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/louvers.webp?e8164e9232",
 "t": ""
 }
 ]
@@ -11081,19 +10432,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/latest_front.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/latest_front.webp?e8164e9232",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/lod1_front.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/lod1_front.webp?e8164e9232",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/lod2_front.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/lod2_front.webp?e8164e9232",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/lod3_front.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/lod3_front.webp?e8164e9232",
 "t": "Level 3"
 }
 ]
@@ -11102,19 +10453,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/wire0_front.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/wire0_front.webp?e8164e9232",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/wire1_front.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/wire1_front.webp?e8164e9232",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/wire2_front.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/wire2_front.webp?e8164e9232",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/wire3_front.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/wire3_front.webp?e8164e9232",
 "t": "Level 3"
 }
 ]
@@ -11123,19 +10474,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/latest_back.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/latest_back.webp?e8164e9232",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/lod1_back.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/lod1_back.webp?e8164e9232",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/lod2_back.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/lod2_back.webp?e8164e9232",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/lod3_back.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/lod3_back.webp?e8164e9232",
 "t": "Level 3"
 }
 ]
@@ -11144,19 +10495,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/wire0_back.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/wire0_back.webp?e8164e9232",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/wire1_back.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/wire1_back.webp?e8164e9232",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/wire2_back.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/wire2_back.webp?e8164e9232",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/wire3_back.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/wire3_back.webp?e8164e9232",
 "t": "Level 3"
 }
 ]
@@ -11165,19 +10516,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/latest_side.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/latest_side.webp?e8164e9232",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/lod1_side.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/lod1_side.webp?e8164e9232",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/lod2_side.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/lod2_side.webp?e8164e9232",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/lod3_side.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/lod3_side.webp?e8164e9232",
 "t": "Level 3"
 }
 ]
@@ -11186,19 +10537,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/wire0_side.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/wire0_side.webp?e8164e9232",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/wire1_side.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/wire1_side.webp?e8164e9232",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/wire2_side.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/wire2_side.webp?e8164e9232",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/drinking-fountain/wire3_side.webp?8b55cd0397",
+"u": "pics/9-security-and-visitors/drinking-fountain/wire3_side.webp?e8164e9232",
 "t": "Level 3"
 }
 ]
@@ -11704,7 +11055,7 @@
 "what": "9-security-and-visitors/inmate-pay-phone",
 "name": "Inmate pay phone",
 "place": "Security and visitors",
-"status": "review",
+"status": "fixing",
 "pr": "",
 "triangles": [
 6602,
@@ -11712,7 +11063,7 @@
 767,
 380
 ],
-"note": "",
+"note": "Your feedback: side doodles drawn with marker, in natural scribbly handwriting. Everything else stays. Being redone.",
 "rev": "dc66005a1f",
 "updated": "2026-12-24T03:10Z",
 "thumb": "pics/9-security-and-visitors/inmate-pay-phone/latest_front.webp?dc66005a1f",
@@ -12270,11 +11621,660 @@
 ]
 },
 {
+"what": "12-staff-and-kitchen/hanging-shelf",
+"name": "Hanging shelf",
+"place": "Staff and kitchen",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/69",
+"triangles": [
+2178,
+1066,
+361,
+292
+],
+"note": "",
+"rev": "cc53dc00fe",
+"updated": "2026-12-24T01:09Z",
+"thumb": "pics/12-staff-and-kitchen/hanging-shelf/latest_front.webp?cc53dc00fe",
+"proof": [
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/hanging-shelf/original_front.webp?cc53dc00fe",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-shelf/latest_front.webp?cc53dc00fe",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/hanging-shelf/original_side.webp?cc53dc00fe",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-shelf/latest_side.webp?cc53dc00fe",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: bracket",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/hanging-shelf/bracket.webp?cc53dc00fe",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: chip",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/hanging-shelf/chip.webp?cc53dc00fe",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: edge",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/hanging-shelf/edge.webp?cc53dc00fe",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/hanging-shelf/latest_front.webp?cc53dc00fe",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-shelf/lod1_front.webp?cc53dc00fe",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-shelf/lod2_front.webp?cc53dc00fe",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-shelf/lod3_front.webp?cc53dc00fe",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/hanging-shelf/wire0_front.webp?cc53dc00fe",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-shelf/wire1_front.webp?cc53dc00fe",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-shelf/wire2_front.webp?cc53dc00fe",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-shelf/wire3_front.webp?cc53dc00fe",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/hanging-shelf/latest_side.webp?cc53dc00fe",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-shelf/lod1_side.webp?cc53dc00fe",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-shelf/lod2_side.webp?cc53dc00fe",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-shelf/lod3_side.webp?cc53dc00fe",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/hanging-shelf/wire0_side.webp?cc53dc00fe",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-shelf/wire1_side.webp?cc53dc00fe",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-shelf/wire2_side.webp?cc53dc00fe",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-shelf/wire3_side.webp?cc53dc00fe",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Hanging shelf",
+"page": "https://commons.wikimedia.org/wiki/File:Gray_metallic_shelf_bracket_-_20_x_12_cm_-_C.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Gray_metallic_shelf_bracket_-_20_x_12_cm_-_C.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Gray_metallic_shelf_bracket_-_20_x_12_cm_-_C.jpg"
+}
+]
+},
+{
+"t": "Hanging shelf",
+"page": "https://commons.wikimedia.org/wiki/File:Gray_metallic_shelf_bracket_-_20_x_12_cm_-_D.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Gray_metallic_shelf_bracket_-_20_x_12_cm_-_D.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Gray_metallic_shelf_bracket_-_20_x_12_cm_-_D.jpg"
+}
+]
+},
+{
+"t": "Hanging shelf",
+"page": "https://commons.wikimedia.org/wiki/File:Gray_metallic_shelf_bracket_-_20_x_12_cm_-_E.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Gray_metallic_shelf_bracket_-_20_x_12_cm_-_E.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Gray_metallic_shelf_bracket_-_20_x_12_cm_-_E.jpg"
+}
+]
+},
+{
+"t": "Hanging shelf",
+"page": "https://commons.wikimedia.org/wiki/File:Gray_metallic_shelf_bracket_-_20_x_12_cm_-_F.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Gray_metallic_shelf_bracket_-_20_x_12_cm_-_F.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Gray_metallic_shelf_bracket_-_20_x_12_cm_-_F.jpg"
+}
+]
+},
+{
+"t": "Hanging shelf",
+"page": "https://commons.wikimedia.org/wiki/File:Shelve.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Shelve.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Shelve.jpg"
+}
+]
+}
+]
+},
+{
+"what": "12-staff-and-kitchen/tall-locker",
+"name": "Tall locker",
+"place": "Staff and kitchen",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/67",
+"triangles": [
+4896,
+1168,
+432,
+184
+],
+"note": "",
+"rev": "5415a383df",
+"updated": "2026-12-24T01:09Z",
+"thumb": "pics/12-staff-and-kitchen/tall-locker/latest_front.webp?5415a383df",
+"proof": [
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/original_front.webp?5415a383df",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/latest_front.webp?5415a383df",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/original_back.webp?5415a383df",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/latest_back.webp?5415a383df",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/original_side.webp?5415a383df",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/latest_side.webp?5415a383df",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: louver",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/louver.webp?5415a383df",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: pull",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/pull.webp?5415a383df",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: hinge",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/hinge.webp?5415a383df",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/foot.webp?5415a383df",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/latest_front.webp?5415a383df",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/lod1_front.webp?5415a383df",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/lod2_front.webp?5415a383df",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/lod3_front.webp?5415a383df",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/wire0_front.webp?5415a383df",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/wire1_front.webp?5415a383df",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/wire2_front.webp?5415a383df",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/wire3_front.webp?5415a383df",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/latest_back.webp?5415a383df",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/lod1_back.webp?5415a383df",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/lod2_back.webp?5415a383df",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/lod3_back.webp?5415a383df",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/wire0_back.webp?5415a383df",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/wire1_back.webp?5415a383df",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/wire2_back.webp?5415a383df",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/wire3_back.webp?5415a383df",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/latest_side.webp?5415a383df",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/lod1_side.webp?5415a383df",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/lod2_side.webp?5415a383df",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/lod3_side.webp?5415a383df",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/wire0_side.webp?5415a383df",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/wire1_side.webp?5415a383df",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/wire2_side.webp?5415a383df",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/tall-locker/wire3_side.webp?5415a383df",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Steel lockers",
+"page": "https://commons.wikimedia.org/wiki/File:BlueLockersCampusChiapas.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/BlueLockersCampusChiapas.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/BlueLockersCampusChiapas.jpg"
+}
+]
+},
+{
+"t": "Worn painted locker doors with padlock",
+"page": "https://commons.wikimedia.org/wiki/File:Boys_school_in_Perth.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Boys_school_in_Perth.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Boys_school_in_Perth.JPG"
+}
+]
+},
+{
+"t": "Tall steel lockers in an office",
+"page": "https://commons.wikimedia.org/wiki/File:ASTRONAUT_CONRAD,_CHARLES_-_SKYLAB-II_-_JSC.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/ASTRONAUT_CONRAD%2C_CHARLES_-_SKYLAB-II_-_JSC.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/ASTRONAUT_CONRAD%2C_CHARLES_-_SKYLAB-II_-_JSC.jpg"
+}
+]
+}
+]
+},
+{
+"what": "9-security-and-visitors/alarm-keypad",
+"name": "Alarm keypad",
+"place": "Security and visitors",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/66",
+"triangles": [
+4324,
+1268,
+352,
+286
+],
+"note": "",
+"rev": "47d6cfb523",
+"updated": "2026-12-24T02:50Z",
+"thumb": "pics/9-security-and-visitors/alarm-keypad/latest_front.webp?47d6cfb523",
+"proof": [
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/9-security-and-visitors/alarm-keypad/original_front.webp?47d6cfb523",
+"t": "Original"
+},
+{
+"u": "pics/9-security-and-visitors/alarm-keypad/latest_front.webp?47d6cfb523",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/9-security-and-visitors/alarm-keypad/original_side.webp?47d6cfb523",
+"t": "Original"
+},
+{
+"u": "pics/9-security-and-visitors/alarm-keypad/latest_side.webp?47d6cfb523",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: keys",
+"im": [
+{
+"u": "pics/9-security-and-visitors/alarm-keypad/keys.webp?47d6cfb523",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: lamps",
+"im": [
+{
+"u": "pics/9-security-and-visitors/alarm-keypad/lamps.webp?47d6cfb523",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/alarm-keypad/latest_front.webp?47d6cfb523",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/alarm-keypad/lod1_front.webp?47d6cfb523",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/alarm-keypad/lod2_front.webp?47d6cfb523",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/alarm-keypad/lod3_front.webp?47d6cfb523",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/alarm-keypad/wire0_front.webp?47d6cfb523",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/alarm-keypad/wire1_front.webp?47d6cfb523",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/alarm-keypad/wire2_front.webp?47d6cfb523",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/alarm-keypad/wire3_front.webp?47d6cfb523",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/alarm-keypad/latest_side.webp?47d6cfb523",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/alarm-keypad/lod1_side.webp?47d6cfb523",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/alarm-keypad/lod2_side.webp?47d6cfb523",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/alarm-keypad/lod3_side.webp?47d6cfb523",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/alarm-keypad/wire0_side.webp?47d6cfb523",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/alarm-keypad/wire1_side.webp?47d6cfb523",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/alarm-keypad/wire2_side.webp?47d6cfb523",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/alarm-keypad/wire3_side.webp?47d6cfb523",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Alarm keypad",
+"page": "https://commons.wikimedia.org/wiki/File:Bewator_PP500-EM.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bewator_PP500-EM.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bewator_PP500-EM.JPG"
+}
+]
+},
+{
+"t": "Alarm keypad",
+"page": "https://commons.wikimedia.org/wiki/File:Clavier_02.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Clavier_02.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Clavier_02.jpg"
+}
+]
+},
+{
+"t": "Alarm keypad",
+"page": "https://commons.wikimedia.org/wiki/File:Barclays_chip_and_pin_machine.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Barclays_chip_and_pin_machine.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Barclays_chip_and_pin_machine.jpg"
+}
+]
+},
+{
+"t": "Alarm keypad",
+"page": "https://commons.wikimedia.org/wiki/File:Digicode_01.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Digicode_01.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Digicode_01.jpg"
+}
+]
+}
+]
+},
+{
 "what": "9-security-and-visitors/prison-bar-stool",
 "name": "Prison bar stool",
 "place": "Security and visitors",
-"status": "review",
-"pr": "",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/68",
 "triangles": [
 1988,
 636,
