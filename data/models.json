@@ -4201,15 +4201,15 @@
 684
 ],
 "note": "New, last paint pass running: the iron foot looked like wood and the cloth was too red. Table and umbrella are one model, placed as they stand in the warden's garden. Size, tile colors and the cream bands are the old model's. New are the separate vent cap, the sagging cloth with ribs and struts below it, the round table rim and the stepped iron foot.",
-"rev": "d9a307594c",
-"updated": "2026-12-24T21:53Z",
-"thumb": "pics/15-warden-garden/patio-table-with-umbrella/latest_front.webp?d9a307594c",
+"rev": "65a0d7b29a",
+"updated": "2026-12-24T22:11Z",
+"thumb": "pics/15-warden-garden/patio-table-with-umbrella/latest_front.webp?65a0d7b29a",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/sheet-look.webp?9239cd6b89",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/sheet-look.webp?039b87bd74",
 "t": ""
 }
 ]
@@ -4218,7 +4218,7 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/sheet-all.webp?67b8322713",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/sheet-all.webp?6f35234fe4",
 "t": ""
 }
 ]
@@ -4227,11 +4227,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/original_front.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/original_front.webp?65a0d7b29a",
 "t": "Original"
 },
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/latest_front.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/latest_front.webp?65a0d7b29a",
 "t": "New"
 }
 ]
@@ -4240,11 +4240,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/original_side.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/original_side.webp?65a0d7b29a",
 "t": "Original"
 },
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/latest_side.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/latest_side.webp?65a0d7b29a",
 "t": "New"
 }
 ]
@@ -4253,11 +4253,11 @@
 "t": "Top, original and new",
 "im": [
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/original_top.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/original_top.webp?65a0d7b29a",
 "t": "Original"
 },
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/latest_top.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/latest_top.webp?65a0d7b29a",
 "t": "New"
 }
 ]
@@ -4266,7 +4266,7 @@
 "t": "Close-up: tiles",
 "im": [
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/tiles.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/tiles.webp?65a0d7b29a",
 "t": ""
 }
 ]
@@ -4275,7 +4275,7 @@
 "t": "Close-up: ribs",
 "im": [
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/ribs.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/ribs.webp?65a0d7b29a",
 "t": ""
 }
 ]
@@ -4284,7 +4284,7 @@
 "t": "Close-up: vent",
 "im": [
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/vent.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/vent.webp?65a0d7b29a",
 "t": ""
 }
 ]
@@ -4293,7 +4293,7 @@
 "t": "Close-up: base",
 "im": [
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/base.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/base.webp?65a0d7b29a",
 "t": ""
 }
 ]
@@ -4302,19 +4302,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/latest_front.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/latest_front.webp?65a0d7b29a",
 "t": "Level 0"
 },
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/lod1_front.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/lod1_front.webp?65a0d7b29a",
 "t": "Level 1"
 },
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/lod2_front.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/lod2_front.webp?65a0d7b29a",
 "t": "Level 2"
 },
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/lod3_front.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/lod3_front.webp?65a0d7b29a",
 "t": "Level 3"
 }
 ]
@@ -4323,19 +4323,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/wire0_front.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/wire0_front.webp?65a0d7b29a",
 "t": "Level 0"
 },
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/wire1_front.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/wire1_front.webp?65a0d7b29a",
 "t": "Level 1"
 },
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/wire2_front.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/wire2_front.webp?65a0d7b29a",
 "t": "Level 2"
 },
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/wire3_front.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/wire3_front.webp?65a0d7b29a",
 "t": "Level 3"
 }
 ]
@@ -4344,19 +4344,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/latest_side.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/latest_side.webp?65a0d7b29a",
 "t": "Level 0"
 },
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/lod1_side.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/lod1_side.webp?65a0d7b29a",
 "t": "Level 1"
 },
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/lod2_side.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/lod2_side.webp?65a0d7b29a",
 "t": "Level 2"
 },
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/lod3_side.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/lod3_side.webp?65a0d7b29a",
 "t": "Level 3"
 }
 ]
@@ -4365,19 +4365,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/wire0_side.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/wire0_side.webp?65a0d7b29a",
 "t": "Level 0"
 },
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/wire1_side.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/wire1_side.webp?65a0d7b29a",
 "t": "Level 1"
 },
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/wire2_side.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/wire2_side.webp?65a0d7b29a",
 "t": "Level 2"
 },
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/wire3_side.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/wire3_side.webp?65a0d7b29a",
 "t": "Level 3"
 }
 ]
@@ -4386,19 +4386,19 @@
 "t": "Top, levels of detail, near to far",
 "im": [
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/latest_top.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/latest_top.webp?65a0d7b29a",
 "t": "Level 0"
 },
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/lod1_top.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/lod1_top.webp?65a0d7b29a",
 "t": "Level 1"
 },
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/lod2_top.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/lod2_top.webp?65a0d7b29a",
 "t": "Level 2"
 },
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/lod3_top.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/lod3_top.webp?65a0d7b29a",
 "t": "Level 3"
 }
 ]
@@ -4407,19 +4407,19 @@
 "t": "Top, wireframes, near to far",
 "im": [
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/wire0_top.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/wire0_top.webp?65a0d7b29a",
 "t": "Level 0"
 },
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/wire1_top.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/wire1_top.webp?65a0d7b29a",
 "t": "Level 1"
 },
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/wire2_top.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/wire2_top.webp?65a0d7b29a",
 "t": "Level 2"
 },
 {
-"u": "pics/15-warden-garden/patio-table-with-umbrella/wire3_top.webp?d9a307594c",
+"u": "pics/15-warden-garden/patio-table-with-umbrella/wire3_top.webp?65a0d7b29a",
 "t": "Level 3"
 }
 ]
@@ -5952,15 +5952,15 @@
 480
 ],
 "note": "New, last paint pass running: the concrete looked too rough close up. Same size, bands, ring and broken bars as the old one. New: a truly round pipe with raised bands and a fine form seam, chipped lip with stone showing, a joint groove at the mouth, a rusted ring held by six riveted clips, round bars with rusted-through ends, rust runs and a water line inside. In the game it lies tilted with the mouth down; here it stands as it is stored. The smaller pipe is a separate model and not made yet.",
-"rev": "c33c81e621",
-"updated": "2026-12-24T21:53Z",
-"thumb": "pics/17-cranes-towers-and-roofs/sewer-pipe/latest_front.webp?c33c81e621",
+"rev": "97daec1bc2",
+"updated": "2026-12-24T22:11Z",
+"thumb": "pics/17-cranes-towers-and-roofs/sewer-pipe/latest_front.webp?97daec1bc2",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/sheet-look.webp?cc58a1a819",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/sheet-look.webp?0d85bb37cc",
 "t": ""
 }
 ]
@@ -5969,7 +5969,7 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/sheet-all.webp?5a20e21690",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/sheet-all.webp?0c19285cef",
 "t": ""
 }
 ]
@@ -5978,11 +5978,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/original_front.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/original_front.webp?97daec1bc2",
 "t": "Original"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/latest_front.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/latest_front.webp?97daec1bc2",
 "t": "New"
 }
 ]
@@ -5991,11 +5991,11 @@
 "t": "Top, original and new",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/original_top.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/original_top.webp?97daec1bc2",
 "t": "Original"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/latest_top.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/latest_top.webp?97daec1bc2",
 "t": "New"
 }
 ]
@@ -6004,11 +6004,11 @@
 "t": "Under, original and new",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/original_under.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/original_under.webp?97daec1bc2",
 "t": "Original"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/latest_under.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/latest_under.webp?97daec1bc2",
 "t": "New"
 }
 ]
@@ -6017,7 +6017,7 @@
 "t": "Close-up: mouth",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/mouth.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/mouth.webp?97daec1bc2",
 "t": ""
 }
 ]
@@ -6026,7 +6026,7 @@
 "t": "Close-up: grille",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/grille.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/grille.webp?97daec1bc2",
 "t": ""
 }
 ]
@@ -6035,7 +6035,7 @@
 "t": "Close-up: lip",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lip.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lip.webp?97daec1bc2",
 "t": ""
 }
 ]
@@ -6044,7 +6044,7 @@
 "t": "Close-up: band",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/band.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/band.webp?97daec1bc2",
 "t": ""
 }
 ]
@@ -6053,7 +6053,7 @@
 "t": "Close-up: clip",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/clip.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/clip.webp?97daec1bc2",
 "t": ""
 }
 ]
@@ -6062,19 +6062,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/latest_front.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/latest_front.webp?97daec1bc2",
 "t": "Level 0"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod1_front.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod1_front.webp?97daec1bc2",
 "t": "Level 1"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod2_front.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod2_front.webp?97daec1bc2",
 "t": "Level 2"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod3_front.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod3_front.webp?97daec1bc2",
 "t": "Level 3"
 }
 ]
@@ -6083,19 +6083,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire0_front.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire0_front.webp?97daec1bc2",
 "t": "Level 0"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire1_front.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire1_front.webp?97daec1bc2",
 "t": "Level 1"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire2_front.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire2_front.webp?97daec1bc2",
 "t": "Level 2"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire3_front.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire3_front.webp?97daec1bc2",
 "t": "Level 3"
 }
 ]
@@ -6104,19 +6104,19 @@
 "t": "Top, levels of detail, near to far",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/latest_top.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/latest_top.webp?97daec1bc2",
 "t": "Level 0"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod1_top.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod1_top.webp?97daec1bc2",
 "t": "Level 1"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod2_top.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod2_top.webp?97daec1bc2",
 "t": "Level 2"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod3_top.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod3_top.webp?97daec1bc2",
 "t": "Level 3"
 }
 ]
@@ -6125,19 +6125,19 @@
 "t": "Top, wireframes, near to far",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire0_top.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire0_top.webp?97daec1bc2",
 "t": "Level 0"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire1_top.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire1_top.webp?97daec1bc2",
 "t": "Level 1"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire2_top.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire2_top.webp?97daec1bc2",
 "t": "Level 2"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire3_top.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire3_top.webp?97daec1bc2",
 "t": "Level 3"
 }
 ]
@@ -6146,19 +6146,19 @@
 "t": "Under, levels of detail, near to far",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/latest_under.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/latest_under.webp?97daec1bc2",
 "t": "Level 0"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod1_under.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod1_under.webp?97daec1bc2",
 "t": "Level 1"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod2_under.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod2_under.webp?97daec1bc2",
 "t": "Level 2"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod3_under.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/lod3_under.webp?97daec1bc2",
 "t": "Level 3"
 }
 ]
@@ -6167,19 +6167,19 @@
 "t": "Under, wireframes, near to far",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire0_under.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire0_under.webp?97daec1bc2",
 "t": "Level 0"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire1_under.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire1_under.webp?97daec1bc2",
 "t": "Level 1"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire2_under.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire2_under.webp?97daec1bc2",
 "t": "Level 2"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire3_under.webp?c33c81e621",
+"u": "pics/17-cranes-towers-and-roofs/sewer-pipe/wire3_under.webp?97daec1bc2",
 "t": "Level 3"
 }
 ]
@@ -7354,6 +7354,440 @@
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/Klinknagel_Waalbrug_Nijmegen_-_Vrijheidsmuseum_Groesbeek_1.2.1408_0001.jpg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Klinknagel_Waalbrug_Nijmegen_-_Vrijheidsmuseum_Groesbeek_1.2.1408_0001.jpg"
+}
+]
+}
+]
+},
+{
+"what": "19-cell-block-building/wall-vent-ducts",
+"name": "Wall vent ducts",
+"place": "Cell block building",
+"status": "review",
+"pr": "",
+"triangles": [
+3754,
+989,
+504,
+384
+],
+"note": "New. Same size, turn, collars and bent head as the old duct. New: galvanized sheets with crosswise folds and visible zinc crystals, slip joints with screws, two part collars with bolts, a smooth bend with a folded seam. The old mouth was a flat closed face; it now has a weather louver, which is an addition. Light rust at joints and foot. No text. The old game has a second version without the foot collar; this one has the collar.",
+"rev": "32c02be9e6",
+"updated": "2026-12-24T22:11Z",
+"thumb": "pics/19-cell-block-building/wall-vent-ducts/latest_front.webp?32c02be9e6",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/sheet-look.webp?b569610747",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/sheet-all.webp?ed30db8832",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/original_front.webp?32c02be9e6",
+"t": "Original"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/latest_front.webp?32c02be9e6",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/original_back.webp?32c02be9e6",
+"t": "Original"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/latest_back.webp?32c02be9e6",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/original_side.webp?32c02be9e6",
+"t": "Original"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/latest_side.webp?32c02be9e6",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/original_top.webp?32c02be9e6",
+"t": "Original"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/latest_top.webp?32c02be9e6",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: collar",
+"im": [
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/collar.webp?32c02be9e6",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: sheet",
+"im": [
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/sheet.webp?32c02be9e6",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: louver",
+"im": [
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/louver.webp?32c02be9e6",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/foot.webp?32c02be9e6",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: throat",
+"im": [
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/throat.webp?32c02be9e6",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/latest_front.webp?32c02be9e6",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/lod1_front.webp?32c02be9e6",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/lod2_front.webp?32c02be9e6",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/lod3_front.webp?32c02be9e6",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/wire0_front.webp?32c02be9e6",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/wire1_front.webp?32c02be9e6",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/wire2_front.webp?32c02be9e6",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/wire3_front.webp?32c02be9e6",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/latest_back.webp?32c02be9e6",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/lod1_back.webp?32c02be9e6",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/lod2_back.webp?32c02be9e6",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/lod3_back.webp?32c02be9e6",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/wire0_back.webp?32c02be9e6",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/wire1_back.webp?32c02be9e6",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/wire2_back.webp?32c02be9e6",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/wire3_back.webp?32c02be9e6",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/latest_side.webp?32c02be9e6",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/lod1_side.webp?32c02be9e6",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/lod2_side.webp?32c02be9e6",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/lod3_side.webp?32c02be9e6",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/wire0_side.webp?32c02be9e6",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/wire1_side.webp?32c02be9e6",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/wire2_side.webp?32c02be9e6",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/wire3_side.webp?32c02be9e6",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/latest_top.webp?32c02be9e6",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/lod1_top.webp?32c02be9e6",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/lod2_top.webp?32c02be9e6",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/lod3_top.webp?32c02be9e6",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/wire0_top.webp?32c02be9e6",
+"t": "Level 0"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/wire1_top.webp?32c02be9e6",
+"t": "Level 1"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/wire2_top.webp?32c02be9e6",
+"t": "Level 2"
+},
+{
+"u": "pics/19-cell-block-building/wall-vent-ducts/wire3_top.webp?32c02be9e6",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Roof air ducts",
+"page": "https://commons.wikimedia.org/wiki/File:Brick_(2307780813).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Brick_%282307780813%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Brick_%282307780813%29.jpg"
+}
+]
+},
+{
+"t": "Roof air ducts",
+"page": "https://commons.wikimedia.org/wiki/File:Duct_end_closed.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Duct_end_closed.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Duct_end_closed.jpg"
+}
+]
+},
+{
+"t": "Roof air ducts",
+"page": "https://commons.wikimedia.org/wiki/File:Ductos_UMA.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ductos_UMA.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ductos_UMA.JPG"
+}
+]
+},
+{
+"t": "Roof air unit",
+"page": "https://commons.wikimedia.org/wiki/File:Centro_Warwick_roof_equipment.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Centro_Warwick_roof_equipment.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Centro_Warwick_roof_equipment.jpg"
+}
+]
+},
+{
+"t": "Roof air ducts",
+"page": "https://commons.wikimedia.org/wiki/File:Ductwork_at_the_46th_Street_node_of_the_future_LIRR_passenger_concourse.(CM014B,_03-19-2019)_(47388705812).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ductwork_at_the_46th_Street_node_of_the_future_LIRR_passenger_concourse.%28CM014B%2C_03-19-2019%29_%2847388705812%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ductwork_at_the_46th_Street_node_of_the_future_LIRR_passenger_concourse.%28CM014B%2C_03-19-2019%29_%2847388705812%29.jpg"
+}
+]
+},
+{
+"t": "Roof air ducts",
+"page": "https://commons.wikimedia.org/wiki/File:Duct_connected_01.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Duct_connected_01.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Duct_connected_01.jpg"
+}
+]
+},
+{
+"t": "Roof air ducts",
+"page": "https://commons.wikimedia.org/wiki/File:Bethcon_duct.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bethcon_duct.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bethcon_duct.jpg"
+}
+]
+},
+{
+"t": "Support beams",
+"page": "https://commons.wikimedia.org/wiki/File:Dersum_-_Mittelweg_-_H%C3%B6chstspannungsleitung_D%C3%B6rpen-West%E2%80%93Wesel_(construction)_15_ies.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Dersum_-_Mittelweg_-_H%C3%B6chstspannungsleitung_D%C3%B6rpen-West%E2%80%93Wesel_%28construction%29_15_ies.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Dersum_-_Mittelweg_-_H%C3%B6chstspannungsleitung_D%C3%B6rpen-West%E2%80%93Wesel_%28construction%29_15_ies.jpg"
+}
+]
+},
+{
+"t": "Wall fan",
+"page": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_an_exhaust_fan.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Exterior_view_of_an_exhaust_fan.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Exterior_view_of_an_exhaust_fan.jpg"
+}
+]
+},
+{
+"t": "Return vent",
+"page": "https://www.shutterstock.com/search/return-air-grille",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Gravel roof",
+"page": "https://www.hometips.com/repair-fix/built-up-flat-roof.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Roof hatch",
+"page": "https://commons.wikimedia.org/wiki/File:Evaporative_cooler,_CO,_IMG_5681.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Evaporative_cooler%2C_CO%2C_IMG_5681.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Evaporative_cooler%2C_CO%2C_IMG_5681.JPG"
+}
+]
+},
+{
+"t": "Roof air ducts",
+"page": "https://commons.wikimedia.org/wiki/File:Air_duct.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Air_duct.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Air_duct.jpg"
+}
+]
+},
+{
+"t": "Coal pipes",
+"page": "https://commons.wikimedia.org/wiki/File:Simple_Unnoticable_Everyday_Details_(60243064).jpeg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Simple_Unnoticable_Everyday_Details_%2860243064%29.jpeg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Simple_Unnoticable_Everyday_Details_%2860243064%29.jpeg"
 }
 ]
 }
