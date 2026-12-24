@@ -96,7 +96,7 @@ async function decisions(){
  D=o}
 const busy=()=>document.activeElement?.tagName==='TEXTAREA'||$('g').open;
 async function sync(){try{await decisions();if(!busy()){filters();list()}}catch{}}
-(async()=>{try{const r=await fetch('data/models.json',{cache:'no-cache'});if(!r.ok)throw Error(r.status);M=await r.json()}catch{$('n').textContent='The list did not load. Reload the page.';return}filters();list();sync()})();
+(async()=>{try{if(location.protocol==='file:')M=await new Promise((ok,no)=>{const e=document.createElement('script');e.src='data/models.js';e.onload=()=>ok(window.MODELS);e.onerror=no;document.head.append(e)});else{const r=await fetch('data/models.json',{cache:'no-cache'});if(!r.ok)throw Error(r.status);M=await r.json()}}catch{$('n').textContent='The list did not load. Reload the page.';return}filters();list();sync()})();
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&M.length)sync()});
 </script>
 </body>

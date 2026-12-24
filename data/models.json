@@ -11704,28 +11704,28 @@
 "what": "9-security-and-visitors/inmate-pay-phone",
 "name": "Inmate pay phone",
 "place": "Security and visitors",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
 6602,
-1790,
-735,
-262
+1772,
+767,
+380
 ],
-"note": "Still to repair for the updated rules: small gaps or loose parts, far levels differ from the near one.",
-"rev": "1b2b96114e",
-"updated": "2026-12-24T01:09Z",
-"thumb": "pics/9-security-and-visitors/inmate-pay-phone/latest_front.webp?1b2b96114e",
+"note": "",
+"rev": "dc66005a1f",
+"updated": "2026-12-24T03:10Z",
+"thumb": "pics/9-security-and-visitors/inmate-pay-phone/latest_front.webp?dc66005a1f",
 "proof": [
 {
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/original_front.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/original_front.webp?dc66005a1f",
 "t": "Original"
 },
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/latest_front.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/latest_front.webp?dc66005a1f",
 "t": "New"
 }
 ]
@@ -11734,11 +11734,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/original_back.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/original_back.webp?dc66005a1f",
 "t": "Original"
 },
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/latest_back.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/latest_back.webp?dc66005a1f",
 "t": "New"
 }
 ]
@@ -11747,11 +11747,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/original_side.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/original_side.webp?dc66005a1f",
 "t": "Original"
 },
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/latest_side.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/latest_side.webp?dc66005a1f",
 "t": "New"
 }
 ]
@@ -11760,7 +11760,7 @@
 "t": "Close-up: phone",
 "im": [
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/phone.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/phone.webp?dc66005a1f",
 "t": ""
 }
 ]
@@ -11769,7 +11769,7 @@
 "t": "Close-up: plate",
 "im": [
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/plate.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/plate.webp?dc66005a1f",
 "t": ""
 }
 ]
@@ -11778,7 +11778,7 @@
 "t": "Close-up: vault",
 "im": [
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/vault.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/vault.webp?dc66005a1f",
 "t": ""
 }
 ]
@@ -11787,7 +11787,7 @@
 "t": "Close-up: sign",
 "im": [
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/sign.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/sign.webp?dc66005a1f",
 "t": ""
 }
 ]
@@ -11796,7 +11796,7 @@
 "t": "Close-up: floor",
 "im": [
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/floor.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/floor.webp?dc66005a1f",
 "t": ""
 }
 ]
@@ -11805,19 +11805,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/latest_front.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/latest_front.webp?dc66005a1f",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/lod1_front.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/lod1_front.webp?dc66005a1f",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/lod2_front.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/lod2_front.webp?dc66005a1f",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/lod3_front.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/lod3_front.webp?dc66005a1f",
 "t": "Level 3"
 }
 ]
@@ -11826,19 +11826,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/wire0_front.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/wire0_front.webp?dc66005a1f",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/wire1_front.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/wire1_front.webp?dc66005a1f",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/wire2_front.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/wire2_front.webp?dc66005a1f",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/wire3_front.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/wire3_front.webp?dc66005a1f",
 "t": "Level 3"
 }
 ]
@@ -11847,19 +11847,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/latest_back.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/latest_back.webp?dc66005a1f",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/lod1_back.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/lod1_back.webp?dc66005a1f",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/lod2_back.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/lod2_back.webp?dc66005a1f",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/lod3_back.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/lod3_back.webp?dc66005a1f",
 "t": "Level 3"
 }
 ]
@@ -11868,19 +11868,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/wire0_back.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/wire0_back.webp?dc66005a1f",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/wire1_back.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/wire1_back.webp?dc66005a1f",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/wire2_back.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/wire2_back.webp?dc66005a1f",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/wire3_back.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/wire3_back.webp?dc66005a1f",
 "t": "Level 3"
 }
 ]
@@ -11889,19 +11889,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/latest_side.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/latest_side.webp?dc66005a1f",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/lod1_side.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/lod1_side.webp?dc66005a1f",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/lod2_side.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/lod2_side.webp?dc66005a1f",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/lod3_side.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/lod3_side.webp?dc66005a1f",
 "t": "Level 3"
 }
 ]
@@ -11910,19 +11910,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/wire0_side.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/wire0_side.webp?dc66005a1f",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/wire1_side.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/wire1_side.webp?dc66005a1f",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/wire2_side.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/wire2_side.webp?dc66005a1f",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/inmate-pay-phone/wire3_side.webp?1b2b96114e",
+"u": "pics/9-security-and-visitors/inmate-pay-phone/wire3_side.webp?dc66005a1f",
 "t": "Level 3"
 }
 ]
