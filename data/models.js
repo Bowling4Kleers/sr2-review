@@ -13715,6 +13715,315 @@ window.MODELS=[
 ]
 },
 {
+"what": "16-fences-gates-and-street/utility-pole",
+"name": "Utility pole",
+"place": "Fences gates and street",
+"status": "review",
+"pr": "",
+"triangles": [
+10580,
+4676,
+2184,
+664
+],
+"note": "New. Version C, which stands 20 times along the roads. Same height, arms, colors and places as the old model, and the insulators end at the height of the old pins, because the game's power lines end there. New: a round, slightly tapered trunk with drying cracks, staples and year rings, brown insulators on steel pins, braces and bolts, a half round cable cover on its three concrete blocks, open transformer hangers, a ground wire and gravel in the collar. Number plates and brand marks of the plan are left out, because the pole repeats. Version B, which stands 13 times, is not made yet.",
+"rev": "57070b0408",
+"updated": "2026-12-24T16:55Z",
+"thumb": "pics/16-fences-gates-and-street/utility-pole/latest_front.webp?57070b0408",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/sheet-look.webp?e0133417ed",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/sheet-all.webp?a9632d5eeb",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/original_front.webp?57070b0408",
+"t": "Original"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/latest_front.webp?57070b0408",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/original_side.webp?57070b0408",
+"t": "Original"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/latest_side.webp?57070b0408",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: arms",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/arms.webp?57070b0408",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/foot.webp?57070b0408",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: insulator",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/insulator.webp?57070b0408",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: brace",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/brace.webp?57070b0408",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: hanger",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/hanger.webp?57070b0408",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/latest_front.webp?57070b0408",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/lod1_front.webp?57070b0408",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/lod2_front.webp?57070b0408",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/lod3_front.webp?57070b0408",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/wire0_front.webp?57070b0408",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/wire1_front.webp?57070b0408",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/wire2_front.webp?57070b0408",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/wire3_front.webp?57070b0408",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/latest_side.webp?57070b0408",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/lod1_side.webp?57070b0408",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/lod2_side.webp?57070b0408",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/lod3_side.webp?57070b0408",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/wire0_side.webp?57070b0408",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/wire1_side.webp?57070b0408",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/wire2_side.webp?57070b0408",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/wire3_side.webp?57070b0408",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Utility pole",
+"page": "https://commons.wikimedia.org/wiki/File:Utility_pole_1637574.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Utility_pole_1637574.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Utility_pole_1637574.jpg"
+}
+]
+},
+{
+"t": "Utility pole",
+"page": "https://commons.wikimedia.org/wiki/File:Dead-end_pole.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Dead-end_pole.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Dead-end_pole.jpg"
+}
+]
+},
+{
+"t": "Utility pole",
+"page": "https://en.wikipedia.org/wiki/Utility_pole",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://en.wikipedia.org/wiki/Utility_pole",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://commons.wikimedia.org/wiki/File:Endmast_Masttrafo.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Endmast_Masttrafo.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Endmast_Masttrafo.jpg"
+}
+]
+},
+{
+"t": "Utility pole",
+"page": "https://en.wikipedia.org/wiki/Utility_pole",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://commons.wikimedia.org/wiki/File:Pole-and-Nails-4756.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Pole-and-Nails-4756.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Pole-and-Nails-4756.jpg"
+}
+]
+},
+{
+"t": "Utility pole",
+"page": "https://en.wikipedia.org/wiki/Utility_pole",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://www.tpub.com/ceb/40.htm",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://en.wikipedia.org/wiki/Utility_pole",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Pole transformer",
+"page": "https://maddox.com/products-and-services/polemount",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Pole transformer",
+"page": "https://maddox.com/products-and-services/polemount",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Street lamp post",
+"page": "https://www.ledlightingsupply.com/blog/the-complete-guide-to-light-pole-maintenance",
+"msg": "This photo is only on its own website and cannot be shown here."
+}
+]
+},
+{
 "what": "18-coal-tunnel/steel-exterior-door",
 "name": "Steel exterior door",
 "place": "Coal tunnel",
