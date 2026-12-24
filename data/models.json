@@ -4888,6 +4888,257 @@
 ]
 },
 {
+"what": "13-operating-room-and-evidence/plywood-and-post",
+"name": "Plywood and post",
+"place": "Operating room and evidence",
+"status": "review",
+"pr": "",
+"triangles": [
+898,
+340,
+94,
+30
+],
+"note": "New. Two separate pieces in one file, both lying flat. The sheet has the old model's size and pinkish brown color; new are seven visible layers, one broken corner, two torn spots, small knots and four rusty nails. The post is the one from wood-post-and-cinder-block, because the game uses the same mesh for both: changes to one go to both. The plan's faded stamp on the back is left out, the game shows no print.",
+"rev": "cc3ef80e0b",
+"updated": "2026-12-24T11:02Z",
+"thumb": "pics/13-operating-room-and-evidence/plywood-and-post/latest_front.webp?cc3ef80e0b",
+"proof": [
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/original_front.webp?cc3ef80e0b",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/latest_front.webp?cc3ef80e0b",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/original_side.webp?cc3ef80e0b",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/latest_side.webp?cc3ef80e0b",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/original_top.webp?cc3ef80e0b",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/latest_top.webp?cc3ef80e0b",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/corner.webp?cc3ef80e0b",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: layers",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/layers.webp?cc3ef80e0b",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: torn",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/torn.webp?cc3ef80e0b",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: grain",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/grain.webp?cc3ef80e0b",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rot",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/rot.webp?cc3ef80e0b",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/latest_front.webp?cc3ef80e0b",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod1_front.webp?cc3ef80e0b",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod2_front.webp?cc3ef80e0b",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod3_front.webp?cc3ef80e0b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire0_front.webp?cc3ef80e0b",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire1_front.webp?cc3ef80e0b",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire2_front.webp?cc3ef80e0b",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire3_front.webp?cc3ef80e0b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/latest_side.webp?cc3ef80e0b",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod1_side.webp?cc3ef80e0b",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod2_side.webp?cc3ef80e0b",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod3_side.webp?cc3ef80e0b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire0_side.webp?cc3ef80e0b",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire1_side.webp?cc3ef80e0b",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire2_side.webp?cc3ef80e0b",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire3_side.webp?cc3ef80e0b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/latest_top.webp?cc3ef80e0b",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod1_top.webp?cc3ef80e0b",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod2_top.webp?cc3ef80e0b",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/lod3_top.webp?cc3ef80e0b",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire0_top.webp?cc3ef80e0b",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire1_top.webp?cc3ef80e0b",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire2_top.webp?cc3ef80e0b",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/wire3_top.webp?cc3ef80e0b",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Plywood and post",
+"page": "https://commons.wikimedia.org/wiki/File:Birch_plywood.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Birch_plywood.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Birch_plywood.jpg"
+}
+]
+},
+{
+"t": "Plywood and post",
+"page": "https://commons.wikimedia.org/wiki/File:Dodge_Grand_Caravan_(RT)_with_4x8_foot_plywood_inside.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Dodge_Grand_Caravan_%28RT%29_with_4x8_foot_plywood_inside.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Dodge_Grand_Caravan_%28RT%29_with_4x8_foot_plywood_inside.jpg"
+}
+]
+}
+]
+},
+{
 "what": "13-operating-room-and-evidence/weapon-crate",
 "name": "Weapon crate",
 "place": "Operating room and evidence",
