@@ -1943,28 +1943,28 @@
 "what": "11-yard/bench-press",
 "name": "Bench press",
 "place": "Yard",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
-5452,
-1916,
-252,
-140
+5312,
+1872,
+708,
+200
 ],
-"note": "Still to repair for the updated rules: lists of cables and print missing or wrong, bare spots at far levels, far levels differ from the near one.",
-"rev": "6ae0c572d1",
-"updated": "2026-12-24T01:09Z",
-"thumb": "pics/11-yard/bench-press/latest_front.webp?6ae0c572d1",
+"note": "",
+"rev": "14fda4c0bb",
+"updated": "2026-12-24T02:50Z",
+"thumb": "pics/11-yard/bench-press/latest_front.webp?14fda4c0bb",
 "proof": [
 {
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/11-yard/bench-press/original_front.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/original_front.webp?14fda4c0bb",
 "t": "Original"
 },
 {
-"u": "pics/11-yard/bench-press/latest_front.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/latest_front.webp?14fda4c0bb",
 "t": "New"
 }
 ]
@@ -1973,11 +1973,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/11-yard/bench-press/original_back.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/original_back.webp?14fda4c0bb",
 "t": "Original"
 },
 {
-"u": "pics/11-yard/bench-press/latest_back.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/latest_back.webp?14fda4c0bb",
 "t": "New"
 }
 ]
@@ -1986,11 +1986,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/11-yard/bench-press/original_side.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/original_side.webp?14fda4c0bb",
 "t": "Original"
 },
 {
-"u": "pics/11-yard/bench-press/latest_side.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/latest_side.webp?14fda4c0bb",
 "t": "New"
 }
 ]
@@ -1999,7 +1999,7 @@
 "t": "Close-up: hook",
 "im": [
 {
-"u": "pics/11-yard/bench-press/hook.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/hook.webp?14fda4c0bb",
 "t": ""
 }
 ]
@@ -2008,7 +2008,7 @@
 "t": "Close-up: pads",
 "im": [
 {
-"u": "pics/11-yard/bench-press/pads.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/pads.webp?14fda4c0bb",
 "t": ""
 }
 ]
@@ -2017,7 +2017,7 @@
 "t": "Close-up: foot",
 "im": [
 {
-"u": "pics/11-yard/bench-press/foot.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/foot.webp?14fda4c0bb",
 "t": ""
 }
 ]
@@ -2026,19 +2026,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/11-yard/bench-press/latest_front.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/latest_front.webp?14fda4c0bb",
 "t": "Level 0"
 },
 {
-"u": "pics/11-yard/bench-press/lod1_front.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/lod1_front.webp?14fda4c0bb",
 "t": "Level 1"
 },
 {
-"u": "pics/11-yard/bench-press/lod2_front.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/lod2_front.webp?14fda4c0bb",
 "t": "Level 2"
 },
 {
-"u": "pics/11-yard/bench-press/lod3_front.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/lod3_front.webp?14fda4c0bb",
 "t": "Level 3"
 }
 ]
@@ -2047,19 +2047,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/11-yard/bench-press/wire0_front.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/wire0_front.webp?14fda4c0bb",
 "t": "Level 0"
 },
 {
-"u": "pics/11-yard/bench-press/wire1_front.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/wire1_front.webp?14fda4c0bb",
 "t": "Level 1"
 },
 {
-"u": "pics/11-yard/bench-press/wire2_front.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/wire2_front.webp?14fda4c0bb",
 "t": "Level 2"
 },
 {
-"u": "pics/11-yard/bench-press/wire3_front.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/wire3_front.webp?14fda4c0bb",
 "t": "Level 3"
 }
 ]
@@ -2068,19 +2068,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/11-yard/bench-press/latest_back.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/latest_back.webp?14fda4c0bb",
 "t": "Level 0"
 },
 {
-"u": "pics/11-yard/bench-press/lod1_back.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/lod1_back.webp?14fda4c0bb",
 "t": "Level 1"
 },
 {
-"u": "pics/11-yard/bench-press/lod2_back.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/lod2_back.webp?14fda4c0bb",
 "t": "Level 2"
 },
 {
-"u": "pics/11-yard/bench-press/lod3_back.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/lod3_back.webp?14fda4c0bb",
 "t": "Level 3"
 }
 ]
@@ -2089,19 +2089,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/11-yard/bench-press/wire0_back.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/wire0_back.webp?14fda4c0bb",
 "t": "Level 0"
 },
 {
-"u": "pics/11-yard/bench-press/wire1_back.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/wire1_back.webp?14fda4c0bb",
 "t": "Level 1"
 },
 {
-"u": "pics/11-yard/bench-press/wire2_back.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/wire2_back.webp?14fda4c0bb",
 "t": "Level 2"
 },
 {
-"u": "pics/11-yard/bench-press/wire3_back.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/wire3_back.webp?14fda4c0bb",
 "t": "Level 3"
 }
 ]
@@ -2110,19 +2110,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/11-yard/bench-press/latest_side.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/latest_side.webp?14fda4c0bb",
 "t": "Level 0"
 },
 {
-"u": "pics/11-yard/bench-press/lod1_side.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/lod1_side.webp?14fda4c0bb",
 "t": "Level 1"
 },
 {
-"u": "pics/11-yard/bench-press/lod2_side.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/lod2_side.webp?14fda4c0bb",
 "t": "Level 2"
 },
 {
-"u": "pics/11-yard/bench-press/lod3_side.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/lod3_side.webp?14fda4c0bb",
 "t": "Level 3"
 }
 ]
@@ -2131,19 +2131,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/11-yard/bench-press/wire0_side.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/wire0_side.webp?14fda4c0bb",
 "t": "Level 0"
 },
 {
-"u": "pics/11-yard/bench-press/wire1_side.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/wire1_side.webp?14fda4c0bb",
 "t": "Level 1"
 },
 {
-"u": "pics/11-yard/bench-press/wire2_side.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/wire2_side.webp?14fda4c0bb",
 "t": "Level 2"
 },
 {
-"u": "pics/11-yard/bench-press/wire3_side.webp?6ae0c572d1",
+"u": "pics/11-yard/bench-press/wire3_side.webp?14fda4c0bb",
 "t": "Level 3"
 }
 ]
@@ -10547,28 +10547,28 @@
 "what": "9-security-and-visitors/alarm-keypad",
 "name": "Alarm keypad",
 "place": "Security and visitors",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
 4324,
-1228,
-360,
-66
+1268,
+352,
+286
 ],
-"note": "Your feedback: numbers only. The * and # keys are still there. Still to repair for the updated rules: small gaps or loose parts, far levels differ from the near one.",
-"rev": "4a91529ada",
-"updated": "2026-12-24T01:09Z",
-"thumb": "pics/9-security-and-visitors/alarm-keypad/latest_front.webp?4a91529ada",
+"note": "Your feedback: numbers only. The * and # keys are still there.",
+"rev": "47d6cfb523",
+"updated": "2026-12-24T02:50Z",
+"thumb": "pics/9-security-and-visitors/alarm-keypad/latest_front.webp?47d6cfb523",
 "proof": [
 {
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/9-security-and-visitors/alarm-keypad/original_front.webp?4a91529ada",
+"u": "pics/9-security-and-visitors/alarm-keypad/original_front.webp?47d6cfb523",
 "t": "Original"
 },
 {
-"u": "pics/9-security-and-visitors/alarm-keypad/latest_front.webp?4a91529ada",
+"u": "pics/9-security-and-visitors/alarm-keypad/latest_front.webp?47d6cfb523",
 "t": "New"
 }
 ]
@@ -10577,11 +10577,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/9-security-and-visitors/alarm-keypad/original_side.webp?4a91529ada",
+"u": "pics/9-security-and-visitors/alarm-keypad/original_side.webp?47d6cfb523",
 "t": "Original"
 },
 {
-"u": "pics/9-security-and-visitors/alarm-keypad/latest_side.webp?4a91529ada",
+"u": "pics/9-security-and-visitors/alarm-keypad/latest_side.webp?47d6cfb523",
 "t": "New"
 }
 ]
@@ -10590,7 +10590,7 @@
 "t": "Close-up: keys",
 "im": [
 {
-"u": "pics/9-security-and-visitors/alarm-keypad/keys.webp?4a91529ada",
+"u": "pics/9-security-and-visitors/alarm-keypad/keys.webp?47d6cfb523",
 "t": ""
 }
 ]
@@ -10599,7 +10599,7 @@
 "t": "Close-up: lamps",
 "im": [
 {
-"u": "pics/9-security-and-visitors/alarm-keypad/lamps.webp?4a91529ada",
+"u": "pics/9-security-and-visitors/alarm-keypad/lamps.webp?47d6cfb523",
 "t": ""
 }
 ]
@@ -10608,19 +10608,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/alarm-keypad/latest_front.webp?4a91529ada",
+"u": "pics/9-security-and-visitors/alarm-keypad/latest_front.webp?47d6cfb523",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/alarm-keypad/lod1_front.webp?4a91529ada",
+"u": "pics/9-security-and-visitors/alarm-keypad/lod1_front.webp?47d6cfb523",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/alarm-keypad/lod2_front.webp?4a91529ada",
+"u": "pics/9-security-and-visitors/alarm-keypad/lod2_front.webp?47d6cfb523",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/alarm-keypad/lod3_front.webp?4a91529ada",
+"u": "pics/9-security-and-visitors/alarm-keypad/lod3_front.webp?47d6cfb523",
 "t": "Level 3"
 }
 ]
@@ -10629,19 +10629,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/alarm-keypad/wire0_front.webp?4a91529ada",
+"u": "pics/9-security-and-visitors/alarm-keypad/wire0_front.webp?47d6cfb523",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/alarm-keypad/wire1_front.webp?4a91529ada",
+"u": "pics/9-security-and-visitors/alarm-keypad/wire1_front.webp?47d6cfb523",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/alarm-keypad/wire2_front.webp?4a91529ada",
+"u": "pics/9-security-and-visitors/alarm-keypad/wire2_front.webp?47d6cfb523",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/alarm-keypad/wire3_front.webp?4a91529ada",
+"u": "pics/9-security-and-visitors/alarm-keypad/wire3_front.webp?47d6cfb523",
 "t": "Level 3"
 }
 ]
@@ -10650,19 +10650,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/alarm-keypad/latest_side.webp?4a91529ada",
+"u": "pics/9-security-and-visitors/alarm-keypad/latest_side.webp?47d6cfb523",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/alarm-keypad/lod1_side.webp?4a91529ada",
+"u": "pics/9-security-and-visitors/alarm-keypad/lod1_side.webp?47d6cfb523",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/alarm-keypad/lod2_side.webp?4a91529ada",
+"u": "pics/9-security-and-visitors/alarm-keypad/lod2_side.webp?47d6cfb523",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/alarm-keypad/lod3_side.webp?4a91529ada",
+"u": "pics/9-security-and-visitors/alarm-keypad/lod3_side.webp?47d6cfb523",
 "t": "Level 3"
 }
 ]
@@ -10671,19 +10671,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/alarm-keypad/wire0_side.webp?4a91529ada",
+"u": "pics/9-security-and-visitors/alarm-keypad/wire0_side.webp?47d6cfb523",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/alarm-keypad/wire1_side.webp?4a91529ada",
+"u": "pics/9-security-and-visitors/alarm-keypad/wire1_side.webp?47d6cfb523",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/alarm-keypad/wire2_side.webp?4a91529ada",
+"u": "pics/9-security-and-visitors/alarm-keypad/wire2_side.webp?47d6cfb523",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/alarm-keypad/wire3_side.webp?4a91529ada",
+"u": "pics/9-security-and-visitors/alarm-keypad/wire3_side.webp?47d6cfb523",
 "t": "Level 3"
 }
 ]
@@ -12010,28 +12010,28 @@
 "what": "9-security-and-visitors/police-bench",
 "name": "Police bench",
 "place": "Security and visitors",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
 1028,
 308,
-116,
-92
+172,
+120
 ],
-"note": "Still to repair for the updated rules: far levels differ from the near one.",
-"rev": "6ca7ae7a26",
-"updated": "2026-12-24T01:09Z",
-"thumb": "pics/9-security-and-visitors/police-bench/latest_front.webp?6ca7ae7a26",
+"note": "",
+"rev": "2f2739d5a7",
+"updated": "2026-12-24T02:50Z",
+"thumb": "pics/9-security-and-visitors/police-bench/latest_front.webp?2f2739d5a7",
 "proof": [
 {
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/original_front.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/original_front.webp?2f2739d5a7",
 "t": "Original"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/latest_front.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/latest_front.webp?2f2739d5a7",
 "t": "New"
 }
 ]
@@ -12040,11 +12040,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/original_back.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/original_back.webp?2f2739d5a7",
 "t": "Original"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/latest_back.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/latest_back.webp?2f2739d5a7",
 "t": "New"
 }
 ]
@@ -12053,11 +12053,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/original_side.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/original_side.webp?2f2739d5a7",
 "t": "Original"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/latest_side.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/latest_side.webp?2f2739d5a7",
 "t": "New"
 }
 ]
@@ -12066,7 +12066,7 @@
 "t": "Close-up: end",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/end.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/end.webp?2f2739d5a7",
 "t": ""
 }
 ]
@@ -12075,7 +12075,7 @@
 "t": "Close-up: seat",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/seat.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/seat.webp?2f2739d5a7",
 "t": ""
 }
 ]
@@ -12084,7 +12084,7 @@
 "t": "Close-up: middle",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/middle.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/middle.webp?2f2739d5a7",
 "t": ""
 }
 ]
@@ -12093,19 +12093,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/latest_front.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/latest_front.webp?2f2739d5a7",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod1_front.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/lod1_front.webp?2f2739d5a7",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod2_front.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/lod2_front.webp?2f2739d5a7",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod3_front.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/lod3_front.webp?2f2739d5a7",
 "t": "Level 3"
 }
 ]
@@ -12114,19 +12114,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/wire0_front.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/wire0_front.webp?2f2739d5a7",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire1_front.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/wire1_front.webp?2f2739d5a7",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire2_front.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/wire2_front.webp?2f2739d5a7",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire3_front.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/wire3_front.webp?2f2739d5a7",
 "t": "Level 3"
 }
 ]
@@ -12135,19 +12135,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/latest_back.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/latest_back.webp?2f2739d5a7",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod1_back.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/lod1_back.webp?2f2739d5a7",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod2_back.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/lod2_back.webp?2f2739d5a7",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod3_back.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/lod3_back.webp?2f2739d5a7",
 "t": "Level 3"
 }
 ]
@@ -12156,19 +12156,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/wire0_back.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/wire0_back.webp?2f2739d5a7",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire1_back.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/wire1_back.webp?2f2739d5a7",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire2_back.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/wire2_back.webp?2f2739d5a7",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire3_back.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/wire3_back.webp?2f2739d5a7",
 "t": "Level 3"
 }
 ]
@@ -12177,19 +12177,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/latest_side.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/latest_side.webp?2f2739d5a7",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod1_side.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/lod1_side.webp?2f2739d5a7",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod2_side.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/lod2_side.webp?2f2739d5a7",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod3_side.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/lod3_side.webp?2f2739d5a7",
 "t": "Level 3"
 }
 ]
@@ -12198,19 +12198,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/wire0_side.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/wire0_side.webp?2f2739d5a7",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire1_side.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/wire1_side.webp?2f2739d5a7",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire2_side.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/wire2_side.webp?2f2739d5a7",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire3_side.webp?6ca7ae7a26",
+"u": "pics/9-security-and-visitors/police-bench/wire3_side.webp?2f2739d5a7",
 "t": "Level 3"
 }
 ]
