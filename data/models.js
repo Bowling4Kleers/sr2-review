@@ -5294,6 +5294,322 @@ window.MODELS=[
 ]
 },
 {
+"what": "14-docks/portable-toilet",
+"name": "Portable toilet",
+"place": "Docks",
+"status": "review",
+"pr": "",
+"triangles": [
+7401,
+3471,
+1309,
+418
+],
+"note": "New. Outline, roof ribs, wall fields, louvers, door channels, hinges, dial, vent, bench, seat and paper roll follow the game's model, in its colors. The yellow company signs and the raised maker's name are the game's own, set again so they can be read. The game keeps the door as a separate object; ours is a separate part, ready to split, and the inside is modeled.",
+"rev": "468b57f035",
+"updated": "2026-12-24T07:40Z",
+"thumb": "pics/14-docks/portable-toilet/latest_front.webp?468b57f035",
+"proof": [
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/original_front.webp?468b57f035",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/portable-toilet/latest_front.webp?468b57f035",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/original_back.webp?468b57f035",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/portable-toilet/latest_back.webp?468b57f035",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/original_side.webp?468b57f035",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/portable-toilet/latest_side.webp?468b57f035",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: dial",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/dial.webp?468b57f035",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: hinge",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/hinge.webp?468b57f035",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: sign",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/sign.webp?468b57f035",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: louver",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/louver.webp?468b57f035",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: roof",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/roof.webp?468b57f035",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/latest_front.webp?468b57f035",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/portable-toilet/lod1_front.webp?468b57f035",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/portable-toilet/lod2_front.webp?468b57f035",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/portable-toilet/lod3_front.webp?468b57f035",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/wire0_front.webp?468b57f035",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/portable-toilet/wire1_front.webp?468b57f035",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/portable-toilet/wire2_front.webp?468b57f035",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/portable-toilet/wire3_front.webp?468b57f035",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/latest_back.webp?468b57f035",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/portable-toilet/lod1_back.webp?468b57f035",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/portable-toilet/lod2_back.webp?468b57f035",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/portable-toilet/lod3_back.webp?468b57f035",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/wire0_back.webp?468b57f035",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/portable-toilet/wire1_back.webp?468b57f035",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/portable-toilet/wire2_back.webp?468b57f035",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/portable-toilet/wire3_back.webp?468b57f035",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/latest_side.webp?468b57f035",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/portable-toilet/lod1_side.webp?468b57f035",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/portable-toilet/lod2_side.webp?468b57f035",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/portable-toilet/lod3_side.webp?468b57f035",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/wire0_side.webp?468b57f035",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/portable-toilet/wire1_side.webp?468b57f035",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/portable-toilet/wire2_side.webp?468b57f035",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/portable-toilet/wire3_side.webp?468b57f035",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Portable toilet",
+"page": "https://commons.wikimedia.org/wiki/File:(Hurricane_Katrina)_Algiers,_LA.,_10-29-2005_--_A_line_of_portable_toilets_at_a_Base_Camp._Base_camps_were_set_up_in_various_locations_around_New_orleans_for_rescue_workers_and_volu_-_DPLA_-_d3fabd2fe611d6f60636f9b80c50b152.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Hurricane_Katrina%29_Algiers%2C_LA.%2C_10-29-2005_--_A_line_of_portable_toilets_at_a_Base_Camp._Base_camps_were_set_up_in_various_locations_around_New_orleans_for_rescue_workers_and_volu_-_DPLA_-_d3fabd2fe611d6f60636f9b80c50b152.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Hurricane_Katrina%29_Algiers%2C_LA.%2C_10-29-2005_--_A_line_of_portable_toilets_at_a_Base_Camp._Base_camps_were_set_up_in_various_locations_around_New_orleans_for_rescue_workers_and_volu_-_DPLA_-_d3fabd2fe611d6f60636f9b80c50b152.jpg"
+}
+]
+},
+{
+"t": "Portable toilet",
+"page": "https://www.satelliteindustries.com/products/tufway.php",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Portable toilet",
+"page": "https://commons.wikimedia.org/wiki/File:Custer_Johns_1_(21107421).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Custer_Johns_1_%2821107421%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Custer_Johns_1_%2821107421%29.jpg"
+}
+]
+},
+{
+"t": "Portable toilet",
+"page": "https://commons.wikimedia.org/wiki/File:Aloha_bitch_(1088932218).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Aloha_bitch_%281088932218%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Aloha_bitch_%281088932218%29.jpg"
+}
+]
+},
+{
+"t": "Portable toilet",
+"page": "https://commons.wikimedia.org/wiki/File:Bagnochimicointerno.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bagnochimicointerno.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bagnochimicointerno.jpg"
+}
+]
+},
+{
+"t": "Portable toilet",
+"page": "https://commons.wikimedia.org/wiki/File:Codfish_Hollow_2017-4_(36218717323).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Codfish_Hollow_2017-4_%2836218717323%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Codfish_Hollow_2017-4_%2836218717323%29.jpg"
+}
+]
+},
+{
+"t": "Portable toilet",
+"page": "https://commons.wikimedia.org/wiki/File:Cycle_Oregon_2012_(7996056398).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Cycle_Oregon_2012_%287996056398%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Cycle_Oregon_2012_%287996056398%29.jpg"
+}
+]
+},
+{
+"t": "Portable toilet",
+"page": "https://commons.wikimedia.org/wiki/File:Higienizacao-de-toalete-portatil.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Higienizacao-de-toalete-portatil.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Higienizacao-de-toalete-portatil.jpg"
+}
+]
+},
+{
+"t": "Portable toilet",
+"page": "https://commons.wikimedia.org/wiki/File:Piss_shit_(125686618).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Piss_shit_%28125686618%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Piss_shit_%28125686618%29.jpg"
+}
+]
+}
+]
+},
+{
 "what": "14-docks/rusty-dumpster",
 "name": "Rusty dumpster",
 "place": "Docks",
