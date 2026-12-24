@@ -10042,6 +10042,285 @@ window.MODELS=[
 ]
 },
 {
+"what": "15-warden-garden/picket-fence",
+"name": "Picket fence",
+"place": "Warden garden",
+"status": "review",
+"pr": "",
+"triangles": [
+370,
+214,
+214,
+214
+],
+"note": "New. Same size, post, ten boards and two rails as the old model, with the game's cream color. New: worn board edges, a sloped post top, boards that stand a little uneven, painted nails with a trace of rust, and one board with a chipped point. There are five different boards, each used twice, so the chipped one shows up twice per section. The plan's concrete footing and broken stub are left out, because the game's model has neither.",
+"rev": "a8e63e7271",
+"updated": "2026-12-24T12:10Z",
+"thumb": "pics/15-warden-garden/picket-fence/latest_front.webp?a8e63e7271",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/sheet-look.webp?eb33765e38",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/sheet-all.webp?8779c86fbc",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/original_front.webp?a8e63e7271",
+"t": "Original"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/latest_front.webp?a8e63e7271",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/original_side.webp?a8e63e7271",
+"t": "Original"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/latest_side.webp?a8e63e7271",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/original_top.webp?a8e63e7271",
+"t": "Original"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/latest_top.webp?a8e63e7271",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: points",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/points.webp?a8e63e7271",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: broken",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/broken.webp?a8e63e7271",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: cap",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/cap.webp?a8e63e7271",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: nails",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/nails.webp?a8e63e7271",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: feet",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/feet.webp?a8e63e7271",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/latest_front.webp?a8e63e7271",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/lod1_front.webp?a8e63e7271",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/lod2_front.webp?a8e63e7271",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/lod3_front.webp?a8e63e7271",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/wire0_front.webp?a8e63e7271",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/wire1_front.webp?a8e63e7271",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/wire2_front.webp?a8e63e7271",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/wire3_front.webp?a8e63e7271",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/latest_side.webp?a8e63e7271",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/lod1_side.webp?a8e63e7271",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/lod2_side.webp?a8e63e7271",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/lod3_side.webp?a8e63e7271",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/wire0_side.webp?a8e63e7271",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/wire1_side.webp?a8e63e7271",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/wire2_side.webp?a8e63e7271",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/wire3_side.webp?a8e63e7271",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/latest_top.webp?a8e63e7271",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/lod1_top.webp?a8e63e7271",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/lod2_top.webp?a8e63e7271",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/lod3_top.webp?a8e63e7271",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/wire0_top.webp?a8e63e7271",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/wire1_top.webp?a8e63e7271",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/wire2_top.webp?a8e63e7271",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/picket-fence/wire3_top.webp?a8e63e7271",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Picket fence",
+"page": "https://commons.wikimedia.org/wiki/File:CarrolltonMailboxDogs.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/CarrolltonMailboxDogs.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/CarrolltonMailboxDogs.jpg"
+}
+]
+},
+{
+"t": "Picket fence",
+"page": "https://commons.wikimedia.org/wiki/File:A_bundle_of_snapdragon_flowers,_Stanfield,_Oregon.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/A_bundle_of_snapdragon_flowers%2C_Stanfield%2C_Oregon.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/A_bundle_of_snapdragon_flowers%2C_Stanfield%2C_Oregon.jpg"
+}
+]
+},
+{
+"t": "Picket fence",
+"page": "https://commons.wikimedia.org/wiki/File:HFF%21_(14928646235).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/HFF%21_%2814928646235%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/HFF%21_%2814928646235%29.jpg"
+}
+]
+}
+]
+},
+{
 "what": "16-fences-gates-and-street/barrier-pole",
 "name": "Barrier pole",
 "place": "Fences gates and street",
