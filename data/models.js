@@ -531,6 +531,315 @@ window.MODELS=[
 ]
 },
 {
+"what": "10-prison-services/exhaust-fan",
+"name": "Exhaust fan",
+"place": "Prison services",
+"status": "review",
+"pr": "",
+"triangles": [
+7734,
+2034,
+866,
+462
+],
+"note": "New. Same place, turn and colors as the old model: dark brown body, pale gray blades. New: round canopy and motor housing instead of six and twelve sides, a real gap above and below the turning ring, steel blades with a pressed panel and rounded corners, shaped blade irons with screws, a collar with pins on the rod. Old enamel with grease streaks and a little rust. No text, because six of them hang in the prison. Question: blades and body are one mesh now. Should they be two, so the blades can turn on their own?",
+"rev": "f03685e2b3",
+"updated": "2026-12-24T17:07Z",
+"thumb": "pics/10-prison-services/exhaust-fan/latest_front.webp?f03685e2b3",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/sheet-look.webp?317eef66cf",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/sheet-all.webp?c1bd5a6203",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/original_front.webp?f03685e2b3",
+"t": "Original"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/latest_front.webp?f03685e2b3",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/original_back.webp?f03685e2b3",
+"t": "Original"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/latest_back.webp?f03685e2b3",
+"t": "New"
+}
+]
+},
+{
+"t": "Under, original and new",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/original_under.webp?f03685e2b3",
+"t": "Original"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/latest_under.webp?f03685e2b3",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: motor",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/motor.webp?f03685e2b3",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: motorlow",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/motorlow.webp?f03685e2b3",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: iron",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/iron.webp?f03685e2b3",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: tip",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/tip.webp?f03685e2b3",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: canopy",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/canopy.webp?f03685e2b3",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/latest_front.webp?f03685e2b3",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/lod1_front.webp?f03685e2b3",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/lod2_front.webp?f03685e2b3",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/lod3_front.webp?f03685e2b3",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/wire0_front.webp?f03685e2b3",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/wire1_front.webp?f03685e2b3",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/wire2_front.webp?f03685e2b3",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/wire3_front.webp?f03685e2b3",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/latest_back.webp?f03685e2b3",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/lod1_back.webp?f03685e2b3",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/lod2_back.webp?f03685e2b3",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/lod3_back.webp?f03685e2b3",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/wire0_back.webp?f03685e2b3",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/wire1_back.webp?f03685e2b3",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/wire2_back.webp?f03685e2b3",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/wire3_back.webp?f03685e2b3",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, levels of detail, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/latest_under.webp?f03685e2b3",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/lod1_under.webp?f03685e2b3",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/lod2_under.webp?f03685e2b3",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/lod3_under.webp?f03685e2b3",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, wireframes, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/wire0_under.webp?f03685e2b3",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/wire1_under.webp?f03685e2b3",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/wire2_under.webp?f03685e2b3",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/exhaust-fan/wire3_under.webp?f03685e2b3",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Exhaust fan",
+"page": "https://commons.wikimedia.org/wiki/File:Ceiling_in_old_disused_mechanical_workshop.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceiling_in_old_disused_mechanical_workshop.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceiling_in_old_disused_mechanical_workshop.jpg"
+}
+]
+},
+{
+"t": "Exhaust fan",
+"page": "https://commons.wikimedia.org/wiki/File:A_picture_from_China_every_day_133.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/A_picture_from_China_every_day_133.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/A_picture_from_China_every_day_133.jpg"
+}
+]
+},
+{
+"t": "Exhaust fan",
+"page": "https://commons.wikimedia.org/wiki/File:A_ceiling_fan;.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/A_ceiling_fan%3B.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/A_ceiling_fan%3B.jpg"
+}
+]
+},
+{
+"t": "Exhaust fan",
+"page": "https://commons.wikimedia.org/wiki/File:Fan_2024.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Fan_2024.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Fan_2024.jpg"
+}
+]
+},
+{
+"t": "Exhaust fan",
+"page": "https://commons.wikimedia.org/wiki/File:Ceiling_Fan.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceiling_Fan.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceiling_Fan.jpg"
+}
+]
+},
+{
+"t": "Exhaust fan",
+"page": "https://commons.wikimedia.org/wiki/File:Ceiling_fan_in_india_(1962).JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceiling_fan_in_india_%281962%29.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceiling_fan_in_india_%281962%29.JPG"
+}
+]
+}
+]
+},
+{
 "what": "10-prison-services/fire-alarm-pull-station",
 "name": "Fire alarm pull station",
 "place": "Prison services",
