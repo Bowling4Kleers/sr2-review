@@ -3932,6 +3932,248 @@ window.MODELS=[
 ]
 },
 {
+"what": "12-staff-and-kitchen/filing-rack",
+"name": "Filing rack",
+"place": "Staff and kitchen",
+"status": "review",
+"pr": "",
+"triangles": [
+740,
+260,
+108,
+70
+],
+"note": "New. Outline, foot strips, slight turn and paper size follow the old model. New are round corners and rims, a paper stack in uneven bundles and a loose top sheet with a curled corner. The old page has three blocks of blurry typed lines; here they are readable, neutral office text without names or numbers. Several of these trays stand on desks, all with the same page, as in the game. The plan's label on the side is left out.",
+"rev": "9c311f710c",
+"updated": "2026-12-24T11:34Z",
+"thumb": "pics/12-staff-and-kitchen/filing-rack/latest_front.webp?9c311f710c",
+"proof": [
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/original_front.webp?9c311f710c",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/latest_front.webp?9c311f710c",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/original_side.webp?9c311f710c",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/latest_side.webp?9c311f710c",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/original_top.webp?9c311f710c",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/latest_top.webp?9c311f710c",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: typed",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/typed.webp?9c311f710c",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: lip",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/lip.webp?9c311f710c",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: stack",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/stack.webp?9c311f710c",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rim",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/rim.webp?9c311f710c",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/latest_front.webp?9c311f710c",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/lod1_front.webp?9c311f710c",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/lod2_front.webp?9c311f710c",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/lod3_front.webp?9c311f710c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/wire0_front.webp?9c311f710c",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/wire1_front.webp?9c311f710c",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/wire2_front.webp?9c311f710c",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/wire3_front.webp?9c311f710c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/latest_side.webp?9c311f710c",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/lod1_side.webp?9c311f710c",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/lod2_side.webp?9c311f710c",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/lod3_side.webp?9c311f710c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/wire0_side.webp?9c311f710c",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/wire1_side.webp?9c311f710c",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/wire2_side.webp?9c311f710c",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/wire3_side.webp?9c311f710c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/latest_top.webp?9c311f710c",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/lod1_top.webp?9c311f710c",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/lod2_top.webp?9c311f710c",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/lod3_top.webp?9c311f710c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/wire0_top.webp?9c311f710c",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/wire1_top.webp?9c311f710c",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/wire2_top.webp?9c311f710c",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/wire3_top.webp?9c311f710c",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Filing rack",
+"page": "https://commons.wikimedia.org/wiki/File:Bandejas_de_correo.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bandejas_de_correo.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bandejas_de_correo.jpg"
+}
+]
+},
+{
+"t": "Filing rack",
+"page": "https://commons.wikimedia.org/wiki/File:Stapel_-_Akten.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Stapel_-_Akten.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Stapel_-_Akten.jpg"
+}
+]
+}
+]
+},
+{
 "what": "12-staff-and-kitchen/hanging-shelf",
 "name": "Hanging shelf",
 "place": "Staff and kitchen",
