@@ -5861,6 +5861,292 @@ window.MODELS=[
 ]
 },
 {
+"what": "14-docks/pallet-b",
+"name": "Pallet b",
+"place": "Docks",
+"status": "review",
+"pr": "",
+"triangles": [
+3024,
+1016,
+420,
+144
+],
+"note": "New. The broken partner of the whole wood pallet. All ten boards lie on the corner points of the game's model and have its tone for each board. Not in the game's model: torn board ends, nail heads, and eight bent nails standing where the lost board was; they rise about 50 mm above the stringers. The wood is a little greyer than on our merged whole pallet, because it was measured from the game's texture.",
+"rev": "76ede452b3",
+"updated": "2026-12-24T09:16Z",
+"thumb": "pics/14-docks/pallet-b/latest_front.webp?76ede452b3",
+"proof": [
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/14-docks/pallet-b/original_front.webp?76ede452b3",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/pallet-b/latest_front.webp?76ede452b3",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/14-docks/pallet-b/original_side.webp?76ede452b3",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/pallet-b/latest_side.webp?76ede452b3",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/14-docks/pallet-b/original_top.webp?76ede452b3",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/pallet-b/latest_top.webp?76ede452b3",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: pins",
+"im": [
+{
+"u": "pics/14-docks/pallet-b/pins.webp?76ede452b3",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: break",
+"im": [
+{
+"u": "pics/14-docks/pallet-b/break.webp?76ede452b3",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: slant",
+"im": [
+{
+"u": "pics/14-docks/pallet-b/slant.webp?76ede452b3",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: board",
+"im": [
+{
+"u": "pics/14-docks/pallet-b/board.webp?76ede452b3",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: low",
+"im": [
+{
+"u": "pics/14-docks/pallet-b/low.webp?76ede452b3",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/pallet-b/latest_front.webp?76ede452b3",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/pallet-b/lod1_front.webp?76ede452b3",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/pallet-b/lod2_front.webp?76ede452b3",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/pallet-b/lod3_front.webp?76ede452b3",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/pallet-b/wire0_front.webp?76ede452b3",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/pallet-b/wire1_front.webp?76ede452b3",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/pallet-b/wire2_front.webp?76ede452b3",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/pallet-b/wire3_front.webp?76ede452b3",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/pallet-b/latest_side.webp?76ede452b3",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/pallet-b/lod1_side.webp?76ede452b3",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/pallet-b/lod2_side.webp?76ede452b3",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/pallet-b/lod3_side.webp?76ede452b3",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/pallet-b/wire0_side.webp?76ede452b3",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/pallet-b/wire1_side.webp?76ede452b3",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/pallet-b/wire2_side.webp?76ede452b3",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/pallet-b/wire3_side.webp?76ede452b3",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/pallet-b/latest_top.webp?76ede452b3",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/pallet-b/lod1_top.webp?76ede452b3",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/pallet-b/lod2_top.webp?76ede452b3",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/pallet-b/lod3_top.webp?76ede452b3",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/pallet-b/wire0_top.webp?76ede452b3",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/pallet-b/wire1_top.webp?76ede452b3",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/pallet-b/wire2_top.webp?76ede452b3",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/pallet-b/wire3_top.webp?76ede452b3",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Wood pallet",
+"page": "https://commons.wikimedia.org/wiki/File:Broken_wooden_chip_pallets.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Broken_wooden_chip_pallets.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Broken_wooden_chip_pallets.jpg"
+}
+]
+},
+{
+"t": "Wood pallet",
+"page": "https://www.phsinc.com/pallet/wood-pallets/s-4840bht/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Wood pallet",
+"page": "https://commons.wikimedia.org/wiki/File:A_pallet_returns_to_the_earth_(7752918162).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/A_pallet_returns_to_the_earth_%287752918162%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/A_pallet_returns_to_the_earth_%287752918162%29.jpg"
+}
+]
+},
+{
+"t": "Wood pallet",
+"page": "https://commons.wikimedia.org/wiki/File:Mini_Pallet_2_vie.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Mini_Pallet_2_vie.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Mini_Pallet_2_vie.jpg"
+}
+]
+},
+{
+"t": "Wood pallet",
+"page": "https://commons.wikimedia.org/wiki/File:BrokenPallet.jpeg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/BrokenPallet.jpeg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/BrokenPallet.jpeg"
+}
+]
+},
+{
+"t": "Wood pallet",
+"page": "https://commons.wikimedia.org/wiki/File:170712-N-RZ514-062_(35783256901).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/170712-N-RZ514-062_%2835783256901%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/170712-N-RZ514-062_%2835783256901%29.jpg"
+}
+]
+}
+]
+},
+{
 "what": "14-docks/portable-toilet",
 "name": "Portable toilet",
 "place": "Docks",
