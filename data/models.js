@@ -18176,6 +18176,305 @@ window.MODELS=[
 ]
 },
 {
+"what": "9-security-and-visitors/big-whiteboard",
+"name": "Big whiteboard",
+"place": "Security and visitors",
+"status": "review",
+"pr": "",
+"triangles": [
+828,
+432,
+236,
+92
+],
+"note": "New. Same size, frame and white as the old model. The game's writing is redrawn stroke by stroke with the same words, places and colors; its picture was too small to reuse. New: rolled marker tray with an eraser and three markers, faint rests of older writing. The back is plain sheet metal: the old model showed the writing mirrored there by mistake. The prison also has a blank board of the same size, which is not made yet.",
+"rev": "c2b89e3806",
+"updated": "2026-12-24T14:10Z",
+"thumb": "pics/9-security-and-visitors/big-whiteboard/latest_front.webp?c2b89e3806",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/sheet-look.webp?a21bfb44dd",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/sheet-all.webp?de3c09253d",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/original_front.webp?c2b89e3806",
+"t": "Original"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/latest_front.webp?c2b89e3806",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/original_back.webp?c2b89e3806",
+"t": "Original"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/latest_back.webp?c2b89e3806",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/original_side.webp?c2b89e3806",
+"t": "Original"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/latest_side.webp?c2b89e3806",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: words",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/words.webp?c2b89e3806",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: drawing",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/drawing.webp?c2b89e3806",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: tray",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/tray.webp?c2b89e3806",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/corner.webp?c2b89e3806",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: eraser",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/eraser.webp?c2b89e3806",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/latest_front.webp?c2b89e3806",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/lod1_front.webp?c2b89e3806",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/lod2_front.webp?c2b89e3806",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/lod3_front.webp?c2b89e3806",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/wire0_front.webp?c2b89e3806",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/wire1_front.webp?c2b89e3806",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/wire2_front.webp?c2b89e3806",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/wire3_front.webp?c2b89e3806",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/latest_back.webp?c2b89e3806",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/lod1_back.webp?c2b89e3806",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/lod2_back.webp?c2b89e3806",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/lod3_back.webp?c2b89e3806",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/wire0_back.webp?c2b89e3806",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/wire1_back.webp?c2b89e3806",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/wire2_back.webp?c2b89e3806",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/wire3_back.webp?c2b89e3806",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/latest_side.webp?c2b89e3806",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/lod1_side.webp?c2b89e3806",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/lod2_side.webp?c2b89e3806",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/lod3_side.webp?c2b89e3806",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/wire0_side.webp?c2b89e3806",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/wire1_side.webp?c2b89e3806",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/wire2_side.webp?c2b89e3806",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/wire3_side.webp?c2b89e3806",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Big whiteboard",
+"page": "https://commons.wikimedia.org/wiki/File:Blank_whiteboard.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Blank_whiteboard.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Blank_whiteboard.JPG"
+}
+]
+},
+{
+"t": "Big whiteboard",
+"page": "https://commons.wikimedia.org/wiki/File:Batatinha_quando_nasce.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Batatinha_quando_nasce.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Batatinha_quando_nasce.JPG"
+}
+]
+},
+{
+"t": "Big whiteboard",
+"page": "https://commons.wikimedia.org/wiki/File:Board1.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Board1.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Board1.JPG"
+}
+]
+},
+{
+"t": "Big whiteboard",
+"page": "https://commons.wikimedia.org/wiki/File:Attendance_figure_on_whiteboard_in_Camden_Yards_press_box_for_April_29,_2015,_White_Sox_game.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Attendance_figure_on_whiteboard_in_Camden_Yards_press_box_for_April_29%2C_2015%2C_White_Sox_game.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Attendance_figure_on_whiteboard_in_Camden_Yards_press_box_for_April_29%2C_2015%2C_White_Sox_game.jpg"
+}
+]
+},
+{
+"t": "Big whiteboard",
+"page": "https://commons.wikimedia.org/wiki/File:Colored_whiteboard_markers.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Colored_whiteboard_markers.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Colored_whiteboard_markers.jpg"
+}
+]
+}
+]
+},
+{
 "what": "9-security-and-visitors/door-keypad",
 "name": "Door keypad",
 "place": "Security and visitors",
