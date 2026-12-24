@@ -11158,6 +11158,266 @@ window.MODELS=[
 ]
 },
 {
+"what": "15-warden-garden/patio-chair",
+"name": "Patio chair",
+"place": "Warden garden",
+"status": "review",
+"pr": "",
+"triangles": [
+3898,
+1606,
+852,
+434
+],
+"note": "New. Same size, outline, L shaped front legs, olive brown wood with dark smudges and dark green cushion as the old model. New: the back frame and the arms are smooth curves, the seat is made of slats under the cushion, and the cushion has piping, folds and four buttons. The plan's Nico's Furniture tag under the cushion is left out, because all four chairs would show the same one.",
+"rev": "3f776ff6df",
+"updated": "2026-12-24T14:38Z",
+"thumb": "pics/15-warden-garden/patio-chair/latest_front.webp?3f776ff6df",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-chair/sheet-look.webp?df59c3a34f",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-chair/sheet-all.webp?40f7c52ebe",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-chair/original_front.webp?3f776ff6df",
+"t": "Original"
+},
+{
+"u": "pics/15-warden-garden/patio-chair/latest_front.webp?3f776ff6df",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-chair/original_side.webp?3f776ff6df",
+"t": "Original"
+},
+{
+"u": "pics/15-warden-garden/patio-chair/latest_side.webp?3f776ff6df",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-chair/original_back.webp?3f776ff6df",
+"t": "Original"
+},
+{
+"u": "pics/15-warden-garden/patio-chair/latest_back.webp?3f776ff6df",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: cushion",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-chair/cushion.webp?3f776ff6df",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: arm",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-chair/arm.webp?3f776ff6df",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-chair/foot.webp?3f776ff6df",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: joint",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-chair/joint.webp?3f776ff6df",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-chair/latest_front.webp?3f776ff6df",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/patio-chair/lod1_front.webp?3f776ff6df",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/patio-chair/lod2_front.webp?3f776ff6df",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/patio-chair/lod3_front.webp?3f776ff6df",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-chair/wire0_front.webp?3f776ff6df",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/patio-chair/wire1_front.webp?3f776ff6df",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/patio-chair/wire2_front.webp?3f776ff6df",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/patio-chair/wire3_front.webp?3f776ff6df",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-chair/latest_side.webp?3f776ff6df",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/patio-chair/lod1_side.webp?3f776ff6df",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/patio-chair/lod2_side.webp?3f776ff6df",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/patio-chair/lod3_side.webp?3f776ff6df",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-chair/wire0_side.webp?3f776ff6df",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/patio-chair/wire1_side.webp?3f776ff6df",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/patio-chair/wire2_side.webp?3f776ff6df",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/patio-chair/wire3_side.webp?3f776ff6df",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-chair/latest_back.webp?3f776ff6df",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/patio-chair/lod1_back.webp?3f776ff6df",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/patio-chair/lod2_back.webp?3f776ff6df",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/patio-chair/lod3_back.webp?3f776ff6df",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-chair/wire0_back.webp?3f776ff6df",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/patio-chair/wire1_back.webp?3f776ff6df",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/patio-chair/wire2_back.webp?3f776ff6df",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/patio-chair/wire3_back.webp?3f776ff6df",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Patio chair",
+"page": "https://commons.wikimedia.org/wiki/File:Fauteuil_de_jardin_en_teck_(brut_et_huil%C3%A9).JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Fauteuil_de_jardin_en_teck_%28brut_et_huil%C3%A9%29.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Fauteuil_de_jardin_en_teck_%28brut_et_huil%C3%A9%29.JPG"
+}
+]
+},
+{
+"t": "Patio chair",
+"page": "https://commons.wikimedia.org/wiki/File:Garden_chair._Metal_and_wood._Have_a_Seat_in_Oy-Mittelberg,_Bavaria,_Germany.jpeg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Garden_chair._Metal_and_wood._Have_a_Seat_in_Oy-Mittelberg%2C_Bavaria%2C_Germany.jpeg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Garden_chair._Metal_and_wood._Have_a_Seat_in_Oy-Mittelberg%2C_Bavaria%2C_Germany.jpeg"
+}
+]
+}
+]
+},
+{
 "what": "15-warden-garden/picket-fence",
 "name": "Picket fence",
 "place": "Warden garden",
