@@ -10052,6 +10052,285 @@
 ]
 },
 {
+"what": "14-docks/small-boat",
+"name": "Small boat",
+"place": "Docks",
+"status": "review",
+"pr": "",
+"triangles": [
+5316,
+2242,
+940,
+492
+],
+"note": "New. The group's list calls this entry small boat, but the model is a ship's propeller lying flat, over 5 m across. Same size, blade outline, twist and rust colors as the old model. New: blades that are thick at the hub and thin at the edge, a hollow hub with a shaft hole underneath, and twelve square bolts round the cap. The plan's shells and sand heap are left out, because copies seem to stand near the docks on land too.",
+"rev": "50e545c8e8",
+"updated": "2026-12-24T13:55Z",
+"thumb": "pics/14-docks/small-boat/latest_front.webp?50e545c8e8",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/14-docks/small-boat/sheet-look.webp?bb0f93b6e4",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/14-docks/small-boat/sheet-all.webp?ffa7df56fd",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/14-docks/small-boat/original_front.webp?50e545c8e8",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/small-boat/latest_front.webp?50e545c8e8",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/14-docks/small-boat/original_side.webp?50e545c8e8",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/small-boat/latest_side.webp?50e545c8e8",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/14-docks/small-boat/original_top.webp?50e545c8e8",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/small-boat/latest_top.webp?50e545c8e8",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: hub",
+"im": [
+{
+"u": "pics/14-docks/small-boat/hub.webp?50e545c8e8",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: root",
+"im": [
+{
+"u": "pics/14-docks/small-boat/root.webp?50e545c8e8",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: tip",
+"im": [
+{
+"u": "pics/14-docks/small-boat/tip.webp?50e545c8e8",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: cap",
+"im": [
+{
+"u": "pics/14-docks/small-boat/cap.webp?50e545c8e8",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: bolts",
+"im": [
+{
+"u": "pics/14-docks/small-boat/bolts.webp?50e545c8e8",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/small-boat/latest_front.webp?50e545c8e8",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/small-boat/lod1_front.webp?50e545c8e8",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/small-boat/lod2_front.webp?50e545c8e8",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/small-boat/lod3_front.webp?50e545c8e8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/small-boat/wire0_front.webp?50e545c8e8",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/small-boat/wire1_front.webp?50e545c8e8",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/small-boat/wire2_front.webp?50e545c8e8",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/small-boat/wire3_front.webp?50e545c8e8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/small-boat/latest_side.webp?50e545c8e8",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/small-boat/lod1_side.webp?50e545c8e8",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/small-boat/lod2_side.webp?50e545c8e8",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/small-boat/lod3_side.webp?50e545c8e8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/small-boat/wire0_side.webp?50e545c8e8",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/small-boat/wire1_side.webp?50e545c8e8",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/small-boat/wire2_side.webp?50e545c8e8",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/small-boat/wire3_side.webp?50e545c8e8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/small-boat/latest_top.webp?50e545c8e8",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/small-boat/lod1_top.webp?50e545c8e8",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/small-boat/lod2_top.webp?50e545c8e8",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/small-boat/lod3_top.webp?50e545c8e8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/small-boat/wire0_top.webp?50e545c8e8",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/small-boat/wire1_top.webp?50e545c8e8",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/small-boat/wire2_top.webp?50e545c8e8",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/small-boat/wire3_top.webp?50e545c8e8",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Small boat",
+"page": "https://commons.wikimedia.org/wiki/File:20250910Schiffsschraube1.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/20250910Schiffsschraube1.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/20250910Schiffsschraube1.jpg"
+}
+]
+},
+{
+"t": "Small boat",
+"page": "https://commons.wikimedia.org/wiki/File:20250910Schiffsschraube3.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/20250910Schiffsschraube3.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/20250910Schiffsschraube3.jpg"
+}
+]
+},
+{
+"t": "Small boat",
+"page": "https://commons.wikimedia.org/wiki/File:Ship_propeller_of_the_Cimbria_sunken_in_1883_in_the_northsea.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ship_propeller_of_the_Cimbria_sunken_in_1883_in_the_northsea.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ship_propeller_of_the_Cimbria_sunken_in_1883_in_the_northsea.jpg"
+}
+]
+}
+]
+},
+{
 "what": "14-docks/steel-barrel",
 "name": "Steel barrel",
 "place": "Docks",
