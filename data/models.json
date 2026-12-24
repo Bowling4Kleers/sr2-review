@@ -4000,6 +4000,275 @@
 ]
 },
 {
+"what": "11-yard/yard-drain",
+"name": "Yard drain",
+"place": "Yard",
+"status": "review",
+"pr": "",
+"triangles": [
+1972,
+840,
+428,
+304
+],
+"note": "New. Same size, arch and square rusty bars as the old model, with its olive grey stone and the rust stains on the sill. New: nine separate wedge stones on a two piece sill with mortar joints, a worn groove for the water, a little moss, and lead collars at the feet of the bars. This is the version with the sill (19 in the game). The version without it (SR2-33226) is not made yet. The plan's tunnel and wall stains are left out, because they are not part of this object.",
+"rev": "cf8bb51b10",
+"updated": "2026-12-24T13:36Z",
+"thumb": "pics/11-yard/yard-drain/latest_front.webp?cf8bb51b10",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/11-yard/yard-drain/sheet-look.webp?8c8a864259",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/11-yard/yard-drain/sheet-all.webp?47b59dffa5",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/11-yard/yard-drain/original_front.webp?cf8bb51b10",
+"t": "Original"
+},
+{
+"u": "pics/11-yard/yard-drain/latest_front.webp?cf8bb51b10",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/11-yard/yard-drain/original_side.webp?cf8bb51b10",
+"t": "Original"
+},
+{
+"u": "pics/11-yard/yard-drain/latest_side.webp?cf8bb51b10",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/11-yard/yard-drain/original_top.webp?cf8bb51b10",
+"t": "Original"
+},
+{
+"u": "pics/11-yard/yard-drain/latest_top.webp?cf8bb51b10",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: key",
+"im": [
+{
+"u": "pics/11-yard/yard-drain/key.webp?cf8bb51b10",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "pics/11-yard/yard-drain/foot.webp?cf8bb51b10",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: trough",
+"im": [
+{
+"u": "pics/11-yard/yard-drain/trough.webp?cf8bb51b10",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: bar",
+"im": [
+{
+"u": "pics/11-yard/yard-drain/bar.webp?cf8bb51b10",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: crown",
+"im": [
+{
+"u": "pics/11-yard/yard-drain/crown.webp?cf8bb51b10",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/11-yard/yard-drain/latest_front.webp?cf8bb51b10",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/yard-drain/lod1_front.webp?cf8bb51b10",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/yard-drain/lod2_front.webp?cf8bb51b10",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/yard-drain/lod3_front.webp?cf8bb51b10",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/11-yard/yard-drain/wire0_front.webp?cf8bb51b10",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/yard-drain/wire1_front.webp?cf8bb51b10",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/yard-drain/wire2_front.webp?cf8bb51b10",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/yard-drain/wire3_front.webp?cf8bb51b10",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/11-yard/yard-drain/latest_side.webp?cf8bb51b10",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/yard-drain/lod1_side.webp?cf8bb51b10",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/yard-drain/lod2_side.webp?cf8bb51b10",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/yard-drain/lod3_side.webp?cf8bb51b10",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/11-yard/yard-drain/wire0_side.webp?cf8bb51b10",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/yard-drain/wire1_side.webp?cf8bb51b10",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/yard-drain/wire2_side.webp?cf8bb51b10",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/yard-drain/wire3_side.webp?cf8bb51b10",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/11-yard/yard-drain/latest_top.webp?cf8bb51b10",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/yard-drain/lod1_top.webp?cf8bb51b10",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/yard-drain/lod2_top.webp?cf8bb51b10",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/yard-drain/lod3_top.webp?cf8bb51b10",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/11-yard/yard-drain/wire0_top.webp?cf8bb51b10",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/yard-drain/wire1_top.webp?cf8bb51b10",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/yard-drain/wire2_top.webp?cf8bb51b10",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/yard-drain/wire3_top.webp?cf8bb51b10",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Yard drain",
+"page": "https://commons.wikimedia.org/wiki/File:232_Castell_de_Pen%C3%ADscola,_portal_de_la_capella,_dovelles_i_escut_dels_Cardona.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/232_Castell_de_Pen%C3%ADscola%2C_portal_de_la_capella%2C_dovelles_i_escut_dels_Cardona.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/232_Castell_de_Pen%C3%ADscola%2C_portal_de_la_capella%2C_dovelles_i_escut_dels_Cardona.jpg"
+}
+]
+},
+{
+"t": "Yard drain",
+"page": "https://commons.wikimedia.org/wiki/File:ARC_DE_MIG_PUNT_ADOVELLAT_-_IB-001.png",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/ARC_DE_MIG_PUNT_ADOVELLAT_-_IB-001.png?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/ARC_DE_MIG_PUNT_ADOVELLAT_-_IB-001.png"
+}
+]
+}
+]
+},
+{
 "what": "12-staff-and-kitchen/coat-rack",
 "name": "Coat rack",
 "place": "Staff and kitchen",
