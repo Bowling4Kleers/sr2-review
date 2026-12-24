@@ -4192,7 +4192,7 @@ window.MODELS=[
 "what": "15-warden-garden/patio-table-with-umbrella",
 "name": "Patio table with umbrella",
 "place": "Warden garden",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
 11334,
@@ -4200,7 +4200,7 @@ window.MODELS=[
 1742,
 684
 ],
-"note": "New, last paint pass running: the iron foot looked like wood and the cloth was too red. Table and umbrella are one model, placed as they stand in the warden's garden. Size, tile colors and the cream bands are the old model's. New are the separate vent cap, the sagging cloth with ribs and struts below it, the round table rim and the stepped iron foot.",
+"note": "New. Table and umbrella are one model, placed as they stand in the warden's garden. Size, tile colors and the cream bands are the old model's. New are the separate vent cap, the sagging cloth with ribs and struts below it, the round table rim and the stepped iron foot.",
 "rev": "65a0d7b29a",
 "updated": "2026-12-24T22:11Z",
 "thumb": "pics/15-warden-garden/patio-table-with-umbrella/latest_front.webp?65a0d7b29a",
@@ -5943,7 +5943,7 @@ window.MODELS=[
 "what": "17-cranes-towers-and-roofs/sewer-pipe",
 "name": "Sewer pipe",
 "place": "Cranes towers and roofs",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
 7852,
@@ -5951,7 +5951,7 @@ window.MODELS=[
 1116,
 480
 ],
-"note": "New, last paint pass running: the concrete looked too rough close up. Same size, bands, ring and broken bars as the old one. New: a truly round pipe with raised bands and a fine form seam, chipped lip with stone showing, a joint groove at the mouth, a rusted ring held by six riveted clips, round bars with rusted-through ends, rust runs and a water line inside. In the game it lies tilted with the mouth down; here it stands as it is stored. The smaller pipe is a separate model and not made yet.",
+"note": "New. Same size, bands, ring and broken bars as the old one. New: a truly round pipe with raised bands and a fine form seam, chipped lip with stone showing, a joint groove at the mouth, a rusted ring held by six riveted clips, round bars with rusted-through ends, rust runs and a water line inside. In the game it lies tilted with the mouth down; here it stands as it is stored. The smaller pipe is a separate model and not made yet. Its closed end is now flat; the old one had a cone going in.",
 "rev": "97daec1bc2",
 "updated": "2026-12-24T22:11Z",
 "thumb": "pics/17-cranes-towers-and-roofs/sewer-pipe/latest_front.webp?97daec1bc2",
