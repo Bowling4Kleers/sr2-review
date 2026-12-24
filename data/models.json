@@ -6359,6 +6359,240 @@
 ]
 },
 {
+"what": "12-staff-and-kitchen/wall-calendar",
+"name": "Wall calendar",
+"place": "Staff and kitchen",
+"status": "review",
+"pr": "",
+"triangles": [
+436,
+206,
+154,
+108
+],
+"note": "New. Same size, picture layout, September grid and red ring as the old model, which was a flat box. New: a board hung on a nail, a crimped tin strip, staples, and loose sheets that bow away from the wall. The landscape is painted new after the old one. The old handwriting cannot be read, so the notes use the plan's words (payday, INSPECTION, Dr. appt, court). The plan also asked for a Darfillinx Bank name; it is left out, because it cannot be read on the old model and its artwork was not found.",
+"rev": "a899766749",
+"updated": "2026-12-24T16:30Z",
+"thumb": "pics/12-staff-and-kitchen/wall-calendar/latest_front.webp?a899766749",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/sheet-look.webp?0195910a7f",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/sheet-all.webp?c944907aff",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/original_front.webp?a899766749",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/latest_front.webp?a899766749",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/original_side.webp?a899766749",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/latest_side.webp?a899766749",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: photo",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/photo.webp?a899766749",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: month",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/month.webp?a899766749",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: notes",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/notes.webp?a899766749",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: nail",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/nail.webp?a899766749",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: curl",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/curl.webp?a899766749",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/latest_front.webp?a899766749",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/lod1_front.webp?a899766749",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/lod2_front.webp?a899766749",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/lod3_front.webp?a899766749",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/wire0_front.webp?a899766749",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/wire1_front.webp?a899766749",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/wire2_front.webp?a899766749",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/wire3_front.webp?a899766749",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/latest_side.webp?a899766749",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/lod1_side.webp?a899766749",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/lod2_side.webp?a899766749",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/lod3_side.webp?a899766749",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/wire0_side.webp?a899766749",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/wire1_side.webp?a899766749",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/wire2_side.webp?a899766749",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/wire3_side.webp?a899766749",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Wall calendar",
+"page": "https://commons.wikimedia.org/wiki/File:2011-03-05_The_little_guy%27s_special_day.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2011-03-05_The_little_guy%27s_special_day.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2011-03-05_The_little_guy%27s_special_day.jpg"
+}
+]
+},
+{
+"t": "Wall calendar",
+"page": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%A3%87%E5%A4%A7%E7%9C%BE%E5%BB%9F%E6%96%B0%E7%AB%B9%E5%B8%82%E5%AF%BA%E5%BB%9F%E7%99%BB%E8%A8%98%E8%AD%89%E8%88%87%E6%97%A5%E6%9B%86.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%8D%97%E5%A3%87%E5%A4%A7%E7%9C%BE%E5%BB%9F%E6%96%B0%E7%AB%B9%E5%B8%82%E5%AF%BA%E5%BB%9F%E7%99%BB%E8%A8%98%E8%AD%89%E8%88%87%E6%97%A5%E6%9B%86.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%8D%97%E5%A3%87%E5%A4%A7%E7%9C%BE%E5%BB%9F%E6%96%B0%E7%AB%B9%E5%B8%82%E5%AF%BA%E5%BB%9F%E7%99%BB%E8%A8%98%E8%AD%89%E8%88%87%E6%97%A5%E6%9B%86.jpg"
+}
+]
+},
+{
+"t": "Wall calendar",
+"page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%92%8C%E5%AF%BF%E5%8F%B8_(3233003236).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%A4%A7%E5%92%8C%E5%AF%BF%E5%8F%B8_%283233003236%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%A4%A7%E5%92%8C%E5%AF%BF%E5%8F%B8_%283233003236%29.jpg"
+}
+]
+},
+{
+"t": "Wall calendar",
+"page": "https://commons.wikimedia.org/wiki/File:Friday,_the_13th_in_a_Kalender.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Friday%2C_the_13th_in_a_Kalender.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Friday%2C_the_13th_in_a_Kalender.jpg"
+}
+]
+}
+]
+},
+{
 "what": "12-staff-and-kitchen/wooden-desk",
 "name": "Wooden desk",
 "place": "Staff and kitchen",
@@ -12511,6 +12745,340 @@
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/City_of_Arvada%28CO%29_Sanitary%2C_manhole_cover.jpg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/City_of_Arvada%28CO%29_Sanitary%2C_manhole_cover.jpg"
+}
+]
+}
+]
+},
+{
+"what": "16-fences-gates-and-street/outdoor-power-box",
+"name": "Outdoor power box",
+"place": "Fences gates and street",
+"status": "fixing",
+"pr": "",
+"triangles": [
+7952,
+2507,
+1162,
+500
+],
+"note": "New, being repaired before review: the metal looks too rough up close.",
+"rev": "fce912935d",
+"updated": "2026-12-24T16:30Z",
+"thumb": "pics/16-fences-gates-and-street/outdoor-power-box/latest_front.webp?fce912935d",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/sheet-look.webp?660d540b07",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/sheet-all.webp?feaa52def4",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/original_front.webp?fce912935d",
+"t": "Original"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/latest_front.webp?fce912935d",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/original_back.webp?fce912935d",
+"t": "Original"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/latest_back.webp?fce912935d",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/original_side.webp?fce912935d",
+"t": "Original"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/latest_side.webp?fce912935d",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: cabinet",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/cabinet.webp?fce912935d",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: sign",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/sign.webp?fce912935d",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: latch",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/latch.webp?fce912935d",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: hinge",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/hinge.webp?fce912935d",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/foot.webp?fce912935d",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/latest_front.webp?fce912935d",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/lod1_front.webp?fce912935d",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/lod2_front.webp?fce912935d",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/lod3_front.webp?fce912935d",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/wire0_front.webp?fce912935d",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/wire1_front.webp?fce912935d",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/wire2_front.webp?fce912935d",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/wire3_front.webp?fce912935d",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/latest_back.webp?fce912935d",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/lod1_back.webp?fce912935d",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/lod2_back.webp?fce912935d",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/lod3_back.webp?fce912935d",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/wire0_back.webp?fce912935d",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/wire1_back.webp?fce912935d",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/wire2_back.webp?fce912935d",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/wire3_back.webp?fce912935d",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/latest_side.webp?fce912935d",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/lod1_side.webp?fce912935d",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/lod2_side.webp?fce912935d",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/lod3_side.webp?fce912935d",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/wire0_side.webp?fce912935d",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/wire1_side.webp?fce912935d",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/wire2_side.webp?fce912935d",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/wire3_side.webp?fce912935d",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Main power door",
+"page": "https://www.pakutaso.com/en/20230547130post-46120.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Outdoor power box",
+"page": "https://www.finehomebuilding.com/project-guides/wiring/crash-course-conduit",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Power box",
+"page": "https://commons.wikimedia.org/wiki/File:Conduit_busduct.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Conduit_busduct.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Conduit_busduct.jpg"
+}
+]
+},
+{
+"t": "Outdoor power box",
+"page": "https://finehomebuilding.com/?p=39066",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Main power door",
+"page": "https://www.ecmweb.com/violations/illustrated-catastrophes-rusty-box-and-exposed-live-parts",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Outdoor power box",
+"page": "https://finehomebuilding.com/?p=39066",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Outdoor power box",
+"page": "https://finehomebuilding.com/?p=39066",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Yard tower light",
+"page": "https://www.ledlightexpert.com/trunnion-mounted-led-parking-lot-flood-lights",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Chain gate d",
+"page": "https://commons.wikimedia.org/wiki/File:2009-04-18_Gate_locked_at_electrical_substation.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2009-04-18_Gate_locked_at_electrical_substation.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2009-04-18_Gate_locked_at_electrical_substation.jpg"
+}
+]
+},
+{
+"t": "Outdoor power box",
+"page": "https://commons.wikimedia.org/wiki/File:BUTTON_UP_SHOTS,_DISKO_ELM_-_DPLA_-_88764e31b84ec79f4ea2985043a4aed1.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/BUTTON_UP_SHOTS%2C_DISKO_ELM_-_DPLA_-_88764e31b84ec79f4ea2985043a4aed1.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/BUTTON_UP_SHOTS%2C_DISKO_ELM_-_DPLA_-_88764e31b84ec79f4ea2985043a4aed1.jpg"
+}
+]
+},
+{
+"t": "Outdoor power box",
+"page": "https://commons.wikimedia.org/wiki/File:BUTTON_UP_SHOTS,_DISKO_ELM_-_DPLA_-_b84256fbab281a8f33d25798227b80e6.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/BUTTON_UP_SHOTS%2C_DISKO_ELM_-_DPLA_-_b84256fbab281a8f33d25798227b80e6.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/BUTTON_UP_SHOTS%2C_DISKO_ELM_-_DPLA_-_b84256fbab281a8f33d25798227b80e6.jpg"
+}
+]
+},
+{
+"t": "Outdoor power box",
+"page": "https://commons.wikimedia.org/wiki/File:Connecting_cables_in_an_electrical_panel_for_the_tunnel_ventilation_fan._06-20-19_(48105099898).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Connecting_cables_in_an_electrical_panel_for_the_tunnel_ventilation_fan._06-20-19_%2848105099898%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Connecting_cables_in_an_electrical_panel_for_the_tunnel_ventilation_fan._06-20-19_%2848105099898%29.jpg"
 }
 ]
 }
