@@ -12754,7 +12754,7 @@
 "what": "16-fences-gates-and-street/outdoor-power-box",
 "name": "Outdoor power box",
 "place": "Fences gates and street",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
 8048,
@@ -12762,16 +12762,16 @@
 1162,
 508
 ],
-"note": "New, being repaired before review: the metal looks too rough up close.",
-"rev": "50eb79df76",
-"updated": "2026-12-24T16:39Z",
-"thumb": "pics/16-fences-gates-and-street/outdoor-power-box/cabinet.webp?50eb79df76",
+"note": "New. Same size, place and colors as the old one, with the same yellow warning triangle on the door. New: round pipes with smooth bends, pipe fittings, wall straps with screws, a door with hinges and two latches, screwed covers on the boxes, galvanized metal with a little rust at the joints. Question: the metal has a light grain up close; a smoother version is possible, but it falls below the tool's limit for surface detail. The game has a second version with a different layout; that one is not made yet.",
+"rev": "4a58b3d907",
+"updated": "2026-12-24T16:47Z",
+"thumb": "pics/16-fences-gates-and-street/outdoor-power-box/latest_front.webp?4a58b3d907",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/outdoor-power-box/sheet-look.webp?93f582a291",
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/sheet-look.webp?0a3661abcf",
 "t": ""
 }
 ]
@@ -12780,8 +12780,47 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/outdoor-power-box/sheet-all.webp?a95b504b94",
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/sheet-all.webp?62ea48c5f4",
 "t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/original_front.webp?4a58b3d907",
+"t": "Original"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/latest_front.webp?4a58b3d907",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/original_back.webp?4a58b3d907",
+"t": "Original"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/latest_back.webp?4a58b3d907",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/original_side.webp?4a58b3d907",
+"t": "Original"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/latest_side.webp?4a58b3d907",
+"t": "New"
 }
 ]
 },
@@ -12789,7 +12828,7 @@
 "t": "Close-up: cabinet",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/outdoor-power-box/cabinet.webp?50eb79df76",
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/cabinet.webp?4a58b3d907",
 "t": ""
 }
 ]
@@ -12798,7 +12837,7 @@
 "t": "Close-up: sign",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/outdoor-power-box/sign.webp?50eb79df76",
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/sign.webp?4a58b3d907",
 "t": ""
 }
 ]
@@ -12807,7 +12846,7 @@
 "t": "Close-up: latch",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/outdoor-power-box/latch.webp?50eb79df76",
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/latch.webp?4a58b3d907",
 "t": ""
 }
 ]
@@ -12816,7 +12855,7 @@
 "t": "Close-up: hinge",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/outdoor-power-box/hinge.webp?50eb79df76",
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/hinge.webp?4a58b3d907",
 "t": ""
 }
 ]
@@ -12825,8 +12864,134 @@
 "t": "Close-up: foot",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/outdoor-power-box/foot.webp?50eb79df76",
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/foot.webp?4a58b3d907",
 "t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/latest_front.webp?4a58b3d907",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/lod1_front.webp?4a58b3d907",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/lod2_front.webp?4a58b3d907",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/lod3_front.webp?4a58b3d907",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/wire0_front.webp?4a58b3d907",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/wire1_front.webp?4a58b3d907",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/wire2_front.webp?4a58b3d907",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/wire3_front.webp?4a58b3d907",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/latest_back.webp?4a58b3d907",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/lod1_back.webp?4a58b3d907",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/lod2_back.webp?4a58b3d907",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/lod3_back.webp?4a58b3d907",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/wire0_back.webp?4a58b3d907",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/wire1_back.webp?4a58b3d907",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/wire2_back.webp?4a58b3d907",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/wire3_back.webp?4a58b3d907",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/latest_side.webp?4a58b3d907",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/lod1_side.webp?4a58b3d907",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/lod2_side.webp?4a58b3d907",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/lod3_side.webp?4a58b3d907",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/wire0_side.webp?4a58b3d907",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/wire1_side.webp?4a58b3d907",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/wire2_side.webp?4a58b3d907",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/wire3_side.webp?4a58b3d907",
+"t": "Level 3"
 }
 ]
 }
