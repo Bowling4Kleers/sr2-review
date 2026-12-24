@@ -5508,6 +5508,305 @@
 ]
 },
 {
+"what": "13-operating-room-and-evidence/gun-case",
+"name": "Gun case",
+"place": "Operating room and evidence",
+"status": "review",
+"pr": "",
+"triangles": [
+4156,
+730,
+364,
+240
+],
+"note": "New. The empty, open rifle case from the evidence room. The game stores base and lid as two models; here they are joined exactly as they stand in the level. Size, foam pattern, latches, handle, dark corners and ribbed back follow the old model. New: real foam bumps up close, rounded edges, catches on the base, hinges and two folding stays. No lettering or brand.",
+"rev": "417afb990c",
+"updated": "2026-12-24T12:40Z",
+"thumb": "pics/13-operating-room-and-evidence/gun-case/latest_front.webp?417afb990c",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/sheet-look.webp?b814c0d815",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/sheet-all.webp?0b2555bcb2",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/original_front.webp?417afb990c",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/latest_front.webp?417afb990c",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/original_side.webp?417afb990c",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/latest_side.webp?417afb990c",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/original_top.webp?417afb990c",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/latest_top.webp?417afb990c",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: foam",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/foam.webp?417afb990c",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: latches",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/latches.webp?417afb990c",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: handle",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/handle.webp?417afb990c",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/corner.webp?417afb990c",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: skin",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/skin.webp?417afb990c",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/latest_front.webp?417afb990c",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/lod1_front.webp?417afb990c",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/lod2_front.webp?417afb990c",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/lod3_front.webp?417afb990c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/wire0_front.webp?417afb990c",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/wire1_front.webp?417afb990c",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/wire2_front.webp?417afb990c",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/wire3_front.webp?417afb990c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/latest_side.webp?417afb990c",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/lod1_side.webp?417afb990c",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/lod2_side.webp?417afb990c",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/lod3_side.webp?417afb990c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/wire0_side.webp?417afb990c",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/wire1_side.webp?417afb990c",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/wire2_side.webp?417afb990c",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/wire3_side.webp?417afb990c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/latest_top.webp?417afb990c",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/lod1_top.webp?417afb990c",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/lod2_top.webp?417afb990c",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/lod3_top.webp?417afb990c",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/wire0_top.webp?417afb990c",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/wire1_top.webp?417afb990c",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/wire2_top.webp?417afb990c",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/wire3_top.webp?417afb990c",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Gun case",
+"page": "https://commons.wikimedia.org/wiki/File:UNIVOX_Hi-flier_(phase_3).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/UNIVOX_Hi-flier_%28phase_3%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/UNIVOX_Hi-flier_%28phase_3%29.jpg"
+}
+]
+},
+{
+"t": "Gun case",
+"page": "https://commons.wikimedia.org/wiki/File:Zero_Halliburton_1.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Zero_Halliburton_1.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Zero_Halliburton_1.jpg"
+}
+]
+},
+{
+"t": "Gun case",
+"page": "https://commons.wikimedia.org/wiki/File:Zero_Halliburton_close-up.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Zero_Halliburton_close-up.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Zero_Halliburton_close-up.jpg"
+}
+]
+},
+{
+"t": "Gun case",
+"page": "https://commons.wikimedia.org/wiki/File:Butterflyverschluss.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Butterflyverschluss.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Butterflyverschluss.jpg"
+}
+]
+},
+{
+"t": "Gun case",
+"page": "https://commons.wikimedia.org/wiki/File:Ensoniq_Mirage_(with_cable).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ensoniq_Mirage_%28with_cable%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ensoniq_Mirage_%28with_cable%29.jpg"
+}
+]
+}
+]
+},
+{
 "what": "13-operating-room-and-evidence/plywood-and-post",
 "name": "Plywood and post",
 "place": "Operating room and evidence",
