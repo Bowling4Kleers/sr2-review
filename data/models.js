@@ -4913,6 +4913,267 @@ window.MODELS=[
 ]
 },
 {
+"what": "14-docks/dock-railing",
+"name": "Dock railing",
+"place": "Docks",
+"status": "review",
+"pr": "",
+"triangles": [
+7840,
+2224,
+612,
+240
+],
+"note": "New. Outline, post and cap sizes, iron bands and the sag of the rope follow the game's model, and the wood, rope and iron tones were measured from its textures. The rope is modelled as three twisted strands near by and becomes a plain tube far away. Not in the game's model: open iron cups for the rope ends (the old ones were solid blocks), bolts and nails.",
+"rev": "839b6436c6",
+"updated": "2026-12-24T08:58Z",
+"thumb": "pics/14-docks/dock-railing/latest_front.webp?839b6436c6",
+"proof": [
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/original_front.webp?839b6436c6",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/dock-railing/latest_front.webp?839b6436c6",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/original_side.webp?839b6436c6",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/dock-railing/latest_side.webp?839b6436c6",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/original_top.webp?839b6436c6",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/dock-railing/latest_top.webp?839b6436c6",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: cup",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/cup.webp?839b6436c6",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rope",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/rope.webp?839b6436c6",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: post",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/post.webp?839b6436c6",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: capend",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/capend.webp?839b6436c6",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: mouth",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/mouth.webp?839b6436c6",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/latest_front.webp?839b6436c6",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/dock-railing/lod1_front.webp?839b6436c6",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/dock-railing/lod2_front.webp?839b6436c6",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/dock-railing/lod3_front.webp?839b6436c6",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/wire0_front.webp?839b6436c6",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/dock-railing/wire1_front.webp?839b6436c6",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/dock-railing/wire2_front.webp?839b6436c6",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/dock-railing/wire3_front.webp?839b6436c6",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/latest_side.webp?839b6436c6",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/dock-railing/lod1_side.webp?839b6436c6",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/dock-railing/lod2_side.webp?839b6436c6",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/dock-railing/lod3_side.webp?839b6436c6",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/wire0_side.webp?839b6436c6",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/dock-railing/wire1_side.webp?839b6436c6",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/dock-railing/wire2_side.webp?839b6436c6",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/dock-railing/wire3_side.webp?839b6436c6",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/latest_top.webp?839b6436c6",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/dock-railing/lod1_top.webp?839b6436c6",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/dock-railing/lod2_top.webp?839b6436c6",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/dock-railing/lod3_top.webp?839b6436c6",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/wire0_top.webp?839b6436c6",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/dock-railing/wire1_top.webp?839b6436c6",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/dock-railing/wire2_top.webp?839b6436c6",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/dock-railing/wire3_top.webp?839b6436c6",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Dock railing",
+"page": "https://commons.wikimedia.org/wiki/File:Shoreham-by-Sea_houseboat,_Riverside_Moorings,_West_Sussex_01.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Shoreham-by-Sea_houseboat%2C_Riverside_Moorings%2C_West_Sussex_01.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Shoreham-by-Sea_houseboat%2C_Riverside_Moorings%2C_West_Sussex_01.jpg"
+}
+]
+},
+{
+"t": "Dock railing",
+"page": "https://commons.wikimedia.org/wiki/File:Camino_de_cuerdas.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Camino_de_cuerdas.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Camino_de_cuerdas.JPG"
+}
+]
+},
+{
+"t": "Dock railing",
+"page": "https://commons.wikimedia.org/wiki/File:2024-03-07_Dauerausstellung_des_Alpinen_Museums_M%C3%BCnchen_44.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2024-03-07_Dauerausstellung_des_Alpinen_Museums_M%C3%BCnchen_44.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2024-03-07_Dauerausstellung_des_Alpinen_Museums_M%C3%BCnchen_44.jpg"
+}
+]
+}
+]
+},
+{
 "what": "14-docks/ground-light-inset",
 "name": "Ground light inset",
 "place": "Docks",
