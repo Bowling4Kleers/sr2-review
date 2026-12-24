@@ -4543,6 +4543,305 @@ window.MODELS=[
 ]
 },
 {
+"what": "12-staff-and-kitchen/book-shelf",
+"name": "Book shelf",
+"place": "Staff and kitchen",
+"status": "review",
+"pr": "",
+"triangles": [
+1322,
+370,
+266,
+242
+],
+"note": "New. Same size, turn, four boards, waved rail and ledge, end caps, plinth and warm brown as the old model, with the empty recess behind the back. New: the wave is a smooth curve, fluted half columns, real wood grain, lines along the shelf edges, holes for shelf pins, and a nailed back of upright boards. The plan asked for a waved top board and sagging shelves; both are left out, because the game's top is straight and its books stand on straight shelves.",
+"rev": "6e4f9399c4",
+"updated": "2026-12-24T16:08Z",
+"thumb": "pics/12-staff-and-kitchen/book-shelf/latest_front.webp?6e4f9399c4",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/sheet-look.webp?1284c49f83",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/sheet-all.webp?ea65dd6a8e",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/original_front.webp?6e4f9399c4",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/latest_front.webp?6e4f9399c4",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/original_back.webp?6e4f9399c4",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/latest_back.webp?6e4f9399c4",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/original_side.webp?6e4f9399c4",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/latest_side.webp?6e4f9399c4",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: rail",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/rail.webp?6e4f9399c4",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: ledge",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/ledge.webp?6e4f9399c4",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: shelf",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/shelf.webp?6e4f9399c4",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: plinth",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/plinth.webp?6e4f9399c4",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: recess",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/recess.webp?6e4f9399c4",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/latest_front.webp?6e4f9399c4",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/lod1_front.webp?6e4f9399c4",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/lod2_front.webp?6e4f9399c4",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/lod3_front.webp?6e4f9399c4",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/wire0_front.webp?6e4f9399c4",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/wire1_front.webp?6e4f9399c4",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/wire2_front.webp?6e4f9399c4",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/wire3_front.webp?6e4f9399c4",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/latest_back.webp?6e4f9399c4",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/lod1_back.webp?6e4f9399c4",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/lod2_back.webp?6e4f9399c4",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/lod3_back.webp?6e4f9399c4",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/wire0_back.webp?6e4f9399c4",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/wire1_back.webp?6e4f9399c4",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/wire2_back.webp?6e4f9399c4",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/wire3_back.webp?6e4f9399c4",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/latest_side.webp?6e4f9399c4",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/lod1_side.webp?6e4f9399c4",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/lod2_side.webp?6e4f9399c4",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/lod3_side.webp?6e4f9399c4",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/wire0_side.webp?6e4f9399c4",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/wire1_side.webp?6e4f9399c4",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/wire2_side.webp?6e4f9399c4",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/wire3_side.webp?6e4f9399c4",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Book shelf",
+"page": "https://commons.wikimedia.org/wiki/File:America,_Massachusetts,_probably_Boston,_18th_century_-_Chest_of_Drawers_-_1989.75_-_Cleveland_Museum_of_Art.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/America%2C_Massachusetts%2C_probably_Boston%2C_18th_century_-_Chest_of_Drawers_-_1989.75_-_Cleveland_Museum_of_Art.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/America%2C_Massachusetts%2C_probably_Boston%2C_18th_century_-_Chest_of_Drawers_-_1989.75_-_Cleveland_Museum_of_Art.jpg"
+}
+]
+},
+{
+"t": "Book shelf",
+"page": "https://commons.wikimedia.org/wiki/File:Bibus.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bibus.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bibus.jpg"
+}
+]
+},
+{
+"t": "Book shelf",
+"page": "https://commons.wikimedia.org/wiki/File:Bookcase_(AM_2000.55.1-2).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bookcase_%28AM_2000.55.1-2%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bookcase_%28AM_2000.55.1-2%29.jpg"
+}
+]
+},
+{
+"t": "Book shelf",
+"page": "https://commons.wikimedia.org/wiki/File:Bookcase_(AM_2000.55.1-4).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bookcase_%28AM_2000.55.1-4%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bookcase_%28AM_2000.55.1-4%29.jpg"
+}
+]
+},
+{
+"t": "Book shelf",
+"page": "https://commons.wikimedia.org/wiki/File:American_sideboard,_late_18th_century,_Honolulu_Museum_of_Art,_3407.1.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/American_sideboard%2C_late_18th_century%2C_Honolulu_Museum_of_Art%2C_3407.1.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/American_sideboard%2C_late_18th_century%2C_Honolulu_Museum_of_Art%2C_3407.1.JPG"
+}
+]
+}
+]
+},
+{
 "what": "12-staff-and-kitchen/coat-rack",
 "name": "Coat rack",
 "place": "Staff and kitchen",
