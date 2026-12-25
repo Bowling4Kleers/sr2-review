@@ -1607,6 +1607,475 @@ window.MODELS=[
 ]
 },
 {
+"what": "10-prison-services/steel-stairs",
+"name": "Steel stairs",
+"place": "Prison services",
+"status": "review",
+"pr": "",
+"triangles": [
+5114,
+1350,
+692,
+388
+],
+"note": "New. One complete flight, same size, step count, rail and colors as the original: concrete treads between steel risers and a closed plate below. New: real channel beams with bolts and end plates, rounded steel step edges with grooves, pores and paler walking lanes in the concrete, posts on bolted plates, a round hand rail with bent ends, foot plates. The old steps were slightly uneven; they are regular now, which moves some by up to 18 mm. The bright wedge in the picture from below is a studio lamp, not part of the model. The other low stair units of this entry are not made yet.",
+"rev": "fd41f1c8f1",
+"updated": "2026-12-25T11:55Z",
+"thumb": "pics/10-prison-services/steel-stairs/latest_front.webp?fd41f1c8f1",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/10-prison-services/steel-stairs/sheet-look.webp?43d3cabed6",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/10-prison-services/steel-stairs/sheet-all.webp?8f02fd4b94",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/10-prison-services/steel-stairs/original_front.webp?fd41f1c8f1",
+"t": "Original"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/latest_front.webp?fd41f1c8f1",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/10-prison-services/steel-stairs/original_back.webp?fd41f1c8f1",
+"t": "Original"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/latest_back.webp?fd41f1c8f1",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/10-prison-services/steel-stairs/original_side.webp?fd41f1c8f1",
+"t": "Original"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/latest_side.webp?fd41f1c8f1",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/10-prison-services/steel-stairs/original_top.webp?fd41f1c8f1",
+"t": "Original"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/latest_top.webp?fd41f1c8f1",
+"t": "New"
+}
+]
+},
+{
+"t": "Under, original and new",
+"im": [
+{
+"u": "pics/10-prison-services/steel-stairs/original_under.webp?fd41f1c8f1",
+"t": "Original"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/latest_under.webp?fd41f1c8f1",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: tread",
+"im": [
+{
+"u": "pics/10-prison-services/steel-stairs/tread.webp?fd41f1c8f1",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: nosing",
+"im": [
+{
+"u": "pics/10-prison-services/steel-stairs/nosing.webp?fd41f1c8f1",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "pics/10-prison-services/steel-stairs/foot.webp?fd41f1c8f1",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: beam",
+"im": [
+{
+"u": "pics/10-prison-services/steel-stairs/beam.webp?fd41f1c8f1",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: railing",
+"im": [
+{
+"u": "pics/10-prison-services/steel-stairs/railing.webp?fd41f1c8f1",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/steel-stairs/latest_front.webp?fd41f1c8f1",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/lod1_front.webp?fd41f1c8f1",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/lod2_front.webp?fd41f1c8f1",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/lod3_front.webp?fd41f1c8f1",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/steel-stairs/wire0_front.webp?fd41f1c8f1",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/wire1_front.webp?fd41f1c8f1",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/wire2_front.webp?fd41f1c8f1",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/wire3_front.webp?fd41f1c8f1",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/steel-stairs/latest_back.webp?fd41f1c8f1",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/lod1_back.webp?fd41f1c8f1",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/lod2_back.webp?fd41f1c8f1",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/lod3_back.webp?fd41f1c8f1",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/steel-stairs/wire0_back.webp?fd41f1c8f1",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/wire1_back.webp?fd41f1c8f1",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/wire2_back.webp?fd41f1c8f1",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/wire3_back.webp?fd41f1c8f1",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/steel-stairs/latest_side.webp?fd41f1c8f1",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/lod1_side.webp?fd41f1c8f1",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/lod2_side.webp?fd41f1c8f1",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/lod3_side.webp?fd41f1c8f1",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/steel-stairs/wire0_side.webp?fd41f1c8f1",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/wire1_side.webp?fd41f1c8f1",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/wire2_side.webp?fd41f1c8f1",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/wire3_side.webp?fd41f1c8f1",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/steel-stairs/latest_top.webp?fd41f1c8f1",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/lod1_top.webp?fd41f1c8f1",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/lod2_top.webp?fd41f1c8f1",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/lod3_top.webp?fd41f1c8f1",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/steel-stairs/wire0_top.webp?fd41f1c8f1",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/wire1_top.webp?fd41f1c8f1",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/wire2_top.webp?fd41f1c8f1",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/wire3_top.webp?fd41f1c8f1",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, levels of detail, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/steel-stairs/latest_under.webp?fd41f1c8f1",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/lod1_under.webp?fd41f1c8f1",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/lod2_under.webp?fd41f1c8f1",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/lod3_under.webp?fd41f1c8f1",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, wireframes, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/steel-stairs/wire0_under.webp?fd41f1c8f1",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/wire1_under.webp?fd41f1c8f1",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/wire2_under.webp?fd41f1c8f1",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/steel-stairs/wire3_under.webp?fd41f1c8f1",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Steel stairs",
+"page": "https://commons.wikimedia.org/wiki/File:Prison_(4692413655).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Prison_%284692413655%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Prison_%284692413655%29.jpg"
+}
+]
+},
+{
+"t": "Steel stairs",
+"page": "https://commons.wikimedia.org/wiki/File:Chaudi%C3%A8re_COMPTE.R.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Chaudi%C3%A8re_COMPTE.R.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Chaudi%C3%A8re_COMPTE.R.jpg"
+}
+]
+},
+{
+"t": "Steel stairs",
+"page": "https://commons.wikimedia.org/wiki/File:Budapest,_Kelenf%C3%B6ldi_Er%C5%91m%C5%B1,_71.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Budapest%2C_Kelenf%C3%B6ldi_Er%C5%91m%C5%B1%2C_71.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Budapest%2C_Kelenf%C3%B6ldi_Er%C5%91m%C5%B1%2C_71.jpg"
+}
+]
+},
+{
+"t": "Steel stairs",
+"page": "https://commons.wikimedia.org/wiki/File:Budapest,_Kelenf%C3%B6ldi_Er%C5%91m%C5%B1,_72.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Budapest%2C_Kelenf%C3%B6ldi_Er%C5%91m%C5%B1%2C_72.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Budapest%2C_Kelenf%C3%B6ldi_Er%C5%91m%C5%B1%2C_72.jpg"
+}
+]
+},
+{
+"t": "Steel stairs",
+"page": "https://commons.wikimedia.org/wiki/File:Buchmagazin_der_Bayerischen_Staatsbibliothek_(07).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Buchmagazin_der_Bayerischen_Staatsbibliothek_%2807%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Buchmagazin_der_Bayerischen_Staatsbibliothek_%2807%29.jpg"
+}
+]
+},
+{
+"t": "Steel stairs",
+"page": "https://commons.wikimedia.org/wiki/File:Prison_cell_block.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Prison_cell_block.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Prison_cell_block.jpg"
+}
+]
+},
+{
+"t": "Steel stairs",
+"page": "https://commons.wikimedia.org/wiki/File:Buchmagazin_der_Bayerischen_Staatsbibliothek_(08).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Buchmagazin_der_Bayerischen_Staatsbibliothek_%2808%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Buchmagazin_der_Bayerischen_Staatsbibliothek_%2808%29.jpg"
+}
+]
+},
+{
+"t": "Floor grating",
+"page": "https://commons.wikimedia.org/wiki/File:Laufgitter_Treppe_und_Laufgitter-Gang_P4420737-HDR.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Laufgitter_Treppe_und_Laufgitter-Gang_P4420737-HDR.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Laufgitter_Treppe_und_Laufgitter-Gang_P4420737-HDR.jpg"
+}
+]
+},
+{
+"t": "Steel stairs",
+"page": "https://commons.wikimedia.org/wiki/File:Dreigeschossiger_Zellentrakt.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Dreigeschossiger_Zellentrakt.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Dreigeschossiger_Zellentrakt.jpg"
+}
+]
+},
+{
+"t": "Steel stairs",
+"page": "https://commons.wikimedia.org/wiki/File:2016-05-01_15-00-52_JST_0232.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2016-05-01_15-00-52_JST_0232.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2016-05-01_15-00-52_JST_0232.jpg"
+}
+]
+},
+{
+"t": "Floor grating",
+"page": "https://commons.wikimedia.org/wiki/File:Metal_steel_surface.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Metal_steel_surface.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Metal_steel_surface.jpg"
+}
+]
+}
+]
+},
+{
 "what": "10-prison-services/valve-wheel",
 "name": "Valve wheel",
 "place": "Prison services",
@@ -5164,24 +5633,24 @@ window.MODELS=[
 "what": "12-staff-and-kitchen/boots",
 "name": "Boots",
 "place": "Staff and kitchen",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
-9168,
-3668,
-1324,
-692
+9164,
+3676,
+1404,
+696
 ],
-"note": "New. Same size, place and brown as the old pair. New: rounded toes, real folds at the ankle, a strap with ring and rivets, a metal zip with pull, stitched seams and welt, a stacked leather heel, worn soles and a dark inside. The strap and zip follow the dark marks in the old picture. The leather is a bit shinier than the old one. The second pair in the game, a brown lace-up boot, is not made yet.",
-"rev": "4cd30be33f",
-"updated": "2026-12-25T01:31Z",
-"thumb": "pics/12-staff-and-kitchen/boots/latest_front.webp?4cd30be33f",
+"note": "Your feedback: the zip now runs up to the top edge and works like a real one. The shaft is really slit: two cut leather edges, the black tape sunk behind them, teeth and slider in between. From above the rim breaks at the zip, and you can see the back of the tape inside the boot. See the picture \"zip\". Also repaired: at the two far levels the ankle strap sank into the leather, now it stays visible. The second pair in the game, a brown lace-up boot, is not made yet.",
+"rev": "e5b2526823",
+"updated": "2026-12-25T11:55Z",
+"thumb": "pics/12-staff-and-kitchen/boots/latest_front.webp?e5b2526823",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/sheet-look.webp?5ff6d15493",
+"u": "pics/12-staff-and-kitchen/boots/sheet-look.webp?5a04379f2b",
 "t": ""
 }
 ]
@@ -5190,7 +5659,7 @@ window.MODELS=[
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/sheet-all.webp?5157a5b4b3",
+"u": "pics/12-staff-and-kitchen/boots/sheet-all.webp?cbb50e6e2e",
 "t": ""
 }
 ]
@@ -5199,11 +5668,11 @@ window.MODELS=[
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/original_front.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/original_front.webp?e5b2526823",
 "t": "Original"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/latest_front.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/latest_front.webp?e5b2526823",
 "t": "New"
 }
 ]
@@ -5212,11 +5681,11 @@ window.MODELS=[
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/original_back.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/original_back.webp?e5b2526823",
 "t": "Original"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/latest_back.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/latest_back.webp?e5b2526823",
 "t": "New"
 }
 ]
@@ -5225,11 +5694,11 @@ window.MODELS=[
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/original_side.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/original_side.webp?e5b2526823",
 "t": "Original"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/latest_side.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/latest_side.webp?e5b2526823",
 "t": "New"
 }
 ]
@@ -5238,11 +5707,11 @@ window.MODELS=[
 "t": "Top, original and new",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/original_top.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/original_top.webp?e5b2526823",
 "t": "Original"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/latest_top.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/latest_top.webp?e5b2526823",
 "t": "New"
 }
 ]
@@ -5251,12 +5720,21 @@ window.MODELS=[
 "t": "Under, original and new",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/original_under.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/original_under.webp?e5b2526823",
 "t": "Original"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/latest_under.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/latest_under.webp?e5b2526823",
 "t": "New"
+}
+]
+},
+{
+"t": "Close-up: zip",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/boots/zip.webp?e5b2526823",
+"t": ""
 }
 ]
 },
@@ -5264,7 +5742,7 @@ window.MODELS=[
 "t": "Close-up: toe",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/toe.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/toe.webp?e5b2526823",
 "t": ""
 }
 ]
@@ -5273,7 +5751,7 @@ window.MODELS=[
 "t": "Close-up: ring",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/ring.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/ring.webp?e5b2526823",
 "t": ""
 }
 ]
@@ -5282,7 +5760,7 @@ window.MODELS=[
 "t": "Close-up: ankle",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/ankle.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/ankle.webp?e5b2526823",
 "t": ""
 }
 ]
@@ -5291,16 +5769,7 @@ window.MODELS=[
 "t": "Close-up: welt",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/welt.webp?4cd30be33f",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: inside",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/boots/inside.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/welt.webp?e5b2526823",
 "t": ""
 }
 ]
@@ -5309,19 +5778,19 @@ window.MODELS=[
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/latest_front.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/latest_front.webp?e5b2526823",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod1_front.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/lod1_front.webp?e5b2526823",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod2_front.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/lod2_front.webp?e5b2526823",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod3_front.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/lod3_front.webp?e5b2526823",
 "t": "Level 3"
 }
 ]
@@ -5330,19 +5799,19 @@ window.MODELS=[
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/wire0_front.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/wire0_front.webp?e5b2526823",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire1_front.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/wire1_front.webp?e5b2526823",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire2_front.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/wire2_front.webp?e5b2526823",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire3_front.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/wire3_front.webp?e5b2526823",
 "t": "Level 3"
 }
 ]
@@ -5351,19 +5820,19 @@ window.MODELS=[
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/latest_back.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/latest_back.webp?e5b2526823",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod1_back.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/lod1_back.webp?e5b2526823",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod2_back.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/lod2_back.webp?e5b2526823",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod3_back.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/lod3_back.webp?e5b2526823",
 "t": "Level 3"
 }
 ]
@@ -5372,19 +5841,19 @@ window.MODELS=[
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/wire0_back.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/wire0_back.webp?e5b2526823",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire1_back.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/wire1_back.webp?e5b2526823",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire2_back.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/wire2_back.webp?e5b2526823",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire3_back.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/wire3_back.webp?e5b2526823",
 "t": "Level 3"
 }
 ]
@@ -5393,19 +5862,19 @@ window.MODELS=[
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/latest_side.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/latest_side.webp?e5b2526823",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod1_side.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/lod1_side.webp?e5b2526823",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod2_side.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/lod2_side.webp?e5b2526823",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod3_side.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/lod3_side.webp?e5b2526823",
 "t": "Level 3"
 }
 ]
@@ -5414,19 +5883,19 @@ window.MODELS=[
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/wire0_side.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/wire0_side.webp?e5b2526823",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire1_side.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/wire1_side.webp?e5b2526823",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire2_side.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/wire2_side.webp?e5b2526823",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire3_side.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/wire3_side.webp?e5b2526823",
 "t": "Level 3"
 }
 ]
@@ -5435,19 +5904,19 @@ window.MODELS=[
 "t": "Top, levels of detail, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/latest_top.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/latest_top.webp?e5b2526823",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod1_top.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/lod1_top.webp?e5b2526823",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod2_top.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/lod2_top.webp?e5b2526823",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod3_top.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/lod3_top.webp?e5b2526823",
 "t": "Level 3"
 }
 ]
@@ -5456,19 +5925,19 @@ window.MODELS=[
 "t": "Top, wireframes, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/wire0_top.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/wire0_top.webp?e5b2526823",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire1_top.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/wire1_top.webp?e5b2526823",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire2_top.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/wire2_top.webp?e5b2526823",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire3_top.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/wire3_top.webp?e5b2526823",
 "t": "Level 3"
 }
 ]
@@ -5477,19 +5946,19 @@ window.MODELS=[
 "t": "Under, levels of detail, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/latest_under.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/latest_under.webp?e5b2526823",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod1_under.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/lod1_under.webp?e5b2526823",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod2_under.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/lod2_under.webp?e5b2526823",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod3_under.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/lod3_under.webp?e5b2526823",
 "t": "Level 3"
 }
 ]
@@ -5498,19 +5967,19 @@ window.MODELS=[
 "t": "Under, wireframes, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/wire0_under.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/wire0_under.webp?e5b2526823",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire1_under.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/wire1_under.webp?e5b2526823",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire2_under.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/wire2_under.webp?e5b2526823",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire3_under.webp?4cd30be33f",
+"u": "pics/12-staff-and-kitchen/boots/wire3_under.webp?e5b2526823",
 "t": "Level 3"
 }
 ]
@@ -5808,6 +6277,416 @@ window.MODELS=[
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Kl%C3%A4dh%C3%A4ngare%2C_1899_-_Hallwylska_museet_-_108553.tif"
 }
 ]
+}
+]
+},
+{
+"what": "12-staff-and-kitchen/desk-papers",
+"name": "Desk papers",
+"place": "Staff and kitchen",
+"status": "review",
+"pr": "",
+"triangles": [
+356,
+188,
+144,
+108
+],
+"note": "Only the magazine file with the blue binder is made so far. The pencil cup, pencils and pen of this entry are still open. The blank printed label on the front is an addition.",
+"rev": "8dab0a8afe",
+"updated": "2026-12-25T11:55Z",
+"thumb": "pics/12-staff-and-kitchen/desk-papers/latest_front.webp?8dab0a8afe",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/sheet-look.webp?a70366dc33",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/sheet-all.webp?8ef3e0a8a2",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/original_front.webp?8dab0a8afe",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/latest_front.webp?8dab0a8afe",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/original_back.webp?8dab0a8afe",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/latest_back.webp?8dab0a8afe",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/original_side.webp?8dab0a8afe",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/latest_side.webp?8dab0a8afe",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/original_top.webp?8dab0a8afe",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/latest_top.webp?8dab0a8afe",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: label",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/label.webp?8dab0a8afe",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: papers",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/papers.webp?8dab0a8afe",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rim",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/rim.webp?8dab0a8afe",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/foot.webp?8dab0a8afe",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/latest_front.webp?8dab0a8afe",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/lod1_front.webp?8dab0a8afe",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/lod2_front.webp?8dab0a8afe",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/lod3_front.webp?8dab0a8afe",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/wire0_front.webp?8dab0a8afe",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/wire1_front.webp?8dab0a8afe",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/wire2_front.webp?8dab0a8afe",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/wire3_front.webp?8dab0a8afe",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/latest_back.webp?8dab0a8afe",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/lod1_back.webp?8dab0a8afe",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/lod2_back.webp?8dab0a8afe",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/lod3_back.webp?8dab0a8afe",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/wire0_back.webp?8dab0a8afe",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/wire1_back.webp?8dab0a8afe",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/wire2_back.webp?8dab0a8afe",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/wire3_back.webp?8dab0a8afe",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/latest_side.webp?8dab0a8afe",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/lod1_side.webp?8dab0a8afe",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/lod2_side.webp?8dab0a8afe",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/lod3_side.webp?8dab0a8afe",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/wire0_side.webp?8dab0a8afe",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/wire1_side.webp?8dab0a8afe",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/wire2_side.webp?8dab0a8afe",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/wire3_side.webp?8dab0a8afe",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/latest_top.webp?8dab0a8afe",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/lod1_top.webp?8dab0a8afe",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/lod2_top.webp?8dab0a8afe",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/lod3_top.webp?8dab0a8afe",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/wire0_top.webp?8dab0a8afe",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/wire1_top.webp?8dab0a8afe",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/wire2_top.webp?8dab0a8afe",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/desk-papers/wire3_top.webp?8dab0a8afe",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Desk papers",
+"page": "https://www.paperplus.co.nz/shop/stationery-tech/magazine-file-esselte-cardboard-white",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Desk papers",
+"page": "https://www.pinterest.com/creekviewwoodshop/this-pen-cups-for-you-hand-turned-wood-pen-and-pen/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Desk papers",
+"page": "https://www.amazon.co.uk/Wooden-Hexagonal-Pencils-School-Bookies/dp/B08LDNMHQG",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Desk papers",
+"page": "https://www.thewarehouse.co.nz/p/ws-flat-magazine-file-2-pack-white/R3013187.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Desk papers",
+"page": "https://www.choicewholesale.co.uk/products/kraft-magazine-file-corrugated-cardboard-desk-organiser",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Desk papers",
+"page": "https://www.petersonproducts.net/magazine-files",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Desk papers",
+"page": "https://www.walmart.com/ip/Corrugated-Cardboard-Magazine-File-3-7-8-x-9-1-4-x-11-3-4-White-12-Ctn/174519927",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Desk papers",
+"page": "https://www.theonlinepencompany.com/cross-townsend-zodiac-ballpoint-pen-year-of-the-snake-blue-lacquer-chrome-trim",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Desk papers",
+"page": "https://www.pinterest.com/pin/taper-pen-pots-bird-branch-turnery-co--534732155774456721/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Desk papers",
+"page": "https://www.csdezigns.com/listing/591270655/agate-and-acacia-wood-pencil-cup-luxury",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Desk papers",
+"page": "https://www.etsy.com/market/wood_pencil_cup",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Desk papers",
+"page": "https://www.amazon.ca/Voittozege-Magazine-Organizer-Cardboard-Document/dp/B0CTQMX843",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Filing rack",
+"page": "https://www.walmart.com/ip/Office-Plastic-Desk-Organizers-2-Pack/754364731",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Desk papers",
+"page": "https://www.reddit.com/r/turning/comments/q500ox/pencil_cup_i_made_for_my_son_cherry_finished_with/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Desk papers",
+"page": "https://www.istockphoto.com/photos/unsharpened-pencil",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Desk papers",
+"page": "https://www.istockphoto.com/photos/unsharpened-pencil",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Desk papers",
+"page": "https://www.istockphoto.com/photos/worn-pink-eraser",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Desk papers",
+"page": "https://www.istockphoto.com/photos/pencil-with-bite-marks",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Desk papers",
+"page": "https://www.istockphoto.com/photo/chewed-up-yellow-pencil-and-eraser-gm91631878-7732635",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Desk papers",
+"page": "https://www.kaplanco.com/product/303358/ticonderoga-pre-sharpened-2-soft-yellow-pencils-set-of-30",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Desk papers",
+"page": "https://www.theonlinepencompany.com/cross-townsend-zodiac-ballpoint-pen-year-of-the-snake-blue-lacquer-chrome-trim",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Desk papers",
+"page": "https://fountainpenhospital.com/products/parker-duofold-first-generation-blue-marble-ballpoint-pen",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Desk papers",
+"page": "https://www.carousell.ph/p/caran-d-ache-geneve-blue-marble-lacquer-twist-top-ballpoint-pen-rare-collectors-1229680265/",
+"msg": "This photo is only on its own website and cannot be shown here."
 }
 ]
 },
@@ -6350,6 +7229,346 @@ window.MODELS=[
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Stapel_-_Akten.jpg"
 }
 ]
+}
+]
+},
+{
+"what": "12-staff-and-kitchen/food-odds",
+"name": "Food odds",
+"place": "Staff and kitchen",
+"status": "review",
+"pr": "",
+"triangles": [
+3192,
+1266,
+286,
+272
+],
+"note": "Only the soda can is made so far (it stands 145 times in the game). The game's own REAL HIGH SODA POP print in the same places and colors, drawn anew and sharp, on a black aluminium can with rolled rim, pull tab and domed base. The figures and small print of the nutrition panel are our own, because the old ones could not be read; the 32 fl oz fit the can's large size. It uses more triangles than usual for something this small (272 at the farthest level), so the print does not shift there. The bowl of nuts and the cutting board are not made yet.",
+"rev": "06f3719e34",
+"updated": "2026-12-25T11:55Z",
+"thumb": "pics/12-staff-and-kitchen/food-odds/latest_front.webp?06f3719e34",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/food-odds/sheet-look.webp?412a08307e",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/food-odds/sheet-all.webp?351c19e069",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/food-odds/original_front.webp?06f3719e34",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/food-odds/latest_front.webp?06f3719e34",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/food-odds/original_side.webp?06f3719e34",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/food-odds/latest_side.webp?06f3719e34",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/food-odds/original_top.webp?06f3719e34",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/food-odds/latest_top.webp?06f3719e34",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: logo",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/food-odds/logo.webp?06f3719e34",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: facts",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/food-odds/facts.webp?06f3719e34",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: end",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/food-odds/end.webp?06f3719e34",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: neck",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/food-odds/neck.webp?06f3719e34",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/food-odds/latest_front.webp?06f3719e34",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/food-odds/lod1_front.webp?06f3719e34",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/food-odds/lod2_front.webp?06f3719e34",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/food-odds/lod3_front.webp?06f3719e34",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/food-odds/wire0_front.webp?06f3719e34",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/food-odds/wire1_front.webp?06f3719e34",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/food-odds/wire2_front.webp?06f3719e34",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/food-odds/wire3_front.webp?06f3719e34",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/food-odds/latest_side.webp?06f3719e34",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/food-odds/lod1_side.webp?06f3719e34",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/food-odds/lod2_side.webp?06f3719e34",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/food-odds/lod3_side.webp?06f3719e34",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/food-odds/wire0_side.webp?06f3719e34",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/food-odds/wire1_side.webp?06f3719e34",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/food-odds/wire2_side.webp?06f3719e34",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/food-odds/wire3_side.webp?06f3719e34",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/food-odds/latest_top.webp?06f3719e34",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/food-odds/lod1_top.webp?06f3719e34",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/food-odds/lod2_top.webp?06f3719e34",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/food-odds/lod3_top.webp?06f3719e34",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/food-odds/wire0_top.webp?06f3719e34",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/food-odds/wire1_top.webp?06f3719e34",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/food-odds/wire2_top.webp?06f3719e34",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/food-odds/wire3_top.webp?06f3719e34",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Food odds",
+"page": "https://www.alamy.com/stock-photo/soda-tin.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Food odds",
+"page": "https://www.etsy.com/listing/4393900046/sweet-antique-1930s-7-chocolate-brown",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Food odds",
+"page": "https://www.alamy.com/roasted-cashews-nuts-in-bowl-image357759822.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Food odds",
+"page": "https://www.etsy.com/au/listing/918021978/vintage-chopping-board-wooden-cutting",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Food odds",
+"page": "https://www.etsy.com/listing/1631951370/antique-brown-stoneware-pottery-bowl",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Food odds",
+"page": "https://smartskintech.com/blog/food-and-beverage/identifying-common-forms-of-aluminum-can-damage-in-beverage-manufacturing/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Food odds",
+"page": "https://www.ebay.com/itm/274615926239",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Food odds",
+"page": "https://homewithgraceandjoy.com/2023/02/15/how-to-clean-and-restore-an-old-cutting-board/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Food odds",
+"page": "https://www.dreamstime.com/royalty-free-stock-photo-mixed-nuts-image209185",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Food odds",
+"page": "https://www.etsy.com/listing/731712298/mid-century-modern-brown-pottery-bowl",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Food odds",
+"page": "https://www.pekatvision.com/aluminum-can-inspection-in-food-beverage-production/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Food odds",
+"page": "https://www.dreamstime.com/bowl-mixed-nuts-isolated-white-background-walnuts-pistachio-almond-peanut-cashew-hazelnut-ceramic-top-view-image165357166",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Food odds",
+"page": "https://www.gettyimages.co.uk/detail/photo/old-cutting-board-and-knife-royalty-free-image/171375386",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Food odds",
+"page": "https://www.jxblet.com/analysis-of-common-problems-and-suggestions-in-the-production-of-aluminum-cans-and-lids/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Food odds",
+"page": "https://www.lindybarlettaceramics.co.uk/online-shop/p/small-stoneware-bowl",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Food odds",
+"page": "https://antiquesarena.com/product/mid-century-german-studio-pottery-bowl/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Food odds",
+"page": "https://www.istockphoto.com/photo/opened-soda-can-tab-with-blurred-background-gm1493075796-516875291",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Food odds",
+"page": "https://www.etsy.com/listing/731712298/mid-century-modern-brown-pottery-bowl",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Food odds",
+"page": "https://www.istockphoto.com/photos/knife-board",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Food odds",
+"page": "https://www.dreamstime.com/stock-photo-old-cutting-board-place-cooking-scratches-markings-image58971871",
+"msg": "This photo is only on its own website and cannot be shown here."
 }
 ]
 },
@@ -7898,24 +9117,24 @@ window.MODELS=[
 "what": "13-operating-room-and-evidence/glass-bar",
 "name": "Glass bar",
 "place": "Operating room and evidence",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
 1488,
-526,
-218,
-78
+622,
+314,
+110
 ],
-"note": "New. The coffee mug from this list entry (it stands 98 times in the game). Same height, ochre brown color and handle place as the old six-sided one. New: round stoneware body with small iron specks and faint throwing rings, brown rounded rim, bare clay foot, old coffee stains inside. The glass tumbler of this entry is not made yet.",
-"rev": "c0bd77ce60",
-"updated": "2026-12-25T10:58Z",
-"thumb": "pics/13-operating-room-and-evidence/glass-bar/latest_front.webp?c0bd77ce60",
+"note": "Your feedback: the spotted look is gone. It is now a plain, clean, evenly glazed ceramic mug in the ochre brown of the original. The far levels keep a thick, flat lip (4.6 mm at all four levels), and the wall is 6 mm thick, closer to the original. Only the thin ring it stands on is bare clay. The glass tumbler of this entry is not made yet.",
+"rev": "d28b346860",
+"updated": "2026-12-25T11:55Z",
+"thumb": "pics/13-operating-room-and-evidence/glass-bar/latest_front.webp?d28b346860",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/sheet-look.webp?fc3e0f505f",
+"u": "pics/13-operating-room-and-evidence/glass-bar/sheet-look.webp?e88118513b",
 "t": ""
 }
 ]
@@ -7924,7 +9143,7 @@ window.MODELS=[
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/sheet-all.webp?4b29cae52c",
+"u": "pics/13-operating-room-and-evidence/glass-bar/sheet-all.webp?8dcc0101b7",
 "t": ""
 }
 ]
@@ -7933,11 +9152,11 @@ window.MODELS=[
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/original_front.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/original_front.webp?d28b346860",
 "t": "Original"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/latest_front.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/latest_front.webp?d28b346860",
 "t": "New"
 }
 ]
@@ -7946,11 +9165,11 @@ window.MODELS=[
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/original_side.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/original_side.webp?d28b346860",
 "t": "Original"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/latest_side.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/latest_side.webp?d28b346860",
 "t": "New"
 }
 ]
@@ -7959,11 +9178,11 @@ window.MODELS=[
 "t": "Top, original and new",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/original_top.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/original_top.webp?d28b346860",
 "t": "Original"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/latest_top.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/latest_top.webp?d28b346860",
 "t": "New"
 }
 ]
@@ -7972,7 +9191,7 @@ window.MODELS=[
 "t": "Close-up: inside",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/inside.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/inside.webp?d28b346860",
 "t": ""
 }
 ]
@@ -7981,7 +9200,7 @@ window.MODELS=[
 "t": "Close-up: rim",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/rim.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/rim.webp?d28b346860",
 "t": ""
 }
 ]
@@ -7990,7 +9209,7 @@ window.MODELS=[
 "t": "Close-up: joint",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/joint.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/joint.webp?d28b346860",
 "t": ""
 }
 ]
@@ -7999,7 +9218,7 @@ window.MODELS=[
 "t": "Close-up: handle",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/handle.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/handle.webp?d28b346860",
 "t": ""
 }
 ]
@@ -8008,19 +9227,19 @@ window.MODELS=[
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/latest_front.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/latest_front.webp?d28b346860",
 "t": "Level 0"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/lod1_front.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod1_front.webp?d28b346860",
 "t": "Level 1"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/lod2_front.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod2_front.webp?d28b346860",
 "t": "Level 2"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/lod3_front.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod3_front.webp?d28b346860",
 "t": "Level 3"
 }
 ]
@@ -8029,19 +9248,19 @@ window.MODELS=[
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/wire0_front.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire0_front.webp?d28b346860",
 "t": "Level 0"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/wire1_front.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire1_front.webp?d28b346860",
 "t": "Level 1"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/wire2_front.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire2_front.webp?d28b346860",
 "t": "Level 2"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/wire3_front.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire3_front.webp?d28b346860",
 "t": "Level 3"
 }
 ]
@@ -8050,19 +9269,19 @@ window.MODELS=[
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/latest_side.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/latest_side.webp?d28b346860",
 "t": "Level 0"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/lod1_side.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod1_side.webp?d28b346860",
 "t": "Level 1"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/lod2_side.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod2_side.webp?d28b346860",
 "t": "Level 2"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/lod3_side.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod3_side.webp?d28b346860",
 "t": "Level 3"
 }
 ]
@@ -8071,19 +9290,19 @@ window.MODELS=[
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/wire0_side.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire0_side.webp?d28b346860",
 "t": "Level 0"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/wire1_side.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire1_side.webp?d28b346860",
 "t": "Level 1"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/wire2_side.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire2_side.webp?d28b346860",
 "t": "Level 2"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/wire3_side.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire3_side.webp?d28b346860",
 "t": "Level 3"
 }
 ]
@@ -8092,19 +9311,19 @@ window.MODELS=[
 "t": "Top, levels of detail, near to far",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/latest_top.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/latest_top.webp?d28b346860",
 "t": "Level 0"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/lod1_top.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod1_top.webp?d28b346860",
 "t": "Level 1"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/lod2_top.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod2_top.webp?d28b346860",
 "t": "Level 2"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/lod3_top.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod3_top.webp?d28b346860",
 "t": "Level 3"
 }
 ]
@@ -8113,19 +9332,19 @@ window.MODELS=[
 "t": "Top, wireframes, near to far",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/wire0_top.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire0_top.webp?d28b346860",
 "t": "Level 0"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/wire1_top.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire1_top.webp?d28b346860",
 "t": "Level 1"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/wire2_top.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire2_top.webp?d28b346860",
 "t": "Level 2"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/wire3_top.webp?c0bd77ce60",
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire3_top.webp?d28b346860",
 "t": "Level 3"
 }
 ]
@@ -20084,7 +21303,7 @@ window.MODELS=[
 "what": "8-cell-block/ceiling-light-box",
 "name": "Ceiling light box",
 "place": "Cell block",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
 2658,
@@ -20092,16 +21311,16 @@ window.MODELS=[
 523,
 341
 ],
-"note": "Your feedback: the ten cross bars of the grating are now dark gray iron with a little rust. The rest is unchanged.",
-"rev": "4ee2c7a771",
-"updated": "2026-12-24T20:59Z",
-"thumb": "pics/8-cell-block/ceiling-light-box/latest_front.webp?4ee2c7a771",
+"note": "The version you approved still had a glow in the tubes, against your rule for lamps, so I held it back. The glow is gone now: the tubes are plain unlit white glass, and the game brings the light. Everything else is unchanged, including the dark iron bars you asked for.",
+"rev": "0ac6ab09a9",
+"updated": "2026-12-25T11:55Z",
+"thumb": "pics/8-cell-block/ceiling-light-box/latest_front.webp?0ac6ab09a9",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/sheet-look.webp?c73f20e859",
+"u": "pics/8-cell-block/ceiling-light-box/sheet-look.webp?22aa41540e",
 "t": ""
 }
 ]
@@ -20110,7 +21329,7 @@ window.MODELS=[
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/sheet-all.webp?33dcbbc849",
+"u": "pics/8-cell-block/ceiling-light-box/sheet-all.webp?a054616e8f",
 "t": ""
 }
 ]
@@ -20119,11 +21338,11 @@ window.MODELS=[
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/original_front.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/original_front.webp?0ac6ab09a9",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/latest_front.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/latest_front.webp?0ac6ab09a9",
 "t": "New"
 }
 ]
@@ -20132,11 +21351,11 @@ window.MODELS=[
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/original_side.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/original_side.webp?0ac6ab09a9",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/latest_side.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/latest_side.webp?0ac6ab09a9",
 "t": "New"
 }
 ]
@@ -20145,11 +21364,11 @@ window.MODELS=[
 "t": "Under, original and new",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/original_under.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/original_under.webp?0ac6ab09a9",
 "t": "Original"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/latest_under.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/latest_under.webp?0ac6ab09a9",
 "t": "New"
 }
 ]
@@ -20158,7 +21377,7 @@ window.MODELS=[
 "t": "Close-up: corner",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/corner.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/corner.webp?0ac6ab09a9",
 "t": ""
 }
 ]
@@ -20167,7 +21386,7 @@ window.MODELS=[
 "t": "Close-up: end",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/end.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/end.webp?0ac6ab09a9",
 "t": ""
 }
 ]
@@ -20176,7 +21395,7 @@ window.MODELS=[
 "t": "Close-up: middle",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/middle.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/middle.webp?0ac6ab09a9",
 "t": ""
 }
 ]
@@ -20185,7 +21404,7 @@ window.MODELS=[
 "t": "Close-up: opening",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/opening.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/opening.webp?0ac6ab09a9",
 "t": ""
 }
 ]
@@ -20194,19 +21413,19 @@ window.MODELS=[
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/latest_front.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/latest_front.webp?0ac6ab09a9",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/lod1_front.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/lod1_front.webp?0ac6ab09a9",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/lod2_front.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/lod2_front.webp?0ac6ab09a9",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/lod3_front.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/lod3_front.webp?0ac6ab09a9",
 "t": "Level 3"
 }
 ]
@@ -20215,19 +21434,19 @@ window.MODELS=[
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/wire0_front.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/wire0_front.webp?0ac6ab09a9",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/wire1_front.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/wire1_front.webp?0ac6ab09a9",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/wire2_front.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/wire2_front.webp?0ac6ab09a9",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/wire3_front.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/wire3_front.webp?0ac6ab09a9",
 "t": "Level 3"
 }
 ]
@@ -20236,19 +21455,19 @@ window.MODELS=[
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/latest_side.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/latest_side.webp?0ac6ab09a9",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/lod1_side.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/lod1_side.webp?0ac6ab09a9",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/lod2_side.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/lod2_side.webp?0ac6ab09a9",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/lod3_side.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/lod3_side.webp?0ac6ab09a9",
 "t": "Level 3"
 }
 ]
@@ -20257,19 +21476,19 @@ window.MODELS=[
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/wire0_side.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/wire0_side.webp?0ac6ab09a9",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/wire1_side.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/wire1_side.webp?0ac6ab09a9",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/wire2_side.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/wire2_side.webp?0ac6ab09a9",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/wire3_side.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/wire3_side.webp?0ac6ab09a9",
 "t": "Level 3"
 }
 ]
@@ -20278,19 +21497,19 @@ window.MODELS=[
 "t": "Under, levels of detail, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/latest_under.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/latest_under.webp?0ac6ab09a9",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/lod1_under.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/lod1_under.webp?0ac6ab09a9",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/lod2_under.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/lod2_under.webp?0ac6ab09a9",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/lod3_under.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/lod3_under.webp?0ac6ab09a9",
 "t": "Level 3"
 }
 ]
@@ -20299,19 +21518,19 @@ window.MODELS=[
 "t": "Under, wireframes, near to far",
 "im": [
 {
-"u": "pics/8-cell-block/ceiling-light-box/wire0_under.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/wire0_under.webp?0ac6ab09a9",
 "t": "Level 0"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/wire1_under.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/wire1_under.webp?0ac6ab09a9",
 "t": "Level 1"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/wire2_under.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/wire2_under.webp?0ac6ab09a9",
 "t": "Level 2"
 },
 {
-"u": "pics/8-cell-block/ceiling-light-box/wire3_under.webp?4ee2c7a771",
+"u": "pics/8-cell-block/ceiling-light-box/wire3_under.webp?0ac6ab09a9",
 "t": "Level 3"
 }
 ]
