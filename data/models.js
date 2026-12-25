@@ -22662,7 +22662,7 @@ window.MODELS=[
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/sheet-look.webp?015f3e763d",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/sheet-look.webp?330e94ef58",
 "t": ""
 }
 ]
@@ -22671,7 +22671,7 @@ window.MODELS=[
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/sheet-all.webp?a6e94a2d4a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/sheet-all.webp?1096edab67",
 "t": ""
 }
 ]
@@ -34059,6 +34059,321 @@ window.MODELS=[
 {
 "t": "Main power door",
 "page": "https://www.ecmweb.com/violations/illustrated-catastrophes-rusty-box-and-exposed-live-parts",
+"msg": "This photo is only on its own website and cannot be shown here."
+}
+]
+},
+{
+"what": "9-security-and-visitors/picture-frames",
+"name": "Picture frames",
+"place": "Security and visitors",
+"status": "review",
+"pr": "",
+"triangles": [
+198,
+128,
+72,
+64
+],
+"note": "New. The framed law certificate (American Law Mail-in Institute, Gitsburg Kentucky). Same size, wood color, text, gold seal and slightly crooked hang as the old one. New: molded wooden frame with a groove, sharp printed script in a similar typeface, gold seal with a toothed edge, thin gold lines, shiny glass look, brown paper on the back. The painted landscapes, the golf magazine and the portraits from the same list entry are not made yet.",
+"rev": "7cf860ca71",
+"updated": "2026-12-25T07:28Z",
+"thumb": "pics/9-security-and-visitors/picture-frames/latest_front.webp?7cf860ca71",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/9-security-and-visitors/picture-frames/sheet-look.webp?00e4bde692",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/9-security-and-visitors/picture-frames/sheet-all.webp?29cee20d35",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/9-security-and-visitors/picture-frames/original_front.webp?7cf860ca71",
+"t": "Original"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/latest_front.webp?7cf860ca71",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/9-security-and-visitors/picture-frames/original_back.webp?7cf860ca71",
+"t": "Original"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/latest_back.webp?7cf860ca71",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/9-security-and-visitors/picture-frames/original_side.webp?7cf860ca71",
+"t": "Original"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/latest_side.webp?7cf860ca71",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/9-security-and-visitors/picture-frames/original_top.webp?7cf860ca71",
+"t": "Original"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/latest_top.webp?7cf860ca71",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "pics/9-security-and-visitors/picture-frames/corner.webp?7cf860ca71",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: lower",
+"im": [
+{
+"u": "pics/9-security-and-visitors/picture-frames/lower.webp?7cf860ca71",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: title",
+"im": [
+{
+"u": "pics/9-security-and-visitors/picture-frames/title.webp?7cf860ca71",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: seal",
+"im": [
+{
+"u": "pics/9-security-and-visitors/picture-frames/seal.webp?7cf860ca71",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/picture-frames/latest_front.webp?7cf860ca71",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/lod1_front.webp?7cf860ca71",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/lod2_front.webp?7cf860ca71",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/lod3_front.webp?7cf860ca71",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/picture-frames/wire0_front.webp?7cf860ca71",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/wire1_front.webp?7cf860ca71",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/wire2_front.webp?7cf860ca71",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/wire3_front.webp?7cf860ca71",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/picture-frames/latest_back.webp?7cf860ca71",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/lod1_back.webp?7cf860ca71",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/lod2_back.webp?7cf860ca71",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/lod3_back.webp?7cf860ca71",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/picture-frames/wire0_back.webp?7cf860ca71",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/wire1_back.webp?7cf860ca71",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/wire2_back.webp?7cf860ca71",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/wire3_back.webp?7cf860ca71",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/picture-frames/latest_side.webp?7cf860ca71",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/lod1_side.webp?7cf860ca71",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/lod2_side.webp?7cf860ca71",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/lod3_side.webp?7cf860ca71",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/picture-frames/wire0_side.webp?7cf860ca71",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/wire1_side.webp?7cf860ca71",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/wire2_side.webp?7cf860ca71",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/wire3_side.webp?7cf860ca71",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/picture-frames/latest_top.webp?7cf860ca71",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/lod1_top.webp?7cf860ca71",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/lod2_top.webp?7cf860ca71",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/lod3_top.webp?7cf860ca71",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/picture-frames/wire0_top.webp?7cf860ca71",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/wire1_top.webp?7cf860ca71",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/wire2_top.webp?7cf860ca71",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/picture-frames/wire3_top.webp?7cf860ca71",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Picture frames",
+"page": "https://www.woodsmith.com/article/how-to-hang-a-picture-or-mirror-frame/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Picture frames",
+"page": "https://simplyframed.com/pages/wood-frame-kit-instructions",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Picture frames",
+"page": "https://www.woodsmith.com/article/how-to-hang-a-picture-or-mirror-frame/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Picture frames",
+"page": "https://www.jacksonsart.com/blog/?p=1565043",
 "msg": "This photo is only on its own website and cannot be shown here."
 }
 ]
