@@ -30256,5 +30256,334 @@ window.MODELS=[
 ]
 }
 ]
+},
+{
+"what": "9-security-and-visitors/visitor-counter-with-glass",
+"name": "Visitor counter with glass",
+"place": "Security and visitors",
+"status": "review",
+"pr": "",
+"triangles": [
+2507,
+863,
+410,
+254
+],
+"note": "New. Long low steel counter with a brown top, same size, bays, shelves, doors and colors as the old one. New: real door gaps, bow handles, sliding frames, shelf posts with clips, a recess for the feet. Hinges and the finger strips on the frames are additions. The glass panes are separate models in the game, so the frames are empty here. Tell me if you want glass built in anyway.",
+"rev": "150b760634",
+"updated": "2026-12-25T03:19Z",
+"thumb": "pics/9-security-and-visitors/visitor-counter-with-glass/latest_front.webp?150b760634",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/sheet-look.webp?e02ff97e97",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/sheet-all.webp?e86cbe87ee",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/original_front.webp?150b760634",
+"t": "Original"
+},
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/latest_front.webp?150b760634",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/original_side.webp?150b760634",
+"t": "Original"
+},
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/latest_side.webp?150b760634",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/original_back.webp?150b760634",
+"t": "Original"
+},
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/latest_back.webp?150b760634",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: bay",
+"im": [
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/bay.webp?150b760634",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: inside",
+"im": [
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/inside.webp?150b760634",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: doors",
+"im": [
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/doors.webp?150b760634",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: grip",
+"im": [
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/grip.webp?150b760634",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: pull",
+"im": [
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/pull.webp?150b760634",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/latest_front.webp?150b760634",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/lod1_front.webp?150b760634",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/lod2_front.webp?150b760634",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/lod3_front.webp?150b760634",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/wire0_front.webp?150b760634",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/wire1_front.webp?150b760634",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/wire2_front.webp?150b760634",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/wire3_front.webp?150b760634",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/latest_side.webp?150b760634",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/lod1_side.webp?150b760634",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/lod2_side.webp?150b760634",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/lod3_side.webp?150b760634",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/wire0_side.webp?150b760634",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/wire1_side.webp?150b760634",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/wire2_side.webp?150b760634",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/wire3_side.webp?150b760634",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/latest_back.webp?150b760634",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/lod1_back.webp?150b760634",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/lod2_back.webp?150b760634",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/lod3_back.webp?150b760634",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/wire0_back.webp?150b760634",
+"t": "Level 0"
+},
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/wire1_back.webp?150b760634",
+"t": "Level 1"
+},
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/wire2_back.webp?150b760634",
+"t": "Level 2"
+},
+{
+"u": "pics/9-security-and-visitors/visitor-counter-with-glass/wire3_back.webp?150b760634",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Steel counter cabinet",
+"page": "https://commons.wikimedia.org/wiki/File:Chemistry_Laboratory_-_Bench.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Chemistry_Laboratory_-_Bench.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Chemistry_Laboratory_-_Bench.jpg"
+}
+]
+},
+{
+"t": "Steel counter cabinet",
+"page": "https://commons.wikimedia.org/wiki/File:Lab_desk.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Lab_desk.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Lab_desk.jpg"
+}
+]
+},
+{
+"t": "Steel counter cabinet",
+"page": "https://commons.wikimedia.org/wiki/File:Lab_desk_side_view.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Lab_desk_side_view.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Lab_desk_side_view.jpg"
+}
+]
+},
+{
+"t": "Steel counter cabinet",
+"page": "https://commons.wikimedia.org/wiki/File:Lab_countertop_2.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Lab_countertop_2.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Lab_countertop_2.jpg"
+}
+]
+},
+{
+"t": "Steel counter cabinet",
+"page": "https://commons.wikimedia.org/wiki/File:Lab_countertop.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Lab_countertop.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Lab_countertop.jpg"
+}
+]
+},
+{
+"t": "Steel counter cabinet",
+"page": "https://commons.wikimedia.org/wiki/File:Chemistry-lab.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Chemistry-lab.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Chemistry-lab.JPG"
+}
+]
+},
+{
+"t": "Steel counter cabinet",
+"page": "https://commons.wikimedia.org/wiki/File:GCS_Cabinet.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/GCS_Cabinet.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/GCS_Cabinet.JPG"
+}
+]
+},
+{
+"t": "Steel counter cabinet",
+"page": "https://commons.wikimedia.org/wiki/File:Botanical_Museum_herbarium_new_cabinets_Helsinki.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Botanical_Museum_herbarium_new_cabinets_Helsinki.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Botanical_Museum_herbarium_new_cabinets_Helsinki.jpg"
+}
+]
+}
+]
 }
 ];
