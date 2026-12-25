@@ -13089,6 +13089,312 @@ window.MODELS=[
 ]
 },
 {
+"what": "14-docks/guard-booth-radio-and-mini-tv",
+"name": "Guard booth radio and mini tv",
+"place": "Docks",
+"status": "review",
+"pr": "",
+"triangles": [
+664,
+308,
+204,
+104
+],
+"note": "New. Only the clipboard from the guard booth; the radio, the small TV and the clock of this list entry belong to other lists and are not made here. Same size, clip position and form layout as the old one. New: rounded board corners, a pressed steel clip with two levers and a spring rod, a block of real sheets with the foot slightly lifted, and a readable blank form (Stilwater Correctional, gate and dock log). The print is a soft gray so it does not flicker from a distance. Nothing is written on it by hand, because the prop can stand in several places.",
+"rev": "2a697503fe",
+"updated": "2026-12-25T06:53Z",
+"thumb": "pics/14-docks/guard-booth-radio-and-mini-tv/latest_front.webp?2a697503fe",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/sheet-look.webp?ab2776047c",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/sheet-all.webp?f49461614e",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/original_front.webp?2a697503fe",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/latest_front.webp?2a697503fe",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/original_back.webp?2a697503fe",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/latest_back.webp?2a697503fe",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/original_top.webp?2a697503fe",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/latest_top.webp?2a697503fe",
+"t": "New"
+}
+]
+},
+{
+"t": "Under, original and new",
+"im": [
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/original_under.webp?2a697503fe",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/latest_under.webp?2a697503fe",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: clip",
+"im": [
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/clip.webp?2a697503fe",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: print",
+"im": [
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/print.webp?2a697503fe",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/corner.webp?2a697503fe",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/latest_front.webp?2a697503fe",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/lod1_front.webp?2a697503fe",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/lod2_front.webp?2a697503fe",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/lod3_front.webp?2a697503fe",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/wire0_front.webp?2a697503fe",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/wire1_front.webp?2a697503fe",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/wire2_front.webp?2a697503fe",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/wire3_front.webp?2a697503fe",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/latest_back.webp?2a697503fe",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/lod1_back.webp?2a697503fe",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/lod2_back.webp?2a697503fe",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/lod3_back.webp?2a697503fe",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/wire0_back.webp?2a697503fe",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/wire1_back.webp?2a697503fe",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/wire2_back.webp?2a697503fe",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/wire3_back.webp?2a697503fe",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/latest_top.webp?2a697503fe",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/lod1_top.webp?2a697503fe",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/lod2_top.webp?2a697503fe",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/lod3_top.webp?2a697503fe",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/wire0_top.webp?2a697503fe",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/wire1_top.webp?2a697503fe",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/wire2_top.webp?2a697503fe",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/wire3_top.webp?2a697503fe",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/latest_under.webp?2a697503fe",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/lod1_under.webp?2a697503fe",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/lod2_under.webp?2a697503fe",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/lod3_under.webp?2a697503fe",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/wire0_under.webp?2a697503fe",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/wire1_under.webp?2a697503fe",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/wire2_under.webp?2a697503fe",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/guard-booth-radio-and-mini-tv/wire3_under.webp?2a697503fe",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Guard booth radio and mini tv",
+"page": "https://en.wikipedia.org/wiki/Clipboard",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Guard booth radio and mini tv",
+"page": "https://graniteunionauction.com/products/antique-wooden-clipboard-with-early-metal-spring-clip-industrial-and-office-use-early-20th-century-20260108",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Guard booth radio and mini tv",
+"page": "https://graniteunionauction.com/products/antique-wooden-clipboard-with-early-metal-spring-clip-industrial-and-office-use-early-20th-century-20260108",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Guard booth radio and mini tv",
+"page": "https://graniteunionauction.com/products/antique-wooden-clipboard-with-early-metal-spring-clip-industrial-and-office-use-early-20th-century-20260108",
+"msg": "This photo is only on its own website and cannot be shown here."
+}
+]
+},
+{
 "what": "14-docks/life-preserver",
 "name": "Life preserver",
 "place": "Docks",
