@@ -2095,7 +2095,7 @@
 "what": "12-staff-and-kitchen/boots",
 "name": "Boots",
 "place": "Staff and kitchen",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
 9168,
@@ -2103,16 +2103,16 @@
 1324,
 692
 ],
-"note": "New, still being built.",
-"rev": "dfee75fc32",
-"updated": "2026-12-25T01:26Z",
-"thumb": "pics/12-staff-and-kitchen/boots/latest_front.webp?dfee75fc32",
+"note": "New. Same size, place and brown as the old pair. New: rounded toes, real folds at the ankle, a strap with ring and rivets, a metal zip with pull, stitched seams and welt, a stacked leather heel, worn soles and a dark inside. The strap and zip follow the dark marks in the old picture. The leather is a bit shinier than the old one. The second pair in the game, a brown lace-up boot, is not made yet.",
+"rev": "4cd30be33f",
+"updated": "2026-12-25T01:31Z",
+"thumb": "pics/12-staff-and-kitchen/boots/latest_front.webp?4cd30be33f",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/sheet-look.webp?7d07146bc5",
+"u": "pics/12-staff-and-kitchen/boots/sheet-look.webp?5ff6d15493",
 "t": ""
 }
 ]
@@ -2121,7 +2121,7 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/sheet-all.webp?b00d2e4867",
+"u": "pics/12-staff-and-kitchen/boots/sheet-all.webp?5157a5b4b3",
 "t": ""
 }
 ]
@@ -2130,11 +2130,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/original_front.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/original_front.webp?4cd30be33f",
 "t": "Original"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/latest_front.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/latest_front.webp?4cd30be33f",
 "t": "New"
 }
 ]
@@ -2143,11 +2143,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/original_back.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/original_back.webp?4cd30be33f",
 "t": "Original"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/latest_back.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/latest_back.webp?4cd30be33f",
 "t": "New"
 }
 ]
@@ -2156,11 +2156,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/original_side.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/original_side.webp?4cd30be33f",
 "t": "Original"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/latest_side.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/latest_side.webp?4cd30be33f",
 "t": "New"
 }
 ]
@@ -2169,11 +2169,11 @@
 "t": "Top, original and new",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/original_top.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/original_top.webp?4cd30be33f",
 "t": "Original"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/latest_top.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/latest_top.webp?4cd30be33f",
 "t": "New"
 }
 ]
@@ -2182,11 +2182,11 @@
 "t": "Under, original and new",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/original_under.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/original_under.webp?4cd30be33f",
 "t": "Original"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/latest_under.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/latest_under.webp?4cd30be33f",
 "t": "New"
 }
 ]
@@ -2195,7 +2195,7 @@
 "t": "Close-up: toe",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/toe.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/toe.webp?4cd30be33f",
 "t": ""
 }
 ]
@@ -2204,7 +2204,7 @@
 "t": "Close-up: ring",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/ring.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/ring.webp?4cd30be33f",
 "t": ""
 }
 ]
@@ -2213,7 +2213,7 @@
 "t": "Close-up: ankle",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/ankle.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/ankle.webp?4cd30be33f",
 "t": ""
 }
 ]
@@ -2222,7 +2222,7 @@
 "t": "Close-up: welt",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/welt.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/welt.webp?4cd30be33f",
 "t": ""
 }
 ]
@@ -2231,7 +2231,7 @@
 "t": "Close-up: inside",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/inside.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/inside.webp?4cd30be33f",
 "t": ""
 }
 ]
@@ -2240,19 +2240,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/latest_front.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/latest_front.webp?4cd30be33f",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod1_front.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/lod1_front.webp?4cd30be33f",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod2_front.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/lod2_front.webp?4cd30be33f",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod3_front.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/lod3_front.webp?4cd30be33f",
 "t": "Level 3"
 }
 ]
@@ -2261,19 +2261,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/wire0_front.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/wire0_front.webp?4cd30be33f",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire1_front.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/wire1_front.webp?4cd30be33f",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire2_front.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/wire2_front.webp?4cd30be33f",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire3_front.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/wire3_front.webp?4cd30be33f",
 "t": "Level 3"
 }
 ]
@@ -2282,19 +2282,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/latest_back.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/latest_back.webp?4cd30be33f",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod1_back.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/lod1_back.webp?4cd30be33f",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod2_back.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/lod2_back.webp?4cd30be33f",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod3_back.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/lod3_back.webp?4cd30be33f",
 "t": "Level 3"
 }
 ]
@@ -2303,19 +2303,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/wire0_back.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/wire0_back.webp?4cd30be33f",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire1_back.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/wire1_back.webp?4cd30be33f",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire2_back.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/wire2_back.webp?4cd30be33f",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire3_back.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/wire3_back.webp?4cd30be33f",
 "t": "Level 3"
 }
 ]
@@ -2324,19 +2324,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/latest_side.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/latest_side.webp?4cd30be33f",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod1_side.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/lod1_side.webp?4cd30be33f",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod2_side.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/lod2_side.webp?4cd30be33f",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod3_side.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/lod3_side.webp?4cd30be33f",
 "t": "Level 3"
 }
 ]
@@ -2345,19 +2345,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/wire0_side.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/wire0_side.webp?4cd30be33f",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire1_side.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/wire1_side.webp?4cd30be33f",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire2_side.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/wire2_side.webp?4cd30be33f",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire3_side.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/wire3_side.webp?4cd30be33f",
 "t": "Level 3"
 }
 ]
@@ -2366,19 +2366,19 @@
 "t": "Top, levels of detail, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/latest_top.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/latest_top.webp?4cd30be33f",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod1_top.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/lod1_top.webp?4cd30be33f",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod2_top.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/lod2_top.webp?4cd30be33f",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod3_top.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/lod3_top.webp?4cd30be33f",
 "t": "Level 3"
 }
 ]
@@ -2387,19 +2387,19 @@
 "t": "Top, wireframes, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/wire0_top.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/wire0_top.webp?4cd30be33f",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire1_top.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/wire1_top.webp?4cd30be33f",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire2_top.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/wire2_top.webp?4cd30be33f",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire3_top.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/wire3_top.webp?4cd30be33f",
 "t": "Level 3"
 }
 ]
@@ -2408,19 +2408,19 @@
 "t": "Under, levels of detail, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/latest_under.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/latest_under.webp?4cd30be33f",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod1_under.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/lod1_under.webp?4cd30be33f",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod2_under.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/lod2_under.webp?4cd30be33f",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/lod3_under.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/lod3_under.webp?4cd30be33f",
 "t": "Level 3"
 }
 ]
@@ -2429,19 +2429,19 @@
 "t": "Under, wireframes, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/boots/wire0_under.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/wire0_under.webp?4cd30be33f",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire1_under.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/wire1_under.webp?4cd30be33f",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire2_under.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/wire2_under.webp?4cd30be33f",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/boots/wire3_under.webp?dfee75fc32",
+"u": "pics/12-staff-and-kitchen/boots/wire3_under.webp?4cd30be33f",
 "t": "Level 3"
 }
 ]
@@ -5123,6 +5123,315 @@
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/Azul_%286033094593%29.jpg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Azul_%286033094593%29.jpg"
+}
+]
+}
+]
+},
+{
+"what": "15-warden-garden/stone-gargoyle",
+"name": "Stone gargoyle",
+"place": "Warden garden",
+"status": "fixing",
+"pr": "",
+"triangles": [
+11448,
+4594,
+1956,
+698
+],
+"note": "New, still being built.",
+"rev": "fea4296527",
+"updated": "2026-12-25T01:31Z",
+"thumb": "pics/15-warden-garden/stone-gargoyle/latest_front.webp?fea4296527",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/15-warden-garden/stone-gargoyle/sheet-look.webp?15e1d1bfcd",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/15-warden-garden/stone-gargoyle/sheet-all.webp?347574d040",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/15-warden-garden/stone-gargoyle/original_front.webp?fea4296527",
+"t": "Original"
+},
+{
+"u": "pics/15-warden-garden/stone-gargoyle/latest_front.webp?fea4296527",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/15-warden-garden/stone-gargoyle/original_side.webp?fea4296527",
+"t": "Original"
+},
+{
+"u": "pics/15-warden-garden/stone-gargoyle/latest_side.webp?fea4296527",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/15-warden-garden/stone-gargoyle/original_back.webp?fea4296527",
+"t": "Original"
+},
+{
+"u": "pics/15-warden-garden/stone-gargoyle/latest_back.webp?fea4296527",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: face",
+"im": [
+{
+"u": "pics/15-warden-garden/stone-gargoyle/face.webp?fea4296527",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: wing",
+"im": [
+{
+"u": "pics/15-warden-garden/stone-gargoyle/wing.webp?fea4296527",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: paws",
+"im": [
+{
+"u": "pics/15-warden-garden/stone-gargoyle/paws.webp?fea4296527",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "pics/15-warden-garden/stone-gargoyle/foot.webp?fea4296527",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: spine",
+"im": [
+{
+"u": "pics/15-warden-garden/stone-gargoyle/spine.webp?fea4296527",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/stone-gargoyle/latest_front.webp?fea4296527",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/stone-gargoyle/lod1_front.webp?fea4296527",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/stone-gargoyle/lod2_front.webp?fea4296527",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/stone-gargoyle/lod3_front.webp?fea4296527",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/stone-gargoyle/wire0_front.webp?fea4296527",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/stone-gargoyle/wire1_front.webp?fea4296527",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/stone-gargoyle/wire2_front.webp?fea4296527",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/stone-gargoyle/wire3_front.webp?fea4296527",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/stone-gargoyle/latest_side.webp?fea4296527",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/stone-gargoyle/lod1_side.webp?fea4296527",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/stone-gargoyle/lod2_side.webp?fea4296527",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/stone-gargoyle/lod3_side.webp?fea4296527",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/stone-gargoyle/wire0_side.webp?fea4296527",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/stone-gargoyle/wire1_side.webp?fea4296527",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/stone-gargoyle/wire2_side.webp?fea4296527",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/stone-gargoyle/wire3_side.webp?fea4296527",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/stone-gargoyle/latest_back.webp?fea4296527",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/stone-gargoyle/lod1_back.webp?fea4296527",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/stone-gargoyle/lod2_back.webp?fea4296527",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/stone-gargoyle/lod3_back.webp?fea4296527",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/stone-gargoyle/wire0_back.webp?fea4296527",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/stone-gargoyle/wire1_back.webp?fea4296527",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/stone-gargoyle/wire2_back.webp?fea4296527",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/stone-gargoyle/wire3_back.webp?fea4296527",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Stone gargoyle",
+"page": "https://commons.wikimedia.org/wiki/File:%C3%87a_gargouille_aussi_%21_(24587190274).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%87a_gargouille_aussi_%21_%2824587190274%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%87a_gargouille_aussi_%21_%2824587190274%29.jpg"
+}
+]
+},
+{
+"t": "Stone gargoyle",
+"page": "https://commons.wikimedia.org/wiki/File:Statue_of_Griffin_at_Zappeion_Megaron_on_May_5,_2022.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Griffin_at_Zappeion_Megaron_on_May_5%2C_2022.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue_of_Griffin_at_Zappeion_Megaron_on_May_5%2C_2022.jpg"
+}
+]
+},
+{
+"t": "Stone gargoyle",
+"page": "https://commons.wikimedia.org/wiki/File:Griffin_statue_in_Tudor_Garden_of_Hamilton_Gardens.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Griffin_statue_in_Tudor_Garden_of_Hamilton_Gardens.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Griffin_statue_in_Tudor_Garden_of_Hamilton_Gardens.jpg"
+}
+]
+},
+{
+"t": "Stone gargoyle",
+"page": "https://commons.wikimedia.org/wiki/File:Griffin_statue_in_Tbilisi.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Griffin_statue_in_Tbilisi.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Griffin_statue_in_Tbilisi.jpg"
+}
+]
+},
+{
+"t": "Stone gargoyle",
+"page": "https://commons.wikimedia.org/wiki/File:Nancy_et_Toul,_octobre_2017,_cath%C3%A9drale_St_Etienne_de_Toul,_13e-15e_s,_clo%C3%AEtre_13e_s,_gargouilles_(4).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Nancy_et_Toul%2C_octobre_2017%2C_cath%C3%A9drale_St_Etienne_de_Toul%2C_13e-15e_s%2C_clo%C3%AEtre_13e_s%2C_gargouilles_%284%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Nancy_et_Toul%2C_octobre_2017%2C_cath%C3%A9drale_St_Etienne_de_Toul%2C_13e-15e_s%2C_clo%C3%AEtre_13e_s%2C_gargouilles_%284%29.jpg"
+}
+]
+},
+{
+"t": "Stone gargoyle",
+"page": "https://commons.wikimedia.org/wiki/File:GD-EG-Alex-Mus%C3%A9eNat074.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/GD-EG-Alex-Mus%C3%A9eNat074.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/GD-EG-Alex-Mus%C3%A9eNat074.JPG"
 }
 ]
 }
