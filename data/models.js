@@ -7854,7 +7854,7 @@ window.MODELS=[
 658,
 328
 ],
-"note": "",
+"note": "New. The tall plant in the red vase. Every leaf follows the edges of the old one, same height, same red vase with the pale neck. New: thick leaves with a fold down the middle, fine veins, uneven pale edges and slightly dry tips, short young leaves at the foot, a round glazed vase with a rolled lip, and real soil. The small tree from the same list entry is not made yet.",
 "rev": "477cf58a30",
 "updated": "2026-12-25T06:28Z",
 "thumb": "pics/12-staff-and-kitchen/large-plant/latest_front.webp?477cf58a30",
