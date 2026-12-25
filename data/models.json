@@ -1333,6 +1333,361 @@
 ]
 },
 {
+"what": "10-prison-services/pipe-hangers",
+"name": "Pipe hangers",
+"place": "Prison services",
+"status": "review",
+"pr": "",
+"triangles": [
+1374,
+554,
+302,
+102
+],
+"note": "New. The hanger that carries pipes under the prison ceilings: two rods, a steel beam and a curved strap below it, same size and outline as the old one, same worn gray and brown. New: round rods (a bit thinner than the old three sided ones), a real strap with a plate set back behind it, rivets, square nuts and washers, sleeves half way up, bolts at the ceiling blocks. The game has this hanger in several lengths; this is the most common one, the others are not made yet.",
+"rev": "0a25b224c5",
+"updated": "2026-12-25T05:57Z",
+"thumb": "pics/10-prison-services/pipe-hangers/latest_front.webp?0a25b224c5",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/10-prison-services/pipe-hangers/sheet-look.webp?2feb0a05bd",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/10-prison-services/pipe-hangers/sheet-all.webp?2d2631983f",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/10-prison-services/pipe-hangers/original_front.webp?0a25b224c5",
+"t": "Original"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/latest_front.webp?0a25b224c5",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/10-prison-services/pipe-hangers/original_back.webp?0a25b224c5",
+"t": "Original"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/latest_back.webp?0a25b224c5",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/10-prison-services/pipe-hangers/original_side.webp?0a25b224c5",
+"t": "Original"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/latest_side.webp?0a25b224c5",
+"t": "New"
+}
+]
+},
+{
+"t": "Under, original and new",
+"im": [
+{
+"u": "pics/10-prison-services/pipe-hangers/original_under.webp?0a25b224c5",
+"t": "Original"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/latest_under.webp?0a25b224c5",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: beam",
+"im": [
+{
+"u": "pics/10-prison-services/pipe-hangers/beam.webp?0a25b224c5",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: ear",
+"im": [
+{
+"u": "pics/10-prison-services/pipe-hangers/ear.webp?0a25b224c5",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: sleeve",
+"im": [
+{
+"u": "pics/10-prison-services/pipe-hangers/sleeve.webp?0a25b224c5",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: block",
+"im": [
+{
+"u": "pics/10-prison-services/pipe-hangers/block.webp?0a25b224c5",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/pipe-hangers/latest_front.webp?0a25b224c5",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/lod1_front.webp?0a25b224c5",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/lod2_front.webp?0a25b224c5",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/lod3_front.webp?0a25b224c5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/pipe-hangers/wire0_front.webp?0a25b224c5",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/wire1_front.webp?0a25b224c5",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/wire2_front.webp?0a25b224c5",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/wire3_front.webp?0a25b224c5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/pipe-hangers/latest_back.webp?0a25b224c5",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/lod1_back.webp?0a25b224c5",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/lod2_back.webp?0a25b224c5",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/lod3_back.webp?0a25b224c5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/pipe-hangers/wire0_back.webp?0a25b224c5",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/wire1_back.webp?0a25b224c5",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/wire2_back.webp?0a25b224c5",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/wire3_back.webp?0a25b224c5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/pipe-hangers/latest_side.webp?0a25b224c5",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/lod1_side.webp?0a25b224c5",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/lod2_side.webp?0a25b224c5",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/lod3_side.webp?0a25b224c5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/pipe-hangers/wire0_side.webp?0a25b224c5",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/wire1_side.webp?0a25b224c5",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/wire2_side.webp?0a25b224c5",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/wire3_side.webp?0a25b224c5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, levels of detail, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/pipe-hangers/latest_under.webp?0a25b224c5",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/lod1_under.webp?0a25b224c5",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/lod2_under.webp?0a25b224c5",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/lod3_under.webp?0a25b224c5",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, wireframes, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/pipe-hangers/wire0_under.webp?0a25b224c5",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/wire1_under.webp?0a25b224c5",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/wire2_under.webp?0a25b224c5",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/pipe-hangers/wire3_under.webp?0a25b224c5",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Pipe hangers",
+"page": "https://commons.wikimedia.org/wiki/File:Layout_and_installation_of_conduits_for_power_and_control_wires_for_a_power_substation_in_Queens._(49363966572).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Layout_and_installation_of_conduits_for_power_and_control_wires_for_a_power_substation_in_Queens._%2849363966572%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Layout_and_installation_of_conduits_for_power_and_control_wires_for_a_power_substation_in_Queens._%2849363966572%29.jpg"
+}
+]
+},
+{
+"t": "Pipe hangers",
+"page": "https://commons.wikimedia.org/wiki/File:Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Munitions_Demilitarization_Building_(32632300925),_clamps.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Munitions_Demilitarization_Building_%2832632300925%29%2C_clamps.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Munitions_Demilitarization_Building_%2832632300925%29%2C_clamps.jpg"
+}
+]
+},
+{
+"t": "Pipe hangers",
+"page": "https://commons.wikimedia.org/wiki/File:Building_technologies_(9068735082),_pipe_clamp.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Building_technologies_%289068735082%29%2C_pipe_clamp.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Building_technologies_%289068735082%29%2C_pipe_clamp.jpg"
+}
+]
+},
+{
+"t": "Pipe hangers",
+"page": "https://commons.wikimedia.org/wiki/File:Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Static_Detonation_Chamber_1200_(52730006567),_pipe_clamp.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Static_Detonation_Chamber_1200_%2852730006567%29%2C_pipe_clamp.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Static_Detonation_Chamber_1200_%2852730006567%29%2C_pipe_clamp.jpg"
+}
+]
+},
+{
+"t": "Pipe hangers",
+"page": "https://commons.wikimedia.org/wiki/File:Fire_sprinkler_victaulic_couplings.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Fire_sprinkler_victaulic_couplings.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Fire_sprinkler_victaulic_couplings.jpg"
+}
+]
+},
+{
+"t": "Pipe hangers",
+"page": "https://commons.wikimedia.org/wiki/File:Bolt_Nice_Light.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bolt_Nice_Light.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bolt_Nice_Light.jpg"
+}
+]
+}
+]
+},
+{
 "what": "10-prison-services/power-box",
 "name": "Power box",
 "place": "Prison services",
