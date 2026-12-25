@@ -5855,24 +5855,24 @@ window.MODELS=[
 "what": "15-warden-garden/stone-gargoyle",
 "name": "Stone gargoyle",
 "place": "Warden garden",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
-11448,
+11538,
 4594,
-1956,
-698
+1958,
+700
 ],
-"note": "New, still being built.",
-"rev": "fea4296527",
-"updated": "2026-12-25T01:31Z",
-"thumb": "pics/15-warden-garden/stone-gargoyle/latest_front.webp?fea4296527",
+"note": "New. Winged stone panther with its paws on a block, sculpted after the old one's pose and outline: carved feathers, paws with claws, open mouth with teeth, closed stone eyes. The old head has a hard brow ridge over the eyes that makes it look angrier; the new one is smoother and calmer there. Tell me if you want the ridge back. Ribs show a little more than on the old one. A smaller copy in the game is not made yet.",
+"rev": "02bf08fd34",
+"updated": "2026-12-25T02:29Z",
+"thumb": "pics/15-warden-garden/stone-gargoyle/latest_front.webp?02bf08fd34",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/15-warden-garden/stone-gargoyle/sheet-look.webp?9ab3e9c02e",
+"u": "pics/15-warden-garden/stone-gargoyle/sheet-look.webp?7112f6036e",
 "t": ""
 }
 ]
@@ -5881,7 +5881,7 @@ window.MODELS=[
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/15-warden-garden/stone-gargoyle/sheet-all.webp?f2907b4231",
+"u": "pics/15-warden-garden/stone-gargoyle/sheet-all.webp?bd59738996",
 "t": ""
 }
 ]
@@ -5890,11 +5890,11 @@ window.MODELS=[
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/15-warden-garden/stone-gargoyle/original_front.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/original_front.webp?02bf08fd34",
 "t": "Original"
 },
 {
-"u": "pics/15-warden-garden/stone-gargoyle/latest_front.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/latest_front.webp?02bf08fd34",
 "t": "New"
 }
 ]
@@ -5903,11 +5903,11 @@ window.MODELS=[
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/15-warden-garden/stone-gargoyle/original_side.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/original_side.webp?02bf08fd34",
 "t": "Original"
 },
 {
-"u": "pics/15-warden-garden/stone-gargoyle/latest_side.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/latest_side.webp?02bf08fd34",
 "t": "New"
 }
 ]
@@ -5916,11 +5916,11 @@ window.MODELS=[
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/15-warden-garden/stone-gargoyle/original_back.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/original_back.webp?02bf08fd34",
 "t": "Original"
 },
 {
-"u": "pics/15-warden-garden/stone-gargoyle/latest_back.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/latest_back.webp?02bf08fd34",
 "t": "New"
 }
 ]
@@ -5929,7 +5929,16 @@ window.MODELS=[
 "t": "Close-up: face",
 "im": [
 {
-"u": "pics/15-warden-garden/stone-gargoyle/face.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/face.webp?02bf08fd34",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: head",
+"im": [
+{
+"u": "pics/15-warden-garden/stone-gargoyle/head.webp?02bf08fd34",
 "t": ""
 }
 ]
@@ -5938,7 +5947,7 @@ window.MODELS=[
 "t": "Close-up: wing",
 "im": [
 {
-"u": "pics/15-warden-garden/stone-gargoyle/wing.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/wing.webp?02bf08fd34",
 "t": ""
 }
 ]
@@ -5947,7 +5956,7 @@ window.MODELS=[
 "t": "Close-up: paws",
 "im": [
 {
-"u": "pics/15-warden-garden/stone-gargoyle/paws.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/paws.webp?02bf08fd34",
 "t": ""
 }
 ]
@@ -5956,16 +5965,7 @@ window.MODELS=[
 "t": "Close-up: foot",
 "im": [
 {
-"u": "pics/15-warden-garden/stone-gargoyle/foot.webp?fea4296527",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: spine",
-"im": [
-{
-"u": "pics/15-warden-garden/stone-gargoyle/spine.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/foot.webp?02bf08fd34",
 "t": ""
 }
 ]
@@ -5974,19 +5974,19 @@ window.MODELS=[
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/15-warden-garden/stone-gargoyle/latest_front.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/latest_front.webp?02bf08fd34",
 "t": "Level 0"
 },
 {
-"u": "pics/15-warden-garden/stone-gargoyle/lod1_front.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/lod1_front.webp?02bf08fd34",
 "t": "Level 1"
 },
 {
-"u": "pics/15-warden-garden/stone-gargoyle/lod2_front.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/lod2_front.webp?02bf08fd34",
 "t": "Level 2"
 },
 {
-"u": "pics/15-warden-garden/stone-gargoyle/lod3_front.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/lod3_front.webp?02bf08fd34",
 "t": "Level 3"
 }
 ]
@@ -5995,19 +5995,19 @@ window.MODELS=[
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/15-warden-garden/stone-gargoyle/wire0_front.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/wire0_front.webp?02bf08fd34",
 "t": "Level 0"
 },
 {
-"u": "pics/15-warden-garden/stone-gargoyle/wire1_front.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/wire1_front.webp?02bf08fd34",
 "t": "Level 1"
 },
 {
-"u": "pics/15-warden-garden/stone-gargoyle/wire2_front.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/wire2_front.webp?02bf08fd34",
 "t": "Level 2"
 },
 {
-"u": "pics/15-warden-garden/stone-gargoyle/wire3_front.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/wire3_front.webp?02bf08fd34",
 "t": "Level 3"
 }
 ]
@@ -6016,19 +6016,19 @@ window.MODELS=[
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/15-warden-garden/stone-gargoyle/latest_side.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/latest_side.webp?02bf08fd34",
 "t": "Level 0"
 },
 {
-"u": "pics/15-warden-garden/stone-gargoyle/lod1_side.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/lod1_side.webp?02bf08fd34",
 "t": "Level 1"
 },
 {
-"u": "pics/15-warden-garden/stone-gargoyle/lod2_side.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/lod2_side.webp?02bf08fd34",
 "t": "Level 2"
 },
 {
-"u": "pics/15-warden-garden/stone-gargoyle/lod3_side.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/lod3_side.webp?02bf08fd34",
 "t": "Level 3"
 }
 ]
@@ -6037,19 +6037,19 @@ window.MODELS=[
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/15-warden-garden/stone-gargoyle/wire0_side.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/wire0_side.webp?02bf08fd34",
 "t": "Level 0"
 },
 {
-"u": "pics/15-warden-garden/stone-gargoyle/wire1_side.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/wire1_side.webp?02bf08fd34",
 "t": "Level 1"
 },
 {
-"u": "pics/15-warden-garden/stone-gargoyle/wire2_side.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/wire2_side.webp?02bf08fd34",
 "t": "Level 2"
 },
 {
-"u": "pics/15-warden-garden/stone-gargoyle/wire3_side.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/wire3_side.webp?02bf08fd34",
 "t": "Level 3"
 }
 ]
@@ -6058,19 +6058,19 @@ window.MODELS=[
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/15-warden-garden/stone-gargoyle/latest_back.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/latest_back.webp?02bf08fd34",
 "t": "Level 0"
 },
 {
-"u": "pics/15-warden-garden/stone-gargoyle/lod1_back.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/lod1_back.webp?02bf08fd34",
 "t": "Level 1"
 },
 {
-"u": "pics/15-warden-garden/stone-gargoyle/lod2_back.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/lod2_back.webp?02bf08fd34",
 "t": "Level 2"
 },
 {
-"u": "pics/15-warden-garden/stone-gargoyle/lod3_back.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/lod3_back.webp?02bf08fd34",
 "t": "Level 3"
 }
 ]
@@ -6079,19 +6079,19 @@ window.MODELS=[
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/15-warden-garden/stone-gargoyle/wire0_back.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/wire0_back.webp?02bf08fd34",
 "t": "Level 0"
 },
 {
-"u": "pics/15-warden-garden/stone-gargoyle/wire1_back.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/wire1_back.webp?02bf08fd34",
 "t": "Level 1"
 },
 {
-"u": "pics/15-warden-garden/stone-gargoyle/wire2_back.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/wire2_back.webp?02bf08fd34",
 "t": "Level 2"
 },
 {
-"u": "pics/15-warden-garden/stone-gargoyle/wire3_back.webp?fea4296527",
+"u": "pics/15-warden-garden/stone-gargoyle/wire3_back.webp?02bf08fd34",
 "t": "Level 3"
 }
 ]
