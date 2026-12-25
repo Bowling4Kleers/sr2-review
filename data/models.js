@@ -2008,6 +2008,440 @@ window.MODELS=[
 ]
 },
 {
+"what": "10-prison-services/pipes",
+"name": "Pipes",
+"place": "Prison services",
+"status": "review",
+"pr": "",
+"triangles": [
+9940,
+4738,
+2014,
+622
+],
+"note": "New. The tall upright wall pipe (6.7 m) with the bend at the top. Same height, pipe width, sleeves, clamps, tilt of the bend and gray violet color as the old one. New: round pipe and bend, two bolted flange pairs in place of the plain double collars, clamps with screwed feet, an open rusty pipe end, light rust and stains below the joints. The other pipe lengths from this list entry are not made yet.",
+"rev": "e6a68ecd17",
+"updated": "2026-12-25T07:14Z",
+"thumb": "pics/10-prison-services/pipes/latest_front.webp?e6a68ecd17",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/10-prison-services/pipes/sheet-look.webp?1b7f22f0d7",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/10-prison-services/pipes/sheet-all.webp?edc82818c5",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/10-prison-services/pipes/original_front.webp?e6a68ecd17",
+"t": "Original"
+},
+{
+"u": "pics/10-prison-services/pipes/latest_front.webp?e6a68ecd17",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/10-prison-services/pipes/original_back.webp?e6a68ecd17",
+"t": "Original"
+},
+{
+"u": "pics/10-prison-services/pipes/latest_back.webp?e6a68ecd17",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/10-prison-services/pipes/original_side.webp?e6a68ecd17",
+"t": "Original"
+},
+{
+"u": "pics/10-prison-services/pipes/latest_side.webp?e6a68ecd17",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/10-prison-services/pipes/original_top.webp?e6a68ecd17",
+"t": "Original"
+},
+{
+"u": "pics/10-prison-services/pipes/latest_top.webp?e6a68ecd17",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: bend",
+"im": [
+{
+"u": "pics/10-prison-services/pipes/bend.webp?e6a68ecd17",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: flanges",
+"im": [
+{
+"u": "pics/10-prison-services/pipes/flanges.webp?e6a68ecd17",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: bolts",
+"im": [
+{
+"u": "pics/10-prison-services/pipes/bolts.webp?e6a68ecd17",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: clamp",
+"im": [
+{
+"u": "pics/10-prison-services/pipes/clamp.webp?e6a68ecd17",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "pics/10-prison-services/pipes/foot.webp?e6a68ecd17",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/pipes/latest_front.webp?e6a68ecd17",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/pipes/lod1_front.webp?e6a68ecd17",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/pipes/lod2_front.webp?e6a68ecd17",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/pipes/lod3_front.webp?e6a68ecd17",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/pipes/wire0_front.webp?e6a68ecd17",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/pipes/wire1_front.webp?e6a68ecd17",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/pipes/wire2_front.webp?e6a68ecd17",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/pipes/wire3_front.webp?e6a68ecd17",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/pipes/latest_back.webp?e6a68ecd17",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/pipes/lod1_back.webp?e6a68ecd17",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/pipes/lod2_back.webp?e6a68ecd17",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/pipes/lod3_back.webp?e6a68ecd17",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/pipes/wire0_back.webp?e6a68ecd17",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/pipes/wire1_back.webp?e6a68ecd17",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/pipes/wire2_back.webp?e6a68ecd17",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/pipes/wire3_back.webp?e6a68ecd17",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/pipes/latest_side.webp?e6a68ecd17",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/pipes/lod1_side.webp?e6a68ecd17",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/pipes/lod2_side.webp?e6a68ecd17",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/pipes/lod3_side.webp?e6a68ecd17",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/pipes/wire0_side.webp?e6a68ecd17",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/pipes/wire1_side.webp?e6a68ecd17",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/pipes/wire2_side.webp?e6a68ecd17",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/pipes/wire3_side.webp?e6a68ecd17",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/pipes/latest_top.webp?e6a68ecd17",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/pipes/lod1_top.webp?e6a68ecd17",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/pipes/lod2_top.webp?e6a68ecd17",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/pipes/lod3_top.webp?e6a68ecd17",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/pipes/wire0_top.webp?e6a68ecd17",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/pipes/wire1_top.webp?e6a68ecd17",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/pipes/wire2_top.webp?e6a68ecd17",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/pipes/wire3_top.webp?e6a68ecd17",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Pipes",
+"page": "https://commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord,_Hochofen_5_--_2016_--_1149.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Duisburg%2C_Landschaftspark_Duisburg-Nord%2C_Hochofen_5_--_2016_--_1149.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Duisburg%2C_Landschaftspark_Duisburg-Nord%2C_Hochofen_5_--_2016_--_1149.jpg"
+}
+]
+},
+{
+"t": "Pipes",
+"page": "https://commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord_--_2020_--_7824-6.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Duisburg%2C_Landschaftspark_Duisburg-Nord_--_2020_--_7824-6.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Duisburg%2C_Landschaftspark_Duisburg-Nord_--_2020_--_7824-6.jpg"
+}
+]
+},
+{
+"t": "Pipes",
+"page": "https://commons.wikimedia.org/wiki/File:Minas_de_Riotinto,_Pozo_Rotilio_5.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Minas_de_Riotinto%2C_Pozo_Rotilio_5.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Minas_de_Riotinto%2C_Pozo_Rotilio_5.jpg"
+}
+]
+},
+{
+"t": "Pipes",
+"page": "https://commons.wikimedia.org/wiki/File:Assortment_of_rusty_pipes_4.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Assortment_of_rusty_pipes_4.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Assortment_of_rusty_pipes_4.jpg"
+}
+]
+},
+{
+"t": "Pipes",
+"page": "https://commons.wikimedia.org/wiki/File:GER_%E2%80%94_BY_%E2%80%93_Landkreis_Oberallg%C3%A4u_%E2%80%93_Immenstadt_%E2%80%93_N%C3%A4he_Mittagstra%C3%9Fe_(uraltes_Fallrohr_f%C3%BCr_Quellwasser)_2020.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/GER_%E2%80%94_BY_%E2%80%93_Landkreis_Oberallg%C3%A4u_%E2%80%93_Immenstadt_%E2%80%93_N%C3%A4he_Mittagstra%C3%9Fe_%28uraltes_Fallrohr_f%C3%BCr_Quellwasser%29_2020.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/GER_%E2%80%94_BY_%E2%80%93_Landkreis_Oberallg%C3%A4u_%E2%80%93_Immenstadt_%E2%80%93_N%C3%A4he_Mittagstra%C3%9Fe_%28uraltes_Fallrohr_f%C3%BCr_Quellwasser%29_2020.JPG"
+}
+]
+},
+{
+"t": "Pipes",
+"page": "https://commons.wikimedia.org/wiki/File:Haltern_am_See,_Silbersee_III,_Rohre_--_2025_--_8549.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Haltern_am_See%2C_Silbersee_III%2C_Rohre_--_2025_--_8549.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Haltern_am_See%2C_Silbersee_III%2C_Rohre_--_2025_--_8549.jpg"
+}
+]
+},
+{
+"t": "Pipe hangers",
+"page": "https://commons.wikimedia.org/wiki/File:Fire_sprinkler_victaulic_couplings.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Fire_sprinkler_victaulic_couplings.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Fire_sprinkler_victaulic_couplings.jpg"
+}
+]
+},
+{
+"t": "Pipes",
+"page": "https://commons.wikimedia.org/wiki/File:Minas_de_Riotinto,_La_Naya_11.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Minas_de_Riotinto%2C_La_Naya_11.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Minas_de_Riotinto%2C_La_Naya_11.jpg"
+}
+]
+},
+{
+"t": "Pipes",
+"page": "https://commons.wikimedia.org/wiki/File:Demir.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Demir.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Demir.JPG"
+}
+]
+},
+{
+"t": "Pipes",
+"page": "https://commons.wikimedia.org/wiki/File:Downpipe_on_old_Peugeot_garage,_Oban,_July_2020.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Downpipe_on_old_Peugeot_garage%2C_Oban%2C_July_2020.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Downpipe_on_old_Peugeot_garage%2C_Oban%2C_July_2020.jpg"
+}
+]
+},
+{
+"t": "Pipes",
+"page": "https://commons.wikimedia.org/wiki/File:Haltern_am_See,_Silbersee_III,_Rohre_--_2025_--_8555.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Haltern_am_See%2C_Silbersee_III%2C_Rohre_--_2025_--_8555.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Haltern_am_See%2C_Silbersee_III%2C_Rohre_--_2025_--_8555.jpg"
+}
+]
+},
+{
+"t": "Pipe hangers",
+"page": "https://commons.wikimedia.org/wiki/File:Layout_and_installation_of_conduits_for_power_and_control_wires_for_a_power_substation_in_Queens._(49363966572).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Layout_and_installation_of_conduits_for_power_and_control_wires_for_a_power_substation_in_Queens._%2849363966572%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Layout_and_installation_of_conduits_for_power_and_control_wires_for_a_power_substation_in_Queens._%2849363966572%29.jpg"
+}
+]
+},
+{
+"t": "Pipe hangers",
+"page": "https://commons.wikimedia.org/wiki/File:Control_and_Support_Building_(5878256714).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Control_and_Support_Building_%285878256714%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Control_and_Support_Building_%285878256714%29.jpg"
+}
+]
+}
+]
+},
+{
 "what": "10-prison-services/power-box",
 "name": "Power box",
 "place": "Prison services",
@@ -7932,6 +8366,360 @@ window.MODELS=[
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Stapel_-_Akten.jpg"
 }
 ]
+}
+]
+},
+{
+"what": "12-staff-and-kitchen/hanging-and-folded-clothes",
+"name": "Hanging and folded clothes",
+"place": "Staff and kitchen",
+"status": "review",
+"pr": "",
+"triangles": [
+6132,
+2162,
+1096,
+404
+],
+"note": "New. Folded white dress shirt, same outline, height and collar place as the old one. New: soft folded layers, a real folded collar, front strip with buttons, breast pocket, seams and fine creases. The collar has the color of the shirt; the old one was darker. The T-shirt and jeans from the same list entry are not made yet.",
+"rev": "dc4320c739",
+"updated": "2026-12-25T07:14Z",
+"thumb": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/latest_front.webp?dc4320c739",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/sheet-look.webp?1e65de2017",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/sheet-all.webp?c080095b2c",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/original_front.webp?dc4320c739",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/latest_front.webp?dc4320c739",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/original_side.webp?dc4320c739",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/latest_side.webp?dc4320c739",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/original_top.webp?dc4320c739",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/latest_top.webp?dc4320c739",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: neck",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/neck.webp?dc4320c739",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: strip",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/strip.webp?dc4320c739",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: edge",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/edge.webp?dc4320c739",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: point",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/point.webp?dc4320c739",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: inside",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/inside.webp?dc4320c739",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/latest_front.webp?dc4320c739",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/lod1_front.webp?dc4320c739",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/lod2_front.webp?dc4320c739",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/lod3_front.webp?dc4320c739",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/wire0_front.webp?dc4320c739",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/wire1_front.webp?dc4320c739",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/wire2_front.webp?dc4320c739",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/wire3_front.webp?dc4320c739",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/latest_side.webp?dc4320c739",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/lod1_side.webp?dc4320c739",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/lod2_side.webp?dc4320c739",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/lod3_side.webp?dc4320c739",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/wire0_side.webp?dc4320c739",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/wire1_side.webp?dc4320c739",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/wire2_side.webp?dc4320c739",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/wire3_side.webp?dc4320c739",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/latest_top.webp?dc4320c739",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/lod1_top.webp?dc4320c739",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/lod2_top.webp?dc4320c739",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/lod3_top.webp?dc4320c739",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/wire0_top.webp?dc4320c739",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/wire1_top.webp?dc4320c739",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/wire2_top.webp?dc4320c739",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/hanging-and-folded-clothes/wire3_top.webp?dc4320c739",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Hanging and folded clothes",
+"page": "https://oconnellsclothing.com/oconnells-button-down-dress-shirt-pinpoint-oxford-cloth-white-112b-10.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging and folded clothes",
+"page": "https://refinementofficial.com/products/hitoyoshi-pinpoint-oxford-button-down-shirt-white",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging and folded clothes",
+"page": "https://www.freepik.com/premium-photo/pair-blue-jeans-with-frayed-pocket_39850596.htm",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging and folded clothes",
+"page": "https://www.gitman.com/products/point-collar-pinpoint-white",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging and folded clothes",
+"page": "https://www.depop.com/products/mytwin_ghost-white-vintage-90s-graphic-tee/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging and folded clothes",
+"page": "https://www.youtube.com/watch?v=D-FDWQI3Mos",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging and folded clothes",
+"page": "https://www.etsy.com/listing/4484823913/vintage-1990s-single-stitch-first-white",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging and folded clothes",
+"page": "https://www.ebay.com/itm/126035478817",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging and folded clothes",
+"page": "https://www.alamy.com/stack-of-folded-aged-blue-denim-jeans-isolated-on-white-background-image605665112.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging and folded clothes",
+"page": "https://www.ebay.com/itm/275841706148",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging and folded clothes",
+"page": "https://www.freepik.com/premium-photo/folded-half-men-s-blue-jeans-blue-table-view-from-top-flat-lay_8923088.htm",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging and folded clothes",
+"page": "https://www.depop.com/products/millennialuk-xl-white-vintage-90s-t-shirt-514d/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging and folded clothes",
+"page": "https://www.istockphoto.com/photos/wrinkled-t-shirt",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging and folded clothes",
+"page": "https://www.nimble-made.com/blogs/news/how-to-fold-dress-shirts-for-travel",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging and folded clothes",
+"page": "https://www.tomsguide.com/how-to/how-to-fold-a-shirt-neatly",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging and folded clothes",
+"page": "https://www.etsy.com/listing/4478480157/vintage-90s-screen-stars-best-t-shirt",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging and folded clothes",
+"page": "https://www.istockphoto.com/photo/wrinkled-grey-t-shirt-on-a-white-background-gm1221142347-357824584",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging and folded clothes",
+"page": "https://www.moneydigest.com/2006086/thrift-store-items-could-be-worth-ton-of-money/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging and folded clothes",
+"page": "https://www.dreamstime.com/photos-images/ripped-denim-back-pocket.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging and folded clothes",
+"page": "https://www.alamy.com/stock-photo/frayed-denim-detail.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging and folded clothes",
+"page": "https://www.dreamstime.com/piece-blue-jeans-fabric-ripped-back-pocket-ofback-isolated-white-background-rough-uneven-edges-denim-torn-image153221264",
+"msg": "This photo is only on its own website and cannot be shown here."
 }
 ]
 },
@@ -21848,6 +22636,460 @@ window.MODELS=[
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/Duct_corner_piece.jpg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Duct_corner_piece.jpg"
+}
+]
+}
+]
+},
+{
+"what": "17-cranes-towers-and-roofs/scaffolding",
+"name": "Scaffolding",
+"place": "Cranes towers and roofs",
+"status": "fixing",
+"pr": "",
+"triangles": [
+6816,
+2824,
+1280,
+496
+],
+"note": "New, being repainted: the steel of rails and posts looked too much like stone close up.",
+"rev": "e46819f92a",
+"updated": "2026-12-25T07:14Z",
+"thumb": "pics/17-cranes-towers-and-roofs/scaffolding/latest_front.webp?e46819f92a",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/sheet-look.webp?015f3e763d",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/sheet-all.webp?a6e94a2d4a",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/original_front.webp?e46819f92a",
+"t": "Original"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_front.webp?e46819f92a",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/original_back.webp?e46819f92a",
+"t": "Original"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_back.webp?e46819f92a",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/original_side.webp?e46819f92a",
+"t": "Original"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_side.webp?e46819f92a",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/original_top.webp?e46819f92a",
+"t": "Original"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_top.webp?e46819f92a",
+"t": "New"
+}
+]
+},
+{
+"t": "Under, original and new",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/original_under.webp?e46819f92a",
+"t": "Original"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_under.webp?e46819f92a",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: tread",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/tread.webp?e46819f92a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: pattern",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/pattern.webp?e46819f92a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/foot.webp?e46819f92a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: splice",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/splice.webp?e46819f92a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: railing",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/railing.webp?e46819f92a",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_front.webp?e46819f92a",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod1_front.webp?e46819f92a",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod2_front.webp?e46819f92a",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod3_front.webp?e46819f92a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire0_front.webp?e46819f92a",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire1_front.webp?e46819f92a",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire2_front.webp?e46819f92a",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire3_front.webp?e46819f92a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_back.webp?e46819f92a",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod1_back.webp?e46819f92a",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod2_back.webp?e46819f92a",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod3_back.webp?e46819f92a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire0_back.webp?e46819f92a",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire1_back.webp?e46819f92a",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire2_back.webp?e46819f92a",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire3_back.webp?e46819f92a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_side.webp?e46819f92a",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod1_side.webp?e46819f92a",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod2_side.webp?e46819f92a",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod3_side.webp?e46819f92a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire0_side.webp?e46819f92a",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire1_side.webp?e46819f92a",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire2_side.webp?e46819f92a",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire3_side.webp?e46819f92a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_top.webp?e46819f92a",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod1_top.webp?e46819f92a",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod2_top.webp?e46819f92a",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod3_top.webp?e46819f92a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire0_top.webp?e46819f92a",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire1_top.webp?e46819f92a",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire2_top.webp?e46819f92a",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire3_top.webp?e46819f92a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, levels of detail, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_under.webp?e46819f92a",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod1_under.webp?e46819f92a",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod2_under.webp?e46819f92a",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod3_under.webp?e46819f92a",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, wireframes, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire0_under.webp?e46819f92a",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire1_under.webp?e46819f92a",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire2_under.webp?e46819f92a",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire3_under.webp?e46819f92a",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Steel stairs",
+"page": "https://commons.wikimedia.org/wiki/File:Buchmagazin_der_Bayerischen_Staatsbibliothek_(08).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Buchmagazin_der_Bayerischen_Staatsbibliothek_%2808%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Buchmagazin_der_Bayerischen_Staatsbibliothek_%2808%29.jpg"
+}
+]
+},
+{
+"t": "Scaffolding",
+"page": "https://commons.wikimedia.org/wiki/File:Duisburg,_Landschaftspark_Duisburg-Nord_--_2025_--_7369.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Duisburg%2C_Landschaftspark_Duisburg-Nord_--_2025_--_7369.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Duisburg%2C_Landschaftspark_Duisburg-Nord_--_2025_--_7369.jpg"
+}
+]
+},
+{
+"t": "Steel stairs",
+"page": "https://commons.wikimedia.org/wiki/File:Budapest,_Kelenf%C3%B6ldi_Er%C5%91m%C5%B1,_71.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Budapest%2C_Kelenf%C3%B6ldi_Er%C5%91m%C5%B1%2C_71.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Budapest%2C_Kelenf%C3%B6ldi_Er%C5%91m%C5%B1%2C_71.jpg"
+}
+]
+},
+{
+"t": "Scaffolding",
+"page": "https://commons.wikimedia.org/wiki/File:Rusty_stairs_(32562495077).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Rusty_stairs_%2832562495077%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Rusty_stairs_%2832562495077%29.jpg"
+}
+]
+},
+{
+"t": "Fire escape",
+"page": "https://commons.wikimedia.org/wiki/File:Feuerleiter_in_Manhattan_004.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Feuerleiter_in_Manhattan_004.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Feuerleiter_in_Manhattan_004.JPG"
+}
+]
+},
+{
+"t": "Steel stairs",
+"page": "https://commons.wikimedia.org/wiki/File:Budapest,_Kelenf%C3%B6ldi_Er%C5%91m%C5%B1,_72.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Budapest%2C_Kelenf%C3%B6ldi_Er%C5%91m%C5%B1%2C_72.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Budapest%2C_Kelenf%C3%B6ldi_Er%C5%91m%C5%B1%2C_72.jpg"
+}
+]
+},
+{
+"t": "Floor grating",
+"page": "https://commons.wikimedia.org/wiki/File:Metal_steel_surface.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Metal_steel_surface.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Metal_steel_surface.jpg"
+}
+]
+},
+{
+"t": "Steel stairs",
+"page": "https://commons.wikimedia.org/wiki/File:2016-05-01_15-00-52_JST_0232.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2016-05-01_15-00-52_JST_0232.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2016-05-01_15-00-52_JST_0232.jpg"
+}
+]
+},
+{
+"t": "Yard park fence",
+"page": "https://www.simplifiedbuilding.com/projects/attaching-railing-to-a-concrete-base-or-wall",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Loading grate",
+"page": "https://commons.wikimedia.org/wiki/File:Stahlbau_mit_Gitterrosten.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Stahlbau_mit_Gitterrosten.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Stahlbau_mit_Gitterrosten.JPG"
 }
 ]
 }
