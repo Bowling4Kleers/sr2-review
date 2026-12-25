@@ -1333,6 +1333,326 @@ window.MODELS=[
 ]
 },
 {
+"what": "10-prison-services/floor-grating",
+"name": "Floor grating",
+"place": "Prison services",
+"status": "review",
+"pr": "",
+"triangles": [
+6672,
+1220,
+524,
+262
+],
+"note": "New. The list calls it a floor grating, but in the game it is an upright oval wall grille at the end of a big pipe. Same size, bar places and chipped white ring as the old one. New: a smooth oval ring, round bars that end cleanly at the ring, weld beads and dark flaking rust. The bars are a little darker than the old ones on purpose: tell me if you want them lighter.",
+"rev": "c6c76d9871",
+"updated": "2026-12-25T06:24Z",
+"thumb": "pics/10-prison-services/floor-grating/latest_front.webp?c6c76d9871",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/10-prison-services/floor-grating/sheet-look.webp?da8867e24a",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/10-prison-services/floor-grating/sheet-all.webp?0bedf46e0e",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/10-prison-services/floor-grating/original_front.webp?c6c76d9871",
+"t": "Original"
+},
+{
+"u": "pics/10-prison-services/floor-grating/latest_front.webp?c6c76d9871",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/10-prison-services/floor-grating/original_side.webp?c6c76d9871",
+"t": "Original"
+},
+{
+"u": "pics/10-prison-services/floor-grating/latest_side.webp?c6c76d9871",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/10-prison-services/floor-grating/original_back.webp?c6c76d9871",
+"t": "Original"
+},
+{
+"u": "pics/10-prison-services/floor-grating/latest_back.webp?c6c76d9871",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: cross",
+"im": [
+{
+"u": "pics/10-prison-services/floor-grating/cross.webp?c6c76d9871",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rim",
+"im": [
+{
+"u": "pics/10-prison-services/floor-grating/rim.webp?c6c76d9871",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "pics/10-prison-services/floor-grating/foot.webp?c6c76d9871",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: outer",
+"im": [
+{
+"u": "pics/10-prison-services/floor-grating/outer.webp?c6c76d9871",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/floor-grating/latest_front.webp?c6c76d9871",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/floor-grating/lod1_front.webp?c6c76d9871",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/floor-grating/lod2_front.webp?c6c76d9871",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/floor-grating/lod3_front.webp?c6c76d9871",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/floor-grating/wire0_front.webp?c6c76d9871",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/floor-grating/wire1_front.webp?c6c76d9871",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/floor-grating/wire2_front.webp?c6c76d9871",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/floor-grating/wire3_front.webp?c6c76d9871",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/floor-grating/latest_side.webp?c6c76d9871",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/floor-grating/lod1_side.webp?c6c76d9871",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/floor-grating/lod2_side.webp?c6c76d9871",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/floor-grating/lod3_side.webp?c6c76d9871",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/floor-grating/wire0_side.webp?c6c76d9871",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/floor-grating/wire1_side.webp?c6c76d9871",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/floor-grating/wire2_side.webp?c6c76d9871",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/floor-grating/wire3_side.webp?c6c76d9871",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/floor-grating/latest_back.webp?c6c76d9871",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/floor-grating/lod1_back.webp?c6c76d9871",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/floor-grating/lod2_back.webp?c6c76d9871",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/floor-grating/lod3_back.webp?c6c76d9871",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/10-prison-services/floor-grating/wire0_back.webp?c6c76d9871",
+"t": "Level 0"
+},
+{
+"u": "pics/10-prison-services/floor-grating/wire1_back.webp?c6c76d9871",
+"t": "Level 1"
+},
+{
+"u": "pics/10-prison-services/floor-grating/wire2_back.webp?c6c76d9871",
+"t": "Level 2"
+},
+{
+"u": "pics/10-prison-services/floor-grating/wire3_back.webp?c6c76d9871",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Floor grating",
+"page": "https://commons.wikimedia.org/wiki/File:2014_Nysa,_Ko%C5%9Bci%C3%B3%C5%82_cmentarny_%C5%9Awi%C4%99tego_Krzy%C5%BCa_11.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2014_Nysa%2C_Ko%C5%9Bci%C3%B3%C5%82_cmentarny_%C5%9Awi%C4%99tego_Krzy%C5%BCa_11.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2014_Nysa%2C_Ko%C5%9Bci%C3%B3%C5%82_cmentarny_%C5%9Awi%C4%99tego_Krzy%C5%BCa_11.JPG"
+}
+]
+},
+{
+"t": "Floor grating",
+"page": "https://commons.wikimedia.org/wiki/File:Peveril_Castle_2015_24.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Peveril_Castle_2015_24.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Peveril_Castle_2015_24.jpg"
+}
+]
+},
+{
+"t": "Floor grating",
+"page": "https://commons.wikimedia.org/wiki/File:Crkva_Svete_Trojice,_Zemun_12.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Crkva_Svete_Trojice%2C_Zemun_12.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Crkva_Svete_Trojice%2C_Zemun_12.jpg"
+}
+]
+},
+{
+"t": "Floor grating",
+"page": "https://commons.wikimedia.org/wiki/File:Ferrara_city_walls_2014_19.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferrara_city_walls_2014_19.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferrara_city_walls_2014_19.jpg"
+}
+]
+},
+{
+"t": "Floor grating",
+"page": "https://commons.wikimedia.org/wiki/File:Castello_Estense,_Ferrara_2014_085.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Castello_Estense%2C_Ferrara_2014_085.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Castello_Estense%2C_Ferrara_2014_085.jpg"
+}
+]
+},
+{
+"t": "Floor grating",
+"page": "https://commons.wikimedia.org/wiki/File:Urquhart_Castle_2009-8.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Urquhart_Castle_2009-8.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Urquhart_Castle_2009-8.jpg"
+}
+]
+},
+{
+"t": "Floor grating",
+"page": "https://commons.wikimedia.org/wiki/File:Window,_dog,_window_bars_Fortepan_85489.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Window%2C_dog%2C_window_bars_Fortepan_85489.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Window%2C_dog%2C_window_bars_Fortepan_85489.jpg"
+}
+]
+},
+{
+"t": "Steel stairs",
+"page": "https://commons.wikimedia.org/wiki/File:2016-05-01_15-00-52_JST_0232.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2016-05-01_15-00-52_JST_0232.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2016-05-01_15-00-52_JST_0232.jpg"
+}
+]
+}
+]
+},
+{
 "what": "10-prison-services/pipe-hangers",
 "name": "Pipe hangers",
 "place": "Prison services",
@@ -9537,6 +9857,576 @@ window.MODELS=[
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ensoniq_Mirage_%28with_cable%29.jpg"
 }
 ]
+}
+]
+},
+{
+"what": "13-operating-room-and-evidence/loose-trash",
+"name": "Loose trash",
+"place": "Operating room and evidence",
+"status": "review",
+"pr": "",
+"triangles": [
+1408,
+510,
+254,
+94
+],
+"note": "New. The beer bottle from the loose trash; the other pieces (can, newspaper, magazine, cigarette box) are not made yet. Same size, outline and colors as the old one: dark brown glass, green neck, yellow, orange and dark red label. New: a round body, a real lip with an open mouth, small ribs under the base and a label you can read. The old label is too blurry to read, so it now shows Dead Deer, one of the game's own beers according to the group's plan. The glass is solid, not see-through, as in the game.",
+"rev": "6cdd9c5fef",
+"updated": "2026-12-25T06:24Z",
+"thumb": "pics/13-operating-room-and-evidence/loose-trash/latest_front.webp?6cdd9c5fef",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/sheet-look.webp?3c2f171634",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/sheet-all.webp?65ca0d0971",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/original_front.webp?6cdd9c5fef",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/latest_front.webp?6cdd9c5fef",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/original_back.webp?6cdd9c5fef",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/latest_back.webp?6cdd9c5fef",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/original_side.webp?6cdd9c5fef",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/latest_side.webp?6cdd9c5fef",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/original_top.webp?6cdd9c5fef",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/latest_top.webp?6cdd9c5fef",
+"t": "New"
+}
+]
+},
+{
+"t": "Under, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/original_under.webp?6cdd9c5fef",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/latest_under.webp?6cdd9c5fef",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: label",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/label.webp?6cdd9c5fef",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: panel",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/panel.webp?6cdd9c5fef",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: lip",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/lip.webp?6cdd9c5fef",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: shoulder",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/shoulder.webp?6cdd9c5fef",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/latest_front.webp?6cdd9c5fef",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/lod1_front.webp?6cdd9c5fef",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/lod2_front.webp?6cdd9c5fef",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/lod3_front.webp?6cdd9c5fef",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/wire0_front.webp?6cdd9c5fef",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/wire1_front.webp?6cdd9c5fef",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/wire2_front.webp?6cdd9c5fef",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/wire3_front.webp?6cdd9c5fef",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/latest_back.webp?6cdd9c5fef",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/lod1_back.webp?6cdd9c5fef",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/lod2_back.webp?6cdd9c5fef",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/lod3_back.webp?6cdd9c5fef",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/wire0_back.webp?6cdd9c5fef",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/wire1_back.webp?6cdd9c5fef",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/wire2_back.webp?6cdd9c5fef",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/wire3_back.webp?6cdd9c5fef",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/latest_side.webp?6cdd9c5fef",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/lod1_side.webp?6cdd9c5fef",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/lod2_side.webp?6cdd9c5fef",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/lod3_side.webp?6cdd9c5fef",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/wire0_side.webp?6cdd9c5fef",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/wire1_side.webp?6cdd9c5fef",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/wire2_side.webp?6cdd9c5fef",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/wire3_side.webp?6cdd9c5fef",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/latest_top.webp?6cdd9c5fef",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/lod1_top.webp?6cdd9c5fef",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/lod2_top.webp?6cdd9c5fef",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/lod3_top.webp?6cdd9c5fef",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/wire0_top.webp?6cdd9c5fef",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/wire1_top.webp?6cdd9c5fef",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/wire2_top.webp?6cdd9c5fef",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/wire3_top.webp?6cdd9c5fef",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/latest_under.webp?6cdd9c5fef",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/lod1_under.webp?6cdd9c5fef",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/lod2_under.webp?6cdd9c5fef",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/lod3_under.webp?6cdd9c5fef",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/wire0_under.webp?6cdd9c5fef",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/wire1_under.webp?6cdd9c5fef",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/wire2_under.webp?6cdd9c5fef",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/loose-trash/wire3_under.webp?6cdd9c5fef",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Trash",
+"page": "https://auctions.taverntrove.com/online-auctions/taverntrove/1950-old-fashioned-lager-beer-12oz-longneck-bottle-beaver-dam-wisconsin-4764901",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Trash",
+"page": "https://www.alamy.com/stock-photo/crushed-soda-can.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Trash2",
+"page": "https://www.rapidracking.com/en/rra/round-plastic-wastepaper-bin",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Trash2",
+"page": "https://www.alamy.com/stock-photo-crumpled-empty-cigarette-packet-12015192.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bin",
+"page": "https://www.etsy.com/listing/4303555071/ebay-magazine-september-2000-what-next",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bin",
+"page": "https://www.kanbkam.com/sa/en/garbage-bag-trash-bin-bags-wastebasket-4550cm-bin-liners-plastic-trash-bags-1roll50pcs-for-bathroom-bedroom-office-trash-can-liner-blackflat-mouth-trash-bag-B09Q5ZJK6L",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Trash",
+"page": "https://www.istockphoto.com/photos/crushed-coke-cans",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Trash2",
+"page": "https://stock.adobe.com/images/dirty-cigarette-pack-trash-discarded-on-rocky-sea-coast-ecosystem-environmental-pollution/438469260",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Cigarette pack",
+"page": "https://commons.wikimedia.org/wiki/File:Marlboro_Gold_back.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Marlboro_Gold_back.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Marlboro_Gold_back.JPG"
+}
+]
+},
+{
+"t": "Trash",
+"page": "https://www.alamy.com/cola-can-pull-tab-open-sode-can-pull-tab-stay-on-tab-opening-mechanism-on-an-aluminum-beverage-can-can-of-soda-lemonade-macro-image652080754.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Trash2",
+"page": "https://www.shutterstock.com/search/newspaper-on-doorstep?image_type=photo",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Trash",
+"page": "https://whatsthejam.com/uk-news/beer-bottle-dating-back-160-years-found-by-litter-pickers-at-beauty-spot/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bin",
+"page": "https://www.istockphoto.com/photo/crumpled-paper-bag-gm176901087-14253728",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Trash",
+"page": "https://www.alamy.com/stock-photo/stay-tab-opening-mechanism.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Trash",
+"page": "https://www.dreamstime.com/photos-images/vintage-soda-can-tab.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Trash",
+"page": "https://www.alamy.com/stock-photo-discarded-beer-bottle-litter-in-ditch-23643681.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Trash2",
+"page": "https://www.dreamstime.com/old-weathered-newspaper-fallen-ground-image221839260",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Trash2",
+"page": "https://www.pexels.com/photo/a-newspaper-laying-on-the-ground-next-to-a-trash-can-20259462/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bin",
+"page": "https://www.amazon.com/TYPLASTICS-Trash-Can-Liner-Multipurpose/dp/B0D5HHF7QD",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Trash",
+"page": "https://www.ebay.com/itm/406727018038",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Trash",
+"page": "https://bottleinfo.historicbottles.com/beer.htm",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Trash",
+"page": "https://www.istockphoto.com/photos/beer-bottle-bottom",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bin",
+"page": "https://www.lavexproducts.com/product/475TC11UNGY/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bin",
+"page": "https://www.walmart.com/brand/idesign/10001250",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bin",
+"page": "https://patentimages.storage.googleapis.com/pdfs/US3825150.pdf",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Trash bin",
+"page": "https://www.pinterest.com/pin/compostable-trash-bags-1315-gallon-biodegradable-trash-bags-recycled-garbage-bags-unscented-wastebasket-liners-for-kitchen-office75-counts-blue-in-2024--852447035746768693/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Trash bin",
+"page": "https://www.southwestpolybag.com/trash-can-liners.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bin",
+"page": "https://depositphotos.com/2705707/stock-photo-crumpled-brown-paper-bag.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bin",
+"page": "https://www.dreamstime.com/stock-photos-crumpled-brown-paper-bag-image10322993",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Trash",
+"page": "https://www.istockphoto.com/photos/crushed-coke-can",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Trash2",
+"page": "https://www.alamy.com/an-empty-pack-of-cigarettes-litter-the-side-of-a-road-quebeccanada-image462434794.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Cigarette pack",
+"page": "https://commons.wikimedia.org/wiki/File:Marlboro_red_pack_top_NZ.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Marlboro_red_pack_top_NZ.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Marlboro_red_pack_top_NZ.jpg"
+}
+]
+},
+{
+"t": "Cigarette pack",
+"page": "https://commons.wikimedia.org/wiki/File:Marlboro_Reds.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Marlboro_Reds.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Marlboro_Reds.JPG"
+}
+]
+},
+{
+"t": "Cigarette pack",
+"page": "https://commons.wikimedia.org/wiki/File:Cigarette_packet_foil.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Cigarette_packet_foil.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Cigarette_packet_foil.JPG"
+}
+]
+},
+{
+"t": "Bin",
+"page": "https://www.ebay.com/itm/175720092919",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bin",
+"page": "https://www.ebay.com/itm/158027065208",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bin",
+"page": "https://eurekaprinting.com.au/products/magazines/saddle-stitched-magazines/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bin",
+"page": "https://www.colorcopiesusa.com/square-spine-saddle-stitch-booklet-printing/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Trash2",
+"page": "https://www.alamy.com/stock-photo-newspaper-junk-rubbish-litter-glossy-magazine-freebie-throw-away-the-11281503.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Trash2",
+"page": "https://www.alamy.com/a-used-tabloid-newspaper-folded-in-half-and-left-littering-a-wooden-bench-on-the-high-street-london-uk-image402037071.html",
+"msg": "This photo is only on its own website and cannot be shown here."
 }
 ]
 },
