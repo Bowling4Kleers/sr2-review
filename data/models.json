@@ -5542,6 +5542,325 @@
 ]
 },
 {
+"what": "15-warden-garden/estate-iron-gate",
+"name": "Estate iron gate",
+"place": "Warden garden",
+"status": "review",
+"pr": "",
+"triangles": [
+5524,
+1602,
+732,
+396
+],
+"note": "New. Tall garden gate leaf, 4.7 m high, with the same bars, bent bar, long foot, three diamonds and lock cover as the old one. New: worn edges, welds, riveted diamonds, a real lock case with keyholes and a drop ring (the ring is an addition). The sunburst fan and the hinge bar are separate models in the game. The other leaf (Gate04) is nearly a mirror image and is not made yet.",
+"rev": "d59e29f0eb",
+"updated": "2026-12-25T02:55Z",
+"thumb": "pics/15-warden-garden/estate-iron-gate/latest_front.webp?d59e29f0eb",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/15-warden-garden/estate-iron-gate/sheet-look.webp?73ee9a8314",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/15-warden-garden/estate-iron-gate/sheet-all.webp?0b016ccf7c",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/15-warden-garden/estate-iron-gate/original_front.webp?d59e29f0eb",
+"t": "Original"
+},
+{
+"u": "pics/15-warden-garden/estate-iron-gate/latest_front.webp?d59e29f0eb",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/15-warden-garden/estate-iron-gate/original_side.webp?d59e29f0eb",
+"t": "Original"
+},
+{
+"u": "pics/15-warden-garden/estate-iron-gate/latest_side.webp?d59e29f0eb",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/15-warden-garden/estate-iron-gate/original_back.webp?d59e29f0eb",
+"t": "Original"
+},
+{
+"u": "pics/15-warden-garden/estate-iron-gate/latest_back.webp?d59e29f0eb",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: diamond",
+"im": [
+{
+"u": "pics/15-warden-garden/estate-iron-gate/diamond.webp?d59e29f0eb",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: lock",
+"im": [
+{
+"u": "pics/15-warden-garden/estate-iron-gate/lock.webp?d59e29f0eb",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: ringpull",
+"im": [
+{
+"u": "pics/15-warden-garden/estate-iron-gate/ringpull.webp?d59e29f0eb",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: bent",
+"im": [
+{
+"u": "pics/15-warden-garden/estate-iron-gate/bent.webp?d59e29f0eb",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "pics/15-warden-garden/estate-iron-gate/foot.webp?d59e29f0eb",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/estate-iron-gate/latest_front.webp?d59e29f0eb",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/estate-iron-gate/lod1_front.webp?d59e29f0eb",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/estate-iron-gate/lod2_front.webp?d59e29f0eb",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/estate-iron-gate/lod3_front.webp?d59e29f0eb",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/estate-iron-gate/wire0_front.webp?d59e29f0eb",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/estate-iron-gate/wire1_front.webp?d59e29f0eb",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/estate-iron-gate/wire2_front.webp?d59e29f0eb",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/estate-iron-gate/wire3_front.webp?d59e29f0eb",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/estate-iron-gate/latest_side.webp?d59e29f0eb",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/estate-iron-gate/lod1_side.webp?d59e29f0eb",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/estate-iron-gate/lod2_side.webp?d59e29f0eb",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/estate-iron-gate/lod3_side.webp?d59e29f0eb",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/estate-iron-gate/wire0_side.webp?d59e29f0eb",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/estate-iron-gate/wire1_side.webp?d59e29f0eb",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/estate-iron-gate/wire2_side.webp?d59e29f0eb",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/estate-iron-gate/wire3_side.webp?d59e29f0eb",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/estate-iron-gate/latest_back.webp?d59e29f0eb",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/estate-iron-gate/lod1_back.webp?d59e29f0eb",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/estate-iron-gate/lod2_back.webp?d59e29f0eb",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/estate-iron-gate/lod3_back.webp?d59e29f0eb",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/15-warden-garden/estate-iron-gate/wire0_back.webp?d59e29f0eb",
+"t": "Level 0"
+},
+{
+"u": "pics/15-warden-garden/estate-iron-gate/wire1_back.webp?d59e29f0eb",
+"t": "Level 1"
+},
+{
+"u": "pics/15-warden-garden/estate-iron-gate/wire2_back.webp?d59e29f0eb",
+"t": "Level 2"
+},
+{
+"u": "pics/15-warden-garden/estate-iron-gate/wire3_back.webp?d59e29f0eb",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Estate iron gate",
+"page": "https://commons.wikimedia.org/wiki/File:Copped_Hall_cellar_gate%2C_Epping%2C_Essex%2C_England_01.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Copped_Hall_cellar_gate%2C_Epping%2C_Essex%2C_England_01.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Copped_Hall_cellar_gate%2C_Epping%2C_Essex%2C_England_01.jpg"
+}
+]
+},
+{
+"t": "Estate iron gate",
+"page": "https://commons.wikimedia.org/wiki/File:Copped_Hall_cellar_gate%2C_Epping%2C_Essex%2C_England_02.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Copped_Hall_cellar_gate%2C_Epping%2C_Essex%2C_England_02.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Copped_Hall_cellar_gate%2C_Epping%2C_Essex%2C_England_02.jpg"
+}
+]
+},
+{
+"t": "Estate iron gate",
+"page": "https://commons.wikimedia.org/wiki/File:Rusty_iron_bars_-_geograph.org.uk_-_7061654.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Rusty_iron_bars_-_geograph.org.uk_-_7061654.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Rusty_iron_bars_-_geograph.org.uk_-_7061654.jpg"
+}
+]
+},
+{
+"t": "Estate iron gate",
+"page": "https://commons.wikimedia.org/wiki/File:Back_garden_gate_Clavering_Essex_England.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Back_garden_gate_Clavering_Essex_England.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Back_garden_gate_Clavering_Essex_England.jpg"
+}
+]
+},
+{
+"t": "Estate iron gate",
+"page": "https://commons.wikimedia.org/wiki/File:Corroded_Steel%2C_Peeling_Paint_4916.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Corroded_Steel%2C_Peeling_Paint_4916.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Corroded_Steel%2C_Peeling_Paint_4916.jpg"
+}
+]
+},
+{
+"t": "Estate iron gate",
+"page": "https://commons.wikimedia.org/wiki/File:Friedl%C3%A4nderska_kyrkog%C3%A5rden_wrought_iron_gate_01.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Friedl%C3%A4nderska_kyrkog%C3%A5rden_wrought_iron_gate_01.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Friedl%C3%A4nderska_kyrkog%C3%A5rden_wrought_iron_gate_01.jpg"
+}
+]
+},
+{
+"t": "Estate iron gate",
+"page": "https://commons.wikimedia.org/wiki/File:Ex_Abbazia_Benedettina_di_Grignano-antico_cancello.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ex_Abbazia_Benedettina_di_Grignano-antico_cancello.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ex_Abbazia_Benedettina_di_Grignano-antico_cancello.JPG"
+}
+]
+}
+]
+},
+{
 "what": "15-warden-garden/patio-table-with-umbrella",
 "name": "Patio table with umbrella",
 "place": "Warden garden",
