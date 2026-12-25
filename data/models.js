@@ -531,6 +531,315 @@ window.MODELS=[
 ]
 },
 {
+"what": "10-prison-services/exhaust-fan",
+"name": "Exhaust fan",
+"place": "Prison services",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/130",
+"triangles": [
+7734,
+2034,
+866,
+462
+],
+"note": "",
+"rev": "f03685e2b3",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/sheet-look.webp?317eef66cf",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/10-prison-services/exhaust-fan/sheet-all.webp?c1bd5a6203",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Under, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/original_under.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/latest_under.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: motor",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/motor.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: motorlow",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/motorlow.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: iron",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/iron.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: tip",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/tip.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: canopy",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/canopy.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/wire3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/latest_under.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/lod1_under.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/lod2_under.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/lod3_under.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/wire0_under.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/wire1_under.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/wire2_under.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/exhaust-fan/wire3_under.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Exhaust fan",
+"page": "https://commons.wikimedia.org/wiki/File:Ceiling_in_old_disused_mechanical_workshop.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceiling_in_old_disused_mechanical_workshop.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceiling_in_old_disused_mechanical_workshop.jpg"
+}
+]
+},
+{
+"t": "Exhaust fan",
+"page": "https://commons.wikimedia.org/wiki/File:A_picture_from_China_every_day_133.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/A_picture_from_China_every_day_133.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/A_picture_from_China_every_day_133.jpg"
+}
+]
+},
+{
+"t": "Exhaust fan",
+"page": "https://commons.wikimedia.org/wiki/File:A_ceiling_fan;.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/A_ceiling_fan%3B.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/A_ceiling_fan%3B.jpg"
+}
+]
+},
+{
+"t": "Exhaust fan",
+"page": "https://commons.wikimedia.org/wiki/File:Fan_2024.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Fan_2024.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Fan_2024.jpg"
+}
+]
+},
+{
+"t": "Exhaust fan",
+"page": "https://commons.wikimedia.org/wiki/File:Ceiling_Fan.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceiling_Fan.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceiling_Fan.jpg"
+}
+]
+},
+{
+"t": "Exhaust fan",
+"page": "https://commons.wikimedia.org/wiki/File:Ceiling_fan_in_india_(1962).JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceiling_fan_in_india_%281962%29.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceiling_fan_in_india_%281962%29.JPG"
+}
+]
+}
+]
+},
+{
 "what": "10-prison-services/fire-alarm-pull-station",
 "name": "Fire alarm pull station",
 "place": "Prison services",
@@ -752,6 +1061,792 @@ window.MODELS=[
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/Fire_alarm_pull_station_at_Wheaton_Metro_parking_garage_-01-_%289717578009%29.jpg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Fire_alarm_pull_station_at_Wheaton_Metro_parking_garage_-01-_%289717578009%29.jpg"
+}
+]
+}
+]
+},
+{
+"what": "10-prison-services/fire-hose-box",
+"name": "Fire hose box",
+"place": "Prison services",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/157",
+"triangles": [
+1996,
+794,
+288,
+168
+],
+"note": "",
+"rev": "69c0c07d97",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-hose-box/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/10-prison-services/fire-hose-box/sheet-look.webp?cef8224b05",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/10-prison-services/fire-hose-box/sheet-all.webp?2f3dd67573",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-hose-box/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-hose-box/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-hose-box/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-hose-box/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: handle",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-hose-box/handle.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: words",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-hose-box/words.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: hinge",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-hose-box/hinge.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-hose-box/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-hose-box/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-hose-box/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-hose-box/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-hose-box/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-hose-box/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-hose-box/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-hose-box/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-hose-box/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-hose-box/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-hose-box/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-hose-box/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-hose-box/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-hose-box/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-hose-box/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-hose-box/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Fire hose box",
+"page": "https://commons.wikimedia.org/wiki/File:File_by_Alexander_Baranov_-_._(6180227441).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/File_by_Alexander_Baranov_-_._%286180227441%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/File_by_Alexander_Baranov_-_._%286180227441%29.jpg"
+}
+]
+},
+{
+"t": "Fire hose box",
+"page": "https://commons.wikimedia.org/wiki/File:Interieur_studentenvleugel,_zicht_op_nieuw_aangebrachte_brandpreventie,_tijdens_werkzaamheden_i.v.m._herbestemming_-_Apeldoorn_-_20533464_-_RCE.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Interieur_studentenvleugel%2C_zicht_op_nieuw_aangebrachte_brandpreventie%2C_tijdens_werkzaamheden_i.v.m._herbestemming_-_Apeldoorn_-_20533464_-_RCE.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Interieur_studentenvleugel%2C_zicht_op_nieuw_aangebrachte_brandpreventie%2C_tijdens_werkzaamheden_i.v.m._herbestemming_-_Apeldoorn_-_20533464_-_RCE.jpg"
+}
+]
+},
+{
+"t": "Fire hose box",
+"page": "https://commons.wikimedia.org/wiki/File:Kolskaya-sverhglubokaya-016.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Kolskaya-sverhglubokaya-016.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Kolskaya-sverhglubokaya-016.jpg"
+}
+]
+},
+{
+"t": "Fire hose box",
+"page": "https://commons.wikimedia.org/wiki/File:Beach_atrium41.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Beach_atrium41.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Beach_atrium41.JPG"
+}
+]
+},
+{
+"t": "Fire hose box",
+"page": "https://commons.wikimedia.org/wiki/File:Hose_box_in_India.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Hose_box_in_India.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Hose_box_in_India.jpg"
+}
+]
+},
+{
+"t": "Fire hose box",
+"page": "https://commons.wikimedia.org/wiki/File:Amasra_219.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Amasra_219.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Amasra_219.JPG"
+}
+]
+},
+{
+"t": "Fire hose box",
+"page": "https://commons.wikimedia.org/wiki/File:Dornbirn-Montfortstra%C3%9Fe-Fire_extinguisher_(Wandhydrant)-02ASD.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Dornbirn-Montfortstra%C3%9Fe-Fire_extinguisher_%28Wandhydrant%29-02ASD.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Dornbirn-Montfortstra%C3%9Fe-Fire_extinguisher_%28Wandhydrant%29-02ASD.jpg"
+}
+]
+},
+{
+"t": "Fire hose box",
+"page": "https://commons.wikimedia.org/wiki/File:Fire_hose_cabinet_on_wall.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Fire_hose_cabinet_on_wall.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Fire_hose_cabinet_on_wall.jpg"
+}
+]
+},
+{
+"t": "Fire hose box",
+"page": "https://commons.wikimedia.org/wiki/File:FireHose2.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/FireHose2.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/FireHose2.JPG"
+}
+]
+}
+]
+},
+{
+"what": "10-prison-services/power-box",
+"name": "Power box",
+"place": "Prison services",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/156",
+"triangles": [
+5246,
+1979,
+990,
+452
+],
+"note": "",
+"rev": "91432e9c14",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/power-box/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/10-prison-services/power-box/sheet-look.webp?d35132ba30",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/10-prison-services/power-box/sheet-all.webp?749e9cd7a3",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/power-box/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/power-box/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/power-box/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/power-box/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: box",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/power-box/box.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: door",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/power-box/door.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: sign",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/power-box/sign.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: hinge",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/power-box/hinge.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: elbow",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/power-box/elbow.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/power-box/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/power-box/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/power-box/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/power-box/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/power-box/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/power-box/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/power-box/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/power-box/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/power-box/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/power-box/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/power-box/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/power-box/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/power-box/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/power-box/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/power-box/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/power-box/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Power box",
+"page": "https://commons.wikimedia.org/wiki/File:EU-EE-TLN-PT-Telliskivi-old_Soviet_fuse_box.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/EU-EE-TLN-PT-Telliskivi-old_Soviet_fuse_box.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/EU-EE-TLN-PT-Telliskivi-old_Soviet_fuse_box.JPG"
+}
+]
+},
+{
+"t": "Power box",
+"page": "https://commons.wikimedia.org/wiki/File:Dv%C3%AD%C5%99ka_elektrosk%C5%99%C3%ADn%C4%9B,_brou%C5%A1en%C3%AD.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Dv%C3%AD%C5%99ka_elektrosk%C5%99%C3%ADn%C4%9B%2C_brou%C5%A1en%C3%AD.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Dv%C3%AD%C5%99ka_elektrosk%C5%99%C3%ADn%C4%9B%2C_brou%C5%A1en%C3%AD.jpg"
+}
+]
+},
+{
+"t": "Power box",
+"page": "https://commons.wikimedia.org/wiki/File:Conduit_busduct.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Conduit_busduct.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Conduit_busduct.jpg"
+}
+]
+},
+{
+"t": "Power box",
+"page": "https://commons.wikimedia.org/wiki/File:Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Electrical_Technician_(49060099151).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Electrical_Technician_%2849060099151%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Electrical_Technician_%2849060099151%29.jpg"
+}
+]
+},
+{
+"t": "Power box",
+"page": "https://commons.wikimedia.org/wiki/File:Antarctica_electrical_panel,_wired.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Antarctica_electrical_panel%2C_wired.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Antarctica_electrical_panel%2C_wired.jpg"
+}
+]
+},
+{
+"t": "Power box",
+"page": "https://commons.wikimedia.org/wiki/File:Conduit_and_damper_penetrations.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Conduit_and_damper_penetrations.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Conduit_and_damper_penetrations.jpg"
+}
+]
+},
+{
+"t": "Power box",
+"page": "https://commons.wikimedia.org/wiki/File:Electrical_panel_and_subpanel_with_cover_removed_from_subpanel.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Electrical_panel_and_subpanel_with_cover_removed_from_subpanel.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Electrical_panel_and_subpanel_with_cover_removed_from_subpanel.jpg"
+}
+]
+},
+{
+"t": "Power box",
+"page": "https://commons.wikimedia.org/wiki/File:1114131404a_01.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/1114131404a_01.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/1114131404a_01.jpg"
+}
+]
+}
+]
+},
+{
+"what": "10-prison-services/valve-wheel",
+"name": "Valve wheel",
+"place": "Prison services",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/158",
+"triangles": [
+1494,
+816,
+436,
+264
+],
+"note": "",
+"rev": "14e274a338",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/10-prison-services/valve-wheel/sheet-look.webp?636670dc11",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/10-prison-services/valve-wheel/sheet-all.webp?5fa9688432",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: hub",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/hub.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: gland",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/gland.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rim",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/rim.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Valve wheel",
+"page": "https://commons.wikimedia.org/wiki/File:Old_Farm_Machinery_(2623772674)_(2).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Farm_Machinery_%282623772674%29_%282%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Old_Farm_Machinery_%282623772674%29_%282%29.jpg"
+}
+]
+},
+{
+"t": "Valve wheel",
+"page": "https://commons.wikimedia.org/wiki/File:Fire_System_Valve_Handle.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Fire_System_Valve_Handle.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Fire_System_Valve_Handle.jpg"
+}
+]
+},
+{
+"t": "Valve wheel",
+"page": "https://commons.wikimedia.org/wiki/File:G%C5%82%C3%B3wny_budynek_Tarnowskich_Wodoci%C4%85g%C3%B3w_(13143847173).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C5%82%C3%B3wny_budynek_Tarnowskich_Wodoci%C4%85g%C3%B3w_%2813143847173%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/G%C5%82%C3%B3wny_budynek_Tarnowskich_Wodoci%C4%85g%C3%B3w_%2813143847173%29.jpg"
+}
+]
+},
+{
+"t": "Valve wheel",
+"page": "https://commons.wikimedia.org/wiki/File:NYC_Transit_Weather_Preparations_(52490933726).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/NYC_Transit_Weather_Preparations_%2852490933726%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/NYC_Transit_Weather_Preparations_%2852490933726%29.jpg"
+}
+]
+},
+{
+"t": "Valve wheel",
+"page": "https://commons.wikimedia.org/wiki/File:Dsc02174_Jpg_(151032207).jpeg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Dsc02174_Jpg_%28151032207%29.jpeg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Dsc02174_Jpg_%28151032207%29.jpeg"
+}
+]
+},
+{
+"t": "Valve wheel",
+"page": "https://commons.wikimedia.org/wiki/File:Transformer_oil_valve_at_Massarelos_Power_Station,_Porto.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Transformer_oil_valve_at_Massarelos_Power_Station%2C_Porto.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Transformer_oil_valve_at_Massarelos_Power_Station%2C_Porto.jpg"
+}
+]
+},
+{
+"t": "Valve wheel",
+"page": "https://commons.wikimedia.org/wiki/File:The_Antique_Store_3_-_Get_a_Handle_on_It_(36273901073).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Antique_Store_3_-_Get_a_Handle_on_It_%2836273901073%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Antique_Store_3_-_Get_a_Handle_on_It_%2836273901073%29.jpg"
 }
 ]
 }
@@ -1572,6 +2667,787 @@ window.MODELS=[
 ]
 },
 {
+"what": "11-yard/bench-press",
+"name": "Bench press",
+"place": "Yard",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/159",
+"triangles": [
+5312,
+1872,
+708,
+200
+],
+"note": "",
+"rev": "37aa095080",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/11-yard/bench-press/sheet-look.webp?19070fc44f",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/11-yard/bench-press/sheet-all.webp?43437c5934",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: hook",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/hook.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: pads",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/pads.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/foot.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/wire3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/bench-press/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Flat bench press with uprights, 2007",
+"page": "https://commons.wikimedia.org/wiki/File:Drukbank.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Drukbank.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Drukbank.JPG"
+}
+]
+},
+{
+"t": "Gym bench with barbell hooks",
+"page": "https://commons.wikimedia.org/wiki/File:Incline_bench_for_bench_pressing.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Incline_bench_for_bench_pressing.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Incline_bench_for_bench_pressing.jpg"
+}
+]
+},
+{
+"t": "Bench with worn vinyl pads",
+"page": "https://commons.wikimedia.org/wiki/File:Hyper_bench.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Hyper_bench.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Hyper_bench.jpg"
+}
+]
+}
+]
+},
+{
+"what": "11-yard/hockey-stick-and-puck",
+"name": "Hockey stick and puck",
+"place": "Yard",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/137",
+"triangles": [
+1264,
+468,
+204,
+172
+],
+"note": "",
+"rev": "3d8621361a",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/sheet-look.webp?610ff8206d",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/11-yard/hockey-stick-and-puck/sheet-all.webp?82a223ed45",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/original_top.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/latest_top.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: blade",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/blade.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: heel",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/heel.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: slots",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/slots.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: logo",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/logo.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: grip",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/grip.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/wire3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/latest_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/lod1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/lod2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/lod3_top.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/wire0_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/wire1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/wire2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/hockey-stick-and-puck/wire3_top.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Hockey stick and puck",
+"page": "https://commons.wikimedia.org/wiki/File:122_365_Off_Season_(5682887224).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/122_365_Off_Season_%285682887224%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/122_365_Off_Season_%285682887224%29.jpg"
+}
+]
+},
+{
+"t": "Hockey stick and puck",
+"page": "https://commons.wikimedia.org/wiki/File:2_ice_hockey_sticks.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2_ice_hockey_sticks.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2_ice_hockey_sticks.jpg"
+}
+]
+}
+]
+},
+{
+"what": "11-yard/pull-up-bar",
+"name": "Pull up bar",
+"place": "Yard",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/160",
+"triangles": [
+1276,
+660,
+292,
+168
+],
+"note": "",
+"rev": "c01d4dd6d2",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/11-yard/pull-up-bar/sheet-look.webp?86a1d18730",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/11-yard/pull-up-bar/sheet-all.webp?4e452fc16d",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: joint",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/joint.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: bolt",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/bolt.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: grip",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/grip.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/wire3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Wall mounted pull up bar",
+"page": "https://commons.wikimedia.org/wiki/File:Pull-up_bar.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Pull-up_bar.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Pull-up_bar.JPG"
+}
+]
+},
+{
+"t": "Outdoor pull up bars",
+"page": "https://commons.wikimedia.org/wiki/File:Klimmzugstangen_Neues_Ufer_Berlin_2v2.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Klimmzugstangen_Neues_Ufer_Berlin_2v2.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Klimmzugstangen_Neues_Ufer_Berlin_2v2.jpg"
+}
+]
+}
+]
+},
+{
 "what": "11-yard/sit-up-bench",
 "name": "Sit up bench",
 "place": "Yard",
@@ -2142,6 +4018,890 @@ window.MODELS=[
 ]
 },
 {
+"what": "11-yard/tower-door",
+"name": "Tower door",
+"place": "Yard",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/161",
+"triangles": [
+2828,
+1024,
+542,
+138
+],
+"note": "",
+"rev": "afb9276ee1",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/11-yard/tower-door/sheet-look.webp?f45a445f85",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/11-yard/tower-door/sheet-all.webp?79bd4cdafe",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Under, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/original_under.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/latest_under.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: strap",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/strap.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: pull",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/pull.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/corner.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: knots",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/knots.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: above",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/above.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/wire3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/latest_under.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/lod1_under.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/lod2_under.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/lod3_under.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/wire0_under.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/wire1_under.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/wire2_under.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/tower-door/wire3_under.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Tower door",
+"page": "https://www.istockphoto.com/photos/rusty-barn-door-hinge",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Tower door",
+"page": "https://www.alamy.com/stock-photo/trap-door.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Tower door",
+"page": "https://www.dreamstime.com/heavy-rusty-iron-door-knocker-ring-front-rectangular-plate-weathered-grained-massive-old-wooden-entrance-castle-image240234384",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Tower door",
+"page": "https://www.alamy.com/stock-photo/iron-strap-hinge.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Tower door",
+"page": "https://www.alamy.com/old-door-made-of-wooden-planks-with-iron-hinges-and-locks-beautiful-wood-textures-image601086981.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Tower door",
+"page": "https://www.alamy.com/stock-photo/trap-door.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Tower door",
+"page": "https://mromavolley.com/floor-trap-door-hinges/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Tower door",
+"page": "https://uk.pinterest.com/pin/hinges-for-trap-door-in-floor--281543718800961/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Tower door",
+"page": "https://www.etsy.com/listing/1732916589/custom-hatch-door-for-easy-cellar-and",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Tower door",
+"page": "https://www.shutterstock.com/search/trap-door",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Tower door",
+"page": "https://www.pinterest.com/pin/trapdoor-pull--356206651774760391/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Tower door",
+"page": "https://commons.wikimedia.org/wiki/File:Eschenheimer-Turm_Falltuer_02122009.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Eschenheimer-Turm_Falltuer_02122009.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Eschenheimer-Turm_Falltuer_02122009.JPG"
+}
+]
+},
+{
+"t": "Tower door",
+"page": "https://commons.wikimedia.org/wiki/File:Pfk_%C3%9Cbelbach_Zugang_Beinhaus_01.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Pfk_%C3%9Cbelbach_Zugang_Beinhaus_01.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Pfk_%C3%9Cbelbach_Zugang_Beinhaus_01.jpg"
+}
+]
+}
+]
+},
+{
+"what": "11-yard/wood-post-and-cinder-block",
+"name": "Wood post and cinder block",
+"place": "Yard",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/162",
+"triangles": [
+679,
+302,
+158,
+93
+],
+"note": "",
+"rev": "0924858dea",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/sheet-look.webp?1c8eb63466",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/11-yard/wood-post-and-cinder-block/sheet-all.webp?36cd1cb682",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/original_top.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/latest_top.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: block",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/block.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: ear",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/ear.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rot",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/rot.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: nail",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/nail.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: wood",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/wood.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/wire3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/latest_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/lod1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/lod2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/lod3_top.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/wire0_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/wire1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/wire2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wood-post-and-cinder-block/wire3_top.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Wood post and cinder block",
+"page": "https://commons.wikimedia.org/wiki/File:Block_mortar_and_cast_concrete.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Block_mortar_and_cast_concrete.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Block_mortar_and_cast_concrete.JPG"
+}
+]
+},
+{
+"t": "Wood post and cinder block",
+"page": "https://commons.wikimedia.org/wiki/File:Temporary_fence_with_cinder_blocks_and_boards_outdoors_at_a_home_store.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Temporary_fence_with_cinder_blocks_and_boards_outdoors_at_a_home_store.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Temporary_fence_with_cinder_blocks_and_boards_outdoors_at_a_home_store.JPG"
+}
+]
+},
+{
+"t": "Wood post and cinder block",
+"page": "https://commons.wikimedia.org/wiki/File:Berastegiko_elizpea_009.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Berastegiko_elizpea_009.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Berastegiko_elizpea_009.jpg"
+}
+]
+},
+{
+"t": "Wood post and cinder block",
+"page": "https://commons.wikimedia.org/wiki/File:Wooden_post.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Wooden_post.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Wooden_post.jpg"
+}
+]
+}
+]
+},
+{
+"what": "11-yard/wooden-barrel",
+"name": "Wooden barrel",
+"place": "Yard",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/163",
+"triangles": [
+7944,
+2470,
+1304,
+296
+],
+"note": "",
+"rev": "1bad0f7ce4",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/11-yard/wooden-barrel/sheet-look.webp?04384ad815",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/11-yard/wooden-barrel/sheet-all.webp?31d591fe2c",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: head",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/head.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: bung",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/bung.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: hoop",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/hoop.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/wire3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/wooden-barrel/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Weathered oak whiskey barrel",
+"page": "https://commons.wikimedia.org/wiki/File:%22Devil%27s_Cut%22_on_a_Whiskey_Barrel.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Devil%27s_Cut%22_on_a_Whiskey_Barrel.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/%22Devil%27s_Cut%22_on_a_Whiskey_Barrel.jpg"
+}
+]
+},
+{
+"t": "Oak barrel with riveted hoops",
+"page": "https://commons.wikimedia.org/wiki/File:Fassring.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Fassring.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Fassring.jpg"
+}
+]
+},
+{
+"t": "Oak cask on its side",
+"page": "https://commons.wikimedia.org/wiki/File:L1020392-2.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/L1020392-2.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/L1020392-2.jpg"
+}
+]
+},
+{
+"t": "Weathered oak barrel as water butt",
+"page": "https://commons.wikimedia.org/wiki/File:-2020-11-20_A_bench_and_water_butt,_Saint_Mary%E2%80%99s,_Baconsthorpe,_Norfolk.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/-2020-11-20_A_bench_and_water_butt%2C_Saint_Mary%E2%80%99s%2C_Baconsthorpe%2C_Norfolk.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/-2020-11-20_A_bench_and_water_butt%2C_Saint_Mary%E2%80%99s%2C_Baconsthorpe%2C_Norfolk.JPG"
+}
+]
+}
+]
+},
+{
 "what": "11-yard/yard-drain",
 "name": "Yard drain",
 "place": "Yard",
@@ -2405,6 +5165,584 @@ window.MODELS=[
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/ARC_DE_MIG_PUNT_ADOVELLAT_-_IB-001.png?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/ARC_DE_MIG_PUNT_ADOVELLAT_-_IB-001.png"
+}
+]
+}
+]
+},
+{
+"what": "11-yard/yard-park-fence",
+"name": "Yard park fence",
+"place": "Yard",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/113",
+"triangles": [
+3132,
+956,
+276,
+152
+],
+"note": "",
+"rev": "6bc21623c5",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/sheet-look.webp?671636c85c",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/11-yard/yard-park-fence/sheet-all.webp?e8dbe8392e",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/original_top.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/latest_top.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/corner.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: weld",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/weld.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: upper",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/upper.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: legweld",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/legweld.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rail",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/rail.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/wire3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/latest_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/lod1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/lod2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/lod3_top.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/wire0_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/wire1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/wire2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/yard-park-fence/wire3_top.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Yard park fence",
+"page": "https://commons.wikimedia.org/wiki/File:Basic_kee_klamp.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Basic_kee_klamp.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Basic_kee_klamp.jpg"
+}
+]
+},
+{
+"t": "Yard park fence",
+"page": "https://commons.wikimedia.org/wiki/File:Calles_del_centro_de_Xalapa,_estado_de_Veracruz_37.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Calles_del_centro_de_Xalapa%2C_estado_de_Veracruz_37.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Calles_del_centro_de_Xalapa%2C_estado_de_Veracruz_37.jpg"
+}
+]
+},
+{
+"t": "Yard park fence",
+"page": "https://commons.wikimedia.org/wiki/File:A_big_pen_for_a_little_animal_(2833092598).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/A_big_pen_for_a_little_animal_%282833092598%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/A_big_pen_for_a_little_animal_%282833092598%29.jpg"
+}
+]
+}
+]
+},
+{
+"what": "12-staff-and-kitchen/book-shelf",
+"name": "Book shelf",
+"place": "Staff and kitchen",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/144",
+"triangles": [
+1322,
+370,
+266,
+242
+],
+"note": "",
+"rev": "6e4f9399c4",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/sheet-look.webp?1284c49f83",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/book-shelf/sheet-all.webp?ea65dd6a8e",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: rail",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/rail.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: ledge",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/ledge.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: shelf",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/shelf.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: plinth",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/plinth.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: recess",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/recess.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/wire3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/book-shelf/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Book shelf",
+"page": "https://commons.wikimedia.org/wiki/File:America,_Massachusetts,_probably_Boston,_18th_century_-_Chest_of_Drawers_-_1989.75_-_Cleveland_Museum_of_Art.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/America%2C_Massachusetts%2C_probably_Boston%2C_18th_century_-_Chest_of_Drawers_-_1989.75_-_Cleveland_Museum_of_Art.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/America%2C_Massachusetts%2C_probably_Boston%2C_18th_century_-_Chest_of_Drawers_-_1989.75_-_Cleveland_Museum_of_Art.jpg"
+}
+]
+},
+{
+"t": "Book shelf",
+"page": "https://commons.wikimedia.org/wiki/File:Bibus.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bibus.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bibus.jpg"
+}
+]
+},
+{
+"t": "Book shelf",
+"page": "https://commons.wikimedia.org/wiki/File:Bookcase_(AM_2000.55.1-2).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bookcase_%28AM_2000.55.1-2%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bookcase_%28AM_2000.55.1-2%29.jpg"
+}
+]
+},
+{
+"t": "Book shelf",
+"page": "https://commons.wikimedia.org/wiki/File:Bookcase_(AM_2000.55.1-4).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bookcase_%28AM_2000.55.1-4%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bookcase_%28AM_2000.55.1-4%29.jpg"
+}
+]
+},
+{
+"t": "Book shelf",
+"page": "https://commons.wikimedia.org/wiki/File:American_sideboard,_late_18th_century,_Honolulu_Museum_of_Art,_3407.1.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/American_sideboard%2C_late_18th_century%2C_Honolulu_Museum_of_Art%2C_3407.1.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/American_sideboard%2C_late_18th_century%2C_Honolulu_Museum_of_Art%2C_3407.1.JPG"
 }
 ]
 }
@@ -3056,6 +6394,548 @@ window.MODELS=[
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/Kl%C3%A4dh%C3%A4ngare%2C_1899_-_Hallwylska_museet_-_108553.tif?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Kl%C3%A4dh%C3%A4ngare%2C_1899_-_Hallwylska_museet_-_108553.tif"
+}
+]
+}
+]
+},
+{
+"what": "12-staff-and-kitchen/dolly",
+"name": "Dolly",
+"place": "Staff and kitchen",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/147",
+"triangles": [
+5808,
+2692,
+1468,
+492
+],
+"note": "",
+"rev": "4984a97f27",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/dolly/sheet-look.webp?14d5f77aaf",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/dolly/sheet-all.webp?2a1def8fe8",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: wheel",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/wheel.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: toe",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/toe.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/wire3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/dolly/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Dolly",
+"page": "https://commons.wikimedia.org/wiki/File:Great_Swamp_Greenhouse_photos_Cart_to_move_heavy_plants_and_trees.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Swamp_Greenhouse_photos_Cart_to_move_heavy_plants_and_trees.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Swamp_Greenhouse_photos_Cart_to_move_heavy_plants_and_trees.JPG"
+}
+]
+},
+{
+"t": "Dolly",
+"page": "https://commons.wikimedia.org/wiki/File:Diet_Pepsi_B%26P_hand_truck.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Diet_Pepsi_B%26P_hand_truck.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Diet_Pepsi_B%26P_hand_truck.jpg"
+}
+]
+},
+{
+"t": "Dolly",
+"page": "https://commons.wikimedia.org/wiki/File:Hand-truck.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Hand-truck.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Hand-truck.jpg"
+}
+]
+},
+{
+"t": "Dolly",
+"page": "https://commons.wikimedia.org/wiki/File:Atelier_artisanal_de_l%27Huilerie_Beaujolaise_8_(Beaujeu,_2019).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Atelier_artisanal_de_l%27Huilerie_Beaujolaise_8_%28Beaujeu%2C_2019%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Atelier_artisanal_de_l%27Huilerie_Beaujolaise_8_%28Beaujeu%2C_2019%29.jpg"
+}
+]
+},
+{
+"t": "Dolly",
+"page": "https://commons.wikimedia.org/wiki/File:Hand_truck_2.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Hand_truck_2.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Hand_truck_2.jpg"
+}
+]
+},
+{
+"t": "Dolly",
+"page": "https://commons.wikimedia.org/wiki/File:Hand_truck_San_Francisco.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Hand_truck_San_Francisco.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Hand_truck_San_Francisco.JPG"
+}
+]
+}
+]
+},
+{
+"what": "12-staff-and-kitchen/filing-rack",
+"name": "Filing rack",
+"place": "Staff and kitchen",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/139",
+"triangles": [
+740,
+260,
+108,
+70
+],
+"note": "",
+"rev": "9c311f710c",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/sheet-look.webp?75b2a47a84",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/filing-rack/sheet-all.webp?fa8ae5a955",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/original_top.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/latest_top.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: typed",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/typed.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: lip",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/lip.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: stack",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/stack.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rim",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/rim.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/wire3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/latest_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/lod1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/lod2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/lod3_top.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/wire0_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/wire1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/wire2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/filing-rack/wire3_top.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Filing rack",
+"page": "https://commons.wikimedia.org/wiki/File:Bandejas_de_correo.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bandejas_de_correo.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bandejas_de_correo.jpg"
+}
+]
+},
+{
+"t": "Filing rack",
+"page": "https://commons.wikimedia.org/wiki/File:Stapel_-_Akten.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Stapel_-_Akten.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Stapel_-_Akten.jpg"
 }
 ]
 }
@@ -3830,6 +7710,500 @@ window.MODELS=[
 ]
 },
 {
+"what": "12-staff-and-kitchen/wall-calendar",
+"name": "Wall calendar",
+"place": "Staff and kitchen",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/148",
+"triangles": [
+436,
+206,
+154,
+108
+],
+"note": "",
+"rev": "73cab6a11a",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wall-calendar/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/sheet-look.webp?7537309708",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wall-calendar/sheet-all.webp?460eea4070",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wall-calendar/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wall-calendar/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wall-calendar/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wall-calendar/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: photo",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wall-calendar/photo.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: month",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wall-calendar/month.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: notes",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wall-calendar/notes.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: nail",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wall-calendar/nail.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: curl",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wall-calendar/curl.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wall-calendar/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wall-calendar/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wall-calendar/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wall-calendar/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wall-calendar/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wall-calendar/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wall-calendar/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wall-calendar/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wall-calendar/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wall-calendar/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wall-calendar/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wall-calendar/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wall-calendar/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wall-calendar/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wall-calendar/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wall-calendar/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Wall calendar",
+"page": "https://commons.wikimedia.org/wiki/File:2011-03-05_The_little_guy%27s_special_day.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2011-03-05_The_little_guy%27s_special_day.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2011-03-05_The_little_guy%27s_special_day.jpg"
+}
+]
+},
+{
+"t": "Wall calendar",
+"page": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%A3%87%E5%A4%A7%E7%9C%BE%E5%BB%9F%E6%96%B0%E7%AB%B9%E5%B8%82%E5%AF%BA%E5%BB%9F%E7%99%BB%E8%A8%98%E8%AD%89%E8%88%87%E6%97%A5%E6%9B%86.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%8D%97%E5%A3%87%E5%A4%A7%E7%9C%BE%E5%BB%9F%E6%96%B0%E7%AB%B9%E5%B8%82%E5%AF%BA%E5%BB%9F%E7%99%BB%E8%A8%98%E8%AD%89%E8%88%87%E6%97%A5%E6%9B%86.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%8D%97%E5%A3%87%E5%A4%A7%E7%9C%BE%E5%BB%9F%E6%96%B0%E7%AB%B9%E5%B8%82%E5%AF%BA%E5%BB%9F%E7%99%BB%E8%A8%98%E8%AD%89%E8%88%87%E6%97%A5%E6%9B%86.jpg"
+}
+]
+},
+{
+"t": "Wall calendar",
+"page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%92%8C%E5%AF%BF%E5%8F%B8_(3233003236).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%A4%A7%E5%92%8C%E5%AF%BF%E5%8F%B8_%283233003236%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%A4%A7%E5%92%8C%E5%AF%BF%E5%8F%B8_%283233003236%29.jpg"
+}
+]
+},
+{
+"t": "Wall calendar",
+"page": "https://commons.wikimedia.org/wiki/File:Friday,_the_13th_in_a_Kalender.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Friday%2C_the_13th_in_a_Kalender.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Friday%2C_the_13th_in_a_Kalender.jpg"
+}
+]
+}
+]
+},
+{
+"what": "12-staff-and-kitchen/wooden-desk",
+"name": "Wooden desk",
+"place": "Staff and kitchen",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/141",
+"triangles": [
+5258,
+1266,
+492,
+242
+],
+"note": "",
+"rev": "46562adce5",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/sheet-look.webp?85323a09f5",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/wooden-desk/sheet-all.webp?1a9fbc5473",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: drawers",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/drawers.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: hardware",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/hardware.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: middle",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/middle.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/corner.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/wire3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/wooden-desk/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Wooden desk",
+"page": "https://commons.wikimedia.org/wiki/File:ASE_file_cabinet.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/ASE_file_cabinet.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/ASE_file_cabinet.JPG"
+}
+]
+},
+{
+"t": "Wooden desk",
+"page": "https://commons.wikimedia.org/wiki/File:Daniel_Ellsberg_psychiatrist_filing_cabinet.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel_Ellsberg_psychiatrist_filing_cabinet.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Daniel_Ellsberg_psychiatrist_filing_cabinet.jpg"
+}
+]
+}
+]
+},
+{
 "what": "13-operating-room-and-evidence/drug-bag",
 "name": "Drug bag",
 "place": "Operating room and evidence",
@@ -4230,6 +8604,2004 @@ window.MODELS=[
 "t": "Bag",
 "page": "https://www.alamy.com/stock-photo/weed-bag.html",
 "msg": "This photo is only on its own website and cannot be shown here."
+}
+]
+},
+{
+"what": "13-operating-room-and-evidence/fake-wooden-door",
+"name": "Fake wooden door",
+"place": "Operating room and evidence",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/151",
+"triangles": [
+4306,
+1532,
+576,
+312
+],
+"note": "",
+"rev": "7f40ed4329",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/sheet-look.webp?27c98c8258",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/fake-wooden-door/sheet-all.webp?a28519d127",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: handle",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/handle.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: grip",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/grip.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: lock",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/lock.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: board",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/board.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: nail",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/nail.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/wire3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/fake-wooden-door/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Fake wooden door",
+"page": "https://commons.wikimedia.org/wiki/File:Dyo-Choria,_Tinos,_Greece_2018040714230N00744.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Dyo-Choria%2C_Tinos%2C_Greece_2018040714230N00744.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Dyo-Choria%2C_Tinos%2C_Greece_2018040714230N00744.jpg"
+}
+]
+},
+{
+"t": "Fake wooden door",
+"page": "https://commons.wikimedia.org/wiki/File:DETAIL_OF_FRONT_DOOR_LATCH_-_Agness_Guard_Station,_Residence,_Confluence_of_Rogue_and_Illinois_Rivers,_Agness,_Curry_County,_OR_HABS_ORE,8-AGNES,1B-8.tif",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/DETAIL_OF_FRONT_DOOR_LATCH_-_Agness_Guard_Station%2C_Residence%2C_Confluence_of_Rogue_and_Illinois_Rivers%2C_Agness%2C_Curry_County%2C_OR_HABS_ORE%2C8-AGNES%2C1B-8.tif?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/DETAIL_OF_FRONT_DOOR_LATCH_-_Agness_Guard_Station%2C_Residence%2C_Confluence_of_Rogue_and_Illinois_Rivers%2C_Agness%2C_Curry_County%2C_OR_HABS_ORE%2C8-AGNES%2C1B-8.tif"
+}
+]
+},
+{
+"t": "Fake wooden door",
+"page": "https://commons.wikimedia.org/wiki/File:FIRST_FLOOR_INTERIOR,_DETAIL_OF_DOOR_LATCH_WITH_SCALE_-_Death_Valley_Ranch,_Chimes_Tower,_Death_Valley_Junction,_Inyo_County,_CA_HABS_CAL,14-DVNM,1-F-38.tif",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/FIRST_FLOOR_INTERIOR%2C_DETAIL_OF_DOOR_LATCH_WITH_SCALE_-_Death_Valley_Ranch%2C_Chimes_Tower%2C_Death_Valley_Junction%2C_Inyo_County%2C_CA_HABS_CAL%2C14-DVNM%2C1-F-38.tif?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/FIRST_FLOOR_INTERIOR%2C_DETAIL_OF_DOOR_LATCH_WITH_SCALE_-_Death_Valley_Ranch%2C_Chimes_Tower%2C_Death_Valley_Junction%2C_Inyo_County%2C_CA_HABS_CAL%2C14-DVNM%2C1-F-38.tif"
+}
+]
+}
+]
+},
+{
+"what": "13-operating-room-and-evidence/gun-case",
+"name": "Gun case",
+"place": "Operating room and evidence",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/138",
+"triangles": [
+4156,
+730,
+364,
+240
+],
+"note": "",
+"rev": "417afb990c",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/sheet-look.webp?b814c0d815",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/gun-case/sheet-all.webp?0b2555bcb2",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/original_top.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/latest_top.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: foam",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/foam.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: latches",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/latches.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: handle",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/handle.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/corner.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: skin",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/skin.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/wire3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/latest_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/lod1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/lod2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/lod3_top.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/wire0_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/wire1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/wire2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/gun-case/wire3_top.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Gun case",
+"page": "https://commons.wikimedia.org/wiki/File:UNIVOX_Hi-flier_(phase_3).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/UNIVOX_Hi-flier_%28phase_3%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/UNIVOX_Hi-flier_%28phase_3%29.jpg"
+}
+]
+},
+{
+"t": "Gun case",
+"page": "https://commons.wikimedia.org/wiki/File:Zero_Halliburton_1.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Zero_Halliburton_1.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Zero_Halliburton_1.jpg"
+}
+]
+},
+{
+"t": "Gun case",
+"page": "https://commons.wikimedia.org/wiki/File:Zero_Halliburton_close-up.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Zero_Halliburton_close-up.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Zero_Halliburton_close-up.jpg"
+}
+]
+},
+{
+"t": "Gun case",
+"page": "https://commons.wikimedia.org/wiki/File:Butterflyverschluss.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Butterflyverschluss.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Butterflyverschluss.jpg"
+}
+]
+},
+{
+"t": "Gun case",
+"page": "https://commons.wikimedia.org/wiki/File:Ensoniq_Mirage_(with_cable).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ensoniq_Mirage_%28with_cable%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ensoniq_Mirage_%28with_cable%29.jpg"
+}
+]
+}
+]
+},
+{
+"what": "13-operating-room-and-evidence/plywood-and-post",
+"name": "Plywood and post",
+"place": "Operating room and evidence",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/134",
+"triangles": [
+898,
+340,
+94,
+30
+],
+"note": "",
+"rev": "cc3ef80e0b",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/sheet-look.webp?c9819728b1",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/plywood-and-post/sheet-all.webp?0ea7bd04d2",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/original_top.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/latest_top.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/corner.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: layers",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/layers.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: torn",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/torn.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: grain",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/grain.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rot",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/rot.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/wire3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/latest_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/lod1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/lod2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/lod3_top.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/wire0_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/wire1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/wire2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/plywood-and-post/wire3_top.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Plywood and post",
+"page": "https://commons.wikimedia.org/wiki/File:Birch_plywood.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Birch_plywood.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Birch_plywood.jpg"
+}
+]
+},
+{
+"t": "Plywood and post",
+"page": "https://commons.wikimedia.org/wiki/File:Dodge_Grand_Caravan_(RT)_with_4x8_foot_plywood_inside.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Dodge_Grand_Caravan_%28RT%29_with_4x8_foot_plywood_inside.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Dodge_Grand_Caravan_%28RT%29_with_4x8_foot_plywood_inside.jpg"
+}
+]
+}
+]
+},
+{
+"what": "13-operating-room-and-evidence/weapon-crate",
+"name": "Weapon crate",
+"place": "Operating room and evidence",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/153",
+"triangles": [
+7738,
+1746,
+950,
+462
+],
+"note": "",
+"rev": "c4ecd6b163",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/sheet-look.webp?4a69557926",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/weapon-crate/sheet-all.webp?d449608301",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: lid",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/lid.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: latch",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/latch.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: end",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/end.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: handle",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/handle.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/corner.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/wire3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/13-operating-room-and-evidence/weapon-crate/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Crate",
+"page": "https://www.chicago-hvac.com/product/pelican-hardigg-al2221-1205-roto-molded-single-lid-transit-case-22-5x21-06x17-06-id/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Crate",
+"page": "https://thunderheadoutfitters.com/hardigg-transit-case-19/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Crate",
+"page": "https://www.chicago-hvac.com/product/pelican-hardigg-al2221-1205-roto-molded-single-lid-transit-case-22-5x21-06x17-06-id/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Crate",
+"page": "https://www.chicago-hvac.com/product/pelican-hardigg-al2221-1205-roto-molded-single-lid-transit-case-22-5x21-06x17-06-id/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Crate",
+"page": "https://store.sankyutech.com.my/cPVuArEu",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Crate",
+"page": "https://thunderheadoutfitters.com/hardigg-transit-case-19/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Crate",
+"page": "https://www.chicago-hvac.com/product/pelican-hardigg-al2221-1205-roto-molded-single-lid-transit-case-22-5x21-06x17-06-id/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Crate",
+"page": "https://store.sankyutech.com.my/cPVuArEu",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Crate",
+"page": "https://www.chicago-hvac.com/product/pelican-hardigg-al2221-1205-roto-molded-single-lid-transit-case-22-5x21-06x17-06-id/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Crate",
+"page": "https://www.chicago-hvac.com/product/pelican-hardigg-al2221-1205-roto-molded-single-lid-transit-case-22-5x21-06x17-06-id/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Crate",
+"page": "https://www.chicago-hvac.com/product/pelican-hardigg-al2221-1205-roto-molded-single-lid-transit-case-22-5x21-06x17-06-id/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Crate",
+"page": "https://www.chicago-hvac.com/product/pelican-hardigg-al2221-1205-roto-molded-single-lid-transit-case-22-5x21-06x17-06-id/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Crate",
+"page": "https://thunderheadoutfitters.com/hardigg-transit-case-19/",
+"msg": "This photo is only on its own website and cannot be shown here."
+}
+]
+},
+{
+"what": "14-docks/boat-winch",
+"name": "Boat winch",
+"place": "Docks",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/135",
+"triangles": [
+10912,
+3852,
+404,
+196
+],
+"note": "",
+"rev": "b66e4002cf",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/sheet-look.webp?15ad31862d",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/14-docks/boat-winch/sheet-all.webp?81d4b8d533",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/original_top.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/latest_top.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: rope",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/rope.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: flange",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/flange.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: hub",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/hub.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/foot.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: plate",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/plate.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/wire3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/latest_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/lod1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/lod2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/lod3_top.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/wire0_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/wire1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/wire2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/boat-winch/wire3_top.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Boat winch",
+"page": "https://commons.wikimedia.org/wiki/File:Baggerwerkzaamheden_op_de_Langwarder_Wielen_(in_2018)_68.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Baggerwerkzaamheden_op_de_Langwarder_Wielen_%28in_2018%29_68.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Baggerwerkzaamheden_op_de_Langwarder_Wielen_%28in_2018%29_68.jpg"
+}
+]
+},
+{
+"t": "Boat winch",
+"page": "https://commons.wikimedia.org/wiki/File:Bad_Bentheim_-_Romberg_-_Bornhalmsche_Kuhle_05_ies.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bad_Bentheim_-_Romberg_-_Bornhalmsche_Kuhle_05_ies.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bad_Bentheim_-_Romberg_-_Bornhalmsche_Kuhle_05_ies.jpg"
+}
+]
+}
+]
+},
+{
+"what": "14-docks/concrete-and-construction-dumpster",
+"name": "Concrete and construction dumpster",
+"place": "Docks",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/155",
+"triangles": [
+1366,
+740,
+240,
+234
+],
+"note": "",
+"rev": "f65a10295c",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/sheet-look.webp?bd76780bc9",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/14-docks/concrete-and-construction-dumpster/sheet-all.webp?8377b6ad52",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/original_top.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/latest_top.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: patch",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/patch.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: pocket",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/pocket.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: ribs",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/ribs.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: inside",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/inside.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: lip",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/lip.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/wire3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/latest_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/lod1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/lod2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/lod3_top.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/wire0_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/wire1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/wire2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/concrete-and-construction-dumpster/wire3_top.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Concrete and construction dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:Skip.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Skip.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Skip.JPG"
+}
+]
+},
+{
+"t": "Concrete and construction dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:Fort_8_rawelin_under_construction,_august_2026_(7).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Fort_8_rawelin_under_construction%2C_august_2026_%287%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Fort_8_rawelin_under_construction%2C_august_2026_%287%29.jpg"
+}
+]
+},
+{
+"t": "Concrete and construction dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:Blue_yellow_skip.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_yellow_skip.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_yellow_skip.jpg"
+}
+]
+},
+{
+"t": "Concrete and construction dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:Roll-Off.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Roll-Off.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Roll-Off.jpg"
+}
+]
+}
+]
+},
+{
+"what": "14-docks/dock-railing",
+"name": "Dock railing",
+"place": "Docks",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/117",
+"triangles": [
+7840,
+2224,
+612,
+240
+],
+"note": "",
+"rev": "839b6436c6",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/sheet-look.webp?d8c3a6f945",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/14-docks/dock-railing/sheet-all.webp?33065bca0a",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/original_top.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/latest_top.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: cup",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/cup.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rope",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/rope.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: post",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/post.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: capend",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/capend.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: mouth",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/mouth.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/wire3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/latest_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/lod1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/lod2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/lod3_top.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/wire0_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/wire1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/wire2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/dock-railing/wire3_top.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Dock railing",
+"page": "https://commons.wikimedia.org/wiki/File:Shoreham-by-Sea_houseboat,_Riverside_Moorings,_West_Sussex_01.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Shoreham-by-Sea_houseboat%2C_Riverside_Moorings%2C_West_Sussex_01.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Shoreham-by-Sea_houseboat%2C_Riverside_Moorings%2C_West_Sussex_01.jpg"
+}
+]
+},
+{
+"t": "Dock railing",
+"page": "https://commons.wikimedia.org/wiki/File:Camino_de_cuerdas.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Camino_de_cuerdas.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Camino_de_cuerdas.JPG"
+}
+]
+},
+{
+"t": "Dock railing",
+"page": "https://commons.wikimedia.org/wiki/File:2024-03-07_Dauerausstellung_des_Alpinen_Museums_M%C3%BCnchen_44.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2024-03-07_Dauerausstellung_des_Alpinen_Museums_M%C3%BCnchen_44.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2024-03-07_Dauerausstellung_des_Alpinen_Museums_M%C3%BCnchen_44.jpg"
+}
+]
 }
 ]
 },
@@ -5333,6 +11705,1831 @@ window.MODELS=[
 ]
 },
 {
+"what": "14-docks/pallet-b",
+"name": "Pallet b",
+"place": "Docks",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/165",
+"triangles": [
+3024,
+1016,
+420,
+144
+],
+"note": "",
+"rev": "76ede452b3",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/14-docks/pallet-b/sheet-look.webp?1d019d3438",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/14-docks/pallet-b/sheet-all.webp?957d1c75a6",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/original_top.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/latest_top.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: pins",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/pins.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: break",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/break.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: slant",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/slant.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: board",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/board.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: low",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/low.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/wire3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/latest_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/lod1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/lod2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/lod3_top.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/wire0_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/wire1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/wire2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/wire3_top.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Wood pallet",
+"page": "https://commons.wikimedia.org/wiki/File:Broken_wooden_chip_pallets.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Broken_wooden_chip_pallets.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Broken_wooden_chip_pallets.jpg"
+}
+]
+},
+{
+"t": "Wood pallet",
+"page": "https://www.phsinc.com/pallet/wood-pallets/s-4840bht/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Wood pallet",
+"page": "https://commons.wikimedia.org/wiki/File:A_pallet_returns_to_the_earth_(7752918162).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/A_pallet_returns_to_the_earth_%287752918162%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/A_pallet_returns_to_the_earth_%287752918162%29.jpg"
+}
+]
+},
+{
+"t": "Wood pallet",
+"page": "https://commons.wikimedia.org/wiki/File:Mini_Pallet_2_vie.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Mini_Pallet_2_vie.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Mini_Pallet_2_vie.jpg"
+}
+]
+},
+{
+"t": "Wood pallet",
+"page": "https://commons.wikimedia.org/wiki/File:BrokenPallet.jpeg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/BrokenPallet.jpeg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/BrokenPallet.jpeg"
+}
+]
+},
+{
+"t": "Wood pallet",
+"page": "https://commons.wikimedia.org/wiki/File:170712-N-RZ514-062_(35783256901).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/170712-N-RZ514-062_%2835783256901%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/170712-N-RZ514-062_%2835783256901%29.jpg"
+}
+]
+}
+]
+},
+{
+"what": "14-docks/portable-toilet",
+"name": "Portable toilet",
+"place": "Docks",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/118",
+"triangles": [
+7401,
+3471,
+1309,
+418
+],
+"note": "",
+"rev": "468b57f035",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/sheet-look.webp?900d6c5b56",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/14-docks/portable-toilet/sheet-all.webp?22d10c8ba5",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: dial",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/dial.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: hinge",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/hinge.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: sign",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/sign.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: louver",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/louver.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: roof",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/roof.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/wire3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/portable-toilet/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Portable toilet",
+"page": "https://commons.wikimedia.org/wiki/File:(Hurricane_Katrina)_Algiers,_LA.,_10-29-2005_--_A_line_of_portable_toilets_at_a_Base_Camp._Base_camps_were_set_up_in_various_locations_around_New_orleans_for_rescue_workers_and_volu_-_DPLA_-_d3fabd2fe611d6f60636f9b80c50b152.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Hurricane_Katrina%29_Algiers%2C_LA.%2C_10-29-2005_--_A_line_of_portable_toilets_at_a_Base_Camp._Base_camps_were_set_up_in_various_locations_around_New_orleans_for_rescue_workers_and_volu_-_DPLA_-_d3fabd2fe611d6f60636f9b80c50b152.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/%28Hurricane_Katrina%29_Algiers%2C_LA.%2C_10-29-2005_--_A_line_of_portable_toilets_at_a_Base_Camp._Base_camps_were_set_up_in_various_locations_around_New_orleans_for_rescue_workers_and_volu_-_DPLA_-_d3fabd2fe611d6f60636f9b80c50b152.jpg"
+}
+]
+},
+{
+"t": "Portable toilet",
+"page": "https://www.satelliteindustries.com/products/tufway.php",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Portable toilet",
+"page": "https://commons.wikimedia.org/wiki/File:Custer_Johns_1_(21107421).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Custer_Johns_1_%2821107421%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Custer_Johns_1_%2821107421%29.jpg"
+}
+]
+},
+{
+"t": "Portable toilet",
+"page": "https://commons.wikimedia.org/wiki/File:Aloha_bitch_(1088932218).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Aloha_bitch_%281088932218%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Aloha_bitch_%281088932218%29.jpg"
+}
+]
+},
+{
+"t": "Portable toilet",
+"page": "https://commons.wikimedia.org/wiki/File:Bagnochimicointerno.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bagnochimicointerno.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bagnochimicointerno.jpg"
+}
+]
+},
+{
+"t": "Portable toilet",
+"page": "https://commons.wikimedia.org/wiki/File:Codfish_Hollow_2017-4_(36218717323).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Codfish_Hollow_2017-4_%2836218717323%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Codfish_Hollow_2017-4_%2836218717323%29.jpg"
+}
+]
+},
+{
+"t": "Portable toilet",
+"page": "https://commons.wikimedia.org/wiki/File:Cycle_Oregon_2012_(7996056398).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Cycle_Oregon_2012_%287996056398%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Cycle_Oregon_2012_%287996056398%29.jpg"
+}
+]
+},
+{
+"t": "Portable toilet",
+"page": "https://commons.wikimedia.org/wiki/File:Higienizacao-de-toalete-portatil.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Higienizacao-de-toalete-portatil.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Higienizacao-de-toalete-portatil.jpg"
+}
+]
+},
+{
+"t": "Portable toilet",
+"page": "https://commons.wikimedia.org/wiki/File:Piss_shit_(125686618).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Piss_shit_%28125686618%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Piss_shit_%28125686618%29.jpg"
+}
+]
+}
+]
+},
+{
+"what": "14-docks/propane-shelf",
+"name": "Propane shelf",
+"place": "Docks",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/140",
+"triangles": [
+16316,
+5300,
+2252,
+900
+],
+"note": "",
+"rev": "a1e458e100",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/sheet-look.webp?da9eaab01a",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/14-docks/propane-shelf/sheet-all.webp?34e02ae726",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: bottle",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/bottle.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: lying",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/lying.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: sign",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/sign.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: valve",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/valve.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/foot.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/wire3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/propane-shelf/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Propane shelf",
+"page": "https://commons.wikimedia.org/wiki/File:Copped_Hall_walled_Kitchen_Garden,_plant_pot_rack,_Epping,_Essex,_England.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Copped_Hall_walled_Kitchen_Garden%2C_plant_pot_rack%2C_Epping%2C_Essex%2C_England.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Copped_Hall_walled_Kitchen_Garden%2C_plant_pot_rack%2C_Epping%2C_Essex%2C_England.jpg"
+}
+]
+},
+{
+"t": "Propane shelf",
+"page": "https://earth911.com/how-to-recycle/recycling-mystery-propane-tanks/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Propane shelf",
+"page": "https://earth911.com/how-to-recycle/recycling-mystery-propane-tanks/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Propane shelf",
+"page": "https://commons.wikimedia.org/wiki/File:Garden_paraphernalia_at_Copped_Hall_kitchen_walled_garden,_Essex,_England_1.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Garden_paraphernalia_at_Copped_Hall_kitchen_walled_garden%2C_Essex%2C_England_1.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Garden_paraphernalia_at_Copped_Hall_kitchen_walled_garden%2C_Essex%2C_England_1.jpg"
+}
+]
+},
+{
+"t": "Propane shelf",
+"page": "https://www.propane101.com/images/DamagedPropaneCylinders/propanecylinderpitting.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Propane shelf",
+"page": "https://www.propane101.com/images/DamagedPropaneCylinders/propanecylinderpitting.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Propane shelf",
+"page": "https://www.agrisupply.com/100lb-lp-propane-cylinder/p/37095A",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Propane shelf",
+"page": "https://www.agrisupply.com/100lb-lp-propane-cylinder/p/37095A",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Propane shelf",
+"page": "https://commons.wikimedia.org/wiki/File:Propane_tank_20lb.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Propane_tank_20lb.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Propane_tank_20lb.jpg"
+}
+]
+},
+{
+"t": "Propane shelf",
+"page": "https://commons.wikimedia.org/wiki/File:Propane_cylinder_valve_001.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Propane_cylinder_valve_001.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Propane_cylinder_valve_001.jpg"
+}
+]
+}
+]
+},
+{
+"what": "14-docks/rusty-dumpster",
+"name": "Rusty dumpster",
+"place": "Docks",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/136",
+"triangles": [
+2472,
+894,
+402,
+352
+],
+"note": "",
+"rev": "7668617a71",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/sheet-look.webp?84437a50f5",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/14-docks/rusty-dumpster/sheet-all.webp?a1c18daeef",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: pocket",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/pocket.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: hinge",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/hinge.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rim",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/rim.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/corner.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: drain",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/drain.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/wire3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/rusty-dumpster/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Rusty dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:20261022_-_2_dumpsters_at_Lackland_AFB.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/20261022_-_2_dumpsters_at_Lackland_AFB.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/20261022_-_2_dumpsters_at_Lackland_AFB.jpg"
+}
+]
+},
+{
+"t": "Rusty dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:2008-07-04_NCSSM_dumpsters.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2008-07-04_NCSSM_dumpsters.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2008-07-04_NCSSM_dumpsters.jpg"
+}
+]
+},
+{
+"t": "Rusty dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:Blue_dumpster_in_the_alley_behind_Capitol_Hill_Presbyterian_Church_1.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_dumpster_in_the_alley_behind_Capitol_Hill_Presbyterian_Church_1.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_dumpster_in_the_alley_behind_Capitol_Hill_Presbyterian_Church_1.jpg"
+}
+]
+},
+{
+"t": "Rusty dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:Bright_green_dumpster,_Jefferson_City.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bright_green_dumpster%2C_Jefferson_City.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bright_green_dumpster%2C_Jefferson_City.jpg"
+}
+]
+},
+{
+"t": "Rusty dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:Blue_dumpster.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_dumpster.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Blue_dumpster.jpg"
+}
+]
+},
+{
+"t": "Rusty dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:Big_red_dumpster_behind_Steve%27s_Auto_Body.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Big_red_dumpster_behind_Steve%27s_Auto_Body.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Big_red_dumpster_behind_Steve%27s_Auto_Body.jpg"
+}
+]
+},
+{
+"t": "Rusty dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:Deer_Carcass_Waste_Dumpster_-_Wisconsin_Department_of_Natural_Resources_(52846784750).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Deer_Carcass_Waste_Dumpster_-_Wisconsin_Department_of_Natural_Resources_%2852846784750%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Deer_Carcass_Waste_Dumpster_-_Wisconsin_Department_of_Natural_Resources_%2852846784750%29.jpg"
+}
+]
+},
+{
+"t": "Rusty dumpster",
+"page": "https://commons.wikimedia.org/wiki/File:American_Education_in_Dumpster.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/American_Education_in_Dumpster.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/American_Education_in_Dumpster.jpg"
+}
+]
+}
+]
+},
+{
+"what": "14-docks/shipping-container",
+"name": "Shipping container",
+"place": "Docks",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/116",
+"triangles": [
+5656,
+2912,
+1592,
+700
+],
+"note": "",
+"rev": "1b166b2e6b",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/sheet-look.webp?661607ec16",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/14-docks/shipping-container/sheet-all.webp?3352e51b3d",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/original_top.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/latest_top.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: doors",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/doors.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: lock",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/lock.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/corner.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rivets",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/rivets.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/wire3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/latest_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/lod1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/lod2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/lod3_top.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/wire0_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/wire1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/wire2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/shipping-container/wire3_top.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Shipping container",
+"page": "https://commons.wikimedia.org/wiki/File:Container_%E3%80%90_22%3F%3F_%E3%80%91_IPCU-081265_%E3%80%90_Container_pictures_taken_in_Japan_%E3%80%91.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Container_%E3%80%90_22%3F%3F_%E3%80%91_IPCU-081265_%E3%80%90_Container_pictures_taken_in_Japan_%E3%80%91.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Container_%E3%80%90_22%3F%3F_%E3%80%91_IPCU-081265_%E3%80%90_Container_pictures_taken_in_Japan_%E3%80%91.jpg"
+}
+]
+},
+{
+"t": "Shipping container",
+"page": "https://commons.wikimedia.org/wiki/File:Container_%E3%80%90_20ft_%E3%80%91_%EF%BC%9D_KTKU_001002(4)_%E3%80%90_Marine_container_only_for_Japan_Domestic_%E3%80%91.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Container_%E3%80%90_20ft_%E3%80%91_%EF%BC%9D_KTKU_001002%284%29_%E3%80%90_Marine_container_only_for_Japan_Domestic_%E3%80%91.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Container_%E3%80%90_20ft_%E3%80%91_%EF%BC%9D_KTKU_001002%284%29_%E3%80%90_Marine_container_only_for_Japan_Domestic_%E3%80%91.jpg"
+}
+]
+}
+]
+},
+{
+"what": "14-docks/small-boat",
+"name": "Small boat",
+"place": "Docks",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/166",
+"triangles": [
+5316,
+2242,
+940,
+492
+],
+"note": "",
+"rev": "50e545c8e8",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/14-docks/small-boat/sheet-look.webp?bb0f93b6e4",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/14-docks/small-boat/sheet-all.webp?ffa7df56fd",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/original_top.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/latest_top.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: hub",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/hub.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: root",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/root.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: tip",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/tip.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: cap",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/cap.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: bolts",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/bolts.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/wire3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/latest_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/lod1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/lod2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/lod3_top.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/wire0_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/wire1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/wire2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/small-boat/wire3_top.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Small boat",
+"page": "https://commons.wikimedia.org/wiki/File:20250910Schiffsschraube1.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/20250910Schiffsschraube1.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/20250910Schiffsschraube1.jpg"
+}
+]
+},
+{
+"t": "Small boat",
+"page": "https://commons.wikimedia.org/wiki/File:20250910Schiffsschraube3.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/20250910Schiffsschraube3.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/20250910Schiffsschraube3.jpg"
+}
+]
+},
+{
+"t": "Small boat",
+"page": "https://commons.wikimedia.org/wiki/File:Ship_propeller_of_the_Cimbria_sunken_in_1883_in_the_northsea.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ship_propeller_of_the_Cimbria_sunken_in_1883_in_the_northsea.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ship_propeller_of_the_Cimbria_sunken_in_1883_in_the_northsea.jpg"
+}
+]
+}
+]
+},
+{
 "what": "14-docks/steel-barrel",
 "name": "Steel barrel",
 "place": "Docks",
@@ -5599,6 +13796,275 @@ window.MODELS=[
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/Abandoned_rusty_oil_drum_with_moss_Hatfield_Broad_Oak.jpg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Abandoned_rusty_oil_drum_with_moss_Hatfield_Broad_Oak.jpg"
+}
+]
+}
+]
+},
+{
+"what": "14-docks/traffic-signal",
+"name": "Traffic signal",
+"place": "Docks",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/133",
+"triangles": [
+832,
+392,
+128,
+100
+],
+"note": "",
+"rev": "e31d2d0eab",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/14-docks/traffic-signal/sheet-look.webp?dcfe73e274",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/14-docks/traffic-signal/sheet-all.webp?d5da3dd2bf",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/original_top.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/latest_top.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: face",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/face.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: bent",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/bent.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: bolt",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/bolt.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: nut",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/nut.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: holes",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/holes.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/wire3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/latest_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/lod1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/lod2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/lod3_top.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/wire0_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/wire1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/wire2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/wire3_top.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Traffic signal",
+"page": "https://commons.wikimedia.org/wiki/File:2022-07-29_15_40_36_View_south_along_Delaware_State_Route_491_(Hickman_Road)_just_north_of_Delaware_State_Route_92_(Naamans_Road)_in_Claymont,_New_Castle_County,_Delaware.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2022-07-29_15_40_36_View_south_along_Delaware_State_Route_491_%28Hickman_Road%29_just_north_of_Delaware_State_Route_92_%28Naamans_Road%29_in_Claymont%2C_New_Castle_County%2C_Delaware.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2022-07-29_15_40_36_View_south_along_Delaware_State_Route_491_%28Hickman_Road%29_just_north_of_Delaware_State_Route_92_%28Naamans_Road%29_in_Claymont%2C_New_Castle_County%2C_Delaware.jpg"
+}
+]
+},
+{
+"t": "Traffic signal",
+"page": "https://commons.wikimedia.org/wiki/File:Curve_warning_brown_background.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Curve_warning_brown_background.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Curve_warning_brown_background.jpg"
 }
 ]
 }
@@ -6210,6 +14676,266 @@ window.MODELS=[
 ]
 },
 {
+"what": "15-warden-garden/patio-chair",
+"name": "Patio chair",
+"place": "Warden garden",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/167",
+"triangles": [
+3898,
+1606,
+852,
+434
+],
+"note": "",
+"rev": "3f776ff6df",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-chair/sheet-look.webp?df59c3a34f",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/15-warden-garden/patio-chair/sheet-all.webp?40f7c52ebe",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: cushion",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/cushion.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: arm",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/arm.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/foot.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: joint",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/joint.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/wire3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/patio-chair/wire3_back.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Patio chair",
+"page": "https://commons.wikimedia.org/wiki/File:Fauteuil_de_jardin_en_teck_(brut_et_huil%C3%A9).JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Fauteuil_de_jardin_en_teck_%28brut_et_huil%C3%A9%29.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Fauteuil_de_jardin_en_teck_%28brut_et_huil%C3%A9%29.JPG"
+}
+]
+},
+{
+"t": "Patio chair",
+"page": "https://commons.wikimedia.org/wiki/File:Garden_chair._Metal_and_wood._Have_a_Seat_in_Oy-Mittelberg,_Bavaria,_Germany.jpeg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Garden_chair._Metal_and_wood._Have_a_Seat_in_Oy-Mittelberg%2C_Bavaria%2C_Germany.jpeg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Garden_chair._Metal_and_wood._Have_a_Seat_in_Oy-Mittelberg%2C_Bavaria%2C_Germany.jpeg"
+}
+]
+}
+]
+},
+{
 "what": "15-warden-garden/patio-table-with-umbrella",
 "name": "Patio table with umbrella",
 "place": "Warden garden",
@@ -6514,6 +15240,824 @@ window.MODELS=[
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/Azul_%286033094593%29.jpg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Azul_%286033094593%29.jpg"
+}
+]
+}
+]
+},
+{
+"what": "15-warden-garden/picket-fence",
+"name": "Picket fence",
+"place": "Warden garden",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/115",
+"triangles": [
+370,
+214,
+214,
+214
+],
+"note": "",
+"rev": "a8e63e7271",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/sheet-look.webp?eb33765e38",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/sheet-all.webp?8779c86fbc",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/original_top.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/latest_top.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: points",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/points.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: broken",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/broken.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: cap",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/cap.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: nails",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/nails.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: feet",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/feet.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/wire3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/latest_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/lod1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/lod2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/lod3_top.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/wire0_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/wire1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/wire2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/wire3_top.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Picket fence",
+"page": "https://commons.wikimedia.org/wiki/File:CarrolltonMailboxDogs.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/CarrolltonMailboxDogs.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/CarrolltonMailboxDogs.jpg"
+}
+]
+},
+{
+"t": "Picket fence",
+"page": "https://commons.wikimedia.org/wiki/File:A_bundle_of_snapdragon_flowers,_Stanfield,_Oregon.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/A_bundle_of_snapdragon_flowers%2C_Stanfield%2C_Oregon.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/A_bundle_of_snapdragon_flowers%2C_Stanfield%2C_Oregon.jpg"
+}
+]
+},
+{
+"t": "Picket fence",
+"page": "https://commons.wikimedia.org/wiki/File:HFF%21_(14928646235).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/HFF%21_%2814928646235%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/HFF%21_%2814928646235%29.jpg"
+}
+]
+}
+]
+},
+{
+"what": "15-warden-garden/sod-roll",
+"name": "Sod roll",
+"place": "Warden garden",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/132",
+"triangles": [
+2216,
+264,
+264,
+56
+],
+"note": "",
+"rev": "1a49d7d3cb",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/sheet-look.webp?465f2128d7",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/15-warden-garden/sod-roll/sheet-all.webp?85ca63153a",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/original_top.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/latest_top.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: end",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/end.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: spiral",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/spiral.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: skin",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/skin.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: cut",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/cut.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/wire3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/latest_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/lod1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/lod2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/lod3_top.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/wire0_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/wire1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/wire2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/sod-roll/wire3_top.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Sod roll",
+"page": "https://commons.wikimedia.org/wiki/File:Sod_-_Arlington,_MA.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Sod_-_Arlington%2C_MA.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Sod_-_Arlington%2C_MA.jpg"
+}
+]
+},
+{
+"t": "Sod roll",
+"page": "https://commons.wikimedia.org/wiki/File:Exeter_Turf_05.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Exeter_Turf_05.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Exeter_Turf_05.jpg"
+}
+]
+},
+{
+"t": "Sod roll",
+"page": "https://commons.wikimedia.org/wiki/File:Tj%C3%B6rnin_in_Reykjav%C3%ADk_with_turf,_1988.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Tj%C3%B6rnin_in_Reykjav%C3%ADk_with_turf%2C_1988.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Tj%C3%B6rnin_in_Reykjav%C3%ADk_with_turf%2C_1988.jpg"
+}
+]
+},
+{
+"t": "Sod roll",
+"page": "https://commons.wikimedia.org/wiki/File:Champa.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Champa.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Champa.jpg"
+}
+]
+}
+]
+},
+{
+"what": "15-warden-garden/stepping-stones",
+"name": "Stepping stones",
+"place": "Warden garden",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/152",
+"triangles": [
+3150,
+738,
+144,
+144
+],
+"note": "",
+"rev": "de63b619c7",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/15-warden-garden/stepping-stones/sheet-look.webp?fa28b8f47b",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/15-warden-garden/stepping-stones/sheet-all.webp?f4d25108ed",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/original_top.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/latest_top.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: stoneA",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/stoneA.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: stoneB",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/stoneB.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: stoneC",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/stoneC.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: edge",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/edge.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: walk",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/walk.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/wire3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/latest_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/lod1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/lod2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/lod3_top.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/wire0_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/wire1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/wire2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/stepping-stones/wire3_top.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Stepping stones",
+"page": "https://commons.wikimedia.org/wiki/File:Sh%C5%8Df%C5%AB-en_the_nobedan_along_the_S_side_of_the_hiroma_Hirao_3-ch%C5%8Dme_Ch%C5%AB%C5%8D-ku_Fukuoka_20241209.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Sh%C5%8Df%C5%AB-en_the_nobedan_along_the_S_side_of_the_hiroma_Hirao_3-ch%C5%8Dme_Ch%C5%AB%C5%8D-ku_Fukuoka_20241209.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Sh%C5%8Df%C5%AB-en_the_nobedan_along_the_S_side_of_the_hiroma_Hirao_3-ch%C5%8Dme_Ch%C5%AB%C5%8D-ku_Fukuoka_20241209.jpg"
 }
 ]
 }
@@ -7689,6 +17233,340 @@ window.MODELS=[
 ]
 },
 {
+"what": "16-fences-gates-and-street/outdoor-power-box",
+"name": "Outdoor power box",
+"place": "Fences gates and street",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/154",
+"triangles": [
+8048,
+2493,
+1162,
+508
+],
+"note": "",
+"rev": "4a58b3d907",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/sheet-look.webp?0a3661abcf",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/outdoor-power-box/sheet-all.webp?62ea48c5f4",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: cabinet",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/cabinet.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: sign",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/sign.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: latch",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/latch.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: hinge",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/hinge.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/foot.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/wire3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/outdoor-power-box/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Main power door",
+"page": "https://www.pakutaso.com/en/20230547130post-46120.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Outdoor power box",
+"page": "https://www.finehomebuilding.com/project-guides/wiring/crash-course-conduit",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Power box",
+"page": "https://commons.wikimedia.org/wiki/File:Conduit_busduct.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Conduit_busduct.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Conduit_busduct.jpg"
+}
+]
+},
+{
+"t": "Outdoor power box",
+"page": "https://finehomebuilding.com/?p=39066",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Main power door",
+"page": "https://www.ecmweb.com/violations/illustrated-catastrophes-rusty-box-and-exposed-live-parts",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Outdoor power box",
+"page": "https://finehomebuilding.com/?p=39066",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Outdoor power box",
+"page": "https://finehomebuilding.com/?p=39066",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Yard tower light",
+"page": "https://www.ledlightexpert.com/trunnion-mounted-led-parking-lot-flood-lights",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Chain gate d",
+"page": "https://commons.wikimedia.org/wiki/File:2009-04-18_Gate_locked_at_electrical_substation.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2009-04-18_Gate_locked_at_electrical_substation.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2009-04-18_Gate_locked_at_electrical_substation.jpg"
+}
+]
+},
+{
+"t": "Outdoor power box",
+"page": "https://commons.wikimedia.org/wiki/File:BUTTON_UP_SHOTS,_DISKO_ELM_-_DPLA_-_88764e31b84ec79f4ea2985043a4aed1.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/BUTTON_UP_SHOTS%2C_DISKO_ELM_-_DPLA_-_88764e31b84ec79f4ea2985043a4aed1.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/BUTTON_UP_SHOTS%2C_DISKO_ELM_-_DPLA_-_88764e31b84ec79f4ea2985043a4aed1.jpg"
+}
+]
+},
+{
+"t": "Outdoor power box",
+"page": "https://commons.wikimedia.org/wiki/File:BUTTON_UP_SHOTS,_DISKO_ELM_-_DPLA_-_b84256fbab281a8f33d25798227b80e6.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/BUTTON_UP_SHOTS%2C_DISKO_ELM_-_DPLA_-_b84256fbab281a8f33d25798227b80e6.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/BUTTON_UP_SHOTS%2C_DISKO_ELM_-_DPLA_-_b84256fbab281a8f33d25798227b80e6.jpg"
+}
+]
+},
+{
+"t": "Outdoor power box",
+"page": "https://commons.wikimedia.org/wiki/File:Connecting_cables_in_an_electrical_panel_for_the_tunnel_ventilation_fan._06-20-19_(48105099898).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Connecting_cables_in_an_electrical_panel_for_the_tunnel_ventilation_fan._06-20-19_%2848105099898%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Connecting_cables_in_an_electrical_panel_for_the_tunnel_ventilation_fan._06-20-19_%2848105099898%29.jpg"
+}
+]
+}
+]
+},
+{
 "what": "16-fences-gates-and-street/parking-block",
 "name": "Parking block",
 "place": "Fences gates and street",
@@ -8266,6 +18144,664 @@ window.MODELS=[
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Utility_pole_transformers.jpg"
 }
 ]
+}
+]
+},
+{
+"what": "16-fences-gates-and-street/traffic-barrier-arm",
+"name": "Traffic barrier arm",
+"place": "Fences gates and street",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/168",
+"triangles": [
+6146,
+2680,
+1114,
+332
+],
+"note": "",
+"rev": "da02acce94",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/sheet-look.webp?3f4b289baa",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/traffic-barrier-arm/sheet-all.webp?3eceff987f",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: board",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/board.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: lamp",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/lamp.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: hinge",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/hinge.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: leg",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/leg.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rearboard",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/rearboard.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/wire3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/traffic-barrier-arm/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Traffic barrier arm",
+"page": "https://dev.tapconet.com/product/type-i-type-ii-barricades-with-wood-panels-galv-steel-legs",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://www.trans-supply.com/pg/81/type-i-plywood-barricades",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://dev.tapconet.com/product/type-i-type-ii-barricades-with-wood-panels-galv-steel-legs",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://commons.wikimedia.org/wiki/File:2023_LLSWS_%E2%80%94_Day_4_(53106259490).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2023_LLSWS_%E2%80%94_Day_4_%2853106259490%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2023_LLSWS_%E2%80%94_Day_4_%2853106259490%29.jpg"
+}
+]
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://www.collectorsweekly.com/stories/308401-two-barricade-light-flashers",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://dev.tapconet.com/product/type-i-type-ii-barricades-with-wood-panels-galv-steel-legs",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://commons.wikimedia.org/wiki/File:Barricade_(17183577115).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Barricade_%2817183577115%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Barricade_%2817183577115%29.jpg"
+}
+]
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://commons.wikimedia.org/wiki/File:2023_LLSWS_%E2%80%94_Day_4_(53105846731).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2023_LLSWS_%E2%80%94_Day_4_%2853105846731%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2023_LLSWS_%E2%80%94_Day_4_%2853105846731%29.jpg"
+}
+]
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://patents.google.com/patent/US3221300/en",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://commons.wikimedia.org/wiki/File:Canal_Street_New_Orleans_Hard_Rock_Hotel_9th_December_2019_01.png",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Canal_Street_New_Orleans_Hard_Rock_Hotel_9th_December_2019_01.png?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Canal_Street_New_Orleans_Hard_Rock_Hotel_9th_December_2019_01.png"
+}
+]
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://commons.wikimedia.org/wiki/File:2015-03-25_13_25_53_Barrier_and_Dead_End_sign_at_an_interruption_in_3rd_Street_in_Elko,_Nevada.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2015-03-25_13_25_53_Barrier_and_Dead_End_sign_at_an_interruption_in_3rd_Street_in_Elko%2C_Nevada.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2015-03-25_13_25_53_Barrier_and_Dead_End_sign_at_an_interruption_in_3rd_Street_in_Elko%2C_Nevada.JPG"
+}
+]
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://patents.google.com/patent/US3221300/en",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://www.collectorsweekly.com/stories/308401-two-barricade-light-flashers",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://www.collectorsweekly.com/stories/308401-two-barricade-light-flashers",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Traffic barrier arm",
+"page": "https://patents.google.com/patent/US3221300/en",
+"msg": "This photo is only on its own website and cannot be shown here."
+}
+]
+},
+{
+"what": "16-fences-gates-and-street/utility-pole",
+"name": "Utility pole",
+"place": "Fences gates and street",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/143",
+"triangles": [
+10580,
+4676,
+2184,
+664
+],
+"note": "",
+"rev": "57070b0408",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/utility-pole/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/sheet-look.webp?e0133417ed",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/utility-pole/sheet-all.webp?a9632d5eeb",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/utility-pole/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/utility-pole/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/utility-pole/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/utility-pole/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: arms",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/utility-pole/arms.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/utility-pole/foot.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: insulator",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/utility-pole/insulator.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: brace",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/utility-pole/brace.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: hanger",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/utility-pole/hanger.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/utility-pole/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/utility-pole/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/utility-pole/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/utility-pole/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/utility-pole/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/utility-pole/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/utility-pole/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/utility-pole/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/utility-pole/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/utility-pole/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/utility-pole/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/utility-pole/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/utility-pole/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/utility-pole/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/utility-pole/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/utility-pole/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Utility pole",
+"page": "https://commons.wikimedia.org/wiki/File:Utility_pole_1637574.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Utility_pole_1637574.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Utility_pole_1637574.jpg"
+}
+]
+},
+{
+"t": "Utility pole",
+"page": "https://commons.wikimedia.org/wiki/File:Dead-end_pole.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Dead-end_pole.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Dead-end_pole.jpg"
+}
+]
+},
+{
+"t": "Utility pole",
+"page": "https://en.wikipedia.org/wiki/Utility_pole",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://en.wikipedia.org/wiki/Utility_pole",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://commons.wikimedia.org/wiki/File:Endmast_Masttrafo.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Endmast_Masttrafo.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Endmast_Masttrafo.jpg"
+}
+]
+},
+{
+"t": "Utility pole",
+"page": "https://en.wikipedia.org/wiki/Utility_pole",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://commons.wikimedia.org/wiki/File:Pole-and-Nails-4756.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Pole-and-Nails-4756.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Pole-and-Nails-4756.jpg"
+}
+]
+},
+{
+"t": "Utility pole",
+"page": "https://en.wikipedia.org/wiki/Utility_pole",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://tcimag.tcia.org/safety/ehap-revision-series-part-3-switching-devices-support-and-other-utility-hardware/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://www.tpub.com/ceb/40.htm",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Utility pole",
+"page": "https://en.wikipedia.org/wiki/Utility_pole",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Pole transformer",
+"page": "https://maddox.com/products-and-services/polemount",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Pole transformer",
+"page": "https://maddox.com/products-and-services/polemount",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Street lamp post",
+"page": "https://www.ledlightingsupply.com/blog/the-complete-guide-to-light-pole-maintenance",
+"msg": "This photo is only on its own website and cannot be shown here."
 }
 ]
 },
@@ -9766,6 +20302,441 @@ window.MODELS=[
 ]
 },
 {
+"what": "18-coal-tunnel/coal-cart",
+"name": "Coal cart",
+"place": "Coal tunnel",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/169",
+"triangles": [
+9434,
+3126,
+1390,
+586
+],
+"note": "",
+"rev": "9242b86ee6",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/18-coal-tunnel/coal-cart/sheet-look.webp?05172b7154",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/18-coal-tunnel/coal-cart/sheet-all.webp?d494c43d60",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/original_top.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/latest_top.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Under, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/original_under.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/latest_under.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/corner.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: ledge",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/ledge.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: heap",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/heap.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: castor",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/castor.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/wire3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/latest_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/lod1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/lod2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/lod3_top.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/wire0_top.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/wire1_top.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/wire2_top.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/wire3_top.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/latest_under.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/lod1_under.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/lod2_under.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/lod3_under.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/wire0_under.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/wire1_under.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/wire2_under.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/coal-cart/wire3_under.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Coal cart",
+"page": "https://commons.wikimedia.org/wiki/File:20210804_25_Halfway,_Oregon.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/20210804_25_Halfway%2C_Oregon.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/20210804_25_Halfway%2C_Oregon.jpg"
+}
+]
+},
+{
+"t": "Coal cart",
+"page": "https://commons.wikimedia.org/wiki/File:2023-08-11_Hunt_Bottrop_01.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2023-08-11_Hunt_Bottrop_01.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2023-08-11_Hunt_Bottrop_01.jpg"
+}
+]
+},
+{
+"t": "Coal cart",
+"page": "https://commons.wikimedia.org/wiki/File:D%C5%AFln%C3%AD_vozy_v_are%C3%A1lu_Dolu_%C4%8CSA,_Karvin%C3%A1,_2026-10-21_(3).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C5%AFln%C3%AD_vozy_v_are%C3%A1lu_Dolu_%C4%8CSA%2C_Karvin%C3%A1%2C_2026-10-21_%283%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C5%AFln%C3%AD_vozy_v_are%C3%A1lu_Dolu_%C4%8CSA%2C_Karvin%C3%A1%2C_2026-10-21_%283%29.jpg"
+}
+]
+},
+{
+"t": "Coal cart",
+"page": "https://commons.wikimedia.org/wiki/File:(1)_vagoneta.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/%281%29_vagoneta.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/%281%29_vagoneta.jpg"
+}
+]
+},
+{
+"t": "Coal cart",
+"page": "https://commons.wikimedia.org/wiki/File:Coal_Miner.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Coal_Miner.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Coal_Miner.JPG"
+}
+]
+},
+{
+"t": "Coal cart",
+"page": "https://commons.wikimedia.org/wiki/File:D%C5%AFl_Lazy,_Orlov%C3%A1_(2021)_24.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C5%AFl_Lazy%2C_Orlov%C3%A1_%282021%29_24.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C5%AFl_Lazy%2C_Orlov%C3%A1_%282021%29_24.jpg"
+}
+]
+},
+{
+"t": "Coal pipes",
+"page": "https://commons.wikimedia.org/wiki/File:BG_Nagle_23.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/BG_Nagle_23.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/BG_Nagle_23.jpg"
+}
+]
+},
+{
+"t": "Coal cart",
+"page": "https://commons.wikimedia.org/wiki/File:D%C5%AFl_Lazy,_Orlov%C3%A1_(2021)_23.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C5%AFl_Lazy%2C_Orlov%C3%A1_%282021%29_23.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C5%AFl_Lazy%2C_Orlov%C3%A1_%282021%29_23.jpg"
+}
+]
+},
+{
+"t": "Coal cart",
+"page": "https://commons.wikimedia.org/wiki/File:D%C5%AFl_Lazy,_Orlov%C3%A1_(2021)_22.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C5%AFl_Lazy%2C_Orlov%C3%A1_%282021%29_22.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/D%C5%AFl_Lazy%2C_Orlov%C3%A1_%282021%29_22.jpg"
+}
+]
+},
+{
+"t": "Train bumper",
+"page": "https://commons.wikimedia.org/wiki/File:URBEX_AND_TRAINS_25.10.13_(10479421473).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/URBEX_AND_TRAINS_25.10.13_%2810479421473%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/URBEX_AND_TRAINS_25.10.13_%2810479421473%29.jpg"
+}
+]
+},
+{
+"t": "Tunnel track",
+"page": "https://commons.wikimedia.org/wiki/File:Two_Types_of_Rail_Fastening_Systems.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Two_Types_of_Rail_Fastening_Systems.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Two_Types_of_Rail_Fastening_Systems.jpg"
+}
+]
+},
+{
+"t": "Tunnel track",
+"page": "https://commons.wikimedia.org/wiki/File:DK-1912-NJ-8G_060515-5746_pkl.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/DK-1912-NJ-8G_060515-5746_pkl.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/DK-1912-NJ-8G_060515-5746_pkl.jpg"
+}
+]
+},
+{
+"t": "Coal cart",
+"page": "https://commons.wikimedia.org/wiki/File:Klinknagel_Waalbrug_Nijmegen_-_Vrijheidsmuseum_Groesbeek_1.2.1408_0001.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Klinknagel_Waalbrug_Nijmegen_-_Vrijheidsmuseum_Groesbeek_1.2.1408_0001.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Klinknagel_Waalbrug_Nijmegen_-_Vrijheidsmuseum_Groesbeek_1.2.1408_0001.jpg"
+}
+]
+},
+{
+"t": "Coal cart",
+"page": "https://commons.wikimedia.org/wiki/File:ForthRivet.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/ForthRivet.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/ForthRivet.JPG"
+}
+]
+}
+]
+},
+{
 "what": "18-coal-tunnel/steel-exterior-door",
 "name": "Steel exterior door",
 "place": "Coal tunnel",
@@ -10097,6 +21068,920 @@ window.MODELS=[
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Fix_%28186287877%29.jpeg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Fix_%28186287877%29.jpeg"
+}
+]
+}
+]
+},
+{
+"what": "18-coal-tunnel/train-bumper",
+"name": "Train bumper",
+"place": "Coal tunnel",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/131",
+"triangles": [
+6824,
+1714,
+674,
+400
+],
+"note": "",
+"rev": "5f8f4ca8a8",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/sheet-look.webp?87587fddf2",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/18-coal-tunnel/train-bumper/sheet-all.webp?cbdb3deec6",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: head",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/head.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: pad",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/pad.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/foot.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: bolts",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/bolts.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: stencil",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/stencil.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/wire3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/train-bumper/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Train bumper",
+"page": "https://commons.wikimedia.org/wiki/File:Bumper_Block_at_Greenport_-_July_2024.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bumper_Block_at_Greenport_-_July_2024.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bumper_Block_at_Greenport_-_July_2024.jpg"
+}
+]
+},
+{
+"t": "Train bumper",
+"page": "https://commons.wikimedia.org/wiki/File:URBEX_AND_TRAINS_25.10.13_(10479421473).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/URBEX_AND_TRAINS_25.10.13_%2810479421473%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/URBEX_AND_TRAINS_25.10.13_%2810479421473%29.jpg"
+}
+]
+},
+{
+"t": "Train bumper",
+"page": "https://commons.wikimedia.org/wiki/File:At_Greenport,_Long_Island_2018_25.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/At_Greenport%2C_Long_Island_2018_25.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/At_Greenport%2C_Long_Island_2018_25.jpg"
+}
+]
+},
+{
+"t": "Train bumper",
+"page": "https://commons.wikimedia.org/wiki/File:Kraj_krnjeg_kolosjeka_V%C5%BD.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Kraj_krnjeg_kolosjeka_V%C5%BD.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Kraj_krnjeg_kolosjeka_V%C5%BD.jpg"
+}
+]
+},
+{
+"t": "Train bumper",
+"page": "https://commons.wikimedia.org/wiki/File:Buffer_stops_(41557426045).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Buffer_stops_%2841557426045%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Buffer_stops_%2841557426045%29.jpg"
+}
+]
+},
+{
+"t": "Support beams",
+"page": "https://commons.wikimedia.org/wiki/File:I-beam_raw_material_at_WP_Welding_3.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/I-beam_raw_material_at_WP_Welding_3.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/I-beam_raw_material_at_WP_Welding_3.jpg"
+}
+]
+},
+{
+"t": "Train bumper",
+"page": "https://commons.wikimedia.org/wiki/File:23rd_Street_station_3987_02.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/23rd_Street_station_3987_02.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/23rd_Street_station_3987_02.JPG"
+}
+]
+},
+{
+"t": "Train bumper",
+"page": "https://commons.wikimedia.org/wiki/File:S%C3%B6gel_-_H%C3%BCmmlinger_Ring_-_Schwertransport-Unfall_33_ies.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%B6gel_-_H%C3%BCmmlinger_Ring_-_Schwertransport-Unfall_33_ies.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%B6gel_-_H%C3%BCmmlinger_Ring_-_Schwertransport-Unfall_33_ies.jpg"
+}
+]
+},
+{
+"t": "Coal pipes",
+"page": "https://commons.wikimedia.org/wiki/File:Simple_Unnoticable_Everyday_Details_(60243064).jpeg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Simple_Unnoticable_Everyday_Details_%2860243064%29.jpeg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Simple_Unnoticable_Everyday_Details_%2860243064%29.jpeg"
+}
+]
+},
+{
+"t": "Tunnel track",
+"page": "https://commons.wikimedia.org/wiki/File:Two_Types_of_Rail_Fastening_Systems.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Two_Types_of_Rail_Fastening_Systems.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Two_Types_of_Rail_Fastening_Systems.jpg"
+}
+]
+},
+{
+"t": "Coal pipes",
+"page": "https://commons.wikimedia.org/wiki/File:2008-06-18_Structural_bolts.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2008-06-18_Structural_bolts.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2008-06-18_Structural_bolts.jpg"
+}
+]
+}
+]
+},
+{
+"what": "18-coal-tunnel/tunnel-gate",
+"name": "Tunnel gate",
+"place": "Coal tunnel",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/170",
+"triangles": [
+7594,
+2606,
+510,
+298
+],
+"note": "",
+"rev": "62ecdfeddc",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/sheet-look.webp?730c7cfe11",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/18-coal-tunnel/tunnel-gate/sheet-all.webp?8d08c6378f",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: break",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/break.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: crossing",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/crossing.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: arch",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/arch.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/foot.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: lockend",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/lockend.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/wire3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/tunnel-gate/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Tunnel gate",
+"page": "https://commons.wikimedia.org/wiki/File:Copped_Hall_cellar_gate,_Epping,_Essex,_England_01.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Copped_Hall_cellar_gate%2C_Epping%2C_Essex%2C_England_01.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Copped_Hall_cellar_gate%2C_Epping%2C_Essex%2C_England_01.jpg"
+}
+]
+},
+{
+"t": "Tunnel gate",
+"page": "https://commons.wikimedia.org/wiki/File:Copped_Hall_cellar_gate,_Epping,_Essex,_England_02.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Copped_Hall_cellar_gate%2C_Epping%2C_Essex%2C_England_02.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Copped_Hall_cellar_gate%2C_Epping%2C_Essex%2C_England_02.jpg"
+}
+]
+},
+{
+"t": "Tunnel gate",
+"page": "https://commons.wikimedia.org/wiki/File:Adit_at_New_World_Mine_Site_-_Gallatin_National_Forest_(3763641290).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Adit_at_New_World_Mine_Site_-_Gallatin_National_Forest_%283763641290%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Adit_at_New_World_Mine_Site_-_Gallatin_National_Forest_%283763641290%29.jpg"
+}
+]
+},
+{
+"t": "Tunnel gate",
+"page": "https://commons.wikimedia.org/wiki/File:Crunwere_Church,_Llanteg_-_geograph.org.uk_-_1427221.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Crunwere_Church%2C_Llanteg_-_geograph.org.uk_-_1427221.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Crunwere_Church%2C_Llanteg_-_geograph.org.uk_-_1427221.jpg"
+}
+]
+},
+{
+"t": "Tunnel gate",
+"page": "https://commons.wikimedia.org/wiki/File:The_Fix_(186287877).jpeg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Fix_%28186287877%29.jpeg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Fix_%28186287877%29.jpeg"
+}
+]
+},
+{
+"t": "Tunnel gate",
+"page": "https://commons.wikimedia.org/wiki/File:Cast_iron_church_gate_hinge_at_Monkton_Kent_England.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Cast_iron_church_gate_hinge_at_Monkton_Kent_England.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Cast_iron_church_gate_hinge_at_Monkton_Kent_England.jpg"
+}
+]
+},
+{
+"t": "Coal cart",
+"page": "https://commons.wikimedia.org/wiki/File:Klinknagel_Waalbrug_Nijmegen_-_Vrijheidsmuseum_Groesbeek_1.2.1408_0001.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Klinknagel_Waalbrug_Nijmegen_-_Vrijheidsmuseum_Groesbeek_1.2.1408_0001.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Klinknagel_Waalbrug_Nijmegen_-_Vrijheidsmuseum_Groesbeek_1.2.1408_0001.jpg"
+}
+]
+},
+{
+"t": "Coal cart",
+"page": "https://commons.wikimedia.org/wiki/File:ForthRivet.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/ForthRivet.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/ForthRivet.JPG"
+}
+]
+}
+]
+},
+{
+"what": "18-coal-tunnel/warning-sign",
+"name": "Warning sign",
+"place": "Coal tunnel",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/171",
+"triangles": [
+1480,
+660,
+276,
+156
+],
+"note": "",
+"rev": "f7fa3838dd",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/warning-sign/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/18-coal-tunnel/warning-sign/sheet-look.webp?3014f0ebd0",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/18-coal-tunnel/warning-sign/sheet-all.webp?ddf3da3ea1",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/warning-sign/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/warning-sign/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/warning-sign/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/warning-sign/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: straight",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/warning-sign/straight.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/warning-sign/corner.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: text",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/warning-sign/text.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/warning-sign/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/warning-sign/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/warning-sign/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/warning-sign/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/warning-sign/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/warning-sign/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/warning-sign/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/warning-sign/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/warning-sign/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/warning-sign/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/warning-sign/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/warning-sign/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/warning-sign/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/warning-sign/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/warning-sign/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/18-coal-tunnel/warning-sign/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Warning sign",
+"page": "https://commons.wikimedia.org/wiki/File:Swedish_warning_label_on_power_line_20050423_001.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Swedish_warning_label_on_power_line_20050423_001.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Swedish_warning_label_on_power_line_20050423_001.jpg"
+}
+]
+},
+{
+"t": "Warning sign",
+"page": "https://commons.wikimedia.org/wiki/File:Radevormwald_Dahlerau_-_W%C3%BClfingmuseum_45_ies.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Radevormwald_Dahlerau_-_W%C3%BClfingmuseum_45_ies.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Radevormwald_Dahlerau_-_W%C3%BClfingmuseum_45_ies.jpg"
+}
+]
+},
+{
+"t": "Support beams",
+"page": "https://commons.wikimedia.org/wiki/File:I-beam_raw_material_at_WP_Welding_1.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/I-beam_raw_material_at_WP_Welding_1.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/I-beam_raw_material_at_WP_Welding_1.jpg"
+}
+]
+},
+{
+"t": "Support beams",
+"page": "https://commons.wikimedia.org/wiki/File:Dersum_-_Mittelweg_-_H%C3%B6chstspannungsleitung_D%C3%B6rpen-West%E2%80%93Wesel_(construction)_15_ies.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Dersum_-_Mittelweg_-_H%C3%B6chstspannungsleitung_D%C3%B6rpen-West%E2%80%93Wesel_%28construction%29_15_ies.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Dersum_-_Mittelweg_-_H%C3%B6chstspannungsleitung_D%C3%B6rpen-West%E2%80%93Wesel_%28construction%29_15_ies.jpg"
+}
+]
+},
+{
+"t": "Train bumper",
+"page": "https://commons.wikimedia.org/wiki/File:S%C3%B6gel_-_H%C3%BCmmlinger_Ring_-_Schwertransport-Unfall_33_ies.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%B6gel_-_H%C3%BCmmlinger_Ring_-_Schwertransport-Unfall_33_ies.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/S%C3%B6gel_-_H%C3%BCmmlinger_Ring_-_Schwertransport-Unfall_33_ies.jpg"
 }
 ]
 }
@@ -10962,6 +22847,305 @@ window.MODELS=[
 ]
 },
 {
+"what": "19-cell-block-building/door-awning",
+"name": "Door awning",
+"place": "Cell block building",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/129",
+"triangles": [
+5074,
+2756,
+1502,
+440
+],
+"note": "",
+"rev": "63848c116a",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/sheet-look.webp?b5daaef12c",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/19-cell-block-building/door-awning/sheet-all.webp?c04547e4d1",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Under, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/original_under.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/latest_under.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: lap",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/lap.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/corner.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: wall",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/wall.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: inside",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/inside.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: screw",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/screw.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/wire3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/latest_under.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/lod1_under.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/lod2_under.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/lod3_under.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/wire0_under.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/wire1_under.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/wire2_under.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/19-cell-block-building/door-awning/wire3_under.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Door awning",
+"page": "https://commons.wikimedia.org/wiki/File:Kaltes_Blech_(87615833).jpeg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaltes_Blech_%2887615833%29.jpeg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaltes_Blech_%2887615833%29.jpeg"
+}
+]
+},
+{
+"t": "Door awning",
+"page": "https://commons.wikimedia.org/wiki/File:Amager_koblingsstation_hans_chr._hansen_7.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Amager_koblingsstation_hans_chr._hansen_7.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Amager_koblingsstation_hans_chr._hansen_7.jpg"
+}
+]
+},
+{
+"t": "Door awning",
+"page": "https://commons.wikimedia.org/wiki/File:Corrugated_iron_(AM_2016.25.1-11).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Corrugated_iron_%28AM_2016.25.1-11%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Corrugated_iron_%28AM_2016.25.1-11%29.jpg"
+}
+]
+},
+{
+"t": "Door awning",
+"page": "https://commons.wikimedia.org/wiki/File:Corrugated_iron_(AM_2016.25.1-3).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Corrugated_iron_%28AM_2016.25.1-3%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Corrugated_iron_%28AM_2016.25.1-3%29.jpg"
+}
+]
+},
+{
+"t": "Door awning",
+"page": "https://commons.wikimedia.org/wiki/File:Corrugated_rusty_roof_1.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Corrugated_rusty_roof_1.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Corrugated_rusty_roof_1.jpg"
+}
+]
+}
+]
+},
+{
 "what": "19-cell-block-building/wall-vent-ducts",
 "name": "Wall vent ducts",
 "place": "Cell block building",
@@ -11587,6 +23771,485 @@ window.MODELS=[
 ]
 },
 {
+"what": "8-cell-block/alarm-speaker",
+"name": "Alarm speaker",
+"place": "Cell block",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/172",
+"triangles": [
+3768,
+1392,
+436,
+212
+],
+"note": "",
+"rev": "4808de5a0e",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/alarm-speaker/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/8-cell-block/alarm-speaker/sheet-look.webp?8cf13b093f",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/8-cell-block/alarm-speaker/sheet-all.webp?500d47aff7",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/alarm-speaker/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/alarm-speaker/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/alarm-speaker/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/alarm-speaker/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: mouth",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/alarm-speaker/mouth.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: bolts",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/alarm-speaker/bolts.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/alarm-speaker/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/alarm-speaker/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/alarm-speaker/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/alarm-speaker/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/alarm-speaker/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/alarm-speaker/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/alarm-speaker/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/alarm-speaker/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/alarm-speaker/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/alarm-speaker/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/alarm-speaker/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/alarm-speaker/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/alarm-speaker/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/alarm-speaker/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/alarm-speaker/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/alarm-speaker/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Alarm speaker",
+"page": "https://commons.wikimedia.org/wiki/File:DFC_5876_A_weathered_military_loudspeaker_mounted_on_equipment_in_a_museum_display_with_a_small_Thai_flag_and_uniformed_gear_blurred_in_the_background.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/DFC_5876_A_weathered_military_loudspeaker_mounted_on_equipment_in_a_museum_display_with_a_small_Thai_flag_and_uniformed_gear_blurred_in_the_background.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/DFC_5876_A_weathered_military_loudspeaker_mounted_on_equipment_in_a_museum_display_with_a_small_Thai_flag_and_uniformed_gear_blurred_in_the_background.jpg"
+}
+]
+},
+{
+"t": "Alarm speaker",
+"page": "https://commons.wikimedia.org/wiki/File:Edwards_fire_horn.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Edwards_fire_horn.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Edwards_fire_horn.JPG"
+}
+]
+},
+{
+"t": "Alarm speaker",
+"page": "https://commons.wikimedia.org/wiki/File:Gebaeude_Feueralarm.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Gebaeude_Feueralarm.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Gebaeude_Feueralarm.jpg"
+}
+]
+},
+{
+"t": "Alarm speaker",
+"page": "https://commons.wikimedia.org/wiki/File:FaradayUHNHMCSalarm.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/FaradayUHNHMCSalarm.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/FaradayUHNHMCSalarm.jpg"
+}
+]
+}
+]
+},
+{
+"what": "8-cell-block/broken-security-camera",
+"name": "Broken security camera",
+"place": "Cell block",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/173",
+"triangles": [
+5707,
+3077,
+1221,
+525
+],
+"note": "",
+"rev": "a0006baa79",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/8-cell-block/broken-security-camera/sheet-look.webp?555c3e61be",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/8-cell-block/broken-security-camera/sheet-all.webp?172d37e504",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Under, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/original_under.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/latest_under.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: break",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/break.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: lens",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/lens.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/wire3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/latest_under.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/lod1_under.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/lod2_under.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/lod3_under.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/wire0_under.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/wire1_under.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/wire2_under.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/broken-security-camera/wire3_under.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Broken security camera",
+"page": "https://commons.wikimedia.org/wiki/File:P._Angenieux_12-120_f-2.2_Type_C_(6274952832).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/P._Angenieux_12-120_f-2.2_Type_C_%286274952832%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/P._Angenieux_12-120_f-2.2_Type_C_%286274952832%29.jpg"
+}
+]
+},
+{
+"t": "Broken security camera",
+"page": "https://commons.wikimedia.org/wiki/File:Cosmicar-Pentax_(7225057040).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Cosmicar-Pentax_%287225057040%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Cosmicar-Pentax_%287225057040%29.jpg"
+}
+]
+},
+{
+"t": "Broken security camera",
+"page": "https://commons.wikimedia.org/wiki/File:Industrial_Line_Scan_Camera.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Industrial_Line_Scan_Camera.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Industrial_Line_Scan_Camera.jpg"
+}
+]
+},
+{
+"t": "Cam",
+"page": "https://commons.wikimedia.org/wiki/File:Ceiling_surveillance_camera_(Unsplash).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceiling_surveillance_camera_%28Unsplash%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ceiling_surveillance_camera_%28Unsplash%29.jpg"
+}
+]
+},
+{
+"t": "Cam",
+"page": "https://commons.wikimedia.org/wiki/File:C_mount_lens_Pentax_12mm_f1.2.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/C_mount_lens_Pentax_12mm_f1.2.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/C_mount_lens_Pentax_12mm_f1.2.jpg"
+}
+]
+}
+]
+},
+{
 "what": "8-cell-block/burning-barrel",
 "name": "Burning barrel",
 "place": "Cell block",
@@ -11880,6 +24543,252 @@ window.MODELS=[
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/500px_photo_%28204744919%29.jpeg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/500px_photo_%28204744919%29.jpeg"
+}
+]
+}
+]
+},
+{
+"what": "8-cell-block/caged-light",
+"name": "Caged light",
+"place": "Cell block",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/175",
+"triangles": [
+7670,
+3760,
+1876,
+680
+],
+"note": "",
+"rev": "27c06157de",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/8-cell-block/caged-light/sheet-look.webp?801d3c7bc8",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/8-cell-block/caged-light/sheet-all.webp?c2642c9444",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Under, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/original_under.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/latest_under.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: neck",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/neck.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: crossing",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/crossing.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: bulb",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/bulb.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/wire3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/latest_under.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/lod1_under.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/lod2_under.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/lod3_under.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/wire0_under.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/wire1_under.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/wire2_under.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/caged-light/wire3_under.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Wire lamp guard",
+"page": "https://patents.google.com/patent/US989013A/en",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Caged hand lamp, about 1930",
+"page": "https://commons.wikimedia.org/wiki/File:Elektrische_looplamp_met_beschermkooi_-_INDUS_V09579.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Elektrische_looplamp_met_beschermkooi_-_INDUS_V09579.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Elektrische_looplamp_met_beschermkooi_-_INDUS_V09579.JPG"
 }
 ]
 }
@@ -12196,6 +25105,287 @@ window.MODELS=[
 ]
 },
 {
+"what": "8-cell-block/cell-bars",
+"name": "Cell bars",
+"place": "Cell block",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/176",
+"triangles": [
+5152,
+700,
+374,
+280
+],
+"note": "",
+"rev": "bded1005d9",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/8-cell-block/cell-bars/sheet-look.webp?eb59d3a0f6",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/8-cell-block/cell-bars/sheet-all.webp?44fe16b264",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: opening",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/opening.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: joint",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/joint.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: strike",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/strike.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/wire3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-bars/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Cell door",
+"page": "https://commons.wikimedia.org/wiki/File:Catene_e_catenacci.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Catene_e_catenacci.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Catene_e_catenacci.JPG"
+}
+]
+},
+{
+"t": "Cell door",
+"page": "https://commons.wikimedia.org/wiki/File:Ex_carcere--.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ex_carcere--.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ex_carcere--.JPG"
+}
+]
+},
+{
+"t": "Cell door",
+"page": "https://commons.wikimedia.org/wiki/File:Cela.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Cela.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Cela.jpg"
+}
+]
+},
+{
+"t": "Cell door",
+"page": "https://commons.wikimedia.org/wiki/File:Belem.Torre16.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Belem.Torre16.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Belem.Torre16.jpg"
+}
+]
+},
+{
+"t": "Cell door",
+"page": "https://commons.wikimedia.org/wiki/File:Cel_Hervormde_kerk,_Berkhout_02.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Cel_Hervormde_kerk%2C_Berkhout_02.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Cel_Hervormde_kerk%2C_Berkhout_02.jpg"
+}
+]
+}
+]
+},
+{
 "what": "8-cell-block/cell-bunk-bed",
 "name": "Cell bunk bed",
 "place": "Cell block",
@@ -12497,6 +25687,287 @@ window.MODELS=[
 ]
 },
 {
+"what": "8-cell-block/cell-door",
+"name": "Cell door",
+"place": "Cell block",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/177",
+"triangles": [
+5296,
+2162,
+316,
+192
+],
+"note": "",
+"rev": "131bbd87e2",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/8-cell-block/cell-door/sheet-look.webp?5544c1031d",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/8-cell-block/cell-door/sheet-all.webp?d8a8d42393",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: slot",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/slot.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: lock",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/lock.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: joint",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/joint.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/wire3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-door/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Cell door",
+"page": "https://commons.wikimedia.org/wiki/File:Catene_e_catenacci.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Catene_e_catenacci.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Catene_e_catenacci.JPG"
+}
+]
+},
+{
+"t": "Cell door",
+"page": "https://commons.wikimedia.org/wiki/File:Ex_carcere--.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ex_carcere--.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ex_carcere--.JPG"
+}
+]
+},
+{
+"t": "Cell door",
+"page": "https://commons.wikimedia.org/wiki/File:Cela.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Cela.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Cela.jpg"
+}
+]
+},
+{
+"t": "Cell door",
+"page": "https://commons.wikimedia.org/wiki/File:Belem.Torre16.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Belem.Torre16.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Belem.Torre16.jpg"
+}
+]
+},
+{
+"t": "Cell door",
+"page": "https://commons.wikimedia.org/wiki/File:Cel_Hervormde_kerk,_Berkhout_02.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Cel_Hervormde_kerk%2C_Berkhout_02.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Cel_Hervormde_kerk%2C_Berkhout_02.jpg"
+}
+]
+}
+]
+},
+{
 "what": "8-cell-block/cell-fluorescent",
 "name": "Cell fluorescent",
 "place": "Cell block",
@@ -12781,6 +26252,484 @@ window.MODELS=[
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/Car_Park_Spiral_Under_Aotea_Square.jpg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Car_Park_Spiral_Under_Aotea_Square.jpg"
+}
+]
+}
+]
+},
+{
+"what": "8-cell-block/cell-sign",
+"name": "Cell sign",
+"place": "Cell block",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/146",
+"triangles": [
+1308,
+708,
+252,
+164
+],
+"note": "",
+"rev": "85910fcb1c",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-sign/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/8-cell-block/cell-sign/sheet-look.webp?3253954425",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/8-cell-block/cell-sign/sheet-all.webp?7d364249d6",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-sign/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-sign/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-sign/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-sign/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: straight",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-sign/straight.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-sign/corner.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rear bolt",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-sign/rear_bolt.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-sign/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-sign/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-sign/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-sign/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-sign/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-sign/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-sign/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-sign/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-sign/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-sign/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-sign/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-sign/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-sign/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-sign/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-sign/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-sign/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Painted steel sign with stencilled lettering, 1983",
+"page": "https://commons.wikimedia.org/wiki/File:1983_construction_sign_Korean_Berri_or_Ju'aymah_Gas_Plant_natural_color.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/1983_construction_sign_Korean_Berri_or_Ju%27aymah_Gas_Plant_natural_color.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/1983_construction_sign_Korean_Berri_or_Ju%27aymah_Gas_Plant_natural_color.jpg"
+}
+]
+},
+{
+"t": "Cell front in Alcatraz main prison",
+"page": "https://commons.wikimedia.org/wiki/File:San_Francisco_(CA,_USA),_Alcatraz,_Main_Prison_--_2022_--_3142.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/San_Francisco_%28CA%2C_USA%29%2C_Alcatraz%2C_Main_Prison_--_2022_--_3142.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/San_Francisco_%28CA%2C_USA%29%2C_Alcatraz%2C_Main_Prison_--_2022_--_3142.jpg"
+}
+]
+}
+]
+},
+{
+"what": "8-cell-block/cell-toilet",
+"name": "Cell toilet",
+"place": "Cell block",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/150",
+"triangles": [
+7990,
+2466,
+992,
+490
+],
+"note": "",
+"rev": "5ed2a3fb10",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/8-cell-block/cell-toilet/sheet-look.webp?628320ef38",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/8-cell-block/cell-toilet/sheet-all.webp?f203fa3996",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: above",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/above.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: bowl",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/bowl.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/wire3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/cell-toilet/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Cell toilet",
+"page": "https://commons.wikimedia.org/wiki/File:A_modern_toilet.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/A_modern_toilet.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/A_modern_toilet.jpg"
+}
+]
+},
+{
+"t": "Cell toilet",
+"page": "https://commons.wikimedia.org/wiki/File:A_reminder_from_the_bathroom_(31516741476).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/A_reminder_from_the_bathroom_%2831516741476%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/A_reminder_from_the_bathroom_%2831516741476%29.jpg"
+}
+]
+},
+{
+"t": "Cell toilet",
+"page": "https://commons.wikimedia.org/wiki/File:BernheimerHouseTerlitAg.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/BernheimerHouseTerlitAg.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/BernheimerHouseTerlitAg.jpg"
+}
+]
+},
+{
+"t": "Cell toilet",
+"page": "https://commons.wikimedia.org/wiki/File:Sainsbury%27s_dirty_toilet_cubicle_Great_Cambridge_Road_Enfield_London_England.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Sainsbury%27s_dirty_toilet_cubicle_Great_Cambridge_Road_Enfield_London_England.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Sainsbury%27s_dirty_toilet_cubicle_Great_Cambridge_Road_Enfield_London_England.jpg"
+}
+]
+},
+{
+"t": "Cell toilet",
+"page": "https://commons.wikimedia.org/wiki/File:Sainsbury%27s_dirty_toilet_cubicle_at_Low_Hall,_Chingford,_London,_England_September_2023_hard_light.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Sainsbury%27s_dirty_toilet_cubicle_at_Low_Hall%2C_Chingford%2C_London%2C_England_September_2023_hard_light.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Sainsbury%27s_dirty_toilet_cubicle_at_Low_Hall%2C_Chingford%2C_London%2C_England_September_2023_hard_light.jpg"
+}
+]
+},
+{
+"t": "Cell toilet",
+"page": "https://commons.wikimedia.org/wiki/File:Aria_Resort_and_Casino_-_Hotel_room_-_Sarah_Stierch_-_Feb_2019_01.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Aria_Resort_and_Casino_-_Hotel_room_-_Sarah_Stierch_-_Feb_2019_01.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Aria_Resort_and_Casino_-_Hotel_room_-_Sarah_Stierch_-_Feb_2019_01.jpg"
 }
 ]
 }
@@ -13320,6 +27269,257 @@ window.MODELS=[
 ]
 },
 {
+"what": "8-cell-block/round-trash-can-and-lid",
+"name": "Round trash can and lid",
+"place": "Cell block",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/179",
+"triangles": [
+11612,
+2284,
+1028,
+432
+],
+"note": "",
+"rev": "6c1e460a4b",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/8-cell-block/round-trash-can-and-lid/sheet-look.webp?7d8f6a64f4",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/8-cell-block/round-trash-can-and-lid/sheet-all.webp?ce30e959ab",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: lid",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/lid.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: handle",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/handle.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: stencil",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/stencil.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/wire3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/8-cell-block/round-trash-can-and-lid/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Galvanized garbage can with lid and bag",
+"page": "https://commons.wikimedia.org/wiki/File:2022-09-10_13_38_15_Metal_garbage_can_at_a_camp_site_at_the_Leadville_National_Fish_Hatchery_in_Lake_County,_Colorado.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2022-09-10_13_38_15_Metal_garbage_can_at_a_camp_site_at_the_Leadville_National_Fish_Hatchery_in_Lake_County%2C_Colorado.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2022-09-10_13_38_15_Metal_garbage_can_at_a_camp_site_at_the_Leadville_National_Fish_Hatchery_in_Lake_County%2C_Colorado.jpg"
+}
+]
+},
+{
+"t": "Old galvanized garbage can with lid",
+"page": "https://commons.wikimedia.org/wiki/File:91LakeVesFD_TRW3423_(3665936610).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/91LakeVesFD_TRW3423_%283665936610%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/91LakeVesFD_TRW3423_%283665936610%29.jpg"
+}
+]
+}
+]
+},
+{
 "what": "9-security-and-visitors/alarm-keypad",
 "name": "Alarm keypad",
 "place": "Security and visitors",
@@ -13516,6 +27716,576 @@ window.MODELS=[
 },
 {
 "t": "Alarm keypad",
+"page": "https://commons.wikimedia.org/wiki/File:Digicode_01.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Digicode_01.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Digicode_01.jpg"
+}
+]
+}
+]
+},
+{
+"what": "9-security-and-visitors/big-whiteboard",
+"name": "Big whiteboard",
+"place": "Security and visitors",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/114",
+"triangles": [
+828,
+432,
+236,
+92
+],
+"note": "",
+"rev": "c2b89e3806",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/sheet-look.webp?a21bfb44dd",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/9-security-and-visitors/big-whiteboard/sheet-all.webp?de3c09253d",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: words",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/words.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: drawing",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/drawing.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: tray",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/tray.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/corner.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: eraser",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/eraser.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/wire3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Big whiteboard",
+"page": "https://commons.wikimedia.org/wiki/File:Blank_whiteboard.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Blank_whiteboard.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Blank_whiteboard.JPG"
+}
+]
+},
+{
+"t": "Big whiteboard",
+"page": "https://commons.wikimedia.org/wiki/File:Batatinha_quando_nasce.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Batatinha_quando_nasce.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Batatinha_quando_nasce.JPG"
+}
+]
+},
+{
+"t": "Big whiteboard",
+"page": "https://commons.wikimedia.org/wiki/File:Board1.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Board1.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Board1.JPG"
+}
+]
+},
+{
+"t": "Big whiteboard",
+"page": "https://commons.wikimedia.org/wiki/File:Attendance_figure_on_whiteboard_in_Camden_Yards_press_box_for_April_29,_2015,_White_Sox_game.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Attendance_figure_on_whiteboard_in_Camden_Yards_press_box_for_April_29%2C_2015%2C_White_Sox_game.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Attendance_figure_on_whiteboard_in_Camden_Yards_press_box_for_April_29%2C_2015%2C_White_Sox_game.jpg"
+}
+]
+},
+{
+"t": "Big whiteboard",
+"page": "https://commons.wikimedia.org/wiki/File:Colored_whiteboard_markers.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Colored_whiteboard_markers.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Colored_whiteboard_markers.jpg"
+}
+]
+}
+]
+},
+{
+"what": "9-security-and-visitors/door-keypad",
+"name": "Door keypad",
+"place": "Security and visitors",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/180",
+"triangles": [
+2226,
+836,
+242,
+110
+],
+"note": "",
+"rev": "a8b01072b6",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/9-security-and-visitors/door-keypad/sheet-look.webp?ff7b2f6ba8",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/9-security-and-visitors/door-keypad/sheet-all.webp?2e24415812",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: panel",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/panel.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: keys",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/keys.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: slots",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/slots.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/wire3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/door-keypad/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Door keypad",
+"page": "https://commons.wikimedia.org/wiki/File:Bewator_PP500-EM.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bewator_PP500-EM.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bewator_PP500-EM.JPG"
+}
+]
+},
+{
+"t": "Door keypad",
+"page": "https://commons.wikimedia.org/wiki/File:Clavier_02.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Clavier_02.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Clavier_02.jpg"
+}
+]
+},
+{
+"t": "Door keypad",
+"page": "https://commons.wikimedia.org/wiki/File:Barclays_chip_and_pin_machine.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Barclays_chip_and_pin_machine.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Barclays_chip_and_pin_machine.jpg"
+}
+]
+},
+{
+"t": "Door keypad",
 "page": "https://commons.wikimedia.org/wiki/File:Digicode_01.jpg",
 "im": [
 {
@@ -14019,6 +28789,277 @@ window.MODELS=[
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/2017-10-05_06_47_32_%22Reset%22_button_being_pressed_on_the_Hydrogen_Inflation_Safety_System_panel_at_the_National_Weather_Service%27s_Baltimore-Washington_Weather_Forecast_Office_in_the_Dulles_section_of_Sterling%2C_Loudoun_County%2C_Virginia.jpg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/2017-10-05_06_47_32_%22Reset%22_button_being_pressed_on_the_Hydrogen_Inflation_Safety_System_panel_at_the_National_Weather_Service%27s_Baltimore-Washington_Weather_Forecast_Office_in_the_Dulles_section_of_Sterling%2C_Loudoun_County%2C_Virginia.jpg"
+}
+]
+}
+]
+},
+{
+"what": "9-security-and-visitors/hanging-sign",
+"name": "Hanging sign",
+"place": "Security and visitors",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/181",
+"triangles": [
+1476,
+584,
+322,
+146
+],
+"note": "",
+"rev": "fd9c33cc50",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/9-security-and-visitors/hanging-sign/sheet-look.webp?457fdc6626",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/9-security-and-visitors/hanging-sign/sheet-all.webp?a85973a10c",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: board",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/board.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: letters",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/letters.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/corner.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/wire3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/hanging-sign/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Hanging sign",
+"page": "https://commons.wikimedia.org/wiki/File:Unterlegscheiben_dolo280.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Unterlegscheiben_dolo280.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Unterlegscheiben_dolo280.jpg"
+}
+]
+},
+{
+"t": "Hanging sign",
+"page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D1%96%D0%BF%D0%BB%D0%B5%D0%BD%D0%BD%D1%8F_%D1%88%D0%B8%D0%BD%D0%BE%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D1%83_%D0%B7%D0%B0_%D0%B4%D0%BE%D0%BF%D0%BE%D0%BC%D0%BE%D0%B3%D0%BE%D1%8E_%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%B5%D0%B2%D0%BE%D0%B3%D0%BE_%D0%BF%D1%80%D0%BE%D1%84%D1%96%D0%BB%D1%8E.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9A%D1%80%D1%96%D0%BF%D0%BB%D0%B5%D0%BD%D0%BD%D1%8F_%D1%88%D0%B8%D0%BD%D0%BE%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D1%83_%D0%B7%D0%B0_%D0%B4%D0%BE%D0%BF%D0%BE%D0%BC%D0%BE%D0%B3%D0%BE%D1%8E_%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%B5%D0%B2%D0%BE%D0%B3%D0%BE_%D0%BF%D1%80%D0%BE%D1%84%D1%96%D0%BB%D1%8E.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9A%D1%80%D1%96%D0%BF%D0%BB%D0%B5%D0%BD%D0%BD%D1%8F_%D1%88%D0%B8%D0%BD%D0%BE%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D1%83_%D0%B7%D0%B0_%D0%B4%D0%BE%D0%BF%D0%BE%D0%BC%D0%BE%D0%B3%D0%BE%D1%8E_%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%B5%D0%B2%D0%BE%D0%B3%D0%BE_%D0%BF%D1%80%D0%BE%D1%84%D1%96%D0%BB%D1%8E.jpg"
+}
+]
+},
+{
+"t": "Hanging sign",
+"page": "https://commons.wikimedia.org/wiki/File:Ballarat_tram_sign.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ballarat_tram_sign.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ballarat_tram_sign.JPG"
+}
+]
+},
+{
+"t": "Hanging sign",
+"page": "https://commons.wikimedia.org/wiki/File:Alt-Seulberg_Warnschild_Hunde.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Alt-Seulberg_Warnschild_Hunde.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Alt-Seulberg_Warnschild_Hunde.jpg"
 }
 ]
 }
@@ -14669,6 +29710,287 @@ window.MODELS=[
 "t": "Main power door",
 "page": "https://www.ecmweb.com/violations/illustrated-catastrophes-rusty-box-and-exposed-live-parts",
 "msg": "This photo is only on its own website and cannot be shown here."
+}
+]
+},
+{
+"what": "9-security-and-visitors/police-bench",
+"name": "Police bench",
+"place": "Security and visitors",
+"status": "merged",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/142",
+"triangles": [
+1028,
+308,
+172,
+132
+],
+"note": "",
+"rev": "9cc5c4d9d7",
+"updated": "2026-12-25T03:16Z",
+"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/latest_front.webp",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/9-security-and-visitors/police-bench/sheet-look.webp?a3fbea4955",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/9-security-and-visitors/police-bench/sheet-all.webp?f7361f148d",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/original_front.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/latest_front.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/original_back.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/latest_back.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/original_side.webp",
+"t": "Original"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/latest_side.webp",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: end",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/end.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: seat",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/seat.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: middle",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/middle.webp",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/latest_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/lod1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/lod2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/lod3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/wire0_front.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/wire1_front.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/wire2_front.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/wire3_front.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/latest_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/lod1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/lod2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/lod3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/wire0_back.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/wire1_back.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/wire2_back.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/wire3_back.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/latest_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/lod1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/lod2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/lod3_side.webp",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/wire0_side.webp",
+"t": "Level 0"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/wire1_side.webp",
+"t": "Level 1"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/wire2_side.webp",
+"t": "Level 2"
+},
+{
+"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/wire3_side.webp",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Police bench",
+"page": "https://commons.wikimedia.org/wiki/File:Adams_Pew.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Adams_Pew.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Adams_Pew.jpg"
+}
+]
+},
+{
+"t": "Police bench",
+"page": "https://commons.wikimedia.org/wiki/File:Bench_6843.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bench_6843.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bench_6843.jpg"
+}
+]
+},
+{
+"t": "Police bench",
+"page": "https://commons.wikimedia.org/wiki/File:Harpers_Ferry_Station_waiting_room.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Harpers_Ferry_Station_waiting_room.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Harpers_Ferry_Station_waiting_room.jpg"
+}
+]
+},
+{
+"t": "Police bench",
+"page": "https://commons.wikimedia.org/wiki/File:Durand_Union_Stn_(16).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Durand_Union_Stn_%2816%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Durand_Union_Stn_%2816%29.jpg"
+}
+]
+},
+{
+"t": "Police bench",
+"page": "https://commons.wikimedia.org/wiki/File:Church_pews.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Church_pews.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Church_pews.jpg"
+}
+]
 }
 ]
 },
