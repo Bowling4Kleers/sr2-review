@@ -6424,6 +6424,325 @@ window.MODELS=[
 ]
 },
 {
+"what": "12-staff-and-kitchen/books-and-magazines",
+"name": "Books and magazines",
+"place": "Staff and kitchen",
+"status": "review",
+"pr": "",
+"triangles": [
+952,
+364,
+204,
+112
+],
+"note": "New. The red law book from the staff rooms, lying flat. Same size, position, color and title as the old one. New: a round spine with the title and gold bands (they were in the old texture but never shown), cloth weave, real page edges and light wear at the corners. The black book, the magazines and the long shelf row from the same list entry are not made yet.",
+"rev": "dfe34151c8",
+"updated": "2026-12-25T06:46Z",
+"thumb": "pics/12-staff-and-kitchen/books-and-magazines/latest_front.webp?dfe34151c8",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/sheet-look.webp?eac1f13920",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/sheet-all.webp?21adcc20d8",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/original_front.webp?dfe34151c8",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/latest_front.webp?dfe34151c8",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/original_side.webp?dfe34151c8",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/latest_side.webp?dfe34151c8",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/original_top.webp?dfe34151c8",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/latest_top.webp?dfe34151c8",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: cover",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/cover.webp?dfe34151c8",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: spine",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/spine.webp?dfe34151c8",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: head",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/head.webp?dfe34151c8",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: joint",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/joint.webp?dfe34151c8",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: pages",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/pages.webp?dfe34151c8",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/latest_front.webp?dfe34151c8",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/lod1_front.webp?dfe34151c8",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/lod2_front.webp?dfe34151c8",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/lod3_front.webp?dfe34151c8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/wire0_front.webp?dfe34151c8",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/wire1_front.webp?dfe34151c8",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/wire2_front.webp?dfe34151c8",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/wire3_front.webp?dfe34151c8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/latest_side.webp?dfe34151c8",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/lod1_side.webp?dfe34151c8",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/lod2_side.webp?dfe34151c8",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/lod3_side.webp?dfe34151c8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/wire0_side.webp?dfe34151c8",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/wire1_side.webp?dfe34151c8",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/wire2_side.webp?dfe34151c8",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/wire3_side.webp?dfe34151c8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/latest_top.webp?dfe34151c8",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/lod1_top.webp?dfe34151c8",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/lod2_top.webp?dfe34151c8",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/lod3_top.webp?dfe34151c8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/wire0_top.webp?dfe34151c8",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/wire1_top.webp?dfe34151c8",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/wire2_top.webp?dfe34151c8",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/books-and-magazines/wire3_top.webp?dfe34151c8",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Books and magazines",
+"page": "https://eurekaprinting.com.au/products/magazines/saddle-stitched-magazines/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Books and magazines",
+"page": "https://www.colorcopiesusa.com/square-spine-saddle-stitch-booklet-printing/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Books and magazines",
+"page": "https://www.alamy.com/stock-photo/law-book-and.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Books and magazines",
+"page": "https://www.dreamstime.com/fragment-several-black-cerise-red-book-spines-old-tomes-collected-works-leather-bound-shelf-image109723874",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Books and magazines",
+"page": "https://archive.org/details/sim_jama_1986_256_index",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Books and magazines",
+"page": "https://www.etsy.com/market/antique_vintage_law_books",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Books and magazines",
+"page": "https://www.etsy.com/market/antique_vintage_law_books",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Books and magazines",
+"page": "https://www.ebay.com/itm/154170059330",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Books and magazines",
+"page": "https://www.etsy.com/listing/4490803109/vintage-1926-mr-tutt-at-trial-book",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Books and magazines",
+"page": "https://www.ebay.com/itm/315831066773",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Books and magazines",
+"page": "https://bookbindersmuseum.org/care-and-repairs-for-standard-hardcovers/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Books and magazines",
+"page": "https://www.alamy.com/stock-photo-page-edge-view-of-old-closed-hardcover-book-with-roughly-trimmed-yellowed-47651645.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Books and magazines",
+"page": "https://www.shutterstock.com/th/search/page-bottom-design?image_type=photo",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Books and magazines",
+"page": "https://www.istockphoto.com/photos/book-book-spine-red-in-a-row",
+"msg": "This photo is only on its own website and cannot be shown here."
+}
+]
+},
+{
 "what": "12-staff-and-kitchen/boots",
 "name": "Boots",
 "place": "Staff and kitchen",
