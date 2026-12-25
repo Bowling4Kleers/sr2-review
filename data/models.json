@@ -1826,24 +1826,24 @@
 "what": "11-yard/yard-drain",
 "name": "Yard drain",
 "place": "Yard",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
-1972,
-840,
+2136,
+992,
 428,
-304
+308
 ],
-"note": "Your feedback, one question before the remake: the game's own texture for this frame is called stone trim, and only the bars are rusty metal. Should the frame become steel, or plain stone in one smooth piece like the old model, without the separate blocks? Same size, arch and square rusty bars as the old model, with its olive grey stone and the rust stains on the sill. New: nine separate wedge stones on a two piece sill with mortar joints, a worn groove for the water, a little moss, and lead collars at the feet of the bars. This is the version with the sill (19 in the game). The version without it (SR2-33226) is not made yet. The plan's tunnel and wall stains are left out, because they are not part of this object.",
-"rev": "cf8bb51b10",
-"updated": "2026-12-24T13:36Z",
-"thumb": "pics/11-yard/yard-drain/latest_front.webp?cf8bb51b10",
+"note": "Repaired after your feedback: the frame is now steel instead of stone blocks. One smooth arch in worn olive paint, with a raised outer band, square bolts, a foot beam and the dark seam round the outside that the old picture shows. The rusty bars are the same; one sits 14 mm further in so it does not cut the thinner frame.",
+"rev": "79e672494f",
+"updated": "2026-12-25T01:01Z",
+"thumb": "pics/11-yard/yard-drain/latest_front.webp?79e672494f",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/11-yard/yard-drain/sheet-look.webp?8c8a864259",
+"u": "pics/11-yard/yard-drain/sheet-look.webp?82f0440418",
 "t": ""
 }
 ]
@@ -1852,7 +1852,7 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/11-yard/yard-drain/sheet-all.webp?47b59dffa5",
+"u": "pics/11-yard/yard-drain/sheet-all.webp?ed86f8cbfc",
 "t": ""
 }
 ]
@@ -1861,11 +1861,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/11-yard/yard-drain/original_front.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/original_front.webp?79e672494f",
 "t": "Original"
 },
 {
-"u": "pics/11-yard/yard-drain/latest_front.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/latest_front.webp?79e672494f",
 "t": "New"
 }
 ]
@@ -1874,11 +1874,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/11-yard/yard-drain/original_side.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/original_side.webp?79e672494f",
 "t": "Original"
 },
 {
-"u": "pics/11-yard/yard-drain/latest_side.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/latest_side.webp?79e672494f",
 "t": "New"
 }
 ]
@@ -1887,11 +1887,11 @@
 "t": "Top, original and new",
 "im": [
 {
-"u": "pics/11-yard/yard-drain/original_top.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/original_top.webp?79e672494f",
 "t": "Original"
 },
 {
-"u": "pics/11-yard/yard-drain/latest_top.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/latest_top.webp?79e672494f",
 "t": "New"
 }
 ]
@@ -1900,7 +1900,7 @@
 "t": "Close-up: key",
 "im": [
 {
-"u": "pics/11-yard/yard-drain/key.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/key.webp?79e672494f",
 "t": ""
 }
 ]
@@ -1909,16 +1909,16 @@
 "t": "Close-up: foot",
 "im": [
 {
-"u": "pics/11-yard/yard-drain/foot.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/foot.webp?79e672494f",
 "t": ""
 }
 ]
 },
 {
-"t": "Close-up: trough",
+"t": "Close-up: beam",
 "im": [
 {
-"u": "pics/11-yard/yard-drain/trough.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/beam.webp?79e672494f",
 "t": ""
 }
 ]
@@ -1927,7 +1927,7 @@
 "t": "Close-up: bar",
 "im": [
 {
-"u": "pics/11-yard/yard-drain/bar.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/bar.webp?79e672494f",
 "t": ""
 }
 ]
@@ -1936,7 +1936,7 @@
 "t": "Close-up: crown",
 "im": [
 {
-"u": "pics/11-yard/yard-drain/crown.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/crown.webp?79e672494f",
 "t": ""
 }
 ]
@@ -1945,19 +1945,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/11-yard/yard-drain/latest_front.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/latest_front.webp?79e672494f",
 "t": "Level 0"
 },
 {
-"u": "pics/11-yard/yard-drain/lod1_front.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/lod1_front.webp?79e672494f",
 "t": "Level 1"
 },
 {
-"u": "pics/11-yard/yard-drain/lod2_front.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/lod2_front.webp?79e672494f",
 "t": "Level 2"
 },
 {
-"u": "pics/11-yard/yard-drain/lod3_front.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/lod3_front.webp?79e672494f",
 "t": "Level 3"
 }
 ]
@@ -1966,19 +1966,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/11-yard/yard-drain/wire0_front.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/wire0_front.webp?79e672494f",
 "t": "Level 0"
 },
 {
-"u": "pics/11-yard/yard-drain/wire1_front.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/wire1_front.webp?79e672494f",
 "t": "Level 1"
 },
 {
-"u": "pics/11-yard/yard-drain/wire2_front.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/wire2_front.webp?79e672494f",
 "t": "Level 2"
 },
 {
-"u": "pics/11-yard/yard-drain/wire3_front.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/wire3_front.webp?79e672494f",
 "t": "Level 3"
 }
 ]
@@ -1987,19 +1987,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/11-yard/yard-drain/latest_side.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/latest_side.webp?79e672494f",
 "t": "Level 0"
 },
 {
-"u": "pics/11-yard/yard-drain/lod1_side.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/lod1_side.webp?79e672494f",
 "t": "Level 1"
 },
 {
-"u": "pics/11-yard/yard-drain/lod2_side.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/lod2_side.webp?79e672494f",
 "t": "Level 2"
 },
 {
-"u": "pics/11-yard/yard-drain/lod3_side.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/lod3_side.webp?79e672494f",
 "t": "Level 3"
 }
 ]
@@ -2008,19 +2008,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/11-yard/yard-drain/wire0_side.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/wire0_side.webp?79e672494f",
 "t": "Level 0"
 },
 {
-"u": "pics/11-yard/yard-drain/wire1_side.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/wire1_side.webp?79e672494f",
 "t": "Level 1"
 },
 {
-"u": "pics/11-yard/yard-drain/wire2_side.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/wire2_side.webp?79e672494f",
 "t": "Level 2"
 },
 {
-"u": "pics/11-yard/yard-drain/wire3_side.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/wire3_side.webp?79e672494f",
 "t": "Level 3"
 }
 ]
@@ -2029,19 +2029,19 @@
 "t": "Top, levels of detail, near to far",
 "im": [
 {
-"u": "pics/11-yard/yard-drain/latest_top.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/latest_top.webp?79e672494f",
 "t": "Level 0"
 },
 {
-"u": "pics/11-yard/yard-drain/lod1_top.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/lod1_top.webp?79e672494f",
 "t": "Level 1"
 },
 {
-"u": "pics/11-yard/yard-drain/lod2_top.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/lod2_top.webp?79e672494f",
 "t": "Level 2"
 },
 {
-"u": "pics/11-yard/yard-drain/lod3_top.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/lod3_top.webp?79e672494f",
 "t": "Level 3"
 }
 ]
@@ -2050,19 +2050,19 @@
 "t": "Top, wireframes, near to far",
 "im": [
 {
-"u": "pics/11-yard/yard-drain/wire0_top.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/wire0_top.webp?79e672494f",
 "t": "Level 0"
 },
 {
-"u": "pics/11-yard/yard-drain/wire1_top.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/wire1_top.webp?79e672494f",
 "t": "Level 1"
 },
 {
-"u": "pics/11-yard/yard-drain/wire2_top.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/wire2_top.webp?79e672494f",
 "t": "Level 2"
 },
 {
-"u": "pics/11-yard/yard-drain/wire3_top.webp?cf8bb51b10",
+"u": "pics/11-yard/yard-drain/wire3_top.webp?79e672494f",
 "t": "Level 3"
 }
 ]
@@ -3063,6 +3063,192 @@
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/ASTRONAUT_CONRAD%2C_CHARLES_-_SKYLAB-II_-_JSC.jpg"
 }
 ]
+}
+]
+},
+{
+"what": "14-docks/ground-light-inset",
+"name": "Ground light inset",
+"place": "Docks",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/164",
+"triangles": [
+2370,
+1028,
+432,
+192
+],
+"note": "",
+"rev": "df415d6c6e",
+"updated": "2026-12-25T01:01Z",
+"thumb": "pics/14-docks/ground-light-inset/latest_front.webp?df415d6c6e",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/14-docks/ground-light-inset/sheet-look.webp?789b902600",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/14-docks/ground-light-inset/sheet-all.webp?83f1ce6eee",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/14-docks/ground-light-inset/original_front.webp?df415d6c6e",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/ground-light-inset/latest_front.webp?df415d6c6e",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/14-docks/ground-light-inset/original_top.webp?df415d6c6e",
+"t": "Original"
+},
+{
+"u": "pics/14-docks/ground-light-inset/latest_top.webp?df415d6c6e",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: rim",
+"im": [
+{
+"u": "pics/14-docks/ground-light-inset/rim.webp?df415d6c6e",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: bolt",
+"im": [
+{
+"u": "pics/14-docks/ground-light-inset/bolt.webp?df415d6c6e",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: dome",
+"im": [
+{
+"u": "pics/14-docks/ground-light-inset/dome.webp?df415d6c6e",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/ground-light-inset/latest_front.webp?df415d6c6e",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/ground-light-inset/lod1_front.webp?df415d6c6e",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/ground-light-inset/lod2_front.webp?df415d6c6e",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/ground-light-inset/lod3_front.webp?df415d6c6e",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/ground-light-inset/wire0_front.webp?df415d6c6e",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/ground-light-inset/wire1_front.webp?df415d6c6e",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/ground-light-inset/wire2_front.webp?df415d6c6e",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/ground-light-inset/wire3_front.webp?df415d6c6e",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/14-docks/ground-light-inset/latest_top.webp?df415d6c6e",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/ground-light-inset/lod1_top.webp?df415d6c6e",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/ground-light-inset/lod2_top.webp?df415d6c6e",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/ground-light-inset/lod3_top.webp?df415d6c6e",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/14-docks/ground-light-inset/wire0_top.webp?df415d6c6e",
+"t": "Level 0"
+},
+{
+"u": "pics/14-docks/ground-light-inset/wire1_top.webp?df415d6c6e",
+"t": "Level 1"
+},
+{
+"u": "pics/14-docks/ground-light-inset/wire2_top.webp?df415d6c6e",
+"t": "Level 2"
+},
+{
+"u": "pics/14-docks/ground-light-inset/wire3_top.webp?df415d6c6e",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Inset ground light, top and side drawing",
+"page": "https://flightlight.com/products/za292-taxiway-semiflush-light-faa-certified-l-852t-faa-compliant-l-852e-l-852f/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Inset ground light, exploded view",
+"page": "https://flightlight.com/products/za292-taxiway-semiflush-light-faa-certified-l-852t-faa-compliant-l-852e-l-852f/",
+"msg": "This photo is only on its own website and cannot be shown here."
 }
 ]
 },
@@ -13148,183 +13334,6 @@
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/-2020-11-20_A_bench_and_water_butt%2C_Saint_Mary%E2%80%99s%2C_Baconsthorpe%2C_Norfolk.JPG"
 }
 ]
-}
-]
-},
-{
-"what": "14-docks/ground-light-inset",
-"name": "Ground light inset",
-"place": "Docks",
-"status": "pr",
-"pr": "https://github.com/genesisdone/sr2-remodelling/pull/164",
-"triangles": [
-2370,
-1028,
-432,
-192
-],
-"note": "",
-"rev": "4cb9f3fd0d",
-"updated": "2026-12-24T05:40Z",
-"thumb": "pics/14-docks/ground-light-inset/latest_front.webp?4cb9f3fd0d",
-"proof": [
-{
-"t": "Overview: original beside new, and all four levels",
-"im": [
-{
-"u": "pics/14-docks/ground-light-inset/sheet-look.webp?282662e508",
-"t": ""
-}
-]
-},
-{
-"t": "All close-ups",
-"im": [
-{
-"u": "pics/14-docks/ground-light-inset/sheet-all.webp?dbb0e5f2b5",
-"t": ""
-}
-]
-},
-{
-"t": "Front, original and new",
-"im": [
-{
-"u": "pics/14-docks/ground-light-inset/original_front.webp?4cb9f3fd0d",
-"t": "Original"
-},
-{
-"u": "pics/14-docks/ground-light-inset/latest_front.webp?4cb9f3fd0d",
-"t": "New"
-}
-]
-},
-{
-"t": "Top, original and new",
-"im": [
-{
-"u": "pics/14-docks/ground-light-inset/original_top.webp?4cb9f3fd0d",
-"t": "Original"
-},
-{
-"u": "pics/14-docks/ground-light-inset/latest_top.webp?4cb9f3fd0d",
-"t": "New"
-}
-]
-},
-{
-"t": "Close-up: rim",
-"im": [
-{
-"u": "pics/14-docks/ground-light-inset/rim.webp?4cb9f3fd0d",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: dome",
-"im": [
-{
-"u": "pics/14-docks/ground-light-inset/dome.webp?4cb9f3fd0d",
-"t": ""
-}
-]
-},
-{
-"t": "Front, levels of detail, near to far",
-"im": [
-{
-"u": "pics/14-docks/ground-light-inset/latest_front.webp?4cb9f3fd0d",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/ground-light-inset/lod1_front.webp?4cb9f3fd0d",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/ground-light-inset/lod2_front.webp?4cb9f3fd0d",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/ground-light-inset/lod3_front.webp?4cb9f3fd0d",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Front, wireframes, near to far",
-"im": [
-{
-"u": "pics/14-docks/ground-light-inset/wire0_front.webp?4cb9f3fd0d",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/ground-light-inset/wire1_front.webp?4cb9f3fd0d",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/ground-light-inset/wire2_front.webp?4cb9f3fd0d",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/ground-light-inset/wire3_front.webp?4cb9f3fd0d",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Top, levels of detail, near to far",
-"im": [
-{
-"u": "pics/14-docks/ground-light-inset/latest_top.webp?4cb9f3fd0d",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/ground-light-inset/lod1_top.webp?4cb9f3fd0d",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/ground-light-inset/lod2_top.webp?4cb9f3fd0d",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/ground-light-inset/lod3_top.webp?4cb9f3fd0d",
-"t": "Level 3"
-}
-]
-},
-{
-"t": "Top, wireframes, near to far",
-"im": [
-{
-"u": "pics/14-docks/ground-light-inset/wire0_top.webp?4cb9f3fd0d",
-"t": "Level 0"
-},
-{
-"u": "pics/14-docks/ground-light-inset/wire1_top.webp?4cb9f3fd0d",
-"t": "Level 1"
-},
-{
-"u": "pics/14-docks/ground-light-inset/wire2_top.webp?4cb9f3fd0d",
-"t": "Level 2"
-},
-{
-"u": "pics/14-docks/ground-light-inset/wire3_top.webp?4cb9f3fd0d",
-"t": "Level 3"
-}
-]
-}
-],
-"refs": [
-{
-"t": "Inset ground light, top and side drawing",
-"page": "https://flightlight.com/products/za292-taxiway-semiflush-light-faa-certified-l-852t-faa-compliant-l-852e-l-852f/",
-"msg": "This photo is only on its own website and cannot be shown here."
-},
-{
-"t": "Inset ground light, exploded view",
-"page": "https://flightlight.com/products/za292-taxiway-semiflush-light-faa-certified-l-852t-faa-compliant-l-852e-l-852f/",
-"msg": "This photo is only on its own website and cannot be shown here."
 }
 ]
 },
