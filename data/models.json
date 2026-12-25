@@ -7843,6 +7843,390 @@
 ]
 },
 {
+"what": "12-staff-and-kitchen/large-plant",
+"name": "Large plant",
+"place": "Staff and kitchen",
+"status": "review",
+"pr": "",
+"triangles": [
+5670,
+1646,
+658,
+328
+],
+"note": "",
+"rev": "477cf58a30",
+"updated": "2026-12-25T06:28Z",
+"thumb": "pics/12-staff-and-kitchen/large-plant/latest_front.webp?477cf58a30",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/large-plant/sheet-look.webp?bd32604706",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/large-plant/sheet-all.webp?410fc1b570",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/large-plant/original_front.webp?477cf58a30",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/latest_front.webp?477cf58a30",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/large-plant/original_back.webp?477cf58a30",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/latest_back.webp?477cf58a30",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/large-plant/original_side.webp?477cf58a30",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/latest_side.webp?477cf58a30",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/large-plant/original_top.webp?477cf58a30",
+"t": "Original"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/latest_top.webp?477cf58a30",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: above",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/large-plant/above.webp?477cf58a30",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: soil",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/large-plant/soil.webp?477cf58a30",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: vase",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/large-plant/vase.webp?477cf58a30",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: blade",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/large-plant/blade.webp?477cf58a30",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: tips",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/large-plant/tips.webp?477cf58a30",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/large-plant/latest_front.webp?477cf58a30",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/lod1_front.webp?477cf58a30",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/lod2_front.webp?477cf58a30",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/lod3_front.webp?477cf58a30",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/large-plant/wire0_front.webp?477cf58a30",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/wire1_front.webp?477cf58a30",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/wire2_front.webp?477cf58a30",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/wire3_front.webp?477cf58a30",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/large-plant/latest_back.webp?477cf58a30",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/lod1_back.webp?477cf58a30",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/lod2_back.webp?477cf58a30",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/lod3_back.webp?477cf58a30",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/large-plant/wire0_back.webp?477cf58a30",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/wire1_back.webp?477cf58a30",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/wire2_back.webp?477cf58a30",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/wire3_back.webp?477cf58a30",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/large-plant/latest_side.webp?477cf58a30",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/lod1_side.webp?477cf58a30",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/lod2_side.webp?477cf58a30",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/lod3_side.webp?477cf58a30",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/large-plant/wire0_side.webp?477cf58a30",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/wire1_side.webp?477cf58a30",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/wire2_side.webp?477cf58a30",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/wire3_side.webp?477cf58a30",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/large-plant/latest_top.webp?477cf58a30",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/lod1_top.webp?477cf58a30",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/lod2_top.webp?477cf58a30",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/lod3_top.webp?477cf58a30",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/large-plant/wire0_top.webp?477cf58a30",
+"t": "Level 0"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/wire1_top.webp?477cf58a30",
+"t": "Level 1"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/wire2_top.webp?477cf58a30",
+"t": "Level 2"
+},
+{
+"u": "pics/12-staff-and-kitchen/large-plant/wire3_top.webp?477cf58a30",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Large plant",
+"page": "https://plant.pk/product/snake-plant-laurentii-sansevieria-dracaena-trifasciata-1",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Large plant",
+"page": "https://www.amazon.com/Nursery-Sansevieria-Trifasciata-Laurentii-Variegated/dp/B0BJ7QQH9F",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Large plant",
+"page": "https://livinrealwithlarissa.com/upcycled-dresser-mirror/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Large plant",
+"page": "https://www.etsy.com/listing/890831520/a-tall-laurentii-sansevieria-snake-plant",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Large plant",
+"page": "https://www.etsy.com/listing/4470018507/large-oxblood-vase-11-34-tall-high-gloss",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Large plant",
+"page": "https://www.ebay.com/itm/307102508437",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Large plant",
+"page": "https://www.nearlynatural.com/products/53-ficus-artificial-tree-in-terra-cotta-planter",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Large plant",
+"page": "https://www.dreamstime.com/close-up-sansevieria-trifasciata-hahnii-succulent-plant-high-angle-photograph-showcasing-thick-stiff-leaves-variegated-image409726880",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Large plant",
+"page": "https://gardening.stackexchange.com/questions/39469/what-is-this-moss-mold-growing-in-my-dill-flowerpot",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Large plant",
+"page": "https://flourishingplants.com/soil-turning-green/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Large plant",
+"page": "https://plantcareforbeginners.com/articles/everything-you-should-know-about-drainage-holes-in-plant-pots",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Large plant",
+"page": "https://www.plantifulinteriors.com/drainage-for-potted-plants/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Large plant",
+"page": "https://www.alamy.com/stock-photo/plantpot-drainage.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Large plant",
+"page": "https://www.liveauctioneers.com/item/173356847_vintage-rookwood-red-oxblood-glazed-pottery-vase-circa-1948",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Large plant",
+"page": "https://www.reddit.com/r/plantclinic/comments/tddz1i/help_one_of_the_leaves_of_my_sansevieria_has/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Large plant",
+"page": "https://www.nearlynatural.com/products/3-ficus-artificial-tree-in-terra-cotta-planter",
+"msg": "This photo is only on its own website and cannot be shown here."
+}
+]
+},
+{
 "what": "12-staff-and-kitchen/roll-cart",
 "name": "Roll cart",
 "place": "Staff and kitchen",
@@ -17847,6 +18231,441 @@
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Yellow_Bollard_%2826106764924%29.jpg"
 }
 ]
+}
+]
+},
+{
+"what": "16-fences-gates-and-street/chain-gate-d",
+"name": "Chain gate d",
+"place": "Fences gates and street",
+"status": "review",
+"pr": "",
+"triangles": [
+3060,
+1108,
+588,
+400
+],
+"note": "New. The narrow chain link gate leaf from the harbor road. Same size, bars, hinges, drop rod and dull gray zinc as the old one. New: round pipes, dome caps, folded straps with bolts and a properly woven net with smaller openings and thinner wire than the old one: tell me if you want the big openings back. The two slim inner bars sit about 12 mm further in, and the drop rod 7 mm further out. The net is a see-through picture, as in the game.",
+"rev": "e78b448e6e",
+"updated": "2026-12-25T06:28Z",
+"thumb": "pics/16-fences-gates-and-street/chain-gate-d/latest_front.webp?e78b448e6e",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/sheet-look.webp?96c3838671",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/sheet-all.webp?66037ed26e",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/original_front.webp?e78b448e6e",
+"t": "Original"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/latest_front.webp?e78b448e6e",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/original_back.webp?e78b448e6e",
+"t": "Original"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/latest_back.webp?e78b448e6e",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/original_side.webp?e78b448e6e",
+"t": "Original"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/latest_side.webp?e78b448e6e",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/original_top.webp?e78b448e6e",
+"t": "Original"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/latest_top.webp?e78b448e6e",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: hinge",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/hinge.webp?e78b448e6e",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rod",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/rod.webp?e78b448e6e",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/corner.webp?e78b448e6e",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: net",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/net.webp?e78b448e6e",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/latest_front.webp?e78b448e6e",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/lod1_front.webp?e78b448e6e",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/lod2_front.webp?e78b448e6e",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/lod3_front.webp?e78b448e6e",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/wire0_front.webp?e78b448e6e",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/wire1_front.webp?e78b448e6e",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/wire2_front.webp?e78b448e6e",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/wire3_front.webp?e78b448e6e",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/latest_back.webp?e78b448e6e",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/lod1_back.webp?e78b448e6e",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/lod2_back.webp?e78b448e6e",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/lod3_back.webp?e78b448e6e",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/wire0_back.webp?e78b448e6e",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/wire1_back.webp?e78b448e6e",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/wire2_back.webp?e78b448e6e",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/wire3_back.webp?e78b448e6e",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/latest_side.webp?e78b448e6e",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/lod1_side.webp?e78b448e6e",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/lod2_side.webp?e78b448e6e",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/lod3_side.webp?e78b448e6e",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/wire0_side.webp?e78b448e6e",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/wire1_side.webp?e78b448e6e",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/wire2_side.webp?e78b448e6e",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/wire3_side.webp?e78b448e6e",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/latest_top.webp?e78b448e6e",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/lod1_top.webp?e78b448e6e",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/lod2_top.webp?e78b448e6e",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/lod3_top.webp?e78b448e6e",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/wire0_top.webp?e78b448e6e",
+"t": "Level 0"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/wire1_top.webp?e78b448e6e",
+"t": "Level 1"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/wire2_top.webp?e78b448e6e",
+"t": "Level 2"
+},
+{
+"u": "pics/16-fences-gates-and-street/chain-gate-d/wire3_top.webp?e78b448e6e",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Chain gate d",
+"page": "https://www.hooverfence.com/chain-link-drop-rod-cane-bolt",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Chain gate d",
+"page": "https://www.hooverfence.com/chain-link-male-strap-hinge",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Chain gate d",
+"page": "https://commons.wikimedia.org/wiki/File:Chain_link_gate,_Folger_Park.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Chain_link_gate%2C_Folger_Park.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Chain_link_gate%2C_Folger_Park.jpg"
+}
+]
+},
+{
+"t": "Chain gate d",
+"page": "https://patents.google.com/patent/US4790578/en",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Chain gate d",
+"page": "https://chainlinkfittings.com/store/chain-link-fence-36-drop-rod-kit-with-pair-of-1-3-8-gate-claps-galvanized-steel.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Chain gate d",
+"page": "https://commons.wikimedia.org/wiki/File:Padlock_7642.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Padlock_7642.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Padlock_7642.jpg"
+}
+]
+},
+{
+"t": "Chain gate d",
+"page": "https://www.hooverfence.com/chain-link-drop-rod-cane-bolt",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Chain gate d",
+"page": "https://commons.wikimedia.org/wiki/File:Reja_que_entra_al_parque_nacional_Henri_Pittier_por_Palmarito_al_norte_de_Maracay,_Venezuela.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Reja_que_entra_al_parque_nacional_Henri_Pittier_por_Palmarito_al_norte_de_Maracay%2C_Venezuela.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Reja_que_entra_al_parque_nacional_Henri_Pittier_por_Palmarito_al_norte_de_Maracay%2C_Venezuela.jpg"
+}
+]
+},
+{
+"t": "Fence",
+"page": "https://www.chain-fence.com/accessories/fenceaccessories/brace-band.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Fence",
+"page": "https://www.chain-fence.com/accessories/fenceaccessories/rail-end.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Chain fence",
+"page": "https://commons.wikimedia.org/wiki/File:Chainlink_fence_Fence_Barrier.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Chainlink_fence_Fence_Barrier.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Chainlink_fence_Fence_Barrier.jpg"
+}
+]
+},
+{
+"t": "Chain gate d",
+"page": "https://www.hooverfence.com/chain-link-drop-rod-cane-bolt",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Chain gate d",
+"page": "https://www.hooverfence.com/chain-link-male-strap-hinge",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Chain gate d",
+"page": "https://chainlinkfittings.com/store/chain-link-fence-36-drop-rod-kit-with-pair-of-1-3-8-gate-claps-galvanized-steel.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Chain gate d",
+"page": "https://chainlinkfittings.com/store/36-chain-link-fence-drop-rod.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Chain gate d",
+"page": "https://chainlinkfittings.com/store/chain-link-fence-36-drop-rod-kit-with-pair-of-1-3-8-gate-claps-galvanized-steel.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Chain gate d",
+"page": "https://commons.wikimedia.org/wiki/File:2009-04-18_Gate_locked_at_electrical_substation.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2009-04-18_Gate_locked_at_electrical_substation.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2009-04-18_Gate_locked_at_electrical_substation.jpg"
+}
+]
+},
+{
+"t": "Chain gate d",
+"page": "https://www.hooverfence.com/chain-link-male-strap-hinge",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Fence",
+"page": "https://storage.googleapis.com/dkxnsouwpwldqe/chain-link-fence-footing-detail.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Indoor chain fence",
+"page": "https://www.chain-fence.com/accessories/fenceaccessories/rail-end.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Chain gate d",
+"page": "https://www.hooverfence.com/chain-link-male-strap-hinge",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Fence",
+"page": "https://www.chain-fence.com/accessories/fenceaccessories/brace-band.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Fence",
+"page": "https://chainlinkfittings.com/store/chain-link-4-1-2-corner-post-3-strand-45-barb-wire-arm-terminal-post-barb-arm-galvanized-steel.html",
+"msg": "This photo is only on its own website and cannot be shown here."
 }
 ]
 },
