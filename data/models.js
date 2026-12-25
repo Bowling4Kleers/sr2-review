@@ -1823,6 +1823,325 @@ window.MODELS=[
 ]
 },
 {
+"what": "11-yard/stone-grate",
+"name": "Stone grate",
+"place": "Yard",
+"status": "review",
+"pr": "",
+"triangles": [
+10548,
+3128,
+1336,
+692
+],
+"note": "New. The big oval sewer opening in the yard, 4.8 m high, still broken in the same places: the gap at the top, the block that slipped forward, the torn iron ring and the three bent bars. New: 22 single stones with real joints, pits, water streaks and a little moss, the broken stone patches, and round rusted bars. The back is plain rough stone; the old model also shows a brown broken patch there, which I left out.",
+"rev": "b29b1d2cd1",
+"updated": "2026-12-25T02:05Z",
+"thumb": "pics/11-yard/stone-grate/latest_front.webp?b29b1d2cd1",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/11-yard/stone-grate/sheet-look.webp?778543a644",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/11-yard/stone-grate/sheet-all.webp?4a8ca2fec2",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/11-yard/stone-grate/original_front.webp?b29b1d2cd1",
+"t": "Original"
+},
+{
+"u": "pics/11-yard/stone-grate/latest_front.webp?b29b1d2cd1",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/11-yard/stone-grate/original_back.webp?b29b1d2cd1",
+"t": "Original"
+},
+{
+"u": "pics/11-yard/stone-grate/latest_back.webp?b29b1d2cd1",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/11-yard/stone-grate/original_side.webp?b29b1d2cd1",
+"t": "Original"
+},
+{
+"u": "pics/11-yard/stone-grate/latest_side.webp?b29b1d2cd1",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: torn",
+"im": [
+{
+"u": "pics/11-yard/stone-grate/torn.webp?b29b1d2cd1",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: gap",
+"im": [
+{
+"u": "pics/11-yard/stone-grate/gap.webp?b29b1d2cd1",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: slip",
+"im": [
+{
+"u": "pics/11-yard/stone-grate/slip.webp?b29b1d2cd1",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: joint",
+"im": [
+{
+"u": "pics/11-yard/stone-grate/joint.webp?b29b1d2cd1",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: cross",
+"im": [
+{
+"u": "pics/11-yard/stone-grate/cross.webp?b29b1d2cd1",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/11-yard/stone-grate/latest_front.webp?b29b1d2cd1",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/stone-grate/lod1_front.webp?b29b1d2cd1",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/stone-grate/lod2_front.webp?b29b1d2cd1",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/stone-grate/lod3_front.webp?b29b1d2cd1",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/11-yard/stone-grate/wire0_front.webp?b29b1d2cd1",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/stone-grate/wire1_front.webp?b29b1d2cd1",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/stone-grate/wire2_front.webp?b29b1d2cd1",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/stone-grate/wire3_front.webp?b29b1d2cd1",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/11-yard/stone-grate/latest_back.webp?b29b1d2cd1",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/stone-grate/lod1_back.webp?b29b1d2cd1",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/stone-grate/lod2_back.webp?b29b1d2cd1",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/stone-grate/lod3_back.webp?b29b1d2cd1",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/11-yard/stone-grate/wire0_back.webp?b29b1d2cd1",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/stone-grate/wire1_back.webp?b29b1d2cd1",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/stone-grate/wire2_back.webp?b29b1d2cd1",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/stone-grate/wire3_back.webp?b29b1d2cd1",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/11-yard/stone-grate/latest_side.webp?b29b1d2cd1",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/stone-grate/lod1_side.webp?b29b1d2cd1",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/stone-grate/lod2_side.webp?b29b1d2cd1",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/stone-grate/lod3_side.webp?b29b1d2cd1",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/11-yard/stone-grate/wire0_side.webp?b29b1d2cd1",
+"t": "Level 0"
+},
+{
+"u": "pics/11-yard/stone-grate/wire1_side.webp?b29b1d2cd1",
+"t": "Level 1"
+},
+{
+"u": "pics/11-yard/stone-grate/wire2_side.webp?b29b1d2cd1",
+"t": "Level 2"
+},
+{
+"u": "pics/11-yard/stone-grate/wire3_side.webp?b29b1d2cd1",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Stone grate",
+"page": "https://www.alamy.com/stock-photo-window-with-rusty-iron-bars-stone-wall-87067036.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Stone grate",
+"page": "https://www.gettyimages.com/photos/grill-gates",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Stone grate",
+"page": "https://citydays.com/places/toronto-sewers/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Yard drain",
+"page": "https://drystonemasonry.com/crafting-nature-stone-walls-in-landscape-design/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Stone grate",
+"page": "https://www.pinterest.com/pin/old-stone-arch-with-iron-grid-gate-royalty-free-stock-image--706783735258530954/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Stone grate",
+"page": "https://www.dreamstime.com/photos-images/sewer-vaults.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Stone grate",
+"page": "https://www.bkconsultantsltd.co.uk/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Stone grate",
+"page": "https://www.issa.co.nz/project/motorway-stormwater-culvert-grilles/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Stone grate",
+"page": "https://www.alamy.com/stock-photo/roadside-drain-gutter-edge-road.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Stone grate",
+"page": "https://www.academyg.com/services/deep-sewer-condition-assessments/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Yard drain",
+"page": "http://www.forgottenrelics.org/glossary/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Stone grate",
+"page": "https://www.gettyimages.in/photos/broken-steel-bars",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Yard drain",
+"page": "https://www.istockphoto.com/photo/old-and-rusty-gm185327034-19501944",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Yard drain",
+"page": "https://www.alamy.com/stock-photo/stone-drain.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+}
+]
+},
+{
 "what": "11-yard/yard-drain",
 "name": "Yard drain",
 "place": "Yard",
@@ -5149,7 +5468,7 @@ window.MODELS=[
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/15-warden-garden/stone-gargoyle/sheet-look.webp?15e1d1bfcd",
+"u": "pics/15-warden-garden/stone-gargoyle/sheet-look.webp?597b7f0d33",
 "t": ""
 }
 ]
@@ -5158,7 +5477,7 @@ window.MODELS=[
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/15-warden-garden/stone-gargoyle/sheet-all.webp?347574d040",
+"u": "pics/15-warden-garden/stone-gargoyle/sheet-all.webp?1278d665e3",
 "t": ""
 }
 ]
