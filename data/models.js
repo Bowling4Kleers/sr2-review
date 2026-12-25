@@ -21092,6 +21092,425 @@ window.MODELS=[
 ]
 },
 {
+"what": "18-coal-tunnel/ground-panel",
+"name": "Ground panel",
+"place": "Coal tunnel",
+"status": "review",
+"pr": "",
+"triangles": [
+6070,
+1924,
+694,
+180
+],
+"note": "New. The broken floor slab in the coal tunnel. Same size, break line and colors as the old one, lying the same way. New: rough broken edges with pebbles, real gravel with loose stones and concrete crumbs, thin rusty wires in the breaks and two fine cracks. The old corner piece was bent, which concrete cannot do, so it is now cracked into three pieces: tell me if you would rather have one piece. The wires and the raised corner make it about 3 cm higher.",
+"rev": "ea5648bcff",
+"updated": "2026-12-25T06:08Z",
+"thumb": "pics/18-coal-tunnel/ground-panel/latest_front.webp?ea5648bcff",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/18-coal-tunnel/ground-panel/sheet-look.webp?5d2805df92",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/18-coal-tunnel/ground-panel/sheet-all.webp?138073f327",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/18-coal-tunnel/ground-panel/original_front.webp?ea5648bcff",
+"t": "Original"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/latest_front.webp?ea5648bcff",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/18-coal-tunnel/ground-panel/original_back.webp?ea5648bcff",
+"t": "Original"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/latest_back.webp?ea5648bcff",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/18-coal-tunnel/ground-panel/original_side.webp?ea5648bcff",
+"t": "Original"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/latest_side.webp?ea5648bcff",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/18-coal-tunnel/ground-panel/original_top.webp?ea5648bcff",
+"t": "Original"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/latest_top.webp?ea5648bcff",
+"t": "New"
+}
+]
+},
+{
+"t": "Under, original and new",
+"im": [
+{
+"u": "pics/18-coal-tunnel/ground-panel/original_under.webp?ea5648bcff",
+"t": "Original"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/latest_under.webp?ea5648bcff",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: above",
+"im": [
+{
+"u": "pics/18-coal-tunnel/ground-panel/above.webp?ea5648bcff",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: notch",
+"im": [
+{
+"u": "pics/18-coal-tunnel/ground-panel/notch.webp?ea5648bcff",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: gap",
+"im": [
+{
+"u": "pics/18-coal-tunnel/ground-panel/gap.webp?ea5648bcff",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: broken",
+"im": [
+{
+"u": "pics/18-coal-tunnel/ground-panel/broken.webp?ea5648bcff",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "pics/18-coal-tunnel/ground-panel/corner.webp?ea5648bcff",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/ground-panel/latest_front.webp?ea5648bcff",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/lod1_front.webp?ea5648bcff",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/lod2_front.webp?ea5648bcff",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/lod3_front.webp?ea5648bcff",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/ground-panel/wire0_front.webp?ea5648bcff",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/wire1_front.webp?ea5648bcff",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/wire2_front.webp?ea5648bcff",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/wire3_front.webp?ea5648bcff",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/ground-panel/latest_back.webp?ea5648bcff",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/lod1_back.webp?ea5648bcff",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/lod2_back.webp?ea5648bcff",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/lod3_back.webp?ea5648bcff",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/ground-panel/wire0_back.webp?ea5648bcff",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/wire1_back.webp?ea5648bcff",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/wire2_back.webp?ea5648bcff",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/wire3_back.webp?ea5648bcff",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/ground-panel/latest_side.webp?ea5648bcff",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/lod1_side.webp?ea5648bcff",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/lod2_side.webp?ea5648bcff",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/lod3_side.webp?ea5648bcff",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/ground-panel/wire0_side.webp?ea5648bcff",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/wire1_side.webp?ea5648bcff",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/wire2_side.webp?ea5648bcff",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/wire3_side.webp?ea5648bcff",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/ground-panel/latest_top.webp?ea5648bcff",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/lod1_top.webp?ea5648bcff",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/lod2_top.webp?ea5648bcff",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/lod3_top.webp?ea5648bcff",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/ground-panel/wire0_top.webp?ea5648bcff",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/wire1_top.webp?ea5648bcff",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/wire2_top.webp?ea5648bcff",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/wire3_top.webp?ea5648bcff",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, levels of detail, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/ground-panel/latest_under.webp?ea5648bcff",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/lod1_under.webp?ea5648bcff",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/lod2_under.webp?ea5648bcff",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/lod3_under.webp?ea5648bcff",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, wireframes, near to far",
+"im": [
+{
+"u": "pics/18-coal-tunnel/ground-panel/wire0_under.webp?ea5648bcff",
+"t": "Level 0"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/wire1_under.webp?ea5648bcff",
+"t": "Level 1"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/wire2_under.webp?ea5648bcff",
+"t": "Level 2"
+},
+{
+"u": "pics/18-coal-tunnel/ground-panel/wire3_under.webp?ea5648bcff",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Ground panel",
+"page": "https://commons.wikimedia.org/wiki/File:Lewis_River_Bridge_-_Spalling_concrete_(42223630094).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Lewis_River_Bridge_-_Spalling_concrete_%2842223630094%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Lewis_River_Bridge_-_Spalling_concrete_%2842223630094%29.jpg"
+}
+]
+},
+{
+"t": "Ground panel",
+"page": "https://commons.wikimedia.org/wiki/File:DETAIL_OF_EASTERN_ABUTMENT,_SHOWING_SPALLING_AND_EXPOSED_REINFORCING_BAR._-_Big_Conestoga_Creek_Bridge_No._12,_Spanning_Conestoga_River_at_Farmersville_Road_(State_Route_1010),_HAER_PA,36-BROTO.V,1-8.tif",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/DETAIL_OF_EASTERN_ABUTMENT%2C_SHOWING_SPALLING_AND_EXPOSED_REINFORCING_BAR._-_Big_Conestoga_Creek_Bridge_No._12%2C_Spanning_Conestoga_River_at_Farmersville_Road_%28State_Route_1010%29%2C_HAER_PA%2C36-BROTO.V%2C1-8.tif?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/DETAIL_OF_EASTERN_ABUTMENT%2C_SHOWING_SPALLING_AND_EXPOSED_REINFORCING_BAR._-_Big_Conestoga_Creek_Bridge_No._12%2C_Spanning_Conestoga_River_at_Farmersville_Road_%28State_Route_1010%29%2C_HAER_PA%2C36-BROTO.V%2C1-8.tif"
+}
+]
+},
+{
+"t": "Ground panel",
+"page": "https://commons.wikimedia.org/wiki/File:Concrete_spalling_caused_by_oxide_jacking_at_the_Herbst_Pavilion,_Fort_Mason_Center,_San_Francisco.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Concrete_spalling_caused_by_oxide_jacking_at_the_Herbst_Pavilion%2C_Fort_Mason_Center%2C_San_Francisco.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Concrete_spalling_caused_by_oxide_jacking_at_the_Herbst_Pavilion%2C_Fort_Mason_Center%2C_San_Francisco.jpg"
+}
+]
+},
+{
+"t": "Ground panel",
+"page": "https://commons.wikimedia.org/wiki/File:VIEW_LOOKING_ENE_OF_UNDERSIDE_SHOWING_RIBS_AND_BEAMS._NOTE_SPALLING_ON_NORTHERN_EDGE_AND_EXPOSED_REBAR._-_Morris_Run_Bridge,_Rickert_Road_(TR_417)_spanning_Morris_Run_in_Hilltown_HAER_PA-619-4.tif",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/VIEW_LOOKING_ENE_OF_UNDERSIDE_SHOWING_RIBS_AND_BEAMS._NOTE_SPALLING_ON_NORTHERN_EDGE_AND_EXPOSED_REBAR._-_Morris_Run_Bridge%2C_Rickert_Road_%28TR_417%29_spanning_Morris_Run_in_Hilltown_HAER_PA-619-4.tif?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/VIEW_LOOKING_ENE_OF_UNDERSIDE_SHOWING_RIBS_AND_BEAMS._NOTE_SPALLING_ON_NORTHERN_EDGE_AND_EXPOSED_REBAR._-_Morris_Run_Bridge%2C_Rickert_Road_%28TR_417%29_spanning_Morris_Run_in_Hilltown_HAER_PA-619-4.tif"
+}
+]
+},
+{
+"t": "Tunnel walls and rock",
+"page": "https://commons.wikimedia.org/wiki/File:%D0%90%D1%85%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%B5%D0%B4%D0%BD%D1%8B%D0%B9_%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA_%D1%84%D0%BE%D1%82%D0%BE_%E2%84%961.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%90%D1%85%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%B5%D0%B4%D0%BD%D1%8B%D0%B9_%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA_%D1%84%D0%BE%D1%82%D0%BE_%E2%84%961.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%90%D1%85%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%B5%D0%B4%D0%BD%D1%8B%D0%B9_%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA_%D1%84%D0%BE%D1%82%D0%BE_%E2%84%961.jpg"
+}
+]
+},
+{
+"t": "Archway",
+"page": "https://commons.wikimedia.org/wiki/File:Hole_in_wall.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Hole_in_wall.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Hole_in_wall.jpg"
+}
+]
+}
+]
+},
+{
 "what": "18-coal-tunnel/steel-exterior-door",
 "name": "Steel exterior door",
 "place": "Coal tunnel",
