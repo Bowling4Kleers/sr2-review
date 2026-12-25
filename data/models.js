@@ -11053,6 +11053,286 @@ window.MODELS=[
 ]
 },
 {
+"what": "13-operating-room-and-evidence/glass-bar",
+"name": "Glass bar",
+"place": "Operating room and evidence",
+"status": "review",
+"pr": "",
+"triangles": [
+1488,
+526,
+218,
+78
+],
+"note": "New. The coffee mug from this list entry (it stands 98 times in the game). Same height, ochre brown color and handle place as the old six-sided one. New: round stoneware body with small iron specks and faint throwing rings, brown rounded rim, bare clay foot, old coffee stains inside. The glass tumbler of this entry is not made yet.",
+"rev": "e7d8df8bcb",
+"updated": "2026-12-25T07:33Z",
+"thumb": "pics/13-operating-room-and-evidence/glass-bar/latest_front.webp?e7d8df8bcb",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/sheet-look.webp?fc3e0f505f",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/sheet-all.webp?4b29cae52c",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/original_front.webp?e7d8df8bcb",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/latest_front.webp?e7d8df8bcb",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/original_side.webp?e7d8df8bcb",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/latest_side.webp?e7d8df8bcb",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/original_top.webp?e7d8df8bcb",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/latest_top.webp?e7d8df8bcb",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: inside",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/inside.webp?e7d8df8bcb",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rim",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/rim.webp?e7d8df8bcb",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: joint",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/joint.webp?e7d8df8bcb",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: handle",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/handle.webp?e7d8df8bcb",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/latest_front.webp?e7d8df8bcb",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod1_front.webp?e7d8df8bcb",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod2_front.webp?e7d8df8bcb",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod3_front.webp?e7d8df8bcb",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire0_front.webp?e7d8df8bcb",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire1_front.webp?e7d8df8bcb",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire2_front.webp?e7d8df8bcb",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire3_front.webp?e7d8df8bcb",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/latest_side.webp?e7d8df8bcb",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod1_side.webp?e7d8df8bcb",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod2_side.webp?e7d8df8bcb",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod3_side.webp?e7d8df8bcb",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire0_side.webp?e7d8df8bcb",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire1_side.webp?e7d8df8bcb",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire2_side.webp?e7d8df8bcb",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire3_side.webp?e7d8df8bcb",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/latest_top.webp?e7d8df8bcb",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod1_top.webp?e7d8df8bcb",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod2_top.webp?e7d8df8bcb",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod3_top.webp?e7d8df8bcb",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire0_top.webp?e7d8df8bcb",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire1_top.webp?e7d8df8bcb",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire2_top.webp?e7d8df8bcb",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire3_top.webp?e7d8df8bcb",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Glass",
+"page": "https://www.ebay.com/itm/385469677554",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Glass",
+"page": "https://www.aquaholic.com.sg/corporate-gifts/branded-glassware-bars-restaurants-events-singapore/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Glass",
+"page": "https://suguna.lk/product/clear-square-short-glass/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Glass",
+"page": "https://spoonskitchenexchange.com/products/square-heavy-bottom-tumbler-drinking-glass",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Glass",
+"page": "https://www.garboglass.com/glass-tumblers/glassware-factory-direct-in-stock-classic-square-shape-glass-tumblers-in-8oz-12oz-sizes.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Glass",
+"page": "https://www.pips-trip.co.uk/heavy-glass-tumblers",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Glass",
+"page": "https://spoonskitchenexchange.com/products/square-heavy-bottom-tumbler-drinking-glass",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Glass",
+"page": "https://glassrenu.com/learning-center/reference-handbook/damage-specification-sheets/glass-chip/",
+"msg": "This photo is only on its own website and cannot be shown here."
+}
+]
+},
+{
 "what": "13-operating-room-and-evidence/gun-case",
 "name": "Gun case",
 "place": "Operating room and evidence",
@@ -22645,7 +22925,7 @@ window.MODELS=[
 "what": "17-cranes-towers-and-roofs/scaffolding",
 "name": "Scaffolding",
 "place": "Cranes towers and roofs",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
 6816,
@@ -22653,16 +22933,16 @@ window.MODELS=[
 1280,
 496
 ],
-"note": "New, being repainted: the steel of rails and posts looked too much like stone close up.",
-"rev": "e46819f92a",
-"updated": "2026-12-25T07:14Z",
-"thumb": "pics/17-cranes-towers-and-roofs/scaffolding/latest_front.webp?e46819f92a",
+"note": "New. Same size, slope and colors as the original, with all 25 treads, both rails and all 18 posts in their old places. New: hollow folded treads with a real raised pattern, some grayer and some browner; channel sides with a bolted splice; bolted clips under the treads; round pipe rails on bolted foot plates; small foot angles at the bottom. The rails, posts and sides are smooth worn steel with small rust chips, and the handrails are rubbed bright on top. The undersides of the treads are smooth, as on real plate. Only the long flight is made so far; the two low step units come later.",
+"rev": "f591bd08e3",
+"updated": "2026-12-25T07:33Z",
+"thumb": "pics/17-cranes-towers-and-roofs/scaffolding/latest_front.webp?f591bd08e3",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/sheet-look.webp?330e94ef58",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/sheet-look.webp?9338818697",
 "t": ""
 }
 ]
@@ -22671,7 +22951,7 @@ window.MODELS=[
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/sheet-all.webp?1096edab67",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/sheet-all.webp?7d599bbd72",
 "t": ""
 }
 ]
@@ -22680,11 +22960,11 @@ window.MODELS=[
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/original_front.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/original_front.webp?f591bd08e3",
 "t": "Original"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_front.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_front.webp?f591bd08e3",
 "t": "New"
 }
 ]
@@ -22693,11 +22973,11 @@ window.MODELS=[
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/original_back.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/original_back.webp?f591bd08e3",
 "t": "Original"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_back.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_back.webp?f591bd08e3",
 "t": "New"
 }
 ]
@@ -22706,11 +22986,11 @@ window.MODELS=[
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/original_side.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/original_side.webp?f591bd08e3",
 "t": "Original"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_side.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_side.webp?f591bd08e3",
 "t": "New"
 }
 ]
@@ -22719,11 +22999,11 @@ window.MODELS=[
 "t": "Top, original and new",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/original_top.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/original_top.webp?f591bd08e3",
 "t": "Original"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_top.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_top.webp?f591bd08e3",
 "t": "New"
 }
 ]
@@ -22732,11 +23012,11 @@ window.MODELS=[
 "t": "Under, original and new",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/original_under.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/original_under.webp?f591bd08e3",
 "t": "Original"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_under.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_under.webp?f591bd08e3",
 "t": "New"
 }
 ]
@@ -22745,7 +23025,7 @@ window.MODELS=[
 "t": "Close-up: tread",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/tread.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/tread.webp?f591bd08e3",
 "t": ""
 }
 ]
@@ -22754,7 +23034,7 @@ window.MODELS=[
 "t": "Close-up: pattern",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/pattern.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/pattern.webp?f591bd08e3",
 "t": ""
 }
 ]
@@ -22763,7 +23043,7 @@ window.MODELS=[
 "t": "Close-up: foot",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/foot.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/foot.webp?f591bd08e3",
 "t": ""
 }
 ]
@@ -22772,7 +23052,7 @@ window.MODELS=[
 "t": "Close-up: splice",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/splice.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/splice.webp?f591bd08e3",
 "t": ""
 }
 ]
@@ -22781,7 +23061,7 @@ window.MODELS=[
 "t": "Close-up: railing",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/railing.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/railing.webp?f591bd08e3",
 "t": ""
 }
 ]
@@ -22790,19 +23070,19 @@ window.MODELS=[
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_front.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_front.webp?f591bd08e3",
 "t": "Level 0"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod1_front.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod1_front.webp?f591bd08e3",
 "t": "Level 1"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod2_front.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod2_front.webp?f591bd08e3",
 "t": "Level 2"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod3_front.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod3_front.webp?f591bd08e3",
 "t": "Level 3"
 }
 ]
@@ -22811,19 +23091,19 @@ window.MODELS=[
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire0_front.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire0_front.webp?f591bd08e3",
 "t": "Level 0"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire1_front.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire1_front.webp?f591bd08e3",
 "t": "Level 1"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire2_front.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire2_front.webp?f591bd08e3",
 "t": "Level 2"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire3_front.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire3_front.webp?f591bd08e3",
 "t": "Level 3"
 }
 ]
@@ -22832,19 +23112,19 @@ window.MODELS=[
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_back.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_back.webp?f591bd08e3",
 "t": "Level 0"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod1_back.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod1_back.webp?f591bd08e3",
 "t": "Level 1"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod2_back.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod2_back.webp?f591bd08e3",
 "t": "Level 2"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod3_back.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod3_back.webp?f591bd08e3",
 "t": "Level 3"
 }
 ]
@@ -22853,19 +23133,19 @@ window.MODELS=[
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire0_back.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire0_back.webp?f591bd08e3",
 "t": "Level 0"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire1_back.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire1_back.webp?f591bd08e3",
 "t": "Level 1"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire2_back.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire2_back.webp?f591bd08e3",
 "t": "Level 2"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire3_back.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire3_back.webp?f591bd08e3",
 "t": "Level 3"
 }
 ]
@@ -22874,19 +23154,19 @@ window.MODELS=[
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_side.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_side.webp?f591bd08e3",
 "t": "Level 0"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod1_side.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod1_side.webp?f591bd08e3",
 "t": "Level 1"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod2_side.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod2_side.webp?f591bd08e3",
 "t": "Level 2"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod3_side.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod3_side.webp?f591bd08e3",
 "t": "Level 3"
 }
 ]
@@ -22895,19 +23175,19 @@ window.MODELS=[
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire0_side.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire0_side.webp?f591bd08e3",
 "t": "Level 0"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire1_side.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire1_side.webp?f591bd08e3",
 "t": "Level 1"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire2_side.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire2_side.webp?f591bd08e3",
 "t": "Level 2"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire3_side.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire3_side.webp?f591bd08e3",
 "t": "Level 3"
 }
 ]
@@ -22916,19 +23196,19 @@ window.MODELS=[
 "t": "Top, levels of detail, near to far",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_top.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_top.webp?f591bd08e3",
 "t": "Level 0"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod1_top.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod1_top.webp?f591bd08e3",
 "t": "Level 1"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod2_top.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod2_top.webp?f591bd08e3",
 "t": "Level 2"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod3_top.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod3_top.webp?f591bd08e3",
 "t": "Level 3"
 }
 ]
@@ -22937,19 +23217,19 @@ window.MODELS=[
 "t": "Top, wireframes, near to far",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire0_top.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire0_top.webp?f591bd08e3",
 "t": "Level 0"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire1_top.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire1_top.webp?f591bd08e3",
 "t": "Level 1"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire2_top.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire2_top.webp?f591bd08e3",
 "t": "Level 2"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire3_top.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire3_top.webp?f591bd08e3",
 "t": "Level 3"
 }
 ]
@@ -22958,19 +23238,19 @@ window.MODELS=[
 "t": "Under, levels of detail, near to far",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_under.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/latest_under.webp?f591bd08e3",
 "t": "Level 0"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod1_under.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod1_under.webp?f591bd08e3",
 "t": "Level 1"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod2_under.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod2_under.webp?f591bd08e3",
 "t": "Level 2"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod3_under.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/lod3_under.webp?f591bd08e3",
 "t": "Level 3"
 }
 ]
@@ -22979,19 +23259,19 @@ window.MODELS=[
 "t": "Under, wireframes, near to far",
 "im": [
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire0_under.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire0_under.webp?f591bd08e3",
 "t": "Level 0"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire1_under.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire1_under.webp?f591bd08e3",
 "t": "Level 1"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire2_under.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire2_under.webp?f591bd08e3",
 "t": "Level 2"
 },
 {
-"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire3_under.webp?e46819f92a",
+"u": "pics/17-cranes-towers-and-roofs/scaffolding/wire3_under.webp?f591bd08e3",
 "t": "Level 3"
 }
 ]
