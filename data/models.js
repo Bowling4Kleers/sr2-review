@@ -7602,6 +7602,365 @@ window.MODELS=[
 ]
 },
 {
+"what": "17-cranes-towers-and-roofs/roof-air-unit",
+"name": "Roof air unit",
+"place": "Cranes towers and roofs",
+"status": "review",
+"pr": "",
+"triangles": [
+8312,
+3492,
+1884,
+700
+],
+"note": "New. The big L-shaped air unit on the cell block roof, 8.5 m long, every box in its old place and weathered gray as before. New: single wall panels with screws, a base rail with lifting slots, real louver blades where the old one had painted grilles, wire mesh under the long hood, guard bars over dark fins, a round duct with seams and wall plates, doors with hinges and latches. The switch box with its pipe at the back is an addition. The guard bars look darker from above than the old bright stripes.",
+"rev": "064d851dd8",
+"updated": "2026-12-25T02:36Z",
+"thumb": "pics/17-cranes-towers-and-roofs/roof-air-unit/latest_front.webp?064d851dd8",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/sheet-look.webp?ad6d4253a8",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/sheet-all.webp?2f89281955",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/original_front.webp?064d851dd8",
+"t": "Original"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/latest_front.webp?064d851dd8",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/original_back.webp?064d851dd8",
+"t": "Original"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/latest_back.webp?064d851dd8",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/original_side.webp?064d851dd8",
+"t": "Original"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/latest_side.webp?064d851dd8",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/original_top.webp?064d851dd8",
+"t": "Original"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/latest_top.webp?064d851dd8",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: hood",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/hood.webp?064d851dd8",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: elbow",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/elbow.webp?064d851dd8",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: field",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/field.webp?064d851dd8",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: door",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/door.webp?064d851dd8",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rail",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/rail.webp?064d851dd8",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/latest_front.webp?064d851dd8",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/lod1_front.webp?064d851dd8",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/lod2_front.webp?064d851dd8",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/lod3_front.webp?064d851dd8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/wire0_front.webp?064d851dd8",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/wire1_front.webp?064d851dd8",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/wire2_front.webp?064d851dd8",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/wire3_front.webp?064d851dd8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/latest_back.webp?064d851dd8",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/lod1_back.webp?064d851dd8",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/lod2_back.webp?064d851dd8",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/lod3_back.webp?064d851dd8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/wire0_back.webp?064d851dd8",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/wire1_back.webp?064d851dd8",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/wire2_back.webp?064d851dd8",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/wire3_back.webp?064d851dd8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/latest_side.webp?064d851dd8",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/lod1_side.webp?064d851dd8",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/lod2_side.webp?064d851dd8",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/lod3_side.webp?064d851dd8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/wire0_side.webp?064d851dd8",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/wire1_side.webp?064d851dd8",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/wire2_side.webp?064d851dd8",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/wire3_side.webp?064d851dd8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/latest_top.webp?064d851dd8",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/lod1_top.webp?064d851dd8",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/lod2_top.webp?064d851dd8",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/lod3_top.webp?064d851dd8",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/wire0_top.webp?064d851dd8",
+"t": "Level 0"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/wire1_top.webp?064d851dd8",
+"t": "Level 1"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/wire2_top.webp?064d851dd8",
+"t": "Level 2"
+},
+{
+"u": "pics/17-cranes-towers-and-roofs/roof-air-unit/wire3_top.webp?064d851dd8",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Roof air unit",
+"page": "https://commons.wikimedia.org/wiki/File:Rooftop_Packaged_Units.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Rooftop_Packaged_Units.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Rooftop_Packaged_Units.JPG"
+}
+]
+},
+{
+"t": "Roof air unit",
+"page": "https://www.flickr.com/photos/36016325@N04/6947653816",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Roof air unit",
+"page": "https://commons.wikimedia.org/wiki/File:Centro_Warwick_roof_equipment.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Centro_Warwick_roof_equipment.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Centro_Warwick_roof_equipment.jpg"
+}
+]
+},
+{
+"t": "Roof air ducts",
+"page": "https://commons.wikimedia.org/wiki/File:Ductos_UMA.JPG",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Ductos_UMA.JPG?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Ductos_UMA.JPG"
+}
+]
+},
+{
+"t": "Roof air ducts",
+"page": "https://commons.wikimedia.org/wiki/File:Bethcon_duct.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Bethcon_duct.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Bethcon_duct.jpg"
+}
+]
+},
+{
+"t": "Roof air ducts",
+"page": "https://commons.wikimedia.org/wiki/File:Duct_corner_piece.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Duct_corner_piece.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Duct_corner_piece.jpg"
+}
+]
+}
+]
+},
+{
 "what": "17-cranes-towers-and-roofs/sewer-pipe",
 "name": "Sewer pipe",
 "place": "Cranes towers and roofs",
