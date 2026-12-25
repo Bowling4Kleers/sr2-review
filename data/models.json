@@ -3830,6 +3830,410 @@
 ]
 },
 {
+"what": "13-operating-room-and-evidence/drug-bag",
+"name": "Drug bag",
+"place": "Operating room and evidence",
+"status": "review",
+"pr": "",
+"triangles": [
+1466,
+734,
+298,
+112
+],
+"note": "New. Same outline, height and colors as the old bag, now lying flat on the table instead of floating. New: real see-through film with soft creases, welded edges, zip ribs, the red line and pale yellow band, and a heap of dried herb inside with loose crumbs. The herb is a bit more even than in the old picture, which has bigger dark clumps. The old bag is not see-through, so the game needs a see-through material for this one. No text or brand.",
+"rev": "09bfee71f2",
+"updated": "2026-12-25T02:18Z",
+"thumb": "pics/13-operating-room-and-evidence/drug-bag/latest_front.webp?09bfee71f2",
+"proof": [
+{
+"t": "Overview: original beside new, and all four levels",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/sheet-look.webp?ba5fbe3f34",
+"t": ""
+}
+]
+},
+{
+"t": "All close-ups",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/sheet-all.webp?8b86a62732",
+"t": ""
+}
+]
+},
+{
+"t": "Front, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/original_front.webp?09bfee71f2",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/latest_front.webp?09bfee71f2",
+"t": "New"
+}
+]
+},
+{
+"t": "Back, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/original_back.webp?09bfee71f2",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/latest_back.webp?09bfee71f2",
+"t": "New"
+}
+]
+},
+{
+"t": "Side, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/original_side.webp?09bfee71f2",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/latest_side.webp?09bfee71f2",
+"t": "New"
+}
+]
+},
+{
+"t": "Top, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/original_top.webp?09bfee71f2",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/latest_top.webp?09bfee71f2",
+"t": "New"
+}
+]
+},
+{
+"t": "Under, original and new",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/original_under.webp?09bfee71f2",
+"t": "Original"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/latest_under.webp?09bfee71f2",
+"t": "New"
+}
+]
+},
+{
+"t": "Close-up: above",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/above.webp?09bfee71f2",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: zip",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/zip.webp?09bfee71f2",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: corner",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/corner.webp?09bfee71f2",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: herb",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/herb.webp?09bfee71f2",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: low",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/low.webp?09bfee71f2",
+"t": ""
+}
+]
+},
+{
+"t": "Front, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/latest_front.webp?09bfee71f2",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/lod1_front.webp?09bfee71f2",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/lod2_front.webp?09bfee71f2",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/lod3_front.webp?09bfee71f2",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Front, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/wire0_front.webp?09bfee71f2",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/wire1_front.webp?09bfee71f2",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/wire2_front.webp?09bfee71f2",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/wire3_front.webp?09bfee71f2",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/latest_back.webp?09bfee71f2",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/lod1_back.webp?09bfee71f2",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/lod2_back.webp?09bfee71f2",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/lod3_back.webp?09bfee71f2",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Back, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/wire0_back.webp?09bfee71f2",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/wire1_back.webp?09bfee71f2",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/wire2_back.webp?09bfee71f2",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/wire3_back.webp?09bfee71f2",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/latest_side.webp?09bfee71f2",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/lod1_side.webp?09bfee71f2",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/lod2_side.webp?09bfee71f2",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/lod3_side.webp?09bfee71f2",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Side, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/wire0_side.webp?09bfee71f2",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/wire1_side.webp?09bfee71f2",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/wire2_side.webp?09bfee71f2",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/wire3_side.webp?09bfee71f2",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/latest_top.webp?09bfee71f2",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/lod1_top.webp?09bfee71f2",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/lod2_top.webp?09bfee71f2",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/lod3_top.webp?09bfee71f2",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Top, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/wire0_top.webp?09bfee71f2",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/wire1_top.webp?09bfee71f2",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/wire2_top.webp?09bfee71f2",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/wire3_top.webp?09bfee71f2",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, levels of detail, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/latest_under.webp?09bfee71f2",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/lod1_under.webp?09bfee71f2",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/lod2_under.webp?09bfee71f2",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/lod3_under.webp?09bfee71f2",
+"t": "Level 3"
+}
+]
+},
+{
+"t": "Under, wireframes, near to far",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/wire0_under.webp?09bfee71f2",
+"t": "Level 0"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/wire1_under.webp?09bfee71f2",
+"t": "Level 1"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/wire2_under.webp?09bfee71f2",
+"t": "Level 2"
+},
+{
+"u": "pics/13-operating-room-and-evidence/drug-bag/wire3_under.webp?09bfee71f2",
+"t": "Level 3"
+}
+]
+}
+],
+"refs": [
+{
+"t": "Bag",
+"page": "https://www.shutterstock.com/search/bag-weed",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bag",
+"page": "https://www.istockphoto.com/photos/weed-in-bag-pictures",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bag",
+"page": "https://desygner.com/blog/industry/how-to-start-cannabis-dispensaries-business",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bag",
+"page": "https://www.alamy.com/package-zip-lock-with-cannabis-buds-street-drug-business-illegal-marijuana-selling-criminal-weed-concept-image368646280.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bag",
+"page": "https://www.dreamstime.com/ziplock-plastic-bag-marijuana-buds-close-up-ziplock-plastic-bag-marijuana-buds-close-up-video236952646",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bag",
+"page": "https://www.alamy.com/stock-photo/ziplock.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bag",
+"page": "https://bovedainc.com/storing-cannabis-in-a-bag/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bag",
+"page": "https://medegenmed.com/product/minigrip-red-line-zip-closure-bags-2/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bag",
+"page": "https://www.alamy.com/stock-photo/weed-bag.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+}
+]
+},
+{
 "what": "14-docks/ground-light-inset",
 "name": "Ground light inset",
 "place": "Docks",
@@ -5468,7 +5872,7 @@
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/15-warden-garden/stone-gargoyle/sheet-look.webp?597b7f0d33",
+"u": "pics/15-warden-garden/stone-gargoyle/sheet-look.webp?9ab3e9c02e",
 "t": ""
 }
 ]
@@ -5477,7 +5881,7 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/15-warden-garden/stone-gargoyle/sheet-all.webp?1278d665e3",
+"u": "pics/15-warden-garden/stone-gargoyle/sheet-all.webp?f2907b4231",
 "t": ""
 }
 ]
