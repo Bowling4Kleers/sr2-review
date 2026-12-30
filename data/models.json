@@ -19314,18 +19314,18 @@
 "what": "16-fences-gates-and-street/barrier-pole",
 "name": "Barrier pole",
 "place": "Fences gates and street",
-"status": "review",
-"pr": "",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/256",
 "triangles": [
-1406,
-510,
-158,
-62
+1436,
+476,
+92,
+60
 ],
-"note": "Nothing to do here: this new version was approved on 30 December 2026. Its request to the group opens as soon as GitHub has accepted the claim.",
-"rev": "f6a8c3adf3",
-"updated": "2026-12-30T22:39Z",
-"thumb": "pics/16-fences-gates-and-street/barrier-pole/latest_front.webp?f6a8c3adf3",
+"note": "",
+"rev": "3585989bf3",
+"updated": "2026-12-30T23:38Z",
+"thumb": "pics/16-fences-gates-and-street/barrier-pole/latest_front.webp?3585989bf3",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
@@ -19349,11 +19349,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/original_front.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/original_front.webp?3585989bf3",
 "t": "Original"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/latest_front.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/latest_front.webp?3585989bf3",
 "t": "New"
 }
 ]
@@ -19362,11 +19362,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/original_back.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/original_back.webp?3585989bf3",
 "t": "Original"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/latest_back.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/latest_back.webp?3585989bf3",
 "t": "New"
 }
 ]
@@ -19375,11 +19375,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/original_side.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/original_side.webp?3585989bf3",
 "t": "Original"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/latest_side.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/latest_side.webp?3585989bf3",
 "t": "New"
 }
 ]
@@ -19388,25 +19388,7 @@
 "t": "Close-up: low",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/low.webp?f6a8c3adf3",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: top",
-"im": [
-{
-"u": "pics/16-fences-gates-and-street/barrier-pole/top.webp?f6a8c3adf3",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: middle",
-"im": [
-{
-"u": "pics/16-fences-gates-and-street/barrier-pole/middle.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/low.webp?3585989bf3",
 "t": ""
 }
 ]
@@ -19415,19 +19397,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/latest_front.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/latest_front.webp?3585989bf3",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/lod1_front.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod1_front.webp?3585989bf3",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/lod2_front.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod2_front.webp?3585989bf3",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/lod3_front.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod3_front.webp?3585989bf3",
 "t": "Level 3"
 }
 ]
@@ -19436,19 +19418,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/wire0_front.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire0_front.webp?3585989bf3",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/wire1_front.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire1_front.webp?3585989bf3",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/wire2_front.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire2_front.webp?3585989bf3",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/wire3_front.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire3_front.webp?3585989bf3",
 "t": "Level 3"
 }
 ]
@@ -19457,19 +19439,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/latest_back.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/latest_back.webp?3585989bf3",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/lod1_back.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod1_back.webp?3585989bf3",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/lod2_back.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod2_back.webp?3585989bf3",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/lod3_back.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod3_back.webp?3585989bf3",
 "t": "Level 3"
 }
 ]
@@ -19478,19 +19460,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/wire0_back.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire0_back.webp?3585989bf3",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/wire1_back.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire1_back.webp?3585989bf3",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/wire2_back.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire2_back.webp?3585989bf3",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/wire3_back.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire3_back.webp?3585989bf3",
 "t": "Level 3"
 }
 ]
@@ -19499,19 +19481,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/latest_side.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/latest_side.webp?3585989bf3",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/lod1_side.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod1_side.webp?3585989bf3",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/lod2_side.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod2_side.webp?3585989bf3",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/lod3_side.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod3_side.webp?3585989bf3",
 "t": "Level 3"
 }
 ]
@@ -19520,19 +19502,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/wire0_side.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire0_side.webp?3585989bf3",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/wire1_side.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire1_side.webp?3585989bf3",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/wire2_side.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire2_side.webp?3585989bf3",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/wire3_side.webp?f6a8c3adf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire3_side.webp?3585989bf3",
 "t": "Level 3"
 }
 ]
@@ -20984,18 +20966,18 @@
 "what": "16-fences-gates-and-street/parking-block",
 "name": "Parking block",
 "place": "Fences gates and street",
-"status": "review",
-"pr": "",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/255",
 "triangles": [
-1432,
-620,
+1344,
 344,
+100,
 32
 ],
-"note": "Nothing to do here: this new version was approved on 30 December 2026. Its request to the group opens as soon as GitHub has accepted the claim.",
-"rev": "2f08e65cfd",
-"updated": "2026-12-30T22:39Z",
-"thumb": "pics/16-fences-gates-and-street/parking-block/latest_front.webp?2f08e65cfd",
+"note": "",
+"rev": "e80d6e5932",
+"updated": "2026-12-30T23:38Z",
+"thumb": "pics/16-fences-gates-and-street/parking-block/latest_front.webp?e80d6e5932",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
@@ -21019,11 +21001,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/parking-block/original_front.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/original_front.webp?e80d6e5932",
 "t": "Original"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/latest_front.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/latest_front.webp?e80d6e5932",
 "t": "New"
 }
 ]
@@ -21032,11 +21014,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/parking-block/original_side.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/original_side.webp?e80d6e5932",
 "t": "Original"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/latest_side.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/latest_side.webp?e80d6e5932",
 "t": "New"
 }
 ]
@@ -21045,11 +21027,11 @@
 "t": "Top, original and new",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/parking-block/original_top.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/original_top.webp?e80d6e5932",
 "t": "Original"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/latest_top.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/latest_top.webp?e80d6e5932",
 "t": "New"
 }
 ]
@@ -21058,7 +21040,7 @@
 "t": "Close-up: pin",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/parking-block/pin.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/pin.webp?e80d6e5932",
 "t": ""
 }
 ]
@@ -21067,7 +21049,7 @@
 "t": "Close-up: chip",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/parking-block/chip.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/chip.webp?e80d6e5932",
 "t": ""
 }
 ]
@@ -21076,7 +21058,7 @@
 "t": "Close-up: middle",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/parking-block/middle.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/middle.webp?e80d6e5932",
 "t": ""
 }
 ]
@@ -21085,19 +21067,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/parking-block/latest_front.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/latest_front.webp?e80d6e5932",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/lod1_front.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/lod1_front.webp?e80d6e5932",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/lod2_front.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/lod2_front.webp?e80d6e5932",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/lod3_front.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/lod3_front.webp?e80d6e5932",
 "t": "Level 3"
 }
 ]
@@ -21106,19 +21088,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/parking-block/wire0_front.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/wire0_front.webp?e80d6e5932",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/wire1_front.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/wire1_front.webp?e80d6e5932",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/wire2_front.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/wire2_front.webp?e80d6e5932",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/wire3_front.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/wire3_front.webp?e80d6e5932",
 "t": "Level 3"
 }
 ]
@@ -21127,19 +21109,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/parking-block/latest_side.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/latest_side.webp?e80d6e5932",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/lod1_side.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/lod1_side.webp?e80d6e5932",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/lod2_side.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/lod2_side.webp?e80d6e5932",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/lod3_side.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/lod3_side.webp?e80d6e5932",
 "t": "Level 3"
 }
 ]
@@ -21148,19 +21130,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/parking-block/wire0_side.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/wire0_side.webp?e80d6e5932",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/wire1_side.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/wire1_side.webp?e80d6e5932",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/wire2_side.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/wire2_side.webp?e80d6e5932",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/wire3_side.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/wire3_side.webp?e80d6e5932",
 "t": "Level 3"
 }
 ]
@@ -21169,19 +21151,19 @@
 "t": "Top, levels of detail, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/parking-block/latest_top.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/latest_top.webp?e80d6e5932",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/lod1_top.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/lod1_top.webp?e80d6e5932",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/lod2_top.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/lod2_top.webp?e80d6e5932",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/lod3_top.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/lod3_top.webp?e80d6e5932",
 "t": "Level 3"
 }
 ]
@@ -21190,19 +21172,19 @@
 "t": "Top, wireframes, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/parking-block/wire0_top.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/wire0_top.webp?e80d6e5932",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/wire1_top.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/wire1_top.webp?e80d6e5932",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/wire2_top.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/wire2_top.webp?e80d6e5932",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/wire3_top.webp?2f08e65cfd",
+"u": "pics/16-fences-gates-and-street/parking-block/wire3_top.webp?e80d6e5932",
 "t": "Level 3"
 }
 ]
