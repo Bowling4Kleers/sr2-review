@@ -19314,18 +19314,18 @@ window.MODELS=[
 "what": "16-fences-gates-and-street/barrier-pole",
 "name": "Barrier pole",
 "place": "Fences gates and street",
-"status": "merged",
-"pr": "https://github.com/genesisdone/sr2-remodelling/pull/80",
+"status": "review",
+"pr": "",
 "triangles": [
-1436,
-476,
-92,
-60
+1406,
+510,
+158,
+62
 ],
-"note": "",
-"rev": "3585989bf3",
-"updated": "2026-12-24T03:57Z",
-"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/latest_front.webp",
+"note": "Nothing to do here: this new version was approved on 30 December 2026. Its request to the group opens as soon as GitHub has accepted the claim.",
+"rev": "f6a8c3adf3",
+"updated": "2026-12-30T22:39Z",
+"thumb": "pics/16-fences-gates-and-street/barrier-pole/latest_front.webp?f6a8c3adf3",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
@@ -19349,11 +19349,11 @@ window.MODELS=[
 "t": "Front, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/original_front.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/original_front.webp?f6a8c3adf3",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/latest_front.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/latest_front.webp?f6a8c3adf3",
 "t": "New"
 }
 ]
@@ -19362,11 +19362,11 @@ window.MODELS=[
 "t": "Back, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/original_back.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/original_back.webp?f6a8c3adf3",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/latest_back.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/latest_back.webp?f6a8c3adf3",
 "t": "New"
 }
 ]
@@ -19375,11 +19375,11 @@ window.MODELS=[
 "t": "Side, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/original_side.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/original_side.webp?f6a8c3adf3",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/latest_side.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/latest_side.webp?f6a8c3adf3",
 "t": "New"
 }
 ]
@@ -19388,7 +19388,25 @@ window.MODELS=[
 "t": "Close-up: low",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/low.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/low.webp?f6a8c3adf3",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: top",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/barrier-pole/top.webp?f6a8c3adf3",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: middle",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/barrier-pole/middle.webp?f6a8c3adf3",
 "t": ""
 }
 ]
@@ -19397,19 +19415,19 @@ window.MODELS=[
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/latest_front.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/latest_front.webp?f6a8c3adf3",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/lod1_front.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod1_front.webp?f6a8c3adf3",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/lod2_front.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod2_front.webp?f6a8c3adf3",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/lod3_front.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod3_front.webp?f6a8c3adf3",
 "t": "Level 3"
 }
 ]
@@ -19418,19 +19436,19 @@ window.MODELS=[
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/wire0_front.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire0_front.webp?f6a8c3adf3",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/wire1_front.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire1_front.webp?f6a8c3adf3",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/wire2_front.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire2_front.webp?f6a8c3adf3",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/wire3_front.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire3_front.webp?f6a8c3adf3",
 "t": "Level 3"
 }
 ]
@@ -19439,19 +19457,19 @@ window.MODELS=[
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/latest_back.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/latest_back.webp?f6a8c3adf3",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/lod1_back.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod1_back.webp?f6a8c3adf3",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/lod2_back.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod2_back.webp?f6a8c3adf3",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/lod3_back.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod3_back.webp?f6a8c3adf3",
 "t": "Level 3"
 }
 ]
@@ -19460,19 +19478,19 @@ window.MODELS=[
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/wire0_back.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire0_back.webp?f6a8c3adf3",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/wire1_back.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire1_back.webp?f6a8c3adf3",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/wire2_back.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire2_back.webp?f6a8c3adf3",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/wire3_back.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire3_back.webp?f6a8c3adf3",
 "t": "Level 3"
 }
 ]
@@ -19481,19 +19499,19 @@ window.MODELS=[
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/latest_side.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/latest_side.webp?f6a8c3adf3",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/lod1_side.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod1_side.webp?f6a8c3adf3",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/lod2_side.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod2_side.webp?f6a8c3adf3",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/lod3_side.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod3_side.webp?f6a8c3adf3",
 "t": "Level 3"
 }
 ]
@@ -19502,19 +19520,19 @@ window.MODELS=[
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/wire0_side.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire0_side.webp?f6a8c3adf3",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/wire1_side.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire1_side.webp?f6a8c3adf3",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/wire2_side.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire2_side.webp?f6a8c3adf3",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/barrier-pole/wire3_side.webp",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire3_side.webp?f6a8c3adf3",
 "t": "Level 3"
 }
 ]
@@ -19987,24 +20005,24 @@ window.MODELS=[
 "what": "16-fences-gates-and-street/concrete-barrier",
 "name": "Concrete barrier",
 "place": "Fences gates and street",
-"status": "merged",
-"pr": "https://github.com/genesisdone/sr2-remodelling/pull/77",
+"status": "review",
+"pr": "",
 "triangles": [
-1812,
-962,
-112,
+2152,
+1062,
+88,
 36
 ],
-"note": "",
-"rev": "175999db7c",
-"updated": "2026-12-24T03:57Z",
-"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/latest_front.webp",
+"note": "Changed for the group's part check; it is already in the game list. New: the bend between the two slopes sits lower, as on a real New Jersey barrier (before, it had the game's height), two round holes at the foot of each end, a lower slot, rounded end edges. Size, side holes and colors are the same.",
+"rev": "0988a1ef87",
+"updated": "2026-12-30T22:39Z",
+"thumb": "pics/16-fences-gates-and-street/concrete-barrier/latest_front.webp?0988a1ef87",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/sheet-look.webp?4eb072162f",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/sheet-look.webp?bd3b6e6482",
 "t": ""
 }
 ]
@@ -20013,7 +20031,7 @@ window.MODELS=[
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/sheet-all.webp?b4d09a318b",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/sheet-all.webp?a165d56795",
 "t": ""
 }
 ]
@@ -20022,11 +20040,11 @@ window.MODELS=[
 "t": "Front, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/original_front.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/original_front.webp?0988a1ef87",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/latest_front.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_front.webp?0988a1ef87",
 "t": "New"
 }
 ]
@@ -20035,11 +20053,11 @@ window.MODELS=[
 "t": "Back, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/original_back.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/original_back.webp?0988a1ef87",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/latest_back.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_back.webp?0988a1ef87",
 "t": "New"
 }
 ]
@@ -20048,11 +20066,11 @@ window.MODELS=[
 "t": "Side, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/original_side.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/original_side.webp?0988a1ef87",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/latest_side.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_side.webp?0988a1ef87",
 "t": "New"
 }
 ]
@@ -20061,7 +20079,7 @@ window.MODELS=[
 "t": "Close-up: end",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/end.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/end.webp?0988a1ef87",
 "t": ""
 }
 ]
@@ -20070,7 +20088,25 @@ window.MODELS=[
 "t": "Close-up: hole",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/hole.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/hole.webp?0988a1ef87",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/concrete-barrier/foot.webp?0988a1ef87",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: top",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/concrete-barrier/top.webp?0988a1ef87",
 "t": ""
 }
 ]
@@ -20079,19 +20115,19 @@ window.MODELS=[
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/latest_front.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_front.webp?0988a1ef87",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/lod1_front.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod1_front.webp?0988a1ef87",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/lod2_front.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod2_front.webp?0988a1ef87",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/lod3_front.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod3_front.webp?0988a1ef87",
 "t": "Level 3"
 }
 ]
@@ -20100,19 +20136,19 @@ window.MODELS=[
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/wire0_front.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire0_front.webp?0988a1ef87",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/wire1_front.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire1_front.webp?0988a1ef87",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/wire2_front.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire2_front.webp?0988a1ef87",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/wire3_front.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire3_front.webp?0988a1ef87",
 "t": "Level 3"
 }
 ]
@@ -20121,19 +20157,19 @@ window.MODELS=[
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/latest_back.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_back.webp?0988a1ef87",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/lod1_back.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod1_back.webp?0988a1ef87",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/lod2_back.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod2_back.webp?0988a1ef87",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/lod3_back.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod3_back.webp?0988a1ef87",
 "t": "Level 3"
 }
 ]
@@ -20142,19 +20178,19 @@ window.MODELS=[
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/wire0_back.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire0_back.webp?0988a1ef87",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/wire1_back.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire1_back.webp?0988a1ef87",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/wire2_back.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire2_back.webp?0988a1ef87",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/wire3_back.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire3_back.webp?0988a1ef87",
 "t": "Level 3"
 }
 ]
@@ -20163,19 +20199,19 @@ window.MODELS=[
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/latest_side.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_side.webp?0988a1ef87",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/lod1_side.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod1_side.webp?0988a1ef87",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/lod2_side.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod2_side.webp?0988a1ef87",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/lod3_side.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod3_side.webp?0988a1ef87",
 "t": "Level 3"
 }
 ]
@@ -20184,19 +20220,19 @@ window.MODELS=[
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/wire0_side.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire0_side.webp?0988a1ef87",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/wire1_side.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire1_side.webp?0988a1ef87",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/wire2_side.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire2_side.webp?0988a1ef87",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/concrete-barrier/wire3_side.webp",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire3_side.webp?0988a1ef87",
 "t": "Level 3"
 }
 ]
@@ -20346,7 +20382,7 @@ window.MODELS=[
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/manhole-cover/sheet-look.webp?4aabf29037",
+"u": "pics/16-fences-gates-and-street/manhole-cover/sheet-look.webp?c442629b50",
 "t": ""
 }
 ]
@@ -20355,7 +20391,7 @@ window.MODELS=[
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/manhole-cover/sheet-all.webp?8d9716dab8",
+"u": "pics/16-fences-gates-and-street/manhole-cover/sheet-all.webp?47edc05b0e",
 "t": ""
 }
 ]
@@ -20948,18 +20984,18 @@ window.MODELS=[
 "what": "16-fences-gates-and-street/parking-block",
 "name": "Parking block",
 "place": "Fences gates and street",
-"status": "merged",
-"pr": "https://github.com/genesisdone/sr2-remodelling/pull/34",
+"status": "review",
+"pr": "",
 "triangles": [
-1344,
+1432,
+620,
 344,
-100,
 32
 ],
-"note": "",
-"rev": "e80d6e5932",
-"updated": "2026-12-29T23:44Z",
-"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/latest_front.webp",
+"note": "Nothing to do here: this new version was approved on 30 December 2026. Its request to the group opens as soon as GitHub has accepted the claim.",
+"rev": "2f08e65cfd",
+"updated": "2026-12-30T22:39Z",
+"thumb": "pics/16-fences-gates-and-street/parking-block/latest_front.webp?2f08e65cfd",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
@@ -20983,11 +21019,11 @@ window.MODELS=[
 "t": "Front, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/original_front.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/original_front.webp?2f08e65cfd",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/latest_front.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/latest_front.webp?2f08e65cfd",
 "t": "New"
 }
 ]
@@ -20996,11 +21032,11 @@ window.MODELS=[
 "t": "Side, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/original_side.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/original_side.webp?2f08e65cfd",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/latest_side.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/latest_side.webp?2f08e65cfd",
 "t": "New"
 }
 ]
@@ -21009,11 +21045,11 @@ window.MODELS=[
 "t": "Top, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/original_top.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/original_top.webp?2f08e65cfd",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/latest_top.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/latest_top.webp?2f08e65cfd",
 "t": "New"
 }
 ]
@@ -21022,7 +21058,7 @@ window.MODELS=[
 "t": "Close-up: pin",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/pin.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/pin.webp?2f08e65cfd",
 "t": ""
 }
 ]
@@ -21031,7 +21067,7 @@ window.MODELS=[
 "t": "Close-up: chip",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/chip.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/chip.webp?2f08e65cfd",
 "t": ""
 }
 ]
@@ -21040,7 +21076,7 @@ window.MODELS=[
 "t": "Close-up: middle",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/middle.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/middle.webp?2f08e65cfd",
 "t": ""
 }
 ]
@@ -21049,19 +21085,19 @@ window.MODELS=[
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/latest_front.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/latest_front.webp?2f08e65cfd",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/lod1_front.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/lod1_front.webp?2f08e65cfd",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/lod2_front.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/lod2_front.webp?2f08e65cfd",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/lod3_front.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/lod3_front.webp?2f08e65cfd",
 "t": "Level 3"
 }
 ]
@@ -21070,19 +21106,19 @@ window.MODELS=[
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/wire0_front.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/wire0_front.webp?2f08e65cfd",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/wire1_front.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/wire1_front.webp?2f08e65cfd",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/wire2_front.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/wire2_front.webp?2f08e65cfd",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/wire3_front.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/wire3_front.webp?2f08e65cfd",
 "t": "Level 3"
 }
 ]
@@ -21091,19 +21127,19 @@ window.MODELS=[
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/latest_side.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/latest_side.webp?2f08e65cfd",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/lod1_side.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/lod1_side.webp?2f08e65cfd",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/lod2_side.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/lod2_side.webp?2f08e65cfd",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/lod3_side.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/lod3_side.webp?2f08e65cfd",
 "t": "Level 3"
 }
 ]
@@ -21112,19 +21148,19 @@ window.MODELS=[
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/wire0_side.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/wire0_side.webp?2f08e65cfd",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/wire1_side.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/wire1_side.webp?2f08e65cfd",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/wire2_side.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/wire2_side.webp?2f08e65cfd",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/wire3_side.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/wire3_side.webp?2f08e65cfd",
 "t": "Level 3"
 }
 ]
@@ -21133,19 +21169,19 @@ window.MODELS=[
 "t": "Top, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/latest_top.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/latest_top.webp?2f08e65cfd",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/lod1_top.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/lod1_top.webp?2f08e65cfd",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/lod2_top.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/lod2_top.webp?2f08e65cfd",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/lod3_top.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/lod3_top.webp?2f08e65cfd",
 "t": "Level 3"
 }
 ]
@@ -21154,19 +21190,19 @@ window.MODELS=[
 "t": "Top, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/wire0_top.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/wire0_top.webp?2f08e65cfd",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/wire1_top.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/wire1_top.webp?2f08e65cfd",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/wire2_top.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/wire2_top.webp?2f08e65cfd",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/16-fences-gates-and-street/parking-block/wire3_top.webp",
+"u": "pics/16-fences-gates-and-street/parking-block/wire3_top.webp?2f08e65cfd",
 "t": "Level 3"
 }
 ]
