@@ -1339,15 +1339,15 @@
 "status": "pr",
 "pr": "https://github.com/genesisdone/sr2-remodelling/pull/271",
 "triangles": [
-6672,
+2640,
 1220,
 524,
 262
 ],
 "note": "",
-"rev": "c6c76d9871",
-"updated": "2026-12-31T21:15Z",
-"thumb": "pics/10-prison-services/floor-grating/latest_front.webp?c6c76d9871",
+"rev": "725bc3eeeb",
+"updated": "2026-12-31T22:12Z",
+"thumb": "pics/10-prison-services/floor-grating/latest_front.webp?725bc3eeeb",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
@@ -1371,11 +1371,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/original_front.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/original_front.webp?725bc3eeeb",
 "t": "Original"
 },
 {
-"u": "pics/10-prison-services/floor-grating/latest_front.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/latest_front.webp?725bc3eeeb",
 "t": "New"
 }
 ]
@@ -1384,11 +1384,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/original_side.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/original_side.webp?725bc3eeeb",
 "t": "Original"
 },
 {
-"u": "pics/10-prison-services/floor-grating/latest_side.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/latest_side.webp?725bc3eeeb",
 "t": "New"
 }
 ]
@@ -1397,11 +1397,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/original_back.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/original_back.webp?725bc3eeeb",
 "t": "Original"
 },
 {
-"u": "pics/10-prison-services/floor-grating/latest_back.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/latest_back.webp?725bc3eeeb",
 "t": "New"
 }
 ]
@@ -1410,7 +1410,7 @@
 "t": "Close-up: cross",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/cross.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/cross.webp?725bc3eeeb",
 "t": ""
 }
 ]
@@ -1419,7 +1419,7 @@
 "t": "Close-up: rim",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/rim.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/rim.webp?725bc3eeeb",
 "t": ""
 }
 ]
@@ -1428,7 +1428,7 @@
 "t": "Close-up: foot",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/foot.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/foot.webp?725bc3eeeb",
 "t": ""
 }
 ]
@@ -1437,7 +1437,7 @@
 "t": "Close-up: outer",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/outer.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/outer.webp?725bc3eeeb",
 "t": ""
 }
 ]
@@ -1446,19 +1446,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/latest_front.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/latest_front.webp?725bc3eeeb",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/floor-grating/lod1_front.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/lod1_front.webp?725bc3eeeb",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/floor-grating/lod2_front.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/lod2_front.webp?725bc3eeeb",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/floor-grating/lod3_front.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/lod3_front.webp?725bc3eeeb",
 "t": "Level 3"
 }
 ]
@@ -1467,19 +1467,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/wire0_front.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/wire0_front.webp?725bc3eeeb",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/floor-grating/wire1_front.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/wire1_front.webp?725bc3eeeb",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/floor-grating/wire2_front.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/wire2_front.webp?725bc3eeeb",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/floor-grating/wire3_front.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/wire3_front.webp?725bc3eeeb",
 "t": "Level 3"
 }
 ]
@@ -1488,19 +1488,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/latest_side.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/latest_side.webp?725bc3eeeb",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/floor-grating/lod1_side.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/lod1_side.webp?725bc3eeeb",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/floor-grating/lod2_side.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/lod2_side.webp?725bc3eeeb",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/floor-grating/lod3_side.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/lod3_side.webp?725bc3eeeb",
 "t": "Level 3"
 }
 ]
@@ -1509,19 +1509,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/wire0_side.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/wire0_side.webp?725bc3eeeb",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/floor-grating/wire1_side.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/wire1_side.webp?725bc3eeeb",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/floor-grating/wire2_side.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/wire2_side.webp?725bc3eeeb",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/floor-grating/wire3_side.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/wire3_side.webp?725bc3eeeb",
 "t": "Level 3"
 }
 ]
@@ -1530,19 +1530,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/latest_back.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/latest_back.webp?725bc3eeeb",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/floor-grating/lod1_back.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/lod1_back.webp?725bc3eeeb",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/floor-grating/lod2_back.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/lod2_back.webp?725bc3eeeb",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/floor-grating/lod3_back.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/lod3_back.webp?725bc3eeeb",
 "t": "Level 3"
 }
 ]
@@ -1551,19 +1551,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/wire0_back.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/wire0_back.webp?725bc3eeeb",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/floor-grating/wire1_back.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/wire1_back.webp?725bc3eeeb",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/floor-grating/wire2_back.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/wire2_back.webp?725bc3eeeb",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/floor-grating/wire3_back.webp?c6c76d9871",
+"u": "pics/10-prison-services/floor-grating/wire3_back.webp?725bc3eeeb",
 "t": "Level 3"
 }
 ]
@@ -2728,9 +2728,9 @@
 276
 ],
 "note": "",
-"rev": "5efcd22ec6",
-"updated": "2026-12-31T22:10Z",
-"thumb": "pics/10-prison-services/valve-wheel/latest_front.webp?5efcd22ec6",
+"rev": "2b9a6cfd36",
+"updated": "2026-12-31T22:12Z",
+"thumb": "pics/10-prison-services/valve-wheel/latest_front.webp?2b9a6cfd36",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
@@ -2754,11 +2754,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/10-prison-services/valve-wheel/original_front.webp?5efcd22ec6",
+"u": "pics/10-prison-services/valve-wheel/original_front.webp?2b9a6cfd36",
 "t": "Original"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/latest_front.webp?5efcd22ec6",
+"u": "pics/10-prison-services/valve-wheel/latest_front.webp?2b9a6cfd36",
 "t": "New"
 }
 ]
@@ -2767,11 +2767,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/10-prison-services/valve-wheel/original_side.webp?5efcd22ec6",
+"u": "pics/10-prison-services/valve-wheel/original_side.webp?2b9a6cfd36",
 "t": "Original"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/latest_side.webp?5efcd22ec6",
+"u": "pics/10-prison-services/valve-wheel/latest_side.webp?2b9a6cfd36",
 "t": "New"
 }
 ]
@@ -2780,7 +2780,7 @@
 "t": "Close-up: hub",
 "im": [
 {
-"u": "pics/10-prison-services/valve-wheel/hub.webp?5efcd22ec6",
+"u": "pics/10-prison-services/valve-wheel/hub.webp?2b9a6cfd36",
 "t": ""
 }
 ]
@@ -2789,7 +2789,7 @@
 "t": "Close-up: gland",
 "im": [
 {
-"u": "pics/10-prison-services/valve-wheel/gland.webp?5efcd22ec6",
+"u": "pics/10-prison-services/valve-wheel/gland.webp?2b9a6cfd36",
 "t": ""
 }
 ]
@@ -2798,7 +2798,7 @@
 "t": "Close-up: rim",
 "im": [
 {
-"u": "pics/10-prison-services/valve-wheel/rim.webp?5efcd22ec6",
+"u": "pics/10-prison-services/valve-wheel/rim.webp?2b9a6cfd36",
 "t": ""
 }
 ]
@@ -2807,19 +2807,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/valve-wheel/latest_front.webp?5efcd22ec6",
+"u": "pics/10-prison-services/valve-wheel/latest_front.webp?2b9a6cfd36",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/lod1_front.webp?5efcd22ec6",
+"u": "pics/10-prison-services/valve-wheel/lod1_front.webp?2b9a6cfd36",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/lod2_front.webp?5efcd22ec6",
+"u": "pics/10-prison-services/valve-wheel/lod2_front.webp?2b9a6cfd36",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/lod3_front.webp?5efcd22ec6",
+"u": "pics/10-prison-services/valve-wheel/lod3_front.webp?2b9a6cfd36",
 "t": "Level 3"
 }
 ]
@@ -2828,19 +2828,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/valve-wheel/wire0_front.webp?5efcd22ec6",
+"u": "pics/10-prison-services/valve-wheel/wire0_front.webp?2b9a6cfd36",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/wire1_front.webp?5efcd22ec6",
+"u": "pics/10-prison-services/valve-wheel/wire1_front.webp?2b9a6cfd36",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/wire2_front.webp?5efcd22ec6",
+"u": "pics/10-prison-services/valve-wheel/wire2_front.webp?2b9a6cfd36",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/wire3_front.webp?5efcd22ec6",
+"u": "pics/10-prison-services/valve-wheel/wire3_front.webp?2b9a6cfd36",
 "t": "Level 3"
 }
 ]
@@ -2849,19 +2849,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/valve-wheel/latest_side.webp?5efcd22ec6",
+"u": "pics/10-prison-services/valve-wheel/latest_side.webp?2b9a6cfd36",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/lod1_side.webp?5efcd22ec6",
+"u": "pics/10-prison-services/valve-wheel/lod1_side.webp?2b9a6cfd36",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/lod2_side.webp?5efcd22ec6",
+"u": "pics/10-prison-services/valve-wheel/lod2_side.webp?2b9a6cfd36",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/lod3_side.webp?5efcd22ec6",
+"u": "pics/10-prison-services/valve-wheel/lod3_side.webp?2b9a6cfd36",
 "t": "Level 3"
 }
 ]
@@ -2870,19 +2870,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/valve-wheel/wire0_side.webp?5efcd22ec6",
+"u": "pics/10-prison-services/valve-wheel/wire0_side.webp?2b9a6cfd36",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/wire1_side.webp?5efcd22ec6",
+"u": "pics/10-prison-services/valve-wheel/wire1_side.webp?2b9a6cfd36",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/wire2_side.webp?5efcd22ec6",
+"u": "pics/10-prison-services/valve-wheel/wire2_side.webp?2b9a6cfd36",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/wire3_side.webp?5efcd22ec6",
+"u": "pics/10-prison-services/valve-wheel/wire3_side.webp?2b9a6cfd36",
 "t": "Level 3"
 }
 ]
@@ -14176,13 +14176,13 @@
 "triangles": [
 4548,
 1080,
-384,
+540,
 180
 ],
 "note": "",
-"rev": "ee79e29da7",
-"updated": "2026-12-31T21:15Z",
-"thumb": "pics/14-docks/life-preserver/latest_front.webp?ee79e29da7",
+"rev": "4b307a8853",
+"updated": "2026-12-31T22:12Z",
+"thumb": "pics/14-docks/life-preserver/latest_front.webp?4b307a8853",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
@@ -14206,11 +14206,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/14-docks/life-preserver/original_front.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/original_front.webp?4b307a8853",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/life-preserver/latest_front.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/latest_front.webp?4b307a8853",
 "t": "New"
 }
 ]
@@ -14219,11 +14219,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/14-docks/life-preserver/original_back.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/original_back.webp?4b307a8853",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/life-preserver/latest_back.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/latest_back.webp?4b307a8853",
 "t": "New"
 }
 ]
@@ -14232,11 +14232,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/14-docks/life-preserver/original_side.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/original_side.webp?4b307a8853",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/life-preserver/latest_side.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/latest_side.webp?4b307a8853",
 "t": "New"
 }
 ]
@@ -14245,16 +14245,7 @@
 "t": "Close-up: band",
 "im": [
 {
-"u": "pics/14-docks/life-preserver/band.webp?ee79e29da7",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: rope",
-"im": [
-{
-"u": "pics/14-docks/life-preserver/rope.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/band.webp?4b307a8853",
 "t": ""
 }
 ]
@@ -14263,7 +14254,16 @@
 "t": "Close-up: canvas",
 "im": [
 {
-"u": "pics/14-docks/life-preserver/canvas.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/canvas.webp?4b307a8853",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rope",
+"im": [
+{
+"u": "pics/14-docks/life-preserver/rope.webp?4b307a8853",
 "t": ""
 }
 ]
@@ -14272,19 +14272,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/life-preserver/latest_front.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/latest_front.webp?4b307a8853",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/life-preserver/lod1_front.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/lod1_front.webp?4b307a8853",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/life-preserver/lod2_front.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/lod2_front.webp?4b307a8853",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/life-preserver/lod3_front.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/lod3_front.webp?4b307a8853",
 "t": "Level 3"
 }
 ]
@@ -14293,19 +14293,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/life-preserver/wire0_front.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/wire0_front.webp?4b307a8853",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/life-preserver/wire1_front.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/wire1_front.webp?4b307a8853",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/life-preserver/wire2_front.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/wire2_front.webp?4b307a8853",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/life-preserver/wire3_front.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/wire3_front.webp?4b307a8853",
 "t": "Level 3"
 }
 ]
@@ -14314,19 +14314,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/life-preserver/latest_back.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/latest_back.webp?4b307a8853",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/life-preserver/lod1_back.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/lod1_back.webp?4b307a8853",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/life-preserver/lod2_back.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/lod2_back.webp?4b307a8853",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/life-preserver/lod3_back.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/lod3_back.webp?4b307a8853",
 "t": "Level 3"
 }
 ]
@@ -14335,19 +14335,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/life-preserver/wire0_back.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/wire0_back.webp?4b307a8853",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/life-preserver/wire1_back.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/wire1_back.webp?4b307a8853",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/life-preserver/wire2_back.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/wire2_back.webp?4b307a8853",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/life-preserver/wire3_back.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/wire3_back.webp?4b307a8853",
 "t": "Level 3"
 }
 ]
@@ -14356,19 +14356,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/life-preserver/latest_side.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/latest_side.webp?4b307a8853",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/life-preserver/lod1_side.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/lod1_side.webp?4b307a8853",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/life-preserver/lod2_side.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/lod2_side.webp?4b307a8853",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/life-preserver/lod3_side.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/lod3_side.webp?4b307a8853",
 "t": "Level 3"
 }
 ]
@@ -14377,19 +14377,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/life-preserver/wire0_side.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/wire0_side.webp?4b307a8853",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/life-preserver/wire1_side.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/wire1_side.webp?4b307a8853",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/life-preserver/wire2_side.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/wire2_side.webp?4b307a8853",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/life-preserver/wire3_side.webp?ee79e29da7",
+"u": "pics/14-docks/life-preserver/wire3_side.webp?4b307a8853",
 "t": "Level 3"
 }
 ]
@@ -16588,15 +16588,15 @@
 "status": "pr",
 "pr": "https://github.com/genesisdone/sr2-remodelling/pull/268",
 "triangles": [
-7092,
-1792,
-746,
-400
+7522,
+1966,
+806,
+402
 ],
 "note": "",
-"rev": "21020518d9",
-"updated": "2026-12-31T21:15Z",
-"thumb": "pics/14-docks/steel-barrel/latest_front.webp?21020518d9",
+"rev": "2a0626c766",
+"updated": "2026-12-31T22:12Z",
+"thumb": "pics/14-docks/steel-barrel/latest_front.webp?2a0626c766",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
@@ -16620,11 +16620,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/14-docks/steel-barrel/original_front.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/original_front.webp?2a0626c766",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/steel-barrel/latest_front.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/latest_front.webp?2a0626c766",
 "t": "New"
 }
 ]
@@ -16633,11 +16633,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/14-docks/steel-barrel/original_back.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/original_back.webp?2a0626c766",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/steel-barrel/latest_back.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/latest_back.webp?2a0626c766",
 "t": "New"
 }
 ]
@@ -16646,11 +16646,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/14-docks/steel-barrel/original_side.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/original_side.webp?2a0626c766",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/steel-barrel/latest_side.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/latest_side.webp?2a0626c766",
 "t": "New"
 }
 ]
@@ -16659,7 +16659,16 @@
 "t": "Close-up: sign",
 "im": [
 {
-"u": "pics/14-docks/steel-barrel/sign.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/sign.webp?2a0626c766",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: top",
+"im": [
+{
+"u": "pics/14-docks/steel-barrel/top.webp?2a0626c766",
 "t": ""
 }
 ]
@@ -16668,7 +16677,7 @@
 "t": "Close-up: low",
 "im": [
 {
-"u": "pics/14-docks/steel-barrel/low.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/low.webp?2a0626c766",
 "t": ""
 }
 ]
@@ -16677,19 +16686,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/steel-barrel/latest_front.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/latest_front.webp?2a0626c766",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/steel-barrel/lod1_front.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/lod1_front.webp?2a0626c766",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/steel-barrel/lod2_front.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/lod2_front.webp?2a0626c766",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/steel-barrel/lod3_front.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/lod3_front.webp?2a0626c766",
 "t": "Level 3"
 }
 ]
@@ -16698,19 +16707,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/steel-barrel/wire0_front.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/wire0_front.webp?2a0626c766",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/steel-barrel/wire1_front.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/wire1_front.webp?2a0626c766",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/steel-barrel/wire2_front.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/wire2_front.webp?2a0626c766",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/steel-barrel/wire3_front.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/wire3_front.webp?2a0626c766",
 "t": "Level 3"
 }
 ]
@@ -16719,19 +16728,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/steel-barrel/latest_back.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/latest_back.webp?2a0626c766",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/steel-barrel/lod1_back.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/lod1_back.webp?2a0626c766",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/steel-barrel/lod2_back.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/lod2_back.webp?2a0626c766",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/steel-barrel/lod3_back.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/lod3_back.webp?2a0626c766",
 "t": "Level 3"
 }
 ]
@@ -16740,19 +16749,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/steel-barrel/wire0_back.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/wire0_back.webp?2a0626c766",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/steel-barrel/wire1_back.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/wire1_back.webp?2a0626c766",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/steel-barrel/wire2_back.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/wire2_back.webp?2a0626c766",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/steel-barrel/wire3_back.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/wire3_back.webp?2a0626c766",
 "t": "Level 3"
 }
 ]
@@ -16761,19 +16770,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/steel-barrel/latest_side.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/latest_side.webp?2a0626c766",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/steel-barrel/lod1_side.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/lod1_side.webp?2a0626c766",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/steel-barrel/lod2_side.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/lod2_side.webp?2a0626c766",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/steel-barrel/lod3_side.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/lod3_side.webp?2a0626c766",
 "t": "Level 3"
 }
 ]
@@ -16782,19 +16791,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/steel-barrel/wire0_side.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/wire0_side.webp?2a0626c766",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/steel-barrel/wire1_side.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/wire1_side.webp?2a0626c766",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/steel-barrel/wire2_side.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/wire2_side.webp?2a0626c766",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/steel-barrel/wire3_side.webp?21020518d9",
+"u": "pics/14-docks/steel-barrel/wire3_side.webp?2a0626c766",
 "t": "Level 3"
 }
 ]
@@ -16895,15 +16904,15 @@
 "status": "pr",
 "pr": "https://github.com/genesisdone/sr2-remodelling/pull/269",
 "triangles": [
-832,
-392,
-128,
+736,
+320,
+192,
 100
 ],
 "note": "",
-"rev": "e31d2d0eab",
-"updated": "2026-12-31T21:15Z",
-"thumb": "pics/14-docks/traffic-signal/latest_front.webp?e31d2d0eab",
+"rev": "e6db64012a",
+"updated": "2026-12-31T22:12Z",
+"thumb": "pics/14-docks/traffic-signal/latest_front.webp?e6db64012a",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
@@ -16927,11 +16936,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/original_front.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/original_front.webp?e6db64012a",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/traffic-signal/latest_front.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/latest_front.webp?e6db64012a",
 "t": "New"
 }
 ]
@@ -16940,11 +16949,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/original_side.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/original_side.webp?e6db64012a",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/traffic-signal/latest_side.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/latest_side.webp?e6db64012a",
 "t": "New"
 }
 ]
@@ -16953,21 +16962,12 @@
 "t": "Top, original and new",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/original_top.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/original_top.webp?e6db64012a",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/traffic-signal/latest_top.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/latest_top.webp?e6db64012a",
 "t": "New"
-}
-]
-},
-{
-"t": "Close-up: face",
-"im": [
-{
-"u": "pics/14-docks/traffic-signal/face.webp?e31d2d0eab",
-"t": ""
 }
 ]
 },
@@ -16975,7 +16975,7 @@
 "t": "Close-up: bent",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/bent.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/bent.webp?e6db64012a",
 "t": ""
 }
 ]
@@ -16984,16 +16984,16 @@
 "t": "Close-up: bolt",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/bolt.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/bolt.webp?e6db64012a",
 "t": ""
 }
 ]
 },
 {
-"t": "Close-up: nut",
+"t": "Close-up: face",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/nut.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/face.webp?e6db64012a",
 "t": ""
 }
 ]
@@ -17002,7 +17002,16 @@
 "t": "Close-up: holes",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/holes.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/holes.webp?e6db64012a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: nut",
+"im": [
+{
+"u": "pics/14-docks/traffic-signal/nut.webp?e6db64012a",
 "t": ""
 }
 ]
@@ -17011,19 +17020,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/latest_front.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/latest_front.webp?e6db64012a",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/traffic-signal/lod1_front.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/lod1_front.webp?e6db64012a",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/traffic-signal/lod2_front.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/lod2_front.webp?e6db64012a",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/traffic-signal/lod3_front.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/lod3_front.webp?e6db64012a",
 "t": "Level 3"
 }
 ]
@@ -17032,19 +17041,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/wire0_front.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/wire0_front.webp?e6db64012a",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/traffic-signal/wire1_front.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/wire1_front.webp?e6db64012a",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/traffic-signal/wire2_front.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/wire2_front.webp?e6db64012a",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/traffic-signal/wire3_front.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/wire3_front.webp?e6db64012a",
 "t": "Level 3"
 }
 ]
@@ -17053,19 +17062,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/latest_side.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/latest_side.webp?e6db64012a",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/traffic-signal/lod1_side.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/lod1_side.webp?e6db64012a",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/traffic-signal/lod2_side.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/lod2_side.webp?e6db64012a",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/traffic-signal/lod3_side.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/lod3_side.webp?e6db64012a",
 "t": "Level 3"
 }
 ]
@@ -17074,19 +17083,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/wire0_side.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/wire0_side.webp?e6db64012a",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/traffic-signal/wire1_side.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/wire1_side.webp?e6db64012a",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/traffic-signal/wire2_side.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/wire2_side.webp?e6db64012a",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/traffic-signal/wire3_side.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/wire3_side.webp?e6db64012a",
 "t": "Level 3"
 }
 ]
@@ -17095,19 +17104,19 @@
 "t": "Top, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/latest_top.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/latest_top.webp?e6db64012a",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/traffic-signal/lod1_top.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/lod1_top.webp?e6db64012a",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/traffic-signal/lod2_top.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/lod2_top.webp?e6db64012a",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/traffic-signal/lod3_top.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/lod3_top.webp?e6db64012a",
 "t": "Level 3"
 }
 ]
@@ -17116,19 +17125,19 @@
 "t": "Top, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/wire0_top.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/wire0_top.webp?e6db64012a",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/traffic-signal/wire1_top.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/wire1_top.webp?e6db64012a",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/traffic-signal/wire2_top.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/wire2_top.webp?e6db64012a",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/traffic-signal/wire3_top.webp?e31d2d0eab",
+"u": "pics/14-docks/traffic-signal/wire3_top.webp?e6db64012a",
 "t": "Level 3"
 }
 ]
@@ -17204,15 +17213,15 @@
 "status": "pr",
 "pr": "https://github.com/genesisdone/sr2-remodelling/pull/273",
 "triangles": [
-2832,
-632,
-280,
+1572,
+492,
+212,
 132
 ],
 "note": "",
-"rev": "50a25e1955",
-"updated": "2026-12-31T22:10Z",
-"thumb": "pics/14-docks/wood-pallet/latest_front.webp?50a25e1955",
+"rev": "a10dfe9882",
+"updated": "2026-12-31T22:12Z",
+"thumb": "pics/14-docks/wood-pallet/latest_front.webp?a10dfe9882",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
@@ -17236,11 +17245,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/14-docks/wood-pallet/original_front.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/original_front.webp?a10dfe9882",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/wood-pallet/latest_front.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/latest_front.webp?a10dfe9882",
 "t": "New"
 }
 ]
@@ -17249,11 +17258,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/14-docks/wood-pallet/original_back.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/original_back.webp?a10dfe9882",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/wood-pallet/latest_back.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/latest_back.webp?a10dfe9882",
 "t": "New"
 }
 ]
@@ -17262,11 +17271,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/14-docks/wood-pallet/original_side.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/original_side.webp?a10dfe9882",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/wood-pallet/latest_side.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/latest_side.webp?a10dfe9882",
 "t": "New"
 }
 ]
@@ -17275,7 +17284,7 @@
 "t": "Close-up: nails",
 "im": [
 {
-"u": "pics/14-docks/wood-pallet/nails.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/nails.webp?a10dfe9882",
 "t": ""
 }
 ]
@@ -17284,7 +17293,7 @@
 "t": "Close-up: wedge",
 "im": [
 {
-"u": "pics/14-docks/wood-pallet/wedge.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/wedge.webp?a10dfe9882",
 "t": ""
 }
 ]
@@ -17293,7 +17302,7 @@
 "t": "Close-up: low",
 "im": [
 {
-"u": "pics/14-docks/wood-pallet/low.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/low.webp?a10dfe9882",
 "t": ""
 }
 ]
@@ -17302,19 +17311,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/wood-pallet/latest_front.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/latest_front.webp?a10dfe9882",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/wood-pallet/lod1_front.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/lod1_front.webp?a10dfe9882",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/wood-pallet/lod2_front.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/lod2_front.webp?a10dfe9882",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/wood-pallet/lod3_front.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/lod3_front.webp?a10dfe9882",
 "t": "Level 3"
 }
 ]
@@ -17323,19 +17332,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/wood-pallet/wire0_front.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/wire0_front.webp?a10dfe9882",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/wood-pallet/wire1_front.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/wire1_front.webp?a10dfe9882",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/wood-pallet/wire2_front.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/wire2_front.webp?a10dfe9882",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/wood-pallet/wire3_front.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/wire3_front.webp?a10dfe9882",
 "t": "Level 3"
 }
 ]
@@ -17344,19 +17353,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/wood-pallet/latest_back.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/latest_back.webp?a10dfe9882",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/wood-pallet/lod1_back.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/lod1_back.webp?a10dfe9882",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/wood-pallet/lod2_back.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/lod2_back.webp?a10dfe9882",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/wood-pallet/lod3_back.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/lod3_back.webp?a10dfe9882",
 "t": "Level 3"
 }
 ]
@@ -17365,19 +17374,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/wood-pallet/wire0_back.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/wire0_back.webp?a10dfe9882",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/wood-pallet/wire1_back.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/wire1_back.webp?a10dfe9882",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/wood-pallet/wire2_back.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/wire2_back.webp?a10dfe9882",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/wood-pallet/wire3_back.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/wire3_back.webp?a10dfe9882",
 "t": "Level 3"
 }
 ]
@@ -17386,19 +17395,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/wood-pallet/latest_side.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/latest_side.webp?a10dfe9882",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/wood-pallet/lod1_side.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/lod1_side.webp?a10dfe9882",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/wood-pallet/lod2_side.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/lod2_side.webp?a10dfe9882",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/wood-pallet/lod3_side.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/lod3_side.webp?a10dfe9882",
 "t": "Level 3"
 }
 ]
@@ -17407,19 +17416,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/wood-pallet/wire0_side.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/wire0_side.webp?a10dfe9882",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/wood-pallet/wire1_side.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/wire1_side.webp?a10dfe9882",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/wood-pallet/wire2_side.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/wire2_side.webp?a10dfe9882",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/wood-pallet/wire3_side.webp?50a25e1955",
+"u": "pics/14-docks/wood-pallet/wire3_side.webp?a10dfe9882",
 "t": "Level 3"
 }
 ]
@@ -19536,15 +19545,15 @@
 "status": "pr",
 "pr": "https://github.com/genesisdone/sr2-remodelling/pull/256",
 "triangles": [
-1436,
-476,
-92,
-60
+1406,
+510,
+158,
+62
 ],
 "note": "",
-"rev": "3585989bf3",
-"updated": "2026-12-30T23:38Z",
-"thumb": "pics/16-fences-gates-and-street/barrier-pole/latest_front.webp?3585989bf3",
+"rev": "f6a8c3adf3",
+"updated": "2026-12-31T22:12Z",
+"thumb": "pics/16-fences-gates-and-street/barrier-pole/latest_front.webp?f6a8c3adf3",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
@@ -19568,11 +19577,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/original_front.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/original_front.webp?f6a8c3adf3",
 "t": "Original"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/latest_front.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/latest_front.webp?f6a8c3adf3",
 "t": "New"
 }
 ]
@@ -19581,11 +19590,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/original_back.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/original_back.webp?f6a8c3adf3",
 "t": "Original"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/latest_back.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/latest_back.webp?f6a8c3adf3",
 "t": "New"
 }
 ]
@@ -19594,11 +19603,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/original_side.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/original_side.webp?f6a8c3adf3",
 "t": "Original"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/latest_side.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/latest_side.webp?f6a8c3adf3",
 "t": "New"
 }
 ]
@@ -19607,7 +19616,25 @@
 "t": "Close-up: low",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/low.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/low.webp?f6a8c3adf3",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: top",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/barrier-pole/top.webp?f6a8c3adf3",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: middle",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/barrier-pole/middle.webp?f6a8c3adf3",
 "t": ""
 }
 ]
@@ -19616,19 +19643,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/latest_front.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/latest_front.webp?f6a8c3adf3",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/lod1_front.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod1_front.webp?f6a8c3adf3",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/lod2_front.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod2_front.webp?f6a8c3adf3",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/lod3_front.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod3_front.webp?f6a8c3adf3",
 "t": "Level 3"
 }
 ]
@@ -19637,19 +19664,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/wire0_front.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire0_front.webp?f6a8c3adf3",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/wire1_front.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire1_front.webp?f6a8c3adf3",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/wire2_front.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire2_front.webp?f6a8c3adf3",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/wire3_front.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire3_front.webp?f6a8c3adf3",
 "t": "Level 3"
 }
 ]
@@ -19658,19 +19685,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/latest_back.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/latest_back.webp?f6a8c3adf3",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/lod1_back.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod1_back.webp?f6a8c3adf3",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/lod2_back.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod2_back.webp?f6a8c3adf3",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/lod3_back.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod3_back.webp?f6a8c3adf3",
 "t": "Level 3"
 }
 ]
@@ -19679,19 +19706,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/wire0_back.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire0_back.webp?f6a8c3adf3",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/wire1_back.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire1_back.webp?f6a8c3adf3",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/wire2_back.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire2_back.webp?f6a8c3adf3",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/wire3_back.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire3_back.webp?f6a8c3adf3",
 "t": "Level 3"
 }
 ]
@@ -19700,19 +19727,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/latest_side.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/latest_side.webp?f6a8c3adf3",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/lod1_side.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod1_side.webp?f6a8c3adf3",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/lod2_side.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod2_side.webp?f6a8c3adf3",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/lod3_side.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/lod3_side.webp?f6a8c3adf3",
 "t": "Level 3"
 }
 ]
@@ -19721,19 +19748,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/wire0_side.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire0_side.webp?f6a8c3adf3",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/wire1_side.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire1_side.webp?f6a8c3adf3",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/wire2_side.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire2_side.webp?f6a8c3adf3",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/barrier-pole/wire3_side.webp?3585989bf3",
+"u": "pics/16-fences-gates-and-street/barrier-pole/wire3_side.webp?f6a8c3adf3",
 "t": "Level 3"
 }
 ]
@@ -20209,21 +20236,21 @@
 "status": "pr",
 "pr": "https://github.com/genesisdone/sr2-remodelling/pull/258",
 "triangles": [
-1812,
-962,
-112,
+2152,
+1062,
+88,
 36
 ],
 "note": "",
-"rev": "175999db7c",
-"updated": "2026-12-31T00:35Z",
-"thumb": "pics/16-fences-gates-and-street/concrete-barrier/latest_front.webp?175999db7c",
+"rev": "0988a1ef87",
+"updated": "2026-12-31T22:12Z",
+"thumb": "pics/16-fences-gates-and-street/concrete-barrier/latest_front.webp?0988a1ef87",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/sheet-look.webp?bd3b6e6482",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/sheet-look.webp?c9f62a07fe",
 "t": ""
 }
 ]
@@ -20232,7 +20259,7 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/sheet-all.webp?a165d56795",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/sheet-all.webp?73c956e3c3",
 "t": ""
 }
 ]
@@ -20241,11 +20268,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/original_front.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/original_front.webp?0988a1ef87",
 "t": "Original"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_front.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_front.webp?0988a1ef87",
 "t": "New"
 }
 ]
@@ -20254,11 +20281,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/original_back.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/original_back.webp?0988a1ef87",
 "t": "Original"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_back.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_back.webp?0988a1ef87",
 "t": "New"
 }
 ]
@@ -20267,11 +20294,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/original_side.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/original_side.webp?0988a1ef87",
 "t": "Original"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_side.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_side.webp?0988a1ef87",
 "t": "New"
 }
 ]
@@ -20280,7 +20307,7 @@
 "t": "Close-up: end",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/end.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/end.webp?0988a1ef87",
 "t": ""
 }
 ]
@@ -20289,7 +20316,25 @@
 "t": "Close-up: hole",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/hole.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/hole.webp?0988a1ef87",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/concrete-barrier/foot.webp?0988a1ef87",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: top",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/concrete-barrier/top.webp?0988a1ef87",
 "t": ""
 }
 ]
@@ -20298,19 +20343,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_front.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_front.webp?0988a1ef87",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod1_front.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod1_front.webp?0988a1ef87",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod2_front.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod2_front.webp?0988a1ef87",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod3_front.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod3_front.webp?0988a1ef87",
 "t": "Level 3"
 }
 ]
@@ -20319,19 +20364,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire0_front.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire0_front.webp?0988a1ef87",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire1_front.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire1_front.webp?0988a1ef87",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire2_front.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire2_front.webp?0988a1ef87",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire3_front.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire3_front.webp?0988a1ef87",
 "t": "Level 3"
 }
 ]
@@ -20340,19 +20385,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_back.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_back.webp?0988a1ef87",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod1_back.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod1_back.webp?0988a1ef87",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod2_back.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod2_back.webp?0988a1ef87",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod3_back.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod3_back.webp?0988a1ef87",
 "t": "Level 3"
 }
 ]
@@ -20361,19 +20406,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire0_back.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire0_back.webp?0988a1ef87",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire1_back.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire1_back.webp?0988a1ef87",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire2_back.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire2_back.webp?0988a1ef87",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire3_back.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire3_back.webp?0988a1ef87",
 "t": "Level 3"
 }
 ]
@@ -20382,19 +20427,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_side.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_side.webp?0988a1ef87",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod1_side.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod1_side.webp?0988a1ef87",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod2_side.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod2_side.webp?0988a1ef87",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod3_side.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod3_side.webp?0988a1ef87",
 "t": "Level 3"
 }
 ]
@@ -20403,19 +20448,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire0_side.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire0_side.webp?0988a1ef87",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire1_side.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire1_side.webp?0988a1ef87",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire2_side.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire2_side.webp?0988a1ef87",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire3_side.webp?175999db7c",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire3_side.webp?0988a1ef87",
 "t": "Level 3"
 }
 ]
@@ -21170,21 +21215,21 @@
 "status": "pr",
 "pr": "https://github.com/genesisdone/sr2-remodelling/pull/255",
 "triangles": [
-1344,
+1432,
+620,
 344,
-100,
 32
 ],
 "note": "",
-"rev": "e80d6e5932",
-"updated": "2026-12-30T23:38Z",
-"thumb": "pics/16-fences-gates-and-street/parking-block/latest_front.webp?e80d6e5932",
+"rev": "4a4dc20b2b",
+"updated": "2026-12-31T22:12Z",
+"thumb": "pics/16-fences-gates-and-street/parking-block/latest_front.webp?4a4dc20b2b",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/parking-block/sheet-look.webp?758f5383c4",
+"u": "pics/16-fences-gates-and-street/parking-block/sheet-look.webp?56ad650647",
 "t": ""
 }
 ]
@@ -21193,7 +21238,7 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/parking-block/sheet-all.webp?24cbc5c3b7",
+"u": "pics/16-fences-gates-and-street/parking-block/sheet-all.webp?777c3aa700",
 "t": ""
 }
 ]
@@ -21202,11 +21247,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/parking-block/original_front.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/original_front.webp?4a4dc20b2b",
 "t": "Original"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/latest_front.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/latest_front.webp?4a4dc20b2b",
 "t": "New"
 }
 ]
@@ -21215,11 +21260,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/parking-block/original_side.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/original_side.webp?4a4dc20b2b",
 "t": "Original"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/latest_side.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/latest_side.webp?4a4dc20b2b",
 "t": "New"
 }
 ]
@@ -21228,11 +21273,11 @@
 "t": "Top, original and new",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/parking-block/original_top.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/original_top.webp?4a4dc20b2b",
 "t": "Original"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/latest_top.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/latest_top.webp?4a4dc20b2b",
 "t": "New"
 }
 ]
@@ -21241,7 +21286,7 @@
 "t": "Close-up: pin",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/parking-block/pin.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/pin.webp?4a4dc20b2b",
 "t": ""
 }
 ]
@@ -21250,7 +21295,7 @@
 "t": "Close-up: chip",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/parking-block/chip.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/chip.webp?4a4dc20b2b",
 "t": ""
 }
 ]
@@ -21259,7 +21304,7 @@
 "t": "Close-up: middle",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/parking-block/middle.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/middle.webp?4a4dc20b2b",
 "t": ""
 }
 ]
@@ -21268,19 +21313,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/parking-block/latest_front.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/latest_front.webp?4a4dc20b2b",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/lod1_front.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/lod1_front.webp?4a4dc20b2b",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/lod2_front.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/lod2_front.webp?4a4dc20b2b",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/lod3_front.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/lod3_front.webp?4a4dc20b2b",
 "t": "Level 3"
 }
 ]
@@ -21289,19 +21334,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/parking-block/wire0_front.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/wire0_front.webp?4a4dc20b2b",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/wire1_front.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/wire1_front.webp?4a4dc20b2b",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/wire2_front.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/wire2_front.webp?4a4dc20b2b",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/wire3_front.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/wire3_front.webp?4a4dc20b2b",
 "t": "Level 3"
 }
 ]
@@ -21310,19 +21355,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/parking-block/latest_side.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/latest_side.webp?4a4dc20b2b",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/lod1_side.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/lod1_side.webp?4a4dc20b2b",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/lod2_side.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/lod2_side.webp?4a4dc20b2b",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/lod3_side.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/lod3_side.webp?4a4dc20b2b",
 "t": "Level 3"
 }
 ]
@@ -21331,19 +21376,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/parking-block/wire0_side.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/wire0_side.webp?4a4dc20b2b",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/wire1_side.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/wire1_side.webp?4a4dc20b2b",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/wire2_side.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/wire2_side.webp?4a4dc20b2b",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/wire3_side.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/wire3_side.webp?4a4dc20b2b",
 "t": "Level 3"
 }
 ]
@@ -21352,19 +21397,19 @@
 "t": "Top, levels of detail, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/parking-block/latest_top.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/latest_top.webp?4a4dc20b2b",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/lod1_top.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/lod1_top.webp?4a4dc20b2b",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/lod2_top.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/lod2_top.webp?4a4dc20b2b",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/lod3_top.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/lod3_top.webp?4a4dc20b2b",
 "t": "Level 3"
 }
 ]
@@ -21373,19 +21418,19 @@
 "t": "Top, wireframes, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/parking-block/wire0_top.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/wire0_top.webp?4a4dc20b2b",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/wire1_top.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/wire1_top.webp?4a4dc20b2b",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/wire2_top.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/wire2_top.webp?4a4dc20b2b",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/parking-block/wire3_top.webp?e80d6e5932",
+"u": "pics/16-fences-gates-and-street/parking-block/wire3_top.webp?4a4dc20b2b",
 "t": "Level 3"
 }
 ]
