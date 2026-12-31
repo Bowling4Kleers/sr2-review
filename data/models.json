@@ -1336,24 +1336,24 @@
 "what": "10-prison-services/floor-grating",
 "name": "Floor grating",
 "place": "Prison services",
-"status": "merged",
-"pr": "https://github.com/genesisdone/sr2-remodelling/pull/214",
+"status": "review",
+"pr": "",
 "triangles": [
-6672,
+2640,
 1220,
 524,
 262
 ],
-"note": "",
-"rev": "c6c76d9871",
-"updated": "2026-12-25T06:24Z",
-"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/latest_front.webp",
+"note": "Changed for the group's part check, which it passes; it is already in the game list. Nearly the same as before: the weld beads where the bars meet are painted instead of modelled, and the bars are a touch thinner, a real 3 inch size.",
+"rev": "725bc3eeeb",
+"updated": "2026-12-31T20:54Z",
+"thumb": "pics/10-prison-services/floor-grating/latest_front.webp?725bc3eeeb",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/sheet-look.webp?da8867e24a",
+"u": "pics/10-prison-services/floor-grating/sheet-look.webp?efe9335964",
 "t": ""
 }
 ]
@@ -1362,7 +1362,7 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/sheet-all.webp?0bedf46e0e",
+"u": "pics/10-prison-services/floor-grating/sheet-all.webp?b28f1b50d6",
 "t": ""
 }
 ]
@@ -1371,11 +1371,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/original_front.webp",
+"u": "pics/10-prison-services/floor-grating/original_front.webp?725bc3eeeb",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/latest_front.webp",
+"u": "pics/10-prison-services/floor-grating/latest_front.webp?725bc3eeeb",
 "t": "New"
 }
 ]
@@ -1384,11 +1384,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/original_side.webp",
+"u": "pics/10-prison-services/floor-grating/original_side.webp?725bc3eeeb",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/latest_side.webp",
+"u": "pics/10-prison-services/floor-grating/latest_side.webp?725bc3eeeb",
 "t": "New"
 }
 ]
@@ -1397,11 +1397,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/original_back.webp",
+"u": "pics/10-prison-services/floor-grating/original_back.webp?725bc3eeeb",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/latest_back.webp",
+"u": "pics/10-prison-services/floor-grating/latest_back.webp?725bc3eeeb",
 "t": "New"
 }
 ]
@@ -1410,7 +1410,7 @@
 "t": "Close-up: cross",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/cross.webp",
+"u": "pics/10-prison-services/floor-grating/cross.webp?725bc3eeeb",
 "t": ""
 }
 ]
@@ -1419,7 +1419,7 @@
 "t": "Close-up: rim",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/rim.webp",
+"u": "pics/10-prison-services/floor-grating/rim.webp?725bc3eeeb",
 "t": ""
 }
 ]
@@ -1428,7 +1428,7 @@
 "t": "Close-up: foot",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/foot.webp",
+"u": "pics/10-prison-services/floor-grating/foot.webp?725bc3eeeb",
 "t": ""
 }
 ]
@@ -1437,7 +1437,7 @@
 "t": "Close-up: outer",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/outer.webp",
+"u": "pics/10-prison-services/floor-grating/outer.webp?725bc3eeeb",
 "t": ""
 }
 ]
@@ -1446,19 +1446,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/latest_front.webp",
+"u": "pics/10-prison-services/floor-grating/latest_front.webp?725bc3eeeb",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/lod1_front.webp",
+"u": "pics/10-prison-services/floor-grating/lod1_front.webp?725bc3eeeb",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/lod2_front.webp",
+"u": "pics/10-prison-services/floor-grating/lod2_front.webp?725bc3eeeb",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/lod3_front.webp",
+"u": "pics/10-prison-services/floor-grating/lod3_front.webp?725bc3eeeb",
 "t": "Level 3"
 }
 ]
@@ -1467,19 +1467,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/wire0_front.webp",
+"u": "pics/10-prison-services/floor-grating/wire0_front.webp?725bc3eeeb",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/wire1_front.webp",
+"u": "pics/10-prison-services/floor-grating/wire1_front.webp?725bc3eeeb",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/wire2_front.webp",
+"u": "pics/10-prison-services/floor-grating/wire2_front.webp?725bc3eeeb",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/wire3_front.webp",
+"u": "pics/10-prison-services/floor-grating/wire3_front.webp?725bc3eeeb",
 "t": "Level 3"
 }
 ]
@@ -1488,19 +1488,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/latest_side.webp",
+"u": "pics/10-prison-services/floor-grating/latest_side.webp?725bc3eeeb",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/lod1_side.webp",
+"u": "pics/10-prison-services/floor-grating/lod1_side.webp?725bc3eeeb",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/lod2_side.webp",
+"u": "pics/10-prison-services/floor-grating/lod2_side.webp?725bc3eeeb",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/lod3_side.webp",
+"u": "pics/10-prison-services/floor-grating/lod3_side.webp?725bc3eeeb",
 "t": "Level 3"
 }
 ]
@@ -1509,19 +1509,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/wire0_side.webp",
+"u": "pics/10-prison-services/floor-grating/wire0_side.webp?725bc3eeeb",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/wire1_side.webp",
+"u": "pics/10-prison-services/floor-grating/wire1_side.webp?725bc3eeeb",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/wire2_side.webp",
+"u": "pics/10-prison-services/floor-grating/wire2_side.webp?725bc3eeeb",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/wire3_side.webp",
+"u": "pics/10-prison-services/floor-grating/wire3_side.webp?725bc3eeeb",
 "t": "Level 3"
 }
 ]
@@ -1530,19 +1530,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/latest_back.webp",
+"u": "pics/10-prison-services/floor-grating/latest_back.webp?725bc3eeeb",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/lod1_back.webp",
+"u": "pics/10-prison-services/floor-grating/lod1_back.webp?725bc3eeeb",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/lod2_back.webp",
+"u": "pics/10-prison-services/floor-grating/lod2_back.webp?725bc3eeeb",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/lod3_back.webp",
+"u": "pics/10-prison-services/floor-grating/lod3_back.webp?725bc3eeeb",
 "t": "Level 3"
 }
 ]
@@ -1551,19 +1551,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/wire0_back.webp",
+"u": "pics/10-prison-services/floor-grating/wire0_back.webp?725bc3eeeb",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/wire1_back.webp",
+"u": "pics/10-prison-services/floor-grating/wire1_back.webp?725bc3eeeb",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/wire2_back.webp",
+"u": "pics/10-prison-services/floor-grating/wire2_back.webp?725bc3eeeb",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/floor-grating/wire3_back.webp",
+"u": "pics/10-prison-services/floor-grating/wire3_back.webp?725bc3eeeb",
 "t": "Level 3"
 }
 ]
