@@ -16851,24 +16851,24 @@ window.MODELS=[
 "what": "14-docks/traffic-signal",
 "name": "Traffic signal",
 "place": "Docks",
-"status": "merged",
-"pr": "https://github.com/genesisdone/sr2-remodelling/pull/133",
+"status": "review",
+"pr": "",
 "triangles": [
-832,
-392,
-128,
+736,
+320,
+192,
 100
 ],
-"note": "",
-"rev": "e31d2d0eab",
-"updated": "2026-12-25T03:16Z",
-"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/latest_front.webp",
+"note": "This is the yellow bend sign on a post. Changed for the group's part check, which it passes; it is already in the game list. The bolts are now really six sided and have cleaner zinc. Plate, arrow and post look the same.",
+"rev": "e6db64012a",
+"updated": "2026-12-31T20:53Z",
+"thumb": "pics/14-docks/traffic-signal/latest_front.webp?e6db64012a",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/sheet-look.webp?dcfe73e274",
+"u": "pics/14-docks/traffic-signal/sheet-look.webp?f825de5620",
 "t": ""
 }
 ]
@@ -16877,7 +16877,7 @@ window.MODELS=[
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/sheet-all.webp?d5da3dd2bf",
+"u": "pics/14-docks/traffic-signal/sheet-all.webp?d12e53f03b",
 "t": ""
 }
 ]
@@ -16886,11 +16886,11 @@ window.MODELS=[
 "t": "Front, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/original_front.webp",
+"u": "pics/14-docks/traffic-signal/original_front.webp?e6db64012a",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/latest_front.webp",
+"u": "pics/14-docks/traffic-signal/latest_front.webp?e6db64012a",
 "t": "New"
 }
 ]
@@ -16899,11 +16899,11 @@ window.MODELS=[
 "t": "Side, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/original_side.webp",
+"u": "pics/14-docks/traffic-signal/original_side.webp?e6db64012a",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/latest_side.webp",
+"u": "pics/14-docks/traffic-signal/latest_side.webp?e6db64012a",
 "t": "New"
 }
 ]
@@ -16912,21 +16912,12 @@ window.MODELS=[
 "t": "Top, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/original_top.webp",
+"u": "pics/14-docks/traffic-signal/original_top.webp?e6db64012a",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/latest_top.webp",
+"u": "pics/14-docks/traffic-signal/latest_top.webp?e6db64012a",
 "t": "New"
-}
-]
-},
-{
-"t": "Close-up: face",
-"im": [
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/face.webp",
-"t": ""
 }
 ]
 },
@@ -16934,7 +16925,7 @@ window.MODELS=[
 "t": "Close-up: bent",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/bent.webp",
+"u": "pics/14-docks/traffic-signal/bent.webp?e6db64012a",
 "t": ""
 }
 ]
@@ -16943,16 +16934,16 @@ window.MODELS=[
 "t": "Close-up: bolt",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/bolt.webp",
+"u": "pics/14-docks/traffic-signal/bolt.webp?e6db64012a",
 "t": ""
 }
 ]
 },
 {
-"t": "Close-up: nut",
+"t": "Close-up: face",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/nut.webp",
+"u": "pics/14-docks/traffic-signal/face.webp?e6db64012a",
 "t": ""
 }
 ]
@@ -16961,7 +16952,16 @@ window.MODELS=[
 "t": "Close-up: holes",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/holes.webp",
+"u": "pics/14-docks/traffic-signal/holes.webp?e6db64012a",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: nut",
+"im": [
+{
+"u": "pics/14-docks/traffic-signal/nut.webp?e6db64012a",
 "t": ""
 }
 ]
@@ -16970,19 +16970,19 @@ window.MODELS=[
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/latest_front.webp",
+"u": "pics/14-docks/traffic-signal/latest_front.webp?e6db64012a",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/lod1_front.webp",
+"u": "pics/14-docks/traffic-signal/lod1_front.webp?e6db64012a",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/lod2_front.webp",
+"u": "pics/14-docks/traffic-signal/lod2_front.webp?e6db64012a",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/lod3_front.webp",
+"u": "pics/14-docks/traffic-signal/lod3_front.webp?e6db64012a",
 "t": "Level 3"
 }
 ]
@@ -16991,19 +16991,19 @@ window.MODELS=[
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/wire0_front.webp",
+"u": "pics/14-docks/traffic-signal/wire0_front.webp?e6db64012a",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/wire1_front.webp",
+"u": "pics/14-docks/traffic-signal/wire1_front.webp?e6db64012a",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/wire2_front.webp",
+"u": "pics/14-docks/traffic-signal/wire2_front.webp?e6db64012a",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/wire3_front.webp",
+"u": "pics/14-docks/traffic-signal/wire3_front.webp?e6db64012a",
 "t": "Level 3"
 }
 ]
@@ -17012,19 +17012,19 @@ window.MODELS=[
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/latest_side.webp",
+"u": "pics/14-docks/traffic-signal/latest_side.webp?e6db64012a",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/lod1_side.webp",
+"u": "pics/14-docks/traffic-signal/lod1_side.webp?e6db64012a",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/lod2_side.webp",
+"u": "pics/14-docks/traffic-signal/lod2_side.webp?e6db64012a",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/lod3_side.webp",
+"u": "pics/14-docks/traffic-signal/lod3_side.webp?e6db64012a",
 "t": "Level 3"
 }
 ]
@@ -17033,19 +17033,19 @@ window.MODELS=[
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/wire0_side.webp",
+"u": "pics/14-docks/traffic-signal/wire0_side.webp?e6db64012a",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/wire1_side.webp",
+"u": "pics/14-docks/traffic-signal/wire1_side.webp?e6db64012a",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/wire2_side.webp",
+"u": "pics/14-docks/traffic-signal/wire2_side.webp?e6db64012a",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/wire3_side.webp",
+"u": "pics/14-docks/traffic-signal/wire3_side.webp?e6db64012a",
 "t": "Level 3"
 }
 ]
@@ -17054,19 +17054,19 @@ window.MODELS=[
 "t": "Top, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/latest_top.webp",
+"u": "pics/14-docks/traffic-signal/latest_top.webp?e6db64012a",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/lod1_top.webp",
+"u": "pics/14-docks/traffic-signal/lod1_top.webp?e6db64012a",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/lod2_top.webp",
+"u": "pics/14-docks/traffic-signal/lod2_top.webp?e6db64012a",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/lod3_top.webp",
+"u": "pics/14-docks/traffic-signal/lod3_top.webp?e6db64012a",
 "t": "Level 3"
 }
 ]
@@ -17075,19 +17075,19 @@ window.MODELS=[
 "t": "Top, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/wire0_top.webp",
+"u": "pics/14-docks/traffic-signal/wire0_top.webp?e6db64012a",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/wire1_top.webp",
+"u": "pics/14-docks/traffic-signal/wire1_top.webp?e6db64012a",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/wire2_top.webp",
+"u": "pics/14-docks/traffic-signal/wire2_top.webp?e6db64012a",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/traffic-signal/wire3_top.webp",
+"u": "pics/14-docks/traffic-signal/wire3_top.webp?e6db64012a",
 "t": "Level 3"
 }
 ]
@@ -17095,24 +17095,64 @@ window.MODELS=[
 ],
 "refs": [
 {
-"t": "Traffic signal",
-"page": "https://commons.wikimedia.org/wiki/File:2022-07-29_15_40_36_View_south_along_Delaware_State_Route_491_(Hickman_Road)_just_north_of_Delaware_State_Route_92_(Naamans_Road)_in_Claymont,_New_Castle_County,_Delaware.jpg",
-"im": [
-{
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/2022-07-29_15_40_36_View_south_along_Delaware_State_Route_491_%28Hickman_Road%29_just_north_of_Delaware_State_Route_92_%28Naamans_Road%29_in_Claymont%2C_New_Castle_County%2C_Delaware.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/2022-07-29_15_40_36_View_south_along_Delaware_State_Route_491_%28Hickman_Road%29_just_north_of_Delaware_State_Route_92_%28Naamans_Road%29_in_Claymont%2C_New_Castle_County%2C_Delaware.jpg"
-}
-]
+"t": "Chevron sign on a channel post",
+"page": "https://www.trafficsafetystore.com/shop/reversible-chevron-symbol-signs-w1-8-24-inch-by-30-inch/RS-ALU-W1-8-24Y-HI",
+"msg": "This photo is only on its own website and cannot be shown here."
 },
 {
-"t": "Traffic signal",
-"page": "https://commons.wikimedia.org/wiki/File:Curve_warning_brown_background.jpg",
-"im": [
+"t": "Chevron sign on a channel post",
+"page": "https://www.trafficsafetystore.com/shop/reversible-chevron-symbol-signs-w1-8-24-inch-by-30-inch/RS-ALU-W1-8-24Y-HI",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
 {
-"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Curve_warning_brown_background.jpg?width=1280",
-"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Curve_warning_brown_background.jpg"
-}
-]
+"t": "Chevron sign on a channel post",
+"page": "https://www.tapconet.com/product/u-channel-sign-posts",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Chevron sign on a channel post",
+"page": "https://www.webstaurantstore.com/lavex-6-1-12-lb-galvanized-steel-u-channel-post-for-parking-lot-sign/466CP62GAL.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Chevron sign on a channel post",
+"page": "https://www.safetysign.com/products/8811",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Chevron sign on a channel post",
+"page": "https://www.tapconet.com/product/u-channel-sign-posts",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Chevron sign on a channel post",
+"page": "https://kent.ca/en/5-16-18-x-2-1-2-grade-5-zinc-plated-hex-cap-screw-1000081",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Chevron sign on a channel post",
+"page": "https://kent.ca/en/5-16-18-x-2-1-2-grade-5-zinc-plated-hex-cap-screw-1000081",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Chevron sign on a channel post",
+"page": "https://kent.ca/en/5-16-18-grade-5-zinc-plated-hex-nut-1001440",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Chevron sign on a channel post",
+"page": "https://kent.ca/en/5-16-18-zinc-plated-finished-hex-nut-1009430",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Chevron sign on a channel post",
+"page": "https://kent.ca/en/5-16-zinc-plated-wide-pattern-flat-washer-1004095",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Chevron sign on a channel post",
+"page": "https://kent.ca/en/5-16-zinc-plated-wide-pattern-flat-washer-1004095",
+"msg": "This photo is only on its own website and cannot be shown here."
 }
 ]
 },
