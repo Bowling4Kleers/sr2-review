@@ -2719,24 +2719,24 @@ window.MODELS=[
 "what": "10-prison-services/valve-wheel",
 "name": "Valve wheel",
 "place": "Prison services",
-"status": "merged",
-"pr": "https://github.com/genesisdone/sr2-remodelling/pull/158",
+"status": "review",
+"pr": "",
 "triangles": [
 4770,
 1362,
 424,
 276
 ],
-"note": "",
-"rev": "5efcd22ec6",
-"updated": "2026-12-29T23:44Z",
-"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/latest_front.webp",
+"note": "Changed for the group's part check, which it passes; it is already in the game list. The only change is the brass nut in the middle: it is slightly flatter, a real size now. Shape, rust and colors are the same.",
+"rev": "2b9a6cfd36",
+"updated": "2026-12-31T21:17Z",
+"thumb": "pics/10-prison-services/valve-wheel/latest_front.webp?2b9a6cfd36",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/10-prison-services/valve-wheel/sheet-look.webp?636670dc11",
+"u": "pics/10-prison-services/valve-wheel/sheet-look.webp?c5cc7c8339",
 "t": ""
 }
 ]
@@ -2745,7 +2745,7 @@ window.MODELS=[
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/10-prison-services/valve-wheel/sheet-all.webp?5fa9688432",
+"u": "pics/10-prison-services/valve-wheel/sheet-all.webp?51eb3834b1",
 "t": ""
 }
 ]
@@ -2754,11 +2754,11 @@ window.MODELS=[
 "t": "Front, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/original_front.webp",
+"u": "pics/10-prison-services/valve-wheel/original_front.webp?2b9a6cfd36",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/latest_front.webp",
+"u": "pics/10-prison-services/valve-wheel/latest_front.webp?2b9a6cfd36",
 "t": "New"
 }
 ]
@@ -2767,11 +2767,11 @@ window.MODELS=[
 "t": "Side, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/original_side.webp",
+"u": "pics/10-prison-services/valve-wheel/original_side.webp?2b9a6cfd36",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/latest_side.webp",
+"u": "pics/10-prison-services/valve-wheel/latest_side.webp?2b9a6cfd36",
 "t": "New"
 }
 ]
@@ -2780,7 +2780,7 @@ window.MODELS=[
 "t": "Close-up: hub",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/hub.webp",
+"u": "pics/10-prison-services/valve-wheel/hub.webp?2b9a6cfd36",
 "t": ""
 }
 ]
@@ -2789,7 +2789,7 @@ window.MODELS=[
 "t": "Close-up: gland",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/gland.webp",
+"u": "pics/10-prison-services/valve-wheel/gland.webp?2b9a6cfd36",
 "t": ""
 }
 ]
@@ -2798,7 +2798,7 @@ window.MODELS=[
 "t": "Close-up: rim",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/rim.webp",
+"u": "pics/10-prison-services/valve-wheel/rim.webp?2b9a6cfd36",
 "t": ""
 }
 ]
@@ -2807,19 +2807,19 @@ window.MODELS=[
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/latest_front.webp",
+"u": "pics/10-prison-services/valve-wheel/latest_front.webp?2b9a6cfd36",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/lod1_front.webp",
+"u": "pics/10-prison-services/valve-wheel/lod1_front.webp?2b9a6cfd36",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/lod2_front.webp",
+"u": "pics/10-prison-services/valve-wheel/lod2_front.webp?2b9a6cfd36",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/lod3_front.webp",
+"u": "pics/10-prison-services/valve-wheel/lod3_front.webp?2b9a6cfd36",
 "t": "Level 3"
 }
 ]
@@ -2828,19 +2828,19 @@ window.MODELS=[
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/wire0_front.webp",
+"u": "pics/10-prison-services/valve-wheel/wire0_front.webp?2b9a6cfd36",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/wire1_front.webp",
+"u": "pics/10-prison-services/valve-wheel/wire1_front.webp?2b9a6cfd36",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/wire2_front.webp",
+"u": "pics/10-prison-services/valve-wheel/wire2_front.webp?2b9a6cfd36",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/wire3_front.webp",
+"u": "pics/10-prison-services/valve-wheel/wire3_front.webp?2b9a6cfd36",
 "t": "Level 3"
 }
 ]
@@ -2849,19 +2849,19 @@ window.MODELS=[
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/latest_side.webp",
+"u": "pics/10-prison-services/valve-wheel/latest_side.webp?2b9a6cfd36",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/lod1_side.webp",
+"u": "pics/10-prison-services/valve-wheel/lod1_side.webp?2b9a6cfd36",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/lod2_side.webp",
+"u": "pics/10-prison-services/valve-wheel/lod2_side.webp?2b9a6cfd36",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/lod3_side.webp",
+"u": "pics/10-prison-services/valve-wheel/lod3_side.webp?2b9a6cfd36",
 "t": "Level 3"
 }
 ]
@@ -2870,19 +2870,19 @@ window.MODELS=[
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/wire0_side.webp",
+"u": "pics/10-prison-services/valve-wheel/wire0_side.webp?2b9a6cfd36",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/wire1_side.webp",
+"u": "pics/10-prison-services/valve-wheel/wire1_side.webp?2b9a6cfd36",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/wire2_side.webp",
+"u": "pics/10-prison-services/valve-wheel/wire2_side.webp?2b9a6cfd36",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/valve-wheel/wire3_side.webp",
+"u": "pics/10-prison-services/valve-wheel/wire3_side.webp?2b9a6cfd36",
 "t": "Level 3"
 }
 ]
@@ -2956,6 +2956,56 @@ window.MODELS=[
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Antique_Store_3_-_Get_a_Handle_on_It_%2836273901073%29.jpg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Antique_Store_3_-_Get_a_Handle_on_It_%2836273901073%29.jpg"
+}
+]
+},
+{
+"t": "Valve wheel",
+"page": "https://laurelleaffarm.com/products/antique-vintage-Eddy-fire-hydrant-valve-handle-large-industrial-cast-iron-hand-wheel-Laurel-Leaf-Farm-item-no-s1011288.htm",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Valve wheel",
+"page": "https://laurelleaffarm.com/products/antique-vintage-Eddy-fire-hydrant-valve-handle-large-industrial-cast-iron-hand-wheel-Laurel-Leaf-Farm-item-no-s1011288.htm",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Valve wheel",
+"page": "https://laurelleaffarm.com/products/antique-vintage-Eddy-fire-hydrant-valve-handle-large-industrial-cast-iron-hand-wheel-Laurel-Leaf-Farm-item-no-s1011288.htm",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Valve wheel",
+"page": "https://laurelleaffarm.com/products/antique-vintage-Eddy-fire-hydrant-valve-handle-large-industrial-cast-iron-hand-wheel-Laurel-Leaf-Farm-item-no-s1011288.htm",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Valve wheel",
+"page": "https://www.webstaurantstore.com/cleveland-se50008-1-1-2-drain-valve-stem/390SE50008.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Valve wheel",
+"page": "https://www.webstaurantstore.com/stero-0a-101182-nut-packing-drain-valve-brass/HPA101182.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Valve wheel",
+"page": "https://www.albanycountyfasteners.com/hex-finish-nuts-silicon-bronze-1-8-1-12-flats-x-5564-thick-3620122/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Valve wheel",
+"page": "https://www.albanycountyfasteners.com/hex-finish-nuts-silicon-bronze-1-8-1-12-flats-x-5564-thick-3620122/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Valve wheel",
+"page": "https://commons.wikimedia.org/wiki/File:Transformer_oil_valve_at_Massarelos_Power_Station,_Porto.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Transformer_oil_valve_at_Massarelos_Power_Station%2C_Porto.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Transformer_oil_valve_at_Massarelos_Power_Station%2C_Porto.jpg"
 }
 ]
 }
