@@ -34852,24 +34852,24 @@ window.MODELS=[
 "what": "10-prison-services/steel-stairs",
 "name": "Steel stairs",
 "place": "Prison services",
-"status": "pr",
-"pr": "https://github.com/genesisdone/sr2-remodelling/pull/250",
+"status": "review",
+"pr": "",
 "triangles": [
-5114,
-1350,
-692,
-388
+2400,
+1280,
+694,
+364
 ],
-"note": "",
-"rev": "fd41f1c8f1",
-"updated": "2026-12-25T11:55Z",
-"thumb": "pics/10-prison-services/steel-stairs/latest_front.webp?fd41f1c8f1",
+"note": "Changed after your approval, for the group's part check; its request is open and is only updated once you agree. New: rebuilt after a stair maker's manual. Bolts, post shoes and foot plates are gone (nothing real showed them), the steps have a folded steel edge instead of grooves, the side beams are real channels and the rail is slightly thicker. Length, width, step height and colors are the same. The part check itself stays open: the rule wants three rounded edges on the concrete and real photos only show two.",
+"rev": "83e405888f",
+"updated": "2026-12-31T20:39Z",
+"thumb": "pics/10-prison-services/steel-stairs/latest_front.webp?83e405888f",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/10-prison-services/steel-stairs/sheet-look.webp?43d3cabed6",
+"u": "pics/10-prison-services/steel-stairs/sheet-look.webp?8303ea9263",
 "t": ""
 }
 ]
@@ -34878,7 +34878,7 @@ window.MODELS=[
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/10-prison-services/steel-stairs/sheet-all.webp?8f02fd4b94",
+"u": "pics/10-prison-services/steel-stairs/sheet-all.webp?1007e4bdd4",
 "t": ""
 }
 ]
@@ -34887,11 +34887,11 @@ window.MODELS=[
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/10-prison-services/steel-stairs/original_front.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/original_front.webp?83e405888f",
 "t": "Original"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/latest_front.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/latest_front.webp?83e405888f",
 "t": "New"
 }
 ]
@@ -34900,11 +34900,11 @@ window.MODELS=[
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/10-prison-services/steel-stairs/original_back.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/original_back.webp?83e405888f",
 "t": "Original"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/latest_back.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/latest_back.webp?83e405888f",
 "t": "New"
 }
 ]
@@ -34913,11 +34913,11 @@ window.MODELS=[
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/10-prison-services/steel-stairs/original_side.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/original_side.webp?83e405888f",
 "t": "Original"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/latest_side.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/latest_side.webp?83e405888f",
 "t": "New"
 }
 ]
@@ -34926,11 +34926,11 @@ window.MODELS=[
 "t": "Top, original and new",
 "im": [
 {
-"u": "pics/10-prison-services/steel-stairs/original_top.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/original_top.webp?83e405888f",
 "t": "Original"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/latest_top.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/latest_top.webp?83e405888f",
 "t": "New"
 }
 ]
@@ -34939,21 +34939,12 @@ window.MODELS=[
 "t": "Under, original and new",
 "im": [
 {
-"u": "pics/10-prison-services/steel-stairs/original_under.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/original_under.webp?83e405888f",
 "t": "Original"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/latest_under.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/latest_under.webp?83e405888f",
 "t": "New"
-}
-]
-},
-{
-"t": "Close-up: tread",
-"im": [
-{
-"u": "pics/10-prison-services/steel-stairs/tread.webp?fd41f1c8f1",
-"t": ""
 }
 ]
 },
@@ -34961,7 +34952,7 @@ window.MODELS=[
 "t": "Close-up: nosing",
 "im": [
 {
-"u": "pics/10-prison-services/steel-stairs/nosing.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/nosing.webp?83e405888f",
 "t": ""
 }
 ]
@@ -34970,16 +34961,7 @@ window.MODELS=[
 "t": "Close-up: foot",
 "im": [
 {
-"u": "pics/10-prison-services/steel-stairs/foot.webp?fd41f1c8f1",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: beam",
-"im": [
-{
-"u": "pics/10-prison-services/steel-stairs/beam.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/foot.webp?83e405888f",
 "t": ""
 }
 ]
@@ -34988,7 +34970,25 @@ window.MODELS=[
 "t": "Close-up: railing",
 "im": [
 {
-"u": "pics/10-prison-services/steel-stairs/railing.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/railing.webp?83e405888f",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: beam",
+"im": [
+{
+"u": "pics/10-prison-services/steel-stairs/beam.webp?83e405888f",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: below",
+"im": [
+{
+"u": "pics/10-prison-services/steel-stairs/below.webp?83e405888f",
 "t": ""
 }
 ]
@@ -34997,19 +34997,19 @@ window.MODELS=[
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/steel-stairs/latest_front.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/latest_front.webp?83e405888f",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/lod1_front.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/lod1_front.webp?83e405888f",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/lod2_front.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/lod2_front.webp?83e405888f",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/lod3_front.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/lod3_front.webp?83e405888f",
 "t": "Level 3"
 }
 ]
@@ -35018,19 +35018,19 @@ window.MODELS=[
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/steel-stairs/wire0_front.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/wire0_front.webp?83e405888f",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/wire1_front.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/wire1_front.webp?83e405888f",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/wire2_front.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/wire2_front.webp?83e405888f",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/wire3_front.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/wire3_front.webp?83e405888f",
 "t": "Level 3"
 }
 ]
@@ -35039,19 +35039,19 @@ window.MODELS=[
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/steel-stairs/latest_back.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/latest_back.webp?83e405888f",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/lod1_back.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/lod1_back.webp?83e405888f",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/lod2_back.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/lod2_back.webp?83e405888f",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/lod3_back.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/lod3_back.webp?83e405888f",
 "t": "Level 3"
 }
 ]
@@ -35060,19 +35060,19 @@ window.MODELS=[
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/steel-stairs/wire0_back.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/wire0_back.webp?83e405888f",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/wire1_back.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/wire1_back.webp?83e405888f",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/wire2_back.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/wire2_back.webp?83e405888f",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/wire3_back.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/wire3_back.webp?83e405888f",
 "t": "Level 3"
 }
 ]
@@ -35081,19 +35081,19 @@ window.MODELS=[
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/steel-stairs/latest_side.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/latest_side.webp?83e405888f",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/lod1_side.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/lod1_side.webp?83e405888f",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/lod2_side.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/lod2_side.webp?83e405888f",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/lod3_side.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/lod3_side.webp?83e405888f",
 "t": "Level 3"
 }
 ]
@@ -35102,19 +35102,19 @@ window.MODELS=[
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/steel-stairs/wire0_side.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/wire0_side.webp?83e405888f",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/wire1_side.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/wire1_side.webp?83e405888f",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/wire2_side.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/wire2_side.webp?83e405888f",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/wire3_side.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/wire3_side.webp?83e405888f",
 "t": "Level 3"
 }
 ]
@@ -35123,19 +35123,19 @@ window.MODELS=[
 "t": "Top, levels of detail, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/steel-stairs/latest_top.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/latest_top.webp?83e405888f",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/lod1_top.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/lod1_top.webp?83e405888f",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/lod2_top.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/lod2_top.webp?83e405888f",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/lod3_top.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/lod3_top.webp?83e405888f",
 "t": "Level 3"
 }
 ]
@@ -35144,19 +35144,19 @@ window.MODELS=[
 "t": "Top, wireframes, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/steel-stairs/wire0_top.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/wire0_top.webp?83e405888f",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/wire1_top.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/wire1_top.webp?83e405888f",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/wire2_top.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/wire2_top.webp?83e405888f",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/wire3_top.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/wire3_top.webp?83e405888f",
 "t": "Level 3"
 }
 ]
@@ -35165,19 +35165,19 @@ window.MODELS=[
 "t": "Under, levels of detail, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/steel-stairs/latest_under.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/latest_under.webp?83e405888f",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/lod1_under.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/lod1_under.webp?83e405888f",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/lod2_under.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/lod2_under.webp?83e405888f",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/lod3_under.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/lod3_under.webp?83e405888f",
 "t": "Level 3"
 }
 ]
@@ -35186,19 +35186,19 @@ window.MODELS=[
 "t": "Under, wireframes, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/steel-stairs/wire0_under.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/wire0_under.webp?83e405888f",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/wire1_under.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/wire1_under.webp?83e405888f",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/wire2_under.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/wire2_under.webp?83e405888f",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/steel-stairs/wire3_under.webp?fd41f1c8f1",
+"u": "pics/10-prison-services/steel-stairs/wire3_under.webp?83e405888f",
 "t": "Level 3"
 }
 ]
@@ -35314,6 +35314,41 @@ window.MODELS=[
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Metal_steel_surface.jpg"
 }
 ]
+},
+{
+"t": "Stair pan type 3C",
+"page": "https://stairpans.com/app/uploads/2021/02/Stairpan-Type-3C.jpg",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Stair pans being filled",
+"page": "https://stairpans.com/app/uploads/2021/02/Stairpans-Concrete-Fill.jpg",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Steel channel",
+"page": "https://www.steelsupplylp.com/structural-steel/steel-supply-store/channel/channel-carbon-steel",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Steel pipe",
+"page": "https://www.steelsupplylp.com/structural-steel/steel-supply-store/ss-pipe/black-erw",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Square bar",
+"page": "https://www.steelsupplylp.com/structural-steel/steel-supply-store/square-bar/hot-rolled-square-bar",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Flat bar",
+"page": "https://www.steelsupplylp.com/structural-steel/steel-supply-store/flat/flat-carbon-steel",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Steel plate",
+"page": "https://www.steelsupplylp.com/structural-steel/plate-sheet",
+"msg": "This photo is only on its own website and cannot be shown here."
 }
 ]
 },
