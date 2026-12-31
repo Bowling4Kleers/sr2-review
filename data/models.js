@@ -14082,24 +14082,24 @@ window.MODELS=[
 "what": "14-docks/life-preserver",
 "name": "Life preserver",
 "place": "Docks",
-"status": "merged",
-"pr": "https://github.com/genesisdone/sr2-remodelling/pull/33",
+"status": "review",
+"pr": "",
 "triangles": [
 4548,
 1080,
-384,
+540,
 180
 ],
-"note": "",
-"rev": "ee79e29da7",
-"updated": "2026-12-24T01:09Z",
-"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/latest_front.webp",
+"note": "Changed for the group's part check; it is already in the game list. Up close it looks the same as before. The third level of detail is rounder, so the white ring no longer shows beside the red bands.",
+"rev": "4b307a8853",
+"updated": "2026-12-31T20:35Z",
+"thumb": "pics/14-docks/life-preserver/latest_front.webp?4b307a8853",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/14-docks/life-preserver/sheet-look.webp?f91c0b0d63",
+"u": "pics/14-docks/life-preserver/sheet-look.webp?897f88cb87",
 "t": ""
 }
 ]
@@ -14108,7 +14108,7 @@ window.MODELS=[
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/14-docks/life-preserver/sheet-all.webp?0d533bf046",
+"u": "pics/14-docks/life-preserver/sheet-all.webp?ffcd80e55f",
 "t": ""
 }
 ]
@@ -14117,11 +14117,11 @@ window.MODELS=[
 "t": "Front, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/original_front.webp",
+"u": "pics/14-docks/life-preserver/original_front.webp?4b307a8853",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/latest_front.webp",
+"u": "pics/14-docks/life-preserver/latest_front.webp?4b307a8853",
 "t": "New"
 }
 ]
@@ -14130,11 +14130,11 @@ window.MODELS=[
 "t": "Back, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/original_back.webp",
+"u": "pics/14-docks/life-preserver/original_back.webp?4b307a8853",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/latest_back.webp",
+"u": "pics/14-docks/life-preserver/latest_back.webp?4b307a8853",
 "t": "New"
 }
 ]
@@ -14143,11 +14143,11 @@ window.MODELS=[
 "t": "Side, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/original_side.webp",
+"u": "pics/14-docks/life-preserver/original_side.webp?4b307a8853",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/latest_side.webp",
+"u": "pics/14-docks/life-preserver/latest_side.webp?4b307a8853",
 "t": "New"
 }
 ]
@@ -14156,16 +14156,7 @@ window.MODELS=[
 "t": "Close-up: band",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/band.webp",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: rope",
-"im": [
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/rope.webp",
+"u": "pics/14-docks/life-preserver/band.webp?4b307a8853",
 "t": ""
 }
 ]
@@ -14174,7 +14165,16 @@ window.MODELS=[
 "t": "Close-up: canvas",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/canvas.webp",
+"u": "pics/14-docks/life-preserver/canvas.webp?4b307a8853",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: rope",
+"im": [
+{
+"u": "pics/14-docks/life-preserver/rope.webp?4b307a8853",
 "t": ""
 }
 ]
@@ -14183,19 +14183,19 @@ window.MODELS=[
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/latest_front.webp",
+"u": "pics/14-docks/life-preserver/latest_front.webp?4b307a8853",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/lod1_front.webp",
+"u": "pics/14-docks/life-preserver/lod1_front.webp?4b307a8853",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/lod2_front.webp",
+"u": "pics/14-docks/life-preserver/lod2_front.webp?4b307a8853",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/lod3_front.webp",
+"u": "pics/14-docks/life-preserver/lod3_front.webp?4b307a8853",
 "t": "Level 3"
 }
 ]
@@ -14204,19 +14204,19 @@ window.MODELS=[
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/wire0_front.webp",
+"u": "pics/14-docks/life-preserver/wire0_front.webp?4b307a8853",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/wire1_front.webp",
+"u": "pics/14-docks/life-preserver/wire1_front.webp?4b307a8853",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/wire2_front.webp",
+"u": "pics/14-docks/life-preserver/wire2_front.webp?4b307a8853",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/wire3_front.webp",
+"u": "pics/14-docks/life-preserver/wire3_front.webp?4b307a8853",
 "t": "Level 3"
 }
 ]
@@ -14225,19 +14225,19 @@ window.MODELS=[
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/latest_back.webp",
+"u": "pics/14-docks/life-preserver/latest_back.webp?4b307a8853",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/lod1_back.webp",
+"u": "pics/14-docks/life-preserver/lod1_back.webp?4b307a8853",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/lod2_back.webp",
+"u": "pics/14-docks/life-preserver/lod2_back.webp?4b307a8853",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/lod3_back.webp",
+"u": "pics/14-docks/life-preserver/lod3_back.webp?4b307a8853",
 "t": "Level 3"
 }
 ]
@@ -14246,19 +14246,19 @@ window.MODELS=[
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/wire0_back.webp",
+"u": "pics/14-docks/life-preserver/wire0_back.webp?4b307a8853",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/wire1_back.webp",
+"u": "pics/14-docks/life-preserver/wire1_back.webp?4b307a8853",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/wire2_back.webp",
+"u": "pics/14-docks/life-preserver/wire2_back.webp?4b307a8853",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/wire3_back.webp",
+"u": "pics/14-docks/life-preserver/wire3_back.webp?4b307a8853",
 "t": "Level 3"
 }
 ]
@@ -14267,19 +14267,19 @@ window.MODELS=[
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/latest_side.webp",
+"u": "pics/14-docks/life-preserver/latest_side.webp?4b307a8853",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/lod1_side.webp",
+"u": "pics/14-docks/life-preserver/lod1_side.webp?4b307a8853",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/lod2_side.webp",
+"u": "pics/14-docks/life-preserver/lod2_side.webp?4b307a8853",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/lod3_side.webp",
+"u": "pics/14-docks/life-preserver/lod3_side.webp?4b307a8853",
 "t": "Level 3"
 }
 ]
@@ -14288,19 +14288,19 @@ window.MODELS=[
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/wire0_side.webp",
+"u": "pics/14-docks/life-preserver/wire0_side.webp?4b307a8853",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/wire1_side.webp",
+"u": "pics/14-docks/life-preserver/wire1_side.webp?4b307a8853",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/wire2_side.webp",
+"u": "pics/14-docks/life-preserver/wire2_side.webp?4b307a8853",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/life-preserver/wire3_side.webp",
+"u": "pics/14-docks/life-preserver/wire3_side.webp?4b307a8853",
 "t": "Level 3"
 }
 ]
@@ -14309,8 +14309,58 @@ window.MODELS=[
 "refs": [
 {
 "t": "Life preserver",
-"page": "https://www.thehoarde.com/product/algernon-grant/marine-life-buoy-ag742",
+"page": "https://commons.wikimedia.org/wiki/File:Life_Ring,_VP-43_(22551383358).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Life_Ring%2C_VP-43_%2822551383358%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Life_Ring%2C_VP-43_%2822551383358%29.jpg"
+}
+]
+},
+{
+"t": "Life preserver",
+"page": "https://commons.wikimedia.org/wiki/File:Life_Ring,_VP-43_(22551392398).jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Life_Ring%2C_VP-43_%2822551392398%29.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Life_Ring%2C_VP-43_%2822551392398%29.jpg"
+}
+]
+},
+{
+"t": "Life preserver",
+"page": "https://www.fabricgodmother.co.uk/cotton-webbing-30mm-red",
 "msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Life preserver",
+"page": "https://www.fabricgodmother.co.uk/cotton-webbing-30mm-red",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Life preserver",
+"page": "https://morrisworks.co.uk/products/red-cotton-webbing-1-25mm-per-metre.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Life preserver",
+"page": "https://commons.wikimedia.org/wiki/File:Cordage_chantier_de_l%27Hermione_Rochefort_sur_Mer.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Cordage_chantier_de_l%27Hermione_Rochefort_sur_Mer.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Cordage_chantier_de_l%27Hermione_Rochefort_sur_Mer.jpg"
+}
+]
+},
+{
+"t": "Life preserver",
+"page": "https://commons.wikimedia.org/wiki/File:Cordage_en_chanvre.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Cordage_en_chanvre.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Cordage_en_chanvre.jpg"
+}
+]
 },
 {
 "t": "Life preserver",
@@ -14334,11 +14384,6 @@ window.MODELS=[
 },
 {
 "t": "Life preserver",
-"page": "https://patentimages.storage.googleapis.com/pdfs/US913617.pdf",
-"msg": "This photo is only on its own website and cannot be shown here."
-},
-{
-"t": "Life preserver",
 "page": "https://commons.wikimedia.org/wiki/File:Lifebelt_from_the_Lusitania,_Merseyside_Maritime_Museum.jpg",
 "im": [
 {
@@ -14356,26 +14401,6 @@ window.MODELS=[
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Lifebuoy_%2810132859753%29.jpg"
 }
 ]
-},
-{
-"t": "Life preserver",
-"page": "https://www.thehoarde.com/product/algernon-grant/marine-life-buoy-ag742",
-"msg": "This photo is only on its own website and cannot be shown here."
-},
-{
-"t": "Life preserver",
-"page": "https://www.thehoarde.com/product/algernon-grant/marine-life-buoy-ag742",
-"msg": "This photo is only on its own website and cannot be shown here."
-},
-{
-"t": "Life preserver",
-"page": "https://www.thehoarde.com/product/algernon-grant/marine-life-buoy-ag742",
-"msg": "This photo is only on its own website and cannot be shown here."
-},
-{
-"t": "Life preserver",
-"page": "https://www.antiques-atlas.com/antique/vintage_life_buoyperry_buoy_a247/as155a247",
-"msg": "This photo is only on its own website and cannot be shown here."
 }
 ]
 },
