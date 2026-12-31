@@ -2719,18 +2719,18 @@
 "what": "10-prison-services/valve-wheel",
 "name": "Valve wheel",
 "place": "Prison services",
-"status": "review",
-"pr": "",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/272",
 "triangles": [
 4770,
 1362,
 424,
 276
 ],
-"note": "Changed for the group's part check, which it passes; it is already in the game list. The only change is the brass nut in the middle: it is slightly flatter, a real size now. Shape, rust and colors are the same.",
-"rev": "2b9a6cfd36",
-"updated": "2026-12-31T21:17Z",
-"thumb": "pics/10-prison-services/valve-wheel/latest_front.webp?2b9a6cfd36",
+"note": "",
+"rev": "5efcd22ec6",
+"updated": "2026-12-31T22:10Z",
+"thumb": "pics/10-prison-services/valve-wheel/latest_front.webp?5efcd22ec6",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
@@ -2754,11 +2754,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/10-prison-services/valve-wheel/original_front.webp?2b9a6cfd36",
+"u": "pics/10-prison-services/valve-wheel/original_front.webp?5efcd22ec6",
 "t": "Original"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/latest_front.webp?2b9a6cfd36",
+"u": "pics/10-prison-services/valve-wheel/latest_front.webp?5efcd22ec6",
 "t": "New"
 }
 ]
@@ -2767,11 +2767,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/10-prison-services/valve-wheel/original_side.webp?2b9a6cfd36",
+"u": "pics/10-prison-services/valve-wheel/original_side.webp?5efcd22ec6",
 "t": "Original"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/latest_side.webp?2b9a6cfd36",
+"u": "pics/10-prison-services/valve-wheel/latest_side.webp?5efcd22ec6",
 "t": "New"
 }
 ]
@@ -2780,7 +2780,7 @@
 "t": "Close-up: hub",
 "im": [
 {
-"u": "pics/10-prison-services/valve-wheel/hub.webp?2b9a6cfd36",
+"u": "pics/10-prison-services/valve-wheel/hub.webp?5efcd22ec6",
 "t": ""
 }
 ]
@@ -2789,7 +2789,7 @@
 "t": "Close-up: gland",
 "im": [
 {
-"u": "pics/10-prison-services/valve-wheel/gland.webp?2b9a6cfd36",
+"u": "pics/10-prison-services/valve-wheel/gland.webp?5efcd22ec6",
 "t": ""
 }
 ]
@@ -2798,7 +2798,7 @@
 "t": "Close-up: rim",
 "im": [
 {
-"u": "pics/10-prison-services/valve-wheel/rim.webp?2b9a6cfd36",
+"u": "pics/10-prison-services/valve-wheel/rim.webp?5efcd22ec6",
 "t": ""
 }
 ]
@@ -2807,19 +2807,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/valve-wheel/latest_front.webp?2b9a6cfd36",
+"u": "pics/10-prison-services/valve-wheel/latest_front.webp?5efcd22ec6",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/lod1_front.webp?2b9a6cfd36",
+"u": "pics/10-prison-services/valve-wheel/lod1_front.webp?5efcd22ec6",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/lod2_front.webp?2b9a6cfd36",
+"u": "pics/10-prison-services/valve-wheel/lod2_front.webp?5efcd22ec6",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/lod3_front.webp?2b9a6cfd36",
+"u": "pics/10-prison-services/valve-wheel/lod3_front.webp?5efcd22ec6",
 "t": "Level 3"
 }
 ]
@@ -2828,19 +2828,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/valve-wheel/wire0_front.webp?2b9a6cfd36",
+"u": "pics/10-prison-services/valve-wheel/wire0_front.webp?5efcd22ec6",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/wire1_front.webp?2b9a6cfd36",
+"u": "pics/10-prison-services/valve-wheel/wire1_front.webp?5efcd22ec6",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/wire2_front.webp?2b9a6cfd36",
+"u": "pics/10-prison-services/valve-wheel/wire2_front.webp?5efcd22ec6",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/wire3_front.webp?2b9a6cfd36",
+"u": "pics/10-prison-services/valve-wheel/wire3_front.webp?5efcd22ec6",
 "t": "Level 3"
 }
 ]
@@ -2849,19 +2849,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/valve-wheel/latest_side.webp?2b9a6cfd36",
+"u": "pics/10-prison-services/valve-wheel/latest_side.webp?5efcd22ec6",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/lod1_side.webp?2b9a6cfd36",
+"u": "pics/10-prison-services/valve-wheel/lod1_side.webp?5efcd22ec6",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/lod2_side.webp?2b9a6cfd36",
+"u": "pics/10-prison-services/valve-wheel/lod2_side.webp?5efcd22ec6",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/lod3_side.webp?2b9a6cfd36",
+"u": "pics/10-prison-services/valve-wheel/lod3_side.webp?5efcd22ec6",
 "t": "Level 3"
 }
 ]
@@ -2870,19 +2870,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/valve-wheel/wire0_side.webp?2b9a6cfd36",
+"u": "pics/10-prison-services/valve-wheel/wire0_side.webp?5efcd22ec6",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/wire1_side.webp?2b9a6cfd36",
+"u": "pics/10-prison-services/valve-wheel/wire1_side.webp?5efcd22ec6",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/wire2_side.webp?2b9a6cfd36",
+"u": "pics/10-prison-services/valve-wheel/wire2_side.webp?5efcd22ec6",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/valve-wheel/wire3_side.webp?2b9a6cfd36",
+"u": "pics/10-prison-services/valve-wheel/wire3_side.webp?5efcd22ec6",
 "t": "Level 3"
 }
 ]
@@ -17201,18 +17201,18 @@
 "what": "14-docks/wood-pallet",
 "name": "Wood pallet",
 "place": "Docks",
-"status": "review",
-"pr": "",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/273",
 "triangles": [
-1572,
-492,
-212,
+2832,
+632,
+280,
 132
 ],
-"note": "Changed for the group's part check, which it passes; it is already in the game list. Each board now has four flat nails per beam instead of three raised ones, after a real specification for dock pallets, and the board edges are slightly rougher. Size, boards and wood color are the same.",
-"rev": "a10dfe9882",
-"updated": "2026-12-31T21:21Z",
-"thumb": "pics/14-docks/wood-pallet/latest_front.webp?a10dfe9882",
+"note": "",
+"rev": "50a25e1955",
+"updated": "2026-12-31T22:10Z",
+"thumb": "pics/14-docks/wood-pallet/latest_front.webp?50a25e1955",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
@@ -17236,11 +17236,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/14-docks/wood-pallet/original_front.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/original_front.webp?50a25e1955",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/wood-pallet/latest_front.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/latest_front.webp?50a25e1955",
 "t": "New"
 }
 ]
@@ -17249,11 +17249,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/14-docks/wood-pallet/original_back.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/original_back.webp?50a25e1955",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/wood-pallet/latest_back.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/latest_back.webp?50a25e1955",
 "t": "New"
 }
 ]
@@ -17262,11 +17262,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/14-docks/wood-pallet/original_side.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/original_side.webp?50a25e1955",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/wood-pallet/latest_side.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/latest_side.webp?50a25e1955",
 "t": "New"
 }
 ]
@@ -17275,7 +17275,7 @@
 "t": "Close-up: nails",
 "im": [
 {
-"u": "pics/14-docks/wood-pallet/nails.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/nails.webp?50a25e1955",
 "t": ""
 }
 ]
@@ -17284,7 +17284,7 @@
 "t": "Close-up: wedge",
 "im": [
 {
-"u": "pics/14-docks/wood-pallet/wedge.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/wedge.webp?50a25e1955",
 "t": ""
 }
 ]
@@ -17293,7 +17293,7 @@
 "t": "Close-up: low",
 "im": [
 {
-"u": "pics/14-docks/wood-pallet/low.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/low.webp?50a25e1955",
 "t": ""
 }
 ]
@@ -17302,19 +17302,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/wood-pallet/latest_front.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/latest_front.webp?50a25e1955",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/wood-pallet/lod1_front.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/lod1_front.webp?50a25e1955",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/wood-pallet/lod2_front.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/lod2_front.webp?50a25e1955",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/wood-pallet/lod3_front.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/lod3_front.webp?50a25e1955",
 "t": "Level 3"
 }
 ]
@@ -17323,19 +17323,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/wood-pallet/wire0_front.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/wire0_front.webp?50a25e1955",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/wood-pallet/wire1_front.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/wire1_front.webp?50a25e1955",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/wood-pallet/wire2_front.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/wire2_front.webp?50a25e1955",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/wood-pallet/wire3_front.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/wire3_front.webp?50a25e1955",
 "t": "Level 3"
 }
 ]
@@ -17344,19 +17344,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/wood-pallet/latest_back.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/latest_back.webp?50a25e1955",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/wood-pallet/lod1_back.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/lod1_back.webp?50a25e1955",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/wood-pallet/lod2_back.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/lod2_back.webp?50a25e1955",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/wood-pallet/lod3_back.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/lod3_back.webp?50a25e1955",
 "t": "Level 3"
 }
 ]
@@ -17365,19 +17365,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/wood-pallet/wire0_back.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/wire0_back.webp?50a25e1955",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/wood-pallet/wire1_back.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/wire1_back.webp?50a25e1955",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/wood-pallet/wire2_back.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/wire2_back.webp?50a25e1955",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/wood-pallet/wire3_back.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/wire3_back.webp?50a25e1955",
 "t": "Level 3"
 }
 ]
@@ -17386,19 +17386,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/wood-pallet/latest_side.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/latest_side.webp?50a25e1955",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/wood-pallet/lod1_side.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/lod1_side.webp?50a25e1955",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/wood-pallet/lod2_side.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/lod2_side.webp?50a25e1955",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/wood-pallet/lod3_side.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/lod3_side.webp?50a25e1955",
 "t": "Level 3"
 }
 ]
@@ -17407,19 +17407,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/wood-pallet/wire0_side.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/wire0_side.webp?50a25e1955",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/wood-pallet/wire1_side.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/wire1_side.webp?50a25e1955",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/wood-pallet/wire2_side.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/wire2_side.webp?50a25e1955",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/wood-pallet/wire3_side.webp?a10dfe9882",
+"u": "pics/14-docks/wood-pallet/wire3_side.webp?50a25e1955",
 "t": "Level 3"
 }
 ]
