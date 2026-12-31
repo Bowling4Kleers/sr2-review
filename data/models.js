@@ -843,24 +843,24 @@ window.MODELS=[
 "what": "10-prison-services/fire-alarm-pull-station",
 "name": "Fire alarm pull station",
 "place": "Prison services",
-"status": "merged",
-"pr": "https://github.com/genesisdone/sr2-remodelling/pull/82",
+"status": "review",
+"pr": "",
 "triangles": [
-1528,
-478,
-268,
-148
+1856,
+642,
+242,
+194
 ],
-"note": "",
-"rev": "c235d2aef6",
-"updated": "2026-12-24T04:12Z",
-"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-alarm-pull-station/latest_front.webp",
+"note": "Changed for the group's part check, which it passes; it is already in the game list. The red is darker now, like the game's own, and FIRE ALARM has clearer white letters. After a real pull station: a rounder frame, a deeper opening, an open slot for the handle, no screws on the front and no gap line on the sides. PULL DOWN and the arrow are dark red.",
+"rev": "b593039e8d",
+"updated": "2026-12-31T22:24Z",
+"thumb": "pics/10-prison-services/fire-alarm-pull-station/latest_front.webp?b593039e8d",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/10-prison-services/fire-alarm-pull-station/sheet-look.webp?88293cef05",
+"u": "pics/10-prison-services/fire-alarm-pull-station/sheet-look.webp?61f7855e74",
 "t": ""
 }
 ]
@@ -869,7 +869,7 @@ window.MODELS=[
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/10-prison-services/fire-alarm-pull-station/sheet-all.webp?919aa8fc61",
+"u": "pics/10-prison-services/fire-alarm-pull-station/sheet-all.webp?ab416fbef4",
 "t": ""
 }
 ]
@@ -878,11 +878,11 @@ window.MODELS=[
 "t": "Front, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-alarm-pull-station/original_front.webp",
+"u": "pics/10-prison-services/fire-alarm-pull-station/original_front.webp?b593039e8d",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-alarm-pull-station/latest_front.webp",
+"u": "pics/10-prison-services/fire-alarm-pull-station/latest_front.webp?b593039e8d",
 "t": "New"
 }
 ]
@@ -891,21 +891,12 @@ window.MODELS=[
 "t": "Side, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-alarm-pull-station/original_side.webp",
+"u": "pics/10-prison-services/fire-alarm-pull-station/original_side.webp?b593039e8d",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-alarm-pull-station/latest_side.webp",
+"u": "pics/10-prison-services/fire-alarm-pull-station/latest_side.webp?b593039e8d",
 "t": "New"
-}
-]
-},
-{
-"t": "Close-up: straight",
-"im": [
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-alarm-pull-station/straight.webp",
-"t": ""
 }
 ]
 },
@@ -913,7 +904,16 @@ window.MODELS=[
 "t": "Close-up: handle",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-alarm-pull-station/handle.webp",
+"u": "pics/10-prison-services/fire-alarm-pull-station/handle.webp?b593039e8d",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: straight",
+"im": [
+{
+"u": "pics/10-prison-services/fire-alarm-pull-station/straight.webp?b593039e8d",
 "t": ""
 }
 ]
@@ -922,19 +922,19 @@ window.MODELS=[
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-alarm-pull-station/latest_front.webp",
+"u": "pics/10-prison-services/fire-alarm-pull-station/latest_front.webp?b593039e8d",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-alarm-pull-station/lod1_front.webp",
+"u": "pics/10-prison-services/fire-alarm-pull-station/lod1_front.webp?b593039e8d",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-alarm-pull-station/lod2_front.webp",
+"u": "pics/10-prison-services/fire-alarm-pull-station/lod2_front.webp?b593039e8d",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-alarm-pull-station/lod3_front.webp",
+"u": "pics/10-prison-services/fire-alarm-pull-station/lod3_front.webp?b593039e8d",
 "t": "Level 3"
 }
 ]
@@ -943,19 +943,19 @@ window.MODELS=[
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-alarm-pull-station/wire0_front.webp",
+"u": "pics/10-prison-services/fire-alarm-pull-station/wire0_front.webp?b593039e8d",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-alarm-pull-station/wire1_front.webp",
+"u": "pics/10-prison-services/fire-alarm-pull-station/wire1_front.webp?b593039e8d",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-alarm-pull-station/wire2_front.webp",
+"u": "pics/10-prison-services/fire-alarm-pull-station/wire2_front.webp?b593039e8d",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-alarm-pull-station/wire3_front.webp",
+"u": "pics/10-prison-services/fire-alarm-pull-station/wire3_front.webp?b593039e8d",
 "t": "Level 3"
 }
 ]
@@ -964,19 +964,19 @@ window.MODELS=[
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-alarm-pull-station/latest_side.webp",
+"u": "pics/10-prison-services/fire-alarm-pull-station/latest_side.webp?b593039e8d",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-alarm-pull-station/lod1_side.webp",
+"u": "pics/10-prison-services/fire-alarm-pull-station/lod1_side.webp?b593039e8d",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-alarm-pull-station/lod2_side.webp",
+"u": "pics/10-prison-services/fire-alarm-pull-station/lod2_side.webp?b593039e8d",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-alarm-pull-station/lod3_side.webp",
+"u": "pics/10-prison-services/fire-alarm-pull-station/lod3_side.webp?b593039e8d",
 "t": "Level 3"
 }
 ]
@@ -985,19 +985,19 @@ window.MODELS=[
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-alarm-pull-station/wire0_side.webp",
+"u": "pics/10-prison-services/fire-alarm-pull-station/wire0_side.webp?b593039e8d",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-alarm-pull-station/wire1_side.webp",
+"u": "pics/10-prison-services/fire-alarm-pull-station/wire1_side.webp?b593039e8d",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-alarm-pull-station/wire2_side.webp",
+"u": "pics/10-prison-services/fire-alarm-pull-station/wire2_side.webp?b593039e8d",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/10-prison-services/fire-alarm-pull-station/wire3_side.webp",
+"u": "pics/10-prison-services/fire-alarm-pull-station/wire3_side.webp?b593039e8d",
 "t": "Level 3"
 }
 ]
@@ -1063,6 +1063,41 @@ window.MODELS=[
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Fire_alarm_pull_station_at_Wheaton_Metro_parking_garage_-01-_%289717578009%29.jpg"
 }
 ]
+},
+{
+"t": "Fire alarm pull station",
+"page": "https://firealarms.tv/collection/simplex-4251-20/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Fire alarm pull station",
+"page": "https://firealarms.tv/collection/simplex-4251-20/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Fire alarm pull station",
+"page": "https://firealarms.tv/collection/simplex-4251-20/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Fire alarm pull station",
+"page": "https://firealarms.tv/collection/simplex-4251-20-2/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Fire alarm pull station",
+"page": "https://firealarms.tv/collection/simplex-4251-20-2/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Fire alarm pull station",
+"page": "https://fazone.net/html/simplex_4251-20.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Fire alarm pull station",
+"page": "https://firealarms.tv/collection/simplex-4251-20/",
+"msg": "This photo is only on its own website and cannot be shown here."
 }
 ]
 },
