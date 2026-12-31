@@ -14760,24 +14760,24 @@
 "what": "14-docks/pallet-b",
 "name": "Pallet b",
 "place": "Docks",
-"status": "merged",
-"pr": "https://github.com/genesisdone/sr2-remodelling/pull/165",
+"status": "review",
+"pr": "",
 "triangles": [
-3024,
-1016,
-516,
+2880,
+584,
+336,
 144
 ],
-"note": "",
-"rev": "a5c7b2475a",
-"updated": "2026-12-29T23:44Z",
-"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/latest_front.webp",
+"note": "This is the broken pallet. Changed for the group's part check, which it passes; it is already in the game list. The nails standing where a board was torn off are thinner, a real size, and rusty brown. The driven nails are flat, four per beam. Boards, breaks, size and wood color are the same.",
+"rev": "67206c407a",
+"updated": "2026-12-31T22:23Z",
+"thumb": "pics/14-docks/pallet-b/latest_front.webp?67206c407a",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/14-docks/pallet-b/sheet-look.webp?1d019d3438",
+"u": "pics/14-docks/pallet-b/sheet-look.webp?e9646f2732",
 "t": ""
 }
 ]
@@ -14786,7 +14786,7 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/14-docks/pallet-b/sheet-all.webp?957d1c75a6",
+"u": "pics/14-docks/pallet-b/sheet-all.webp?1062196764",
 "t": ""
 }
 ]
@@ -14795,11 +14795,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/original_front.webp",
+"u": "pics/14-docks/pallet-b/original_front.webp?67206c407a",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/latest_front.webp",
+"u": "pics/14-docks/pallet-b/latest_front.webp?67206c407a",
 "t": "New"
 }
 ]
@@ -14808,11 +14808,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/original_side.webp",
+"u": "pics/14-docks/pallet-b/original_side.webp?67206c407a",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/latest_side.webp",
+"u": "pics/14-docks/pallet-b/latest_side.webp?67206c407a",
 "t": "New"
 }
 ]
@@ -14821,11 +14821,11 @@
 "t": "Top, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/original_top.webp",
+"u": "pics/14-docks/pallet-b/original_top.webp?67206c407a",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/latest_top.webp",
+"u": "pics/14-docks/pallet-b/latest_top.webp?67206c407a",
 "t": "New"
 }
 ]
@@ -14834,7 +14834,7 @@
 "t": "Close-up: pins",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/pins.webp",
+"u": "pics/14-docks/pallet-b/pins.webp?67206c407a",
 "t": ""
 }
 ]
@@ -14843,7 +14843,7 @@
 "t": "Close-up: break",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/break.webp",
+"u": "pics/14-docks/pallet-b/break.webp?67206c407a",
 "t": ""
 }
 ]
@@ -14852,7 +14852,7 @@
 "t": "Close-up: slant",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/slant.webp",
+"u": "pics/14-docks/pallet-b/slant.webp?67206c407a",
 "t": ""
 }
 ]
@@ -14861,7 +14861,7 @@
 "t": "Close-up: board",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/board.webp",
+"u": "pics/14-docks/pallet-b/board.webp?67206c407a",
 "t": ""
 }
 ]
@@ -14870,7 +14870,7 @@
 "t": "Close-up: low",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/low.webp",
+"u": "pics/14-docks/pallet-b/low.webp?67206c407a",
 "t": ""
 }
 ]
@@ -14879,19 +14879,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/latest_front.webp",
+"u": "pics/14-docks/pallet-b/latest_front.webp?67206c407a",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/lod1_front.webp",
+"u": "pics/14-docks/pallet-b/lod1_front.webp?67206c407a",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/lod2_front.webp",
+"u": "pics/14-docks/pallet-b/lod2_front.webp?67206c407a",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/lod3_front.webp",
+"u": "pics/14-docks/pallet-b/lod3_front.webp?67206c407a",
 "t": "Level 3"
 }
 ]
@@ -14900,19 +14900,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/wire0_front.webp",
+"u": "pics/14-docks/pallet-b/wire0_front.webp?67206c407a",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/wire1_front.webp",
+"u": "pics/14-docks/pallet-b/wire1_front.webp?67206c407a",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/wire2_front.webp",
+"u": "pics/14-docks/pallet-b/wire2_front.webp?67206c407a",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/wire3_front.webp",
+"u": "pics/14-docks/pallet-b/wire3_front.webp?67206c407a",
 "t": "Level 3"
 }
 ]
@@ -14921,19 +14921,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/latest_side.webp",
+"u": "pics/14-docks/pallet-b/latest_side.webp?67206c407a",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/lod1_side.webp",
+"u": "pics/14-docks/pallet-b/lod1_side.webp?67206c407a",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/lod2_side.webp",
+"u": "pics/14-docks/pallet-b/lod2_side.webp?67206c407a",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/lod3_side.webp",
+"u": "pics/14-docks/pallet-b/lod3_side.webp?67206c407a",
 "t": "Level 3"
 }
 ]
@@ -14942,19 +14942,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/wire0_side.webp",
+"u": "pics/14-docks/pallet-b/wire0_side.webp?67206c407a",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/wire1_side.webp",
+"u": "pics/14-docks/pallet-b/wire1_side.webp?67206c407a",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/wire2_side.webp",
+"u": "pics/14-docks/pallet-b/wire2_side.webp?67206c407a",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/wire3_side.webp",
+"u": "pics/14-docks/pallet-b/wire3_side.webp?67206c407a",
 "t": "Level 3"
 }
 ]
@@ -14963,19 +14963,19 @@
 "t": "Top, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/latest_top.webp",
+"u": "pics/14-docks/pallet-b/latest_top.webp?67206c407a",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/lod1_top.webp",
+"u": "pics/14-docks/pallet-b/lod1_top.webp?67206c407a",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/lod2_top.webp",
+"u": "pics/14-docks/pallet-b/lod2_top.webp?67206c407a",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/lod3_top.webp",
+"u": "pics/14-docks/pallet-b/lod3_top.webp?67206c407a",
 "t": "Level 3"
 }
 ]
@@ -14984,19 +14984,19 @@
 "t": "Top, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/wire0_top.webp",
+"u": "pics/14-docks/pallet-b/wire0_top.webp?67206c407a",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/wire1_top.webp",
+"u": "pics/14-docks/pallet-b/wire1_top.webp?67206c407a",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/wire2_top.webp",
+"u": "pics/14-docks/pallet-b/wire2_top.webp?67206c407a",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/pallet-b/wire3_top.webp",
+"u": "pics/14-docks/pallet-b/wire3_top.webp?67206c407a",
 "t": "Level 3"
 }
 ]
@@ -15012,11 +15012,6 @@
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Broken_wooden_chip_pallets.jpg"
 }
 ]
-},
-{
-"t": "Wood pallet",
-"page": "https://www.phsinc.com/pallet/wood-pallets/s-4840bht/",
-"msg": "This photo is only on its own website and cannot be shown here."
 },
 {
 "t": "Wood pallet",
@@ -15055,6 +15050,56 @@
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/170712-N-RZ514-062_%2835783256901%29.jpg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/170712-N-RZ514-062_%2835783256901%29.jpg"
+}
+]
+},
+{
+"t": "Pallet",
+"page": "https://ukaa.com/reclaimed-pine-timber-joists-22064",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Pallet",
+"page": "https://ukaa.com/reclaimed-pine-timber-joists-22064",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Pallet",
+"page": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-P/MIL-P-15943D_5893/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Pallet nail",
+"page": "https://www.unitload.vt.edu/content/dam/unitload_vt_edu/graduate-research-and-subpages-pictures-and-docs/thesis-and-dissertations-/Franco%20-%20ETD%20-%20Evaluation%20of%20the%20Improved%20Stevedore%20Pallet.pdf",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Pallet nail",
+"page": "https://commons.wikimedia.org/wiki/File:Rostige_N%C3%A4gel_--_2021_--_4236.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Rostige_N%C3%A4gel_--_2021_--_4236.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Rostige_N%C3%A4gel_--_2021_--_4236.jpg"
+}
+]
+},
+{
+"t": "Pallet nail",
+"page": "https://commons.wikimedia.org/wiki/File:Nail_(66712093).jpeg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Nail_%2866712093%29.jpeg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Nail_%2866712093%29.jpeg"
+}
+]
+},
+{
+"t": "Pallet nail",
+"page": "https://commons.wikimedia.org/wiki/File:20171016Nagel1.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/20171016Nagel1.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/20171016Nagel1.jpg"
 }
 ]
 }
