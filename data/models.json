@@ -1336,18 +1336,18 @@
 "what": "10-prison-services/floor-grating",
 "name": "Floor grating",
 "place": "Prison services",
-"status": "review",
-"pr": "",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/271",
 "triangles": [
-2640,
+6672,
 1220,
 524,
 262
 ],
-"note": "Changed for the group's part check, which it passes; it is already in the game list. Nearly the same as before: the weld beads where the bars meet are painted instead of modelled, and the bars are a touch thinner, a real 3 inch size.",
-"rev": "725bc3eeeb",
-"updated": "2026-12-31T20:54Z",
-"thumb": "pics/10-prison-services/floor-grating/latest_front.webp?725bc3eeeb",
+"note": "",
+"rev": "c6c76d9871",
+"updated": "2026-12-31T21:15Z",
+"thumb": "pics/10-prison-services/floor-grating/latest_front.webp?c6c76d9871",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
@@ -1371,11 +1371,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/original_front.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/original_front.webp?c6c76d9871",
 "t": "Original"
 },
 {
-"u": "pics/10-prison-services/floor-grating/latest_front.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/latest_front.webp?c6c76d9871",
 "t": "New"
 }
 ]
@@ -1384,11 +1384,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/original_side.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/original_side.webp?c6c76d9871",
 "t": "Original"
 },
 {
-"u": "pics/10-prison-services/floor-grating/latest_side.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/latest_side.webp?c6c76d9871",
 "t": "New"
 }
 ]
@@ -1397,11 +1397,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/original_back.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/original_back.webp?c6c76d9871",
 "t": "Original"
 },
 {
-"u": "pics/10-prison-services/floor-grating/latest_back.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/latest_back.webp?c6c76d9871",
 "t": "New"
 }
 ]
@@ -1410,7 +1410,7 @@
 "t": "Close-up: cross",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/cross.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/cross.webp?c6c76d9871",
 "t": ""
 }
 ]
@@ -1419,7 +1419,7 @@
 "t": "Close-up: rim",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/rim.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/rim.webp?c6c76d9871",
 "t": ""
 }
 ]
@@ -1428,7 +1428,7 @@
 "t": "Close-up: foot",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/foot.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/foot.webp?c6c76d9871",
 "t": ""
 }
 ]
@@ -1437,7 +1437,7 @@
 "t": "Close-up: outer",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/outer.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/outer.webp?c6c76d9871",
 "t": ""
 }
 ]
@@ -1446,19 +1446,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/latest_front.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/latest_front.webp?c6c76d9871",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/floor-grating/lod1_front.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/lod1_front.webp?c6c76d9871",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/floor-grating/lod2_front.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/lod2_front.webp?c6c76d9871",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/floor-grating/lod3_front.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/lod3_front.webp?c6c76d9871",
 "t": "Level 3"
 }
 ]
@@ -1467,19 +1467,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/wire0_front.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/wire0_front.webp?c6c76d9871",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/floor-grating/wire1_front.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/wire1_front.webp?c6c76d9871",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/floor-grating/wire2_front.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/wire2_front.webp?c6c76d9871",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/floor-grating/wire3_front.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/wire3_front.webp?c6c76d9871",
 "t": "Level 3"
 }
 ]
@@ -1488,19 +1488,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/latest_side.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/latest_side.webp?c6c76d9871",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/floor-grating/lod1_side.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/lod1_side.webp?c6c76d9871",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/floor-grating/lod2_side.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/lod2_side.webp?c6c76d9871",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/floor-grating/lod3_side.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/lod3_side.webp?c6c76d9871",
 "t": "Level 3"
 }
 ]
@@ -1509,19 +1509,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/wire0_side.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/wire0_side.webp?c6c76d9871",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/floor-grating/wire1_side.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/wire1_side.webp?c6c76d9871",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/floor-grating/wire2_side.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/wire2_side.webp?c6c76d9871",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/floor-grating/wire3_side.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/wire3_side.webp?c6c76d9871",
 "t": "Level 3"
 }
 ]
@@ -1530,19 +1530,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/latest_back.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/latest_back.webp?c6c76d9871",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/floor-grating/lod1_back.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/lod1_back.webp?c6c76d9871",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/floor-grating/lod2_back.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/lod2_back.webp?c6c76d9871",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/floor-grating/lod3_back.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/lod3_back.webp?c6c76d9871",
 "t": "Level 3"
 }
 ]
@@ -1551,19 +1551,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/floor-grating/wire0_back.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/wire0_back.webp?c6c76d9871",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/floor-grating/wire1_back.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/wire1_back.webp?c6c76d9871",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/floor-grating/wire2_back.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/wire2_back.webp?c6c76d9871",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/floor-grating/wire3_back.webp?725bc3eeeb",
+"u": "pics/10-prison-services/floor-grating/wire3_back.webp?c6c76d9871",
 "t": "Level 3"
 }
 ]
@@ -14121,18 +14121,18 @@
 "what": "14-docks/life-preserver",
 "name": "Life preserver",
 "place": "Docks",
-"status": "review",
-"pr": "",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/270",
 "triangles": [
 4548,
 1080,
-540,
+384,
 180
 ],
-"note": "Changed for the group's part check; it is already in the game list. Up close it looks the same as before. The third level of detail is rounder, so the white ring no longer shows beside the red bands.",
-"rev": "4b307a8853",
-"updated": "2026-12-31T20:35Z",
-"thumb": "pics/14-docks/life-preserver/latest_front.webp?4b307a8853",
+"note": "",
+"rev": "ee79e29da7",
+"updated": "2026-12-31T21:15Z",
+"thumb": "pics/14-docks/life-preserver/latest_front.webp?ee79e29da7",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
@@ -14156,11 +14156,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/14-docks/life-preserver/original_front.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/original_front.webp?ee79e29da7",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/life-preserver/latest_front.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/latest_front.webp?ee79e29da7",
 "t": "New"
 }
 ]
@@ -14169,11 +14169,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/14-docks/life-preserver/original_back.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/original_back.webp?ee79e29da7",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/life-preserver/latest_back.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/latest_back.webp?ee79e29da7",
 "t": "New"
 }
 ]
@@ -14182,11 +14182,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/14-docks/life-preserver/original_side.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/original_side.webp?ee79e29da7",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/life-preserver/latest_side.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/latest_side.webp?ee79e29da7",
 "t": "New"
 }
 ]
@@ -14195,16 +14195,7 @@
 "t": "Close-up: band",
 "im": [
 {
-"u": "pics/14-docks/life-preserver/band.webp?4b307a8853",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: canvas",
-"im": [
-{
-"u": "pics/14-docks/life-preserver/canvas.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/band.webp?ee79e29da7",
 "t": ""
 }
 ]
@@ -14213,7 +14204,16 @@
 "t": "Close-up: rope",
 "im": [
 {
-"u": "pics/14-docks/life-preserver/rope.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/rope.webp?ee79e29da7",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: canvas",
+"im": [
+{
+"u": "pics/14-docks/life-preserver/canvas.webp?ee79e29da7",
 "t": ""
 }
 ]
@@ -14222,19 +14222,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/life-preserver/latest_front.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/latest_front.webp?ee79e29da7",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/life-preserver/lod1_front.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/lod1_front.webp?ee79e29da7",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/life-preserver/lod2_front.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/lod2_front.webp?ee79e29da7",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/life-preserver/lod3_front.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/lod3_front.webp?ee79e29da7",
 "t": "Level 3"
 }
 ]
@@ -14243,19 +14243,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/life-preserver/wire0_front.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/wire0_front.webp?ee79e29da7",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/life-preserver/wire1_front.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/wire1_front.webp?ee79e29da7",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/life-preserver/wire2_front.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/wire2_front.webp?ee79e29da7",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/life-preserver/wire3_front.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/wire3_front.webp?ee79e29da7",
 "t": "Level 3"
 }
 ]
@@ -14264,19 +14264,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/life-preserver/latest_back.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/latest_back.webp?ee79e29da7",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/life-preserver/lod1_back.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/lod1_back.webp?ee79e29da7",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/life-preserver/lod2_back.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/lod2_back.webp?ee79e29da7",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/life-preserver/lod3_back.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/lod3_back.webp?ee79e29da7",
 "t": "Level 3"
 }
 ]
@@ -14285,19 +14285,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/life-preserver/wire0_back.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/wire0_back.webp?ee79e29da7",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/life-preserver/wire1_back.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/wire1_back.webp?ee79e29da7",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/life-preserver/wire2_back.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/wire2_back.webp?ee79e29da7",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/life-preserver/wire3_back.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/wire3_back.webp?ee79e29da7",
 "t": "Level 3"
 }
 ]
@@ -14306,19 +14306,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/life-preserver/latest_side.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/latest_side.webp?ee79e29da7",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/life-preserver/lod1_side.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/lod1_side.webp?ee79e29da7",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/life-preserver/lod2_side.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/lod2_side.webp?ee79e29da7",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/life-preserver/lod3_side.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/lod3_side.webp?ee79e29da7",
 "t": "Level 3"
 }
 ]
@@ -14327,19 +14327,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/life-preserver/wire0_side.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/wire0_side.webp?ee79e29da7",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/life-preserver/wire1_side.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/wire1_side.webp?ee79e29da7",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/life-preserver/wire2_side.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/wire2_side.webp?ee79e29da7",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/life-preserver/wire3_side.webp?4b307a8853",
+"u": "pics/14-docks/life-preserver/wire3_side.webp?ee79e29da7",
 "t": "Level 3"
 }
 ]
@@ -16535,18 +16535,18 @@
 "what": "14-docks/steel-barrel",
 "name": "Steel barrel",
 "place": "Docks",
-"status": "review",
-"pr": "",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/268",
 "triangles": [
-7522,
-1966,
-806,
-402
+7092,
+1792,
+746,
+400
 ],
-"note": "Changed for the group's part check; it is already in the game list. New: both plugs in the lid follow the maker's drawings (six sided rims, deep cups, a grip bar in the large one), and the sign is now a real sticker with a white border lying on the paint, with EXPLOSIVES about twice as tall, the same share of the sticker as in the game. Size, hoops, white paint and rust are the same.",
-"rev": "2a0626c766",
-"updated": "2026-12-31T19:56Z",
-"thumb": "pics/14-docks/steel-barrel/latest_front.webp?2a0626c766",
+"note": "",
+"rev": "21020518d9",
+"updated": "2026-12-31T21:15Z",
+"thumb": "pics/14-docks/steel-barrel/latest_front.webp?21020518d9",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
@@ -16570,11 +16570,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/14-docks/steel-barrel/original_front.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/original_front.webp?21020518d9",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/steel-barrel/latest_front.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/latest_front.webp?21020518d9",
 "t": "New"
 }
 ]
@@ -16583,11 +16583,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/14-docks/steel-barrel/original_back.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/original_back.webp?21020518d9",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/steel-barrel/latest_back.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/latest_back.webp?21020518d9",
 "t": "New"
 }
 ]
@@ -16596,11 +16596,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/14-docks/steel-barrel/original_side.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/original_side.webp?21020518d9",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/steel-barrel/latest_side.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/latest_side.webp?21020518d9",
 "t": "New"
 }
 ]
@@ -16609,16 +16609,7 @@
 "t": "Close-up: sign",
 "im": [
 {
-"u": "pics/14-docks/steel-barrel/sign.webp?2a0626c766",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: top",
-"im": [
-{
-"u": "pics/14-docks/steel-barrel/top.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/sign.webp?21020518d9",
 "t": ""
 }
 ]
@@ -16627,7 +16618,7 @@
 "t": "Close-up: low",
 "im": [
 {
-"u": "pics/14-docks/steel-barrel/low.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/low.webp?21020518d9",
 "t": ""
 }
 ]
@@ -16636,19 +16627,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/steel-barrel/latest_front.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/latest_front.webp?21020518d9",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/steel-barrel/lod1_front.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/lod1_front.webp?21020518d9",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/steel-barrel/lod2_front.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/lod2_front.webp?21020518d9",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/steel-barrel/lod3_front.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/lod3_front.webp?21020518d9",
 "t": "Level 3"
 }
 ]
@@ -16657,19 +16648,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/steel-barrel/wire0_front.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/wire0_front.webp?21020518d9",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/steel-barrel/wire1_front.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/wire1_front.webp?21020518d9",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/steel-barrel/wire2_front.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/wire2_front.webp?21020518d9",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/steel-barrel/wire3_front.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/wire3_front.webp?21020518d9",
 "t": "Level 3"
 }
 ]
@@ -16678,19 +16669,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/steel-barrel/latest_back.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/latest_back.webp?21020518d9",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/steel-barrel/lod1_back.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/lod1_back.webp?21020518d9",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/steel-barrel/lod2_back.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/lod2_back.webp?21020518d9",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/steel-barrel/lod3_back.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/lod3_back.webp?21020518d9",
 "t": "Level 3"
 }
 ]
@@ -16699,19 +16690,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/steel-barrel/wire0_back.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/wire0_back.webp?21020518d9",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/steel-barrel/wire1_back.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/wire1_back.webp?21020518d9",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/steel-barrel/wire2_back.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/wire2_back.webp?21020518d9",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/steel-barrel/wire3_back.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/wire3_back.webp?21020518d9",
 "t": "Level 3"
 }
 ]
@@ -16720,19 +16711,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/steel-barrel/latest_side.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/latest_side.webp?21020518d9",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/steel-barrel/lod1_side.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/lod1_side.webp?21020518d9",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/steel-barrel/lod2_side.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/lod2_side.webp?21020518d9",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/steel-barrel/lod3_side.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/lod3_side.webp?21020518d9",
 "t": "Level 3"
 }
 ]
@@ -16741,19 +16732,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/steel-barrel/wire0_side.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/wire0_side.webp?21020518d9",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/steel-barrel/wire1_side.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/wire1_side.webp?21020518d9",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/steel-barrel/wire2_side.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/wire2_side.webp?21020518d9",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/steel-barrel/wire3_side.webp?2a0626c766",
+"u": "pics/14-docks/steel-barrel/wire3_side.webp?21020518d9",
 "t": "Level 3"
 }
 ]
@@ -16851,18 +16842,18 @@
 "what": "14-docks/traffic-signal",
 "name": "Traffic signal",
 "place": "Docks",
-"status": "review",
-"pr": "",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/269",
 "triangles": [
-736,
-320,
-192,
+832,
+392,
+128,
 100
 ],
-"note": "This is the yellow bend sign on a post. Changed for the group's part check, which it passes; it is already in the game list. The bolts are now really six sided and have cleaner zinc. Plate, arrow and post look the same.",
-"rev": "e6db64012a",
-"updated": "2026-12-31T20:53Z",
-"thumb": "pics/14-docks/traffic-signal/latest_front.webp?e6db64012a",
+"note": "",
+"rev": "e31d2d0eab",
+"updated": "2026-12-31T21:15Z",
+"thumb": "pics/14-docks/traffic-signal/latest_front.webp?e31d2d0eab",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
@@ -16886,11 +16877,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/original_front.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/original_front.webp?e31d2d0eab",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/traffic-signal/latest_front.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/latest_front.webp?e31d2d0eab",
 "t": "New"
 }
 ]
@@ -16899,11 +16890,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/original_side.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/original_side.webp?e31d2d0eab",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/traffic-signal/latest_side.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/latest_side.webp?e31d2d0eab",
 "t": "New"
 }
 ]
@@ -16912,12 +16903,21 @@
 "t": "Top, original and new",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/original_top.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/original_top.webp?e31d2d0eab",
 "t": "Original"
 },
 {
-"u": "pics/14-docks/traffic-signal/latest_top.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/latest_top.webp?e31d2d0eab",
 "t": "New"
+}
+]
+},
+{
+"t": "Close-up: face",
+"im": [
+{
+"u": "pics/14-docks/traffic-signal/face.webp?e31d2d0eab",
+"t": ""
 }
 ]
 },
@@ -16925,7 +16925,7 @@
 "t": "Close-up: bent",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/bent.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/bent.webp?e31d2d0eab",
 "t": ""
 }
 ]
@@ -16934,25 +16934,7 @@
 "t": "Close-up: bolt",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/bolt.webp?e6db64012a",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: face",
-"im": [
-{
-"u": "pics/14-docks/traffic-signal/face.webp?e6db64012a",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: holes",
-"im": [
-{
-"u": "pics/14-docks/traffic-signal/holes.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/bolt.webp?e31d2d0eab",
 "t": ""
 }
 ]
@@ -16961,7 +16943,16 @@
 "t": "Close-up: nut",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/nut.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/nut.webp?e31d2d0eab",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: holes",
+"im": [
+{
+"u": "pics/14-docks/traffic-signal/holes.webp?e31d2d0eab",
 "t": ""
 }
 ]
@@ -16970,19 +16961,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/latest_front.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/latest_front.webp?e31d2d0eab",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/traffic-signal/lod1_front.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/lod1_front.webp?e31d2d0eab",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/traffic-signal/lod2_front.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/lod2_front.webp?e31d2d0eab",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/traffic-signal/lod3_front.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/lod3_front.webp?e31d2d0eab",
 "t": "Level 3"
 }
 ]
@@ -16991,19 +16982,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/wire0_front.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/wire0_front.webp?e31d2d0eab",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/traffic-signal/wire1_front.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/wire1_front.webp?e31d2d0eab",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/traffic-signal/wire2_front.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/wire2_front.webp?e31d2d0eab",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/traffic-signal/wire3_front.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/wire3_front.webp?e31d2d0eab",
 "t": "Level 3"
 }
 ]
@@ -17012,19 +17003,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/latest_side.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/latest_side.webp?e31d2d0eab",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/traffic-signal/lod1_side.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/lod1_side.webp?e31d2d0eab",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/traffic-signal/lod2_side.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/lod2_side.webp?e31d2d0eab",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/traffic-signal/lod3_side.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/lod3_side.webp?e31d2d0eab",
 "t": "Level 3"
 }
 ]
@@ -17033,19 +17024,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/wire0_side.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/wire0_side.webp?e31d2d0eab",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/traffic-signal/wire1_side.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/wire1_side.webp?e31d2d0eab",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/traffic-signal/wire2_side.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/wire2_side.webp?e31d2d0eab",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/traffic-signal/wire3_side.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/wire3_side.webp?e31d2d0eab",
 "t": "Level 3"
 }
 ]
@@ -17054,19 +17045,19 @@
 "t": "Top, levels of detail, near to far",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/latest_top.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/latest_top.webp?e31d2d0eab",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/traffic-signal/lod1_top.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/lod1_top.webp?e31d2d0eab",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/traffic-signal/lod2_top.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/lod2_top.webp?e31d2d0eab",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/traffic-signal/lod3_top.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/lod3_top.webp?e31d2d0eab",
 "t": "Level 3"
 }
 ]
@@ -17075,19 +17066,19 @@
 "t": "Top, wireframes, near to far",
 "im": [
 {
-"u": "pics/14-docks/traffic-signal/wire0_top.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/wire0_top.webp?e31d2d0eab",
 "t": "Level 0"
 },
 {
-"u": "pics/14-docks/traffic-signal/wire1_top.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/wire1_top.webp?e31d2d0eab",
 "t": "Level 1"
 },
 {
-"u": "pics/14-docks/traffic-signal/wire2_top.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/wire2_top.webp?e31d2d0eab",
 "t": "Level 2"
 },
 {
-"u": "pics/14-docks/traffic-signal/wire3_top.webp?e6db64012a",
+"u": "pics/14-docks/traffic-signal/wire3_top.webp?e31d2d0eab",
 "t": "Level 3"
 }
 ]
@@ -34931,15 +34922,15 @@
 "what": "10-prison-services/steel-stairs",
 "name": "Steel stairs",
 "place": "Prison services",
-"status": "review",
-"pr": "",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/250",
 "triangles": [
 2400,
 1280,
 694,
 364
 ],
-"note": "Changed after your approval, for the group's part check; its request is open and is only updated once you agree. New: rebuilt after a stair maker's manual. Bolts, post shoes and foot plates are gone (nothing real showed them), the steps have a folded steel edge instead of grooves, the side beams are real channels and the rail is slightly thicker. Length, width, step height and colors are the same. The part check itself stays open: the rule wants three rounded edges on the concrete and real photos only show two.",
+"note": "",
 "rev": "83e405888f",
 "updated": "2026-12-31T20:39Z",
 "thumb": "pics/10-prison-services/steel-stairs/latest_front.webp?83e405888f",
@@ -35879,15 +35870,15 @@
 "what": "12-staff-and-kitchen/desk-papers",
 "name": "Desk papers",
 "place": "Staff and kitchen",
-"status": "review",
-"pr": "",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/247",
 "triangles": [
 334,
 175,
 134,
 101
 ],
-"note": "Changed after your approval, for the group's part check; its request is open and is only updated once you agree. The binder's blue cloth is smoother than before, because it was much rougher than on photos of real binders. Shape, size, colors and label are the same.",
+"note": "",
 "rev": "14241e5dff",
 "updated": "2026-12-31T20:10Z",
 "thumb": "pics/12-staff-and-kitchen/desk-papers/latest_front.webp?14241e5dff",
@@ -36213,15 +36204,15 @@
 110
 ],
 "note": "",
-"rev": "d28b346860",
-"updated": "2026-12-25T11:55Z",
-"thumb": "pics/13-operating-room-and-evidence/glass-bar/latest_front.webp?d28b346860",
+"rev": "3cdecf4fcb",
+"updated": "2026-12-31T21:15Z",
+"thumb": "pics/13-operating-room-and-evidence/glass-bar/latest_front.webp?3cdecf4fcb",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/sheet-look.webp?e88118513b",
+"u": "pics/13-operating-room-and-evidence/glass-bar/sheet-look.webp?ab56ec4746",
 "t": ""
 }
 ]
@@ -36230,7 +36221,7 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/sheet-all.webp?8dcc0101b7",
+"u": "pics/13-operating-room-and-evidence/glass-bar/sheet-all.webp?45e475495d",
 "t": ""
 }
 ]
@@ -36239,11 +36230,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/original_front.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/original_front.webp?3cdecf4fcb",
 "t": "Original"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/latest_front.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/latest_front.webp?3cdecf4fcb",
 "t": "New"
 }
 ]
@@ -36252,11 +36243,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/original_side.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/original_side.webp?3cdecf4fcb",
 "t": "Original"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/latest_side.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/latest_side.webp?3cdecf4fcb",
 "t": "New"
 }
 ]
@@ -36265,12 +36256,21 @@
 "t": "Top, original and new",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/original_top.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/original_top.webp?3cdecf4fcb",
 "t": "Original"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/latest_top.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/latest_top.webp?3cdecf4fcb",
 "t": "New"
+}
+]
+},
+{
+"t": "Close-up: handle",
+"im": [
+{
+"u": "pics/13-operating-room-and-evidence/glass-bar/handle.webp?3cdecf4fcb",
+"t": ""
 }
 ]
 },
@@ -36278,7 +36278,7 @@
 "t": "Close-up: inside",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/inside.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/inside.webp?3cdecf4fcb",
 "t": ""
 }
 ]
@@ -36287,7 +36287,7 @@
 "t": "Close-up: rim",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/rim.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/rim.webp?3cdecf4fcb",
 "t": ""
 }
 ]
@@ -36296,16 +36296,16 @@
 "t": "Close-up: joint",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/joint.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/joint.webp?3cdecf4fcb",
 "t": ""
 }
 ]
 },
 {
-"t": "Close-up: handle",
+"t": "Close-up: underside",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/handle.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/underside.webp?3cdecf4fcb",
 "t": ""
 }
 ]
@@ -36314,19 +36314,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/latest_front.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/latest_front.webp?3cdecf4fcb",
 "t": "Level 0"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/lod1_front.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod1_front.webp?3cdecf4fcb",
 "t": "Level 1"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/lod2_front.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod2_front.webp?3cdecf4fcb",
 "t": "Level 2"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/lod3_front.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod3_front.webp?3cdecf4fcb",
 "t": "Level 3"
 }
 ]
@@ -36335,19 +36335,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/wire0_front.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire0_front.webp?3cdecf4fcb",
 "t": "Level 0"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/wire1_front.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire1_front.webp?3cdecf4fcb",
 "t": "Level 1"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/wire2_front.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire2_front.webp?3cdecf4fcb",
 "t": "Level 2"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/wire3_front.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire3_front.webp?3cdecf4fcb",
 "t": "Level 3"
 }
 ]
@@ -36356,19 +36356,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/latest_side.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/latest_side.webp?3cdecf4fcb",
 "t": "Level 0"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/lod1_side.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod1_side.webp?3cdecf4fcb",
 "t": "Level 1"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/lod2_side.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod2_side.webp?3cdecf4fcb",
 "t": "Level 2"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/lod3_side.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod3_side.webp?3cdecf4fcb",
 "t": "Level 3"
 }
 ]
@@ -36377,19 +36377,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/wire0_side.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire0_side.webp?3cdecf4fcb",
 "t": "Level 0"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/wire1_side.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire1_side.webp?3cdecf4fcb",
 "t": "Level 1"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/wire2_side.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire2_side.webp?3cdecf4fcb",
 "t": "Level 2"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/wire3_side.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire3_side.webp?3cdecf4fcb",
 "t": "Level 3"
 }
 ]
@@ -36398,19 +36398,19 @@
 "t": "Top, levels of detail, near to far",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/latest_top.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/latest_top.webp?3cdecf4fcb",
 "t": "Level 0"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/lod1_top.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod1_top.webp?3cdecf4fcb",
 "t": "Level 1"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/lod2_top.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod2_top.webp?3cdecf4fcb",
 "t": "Level 2"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/lod3_top.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/lod3_top.webp?3cdecf4fcb",
 "t": "Level 3"
 }
 ]
@@ -36419,19 +36419,19 @@
 "t": "Top, wireframes, near to far",
 "im": [
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/wire0_top.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire0_top.webp?3cdecf4fcb",
 "t": "Level 0"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/wire1_top.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire1_top.webp?3cdecf4fcb",
 "t": "Level 1"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/wire2_top.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire2_top.webp?3cdecf4fcb",
 "t": "Level 2"
 },
 {
-"u": "pics/13-operating-room-and-evidence/glass-bar/wire3_top.webp?d28b346860",
+"u": "pics/13-operating-room-and-evidence/glass-bar/wire3_top.webp?3cdecf4fcb",
 "t": "Level 3"
 }
 ]
@@ -36476,6 +36476,31 @@
 {
 "t": "Glass",
 "page": "https://glassrenu.com/learning-center/reference-handbook/damage-specification-sheets/glass-chip/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Coffee mug",
+"page": "https://www.webstaurantstore.com/tuxton-bsm-1202-duratux-12-oz-saffron-china-c-handle-mug-case/303CHM12YE.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Coffee mug",
+"page": "https://www.webstaurantstore.com/tuxton-bsm-1202-duratux-12-oz-saffron-china-c-handle-mug-case/303CHM12YE.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Coffee mug",
+"page": "https://www.webstaurantstore.com/tuxton-bsm-1202-duratux-12-oz-saffron-china-c-handle-mug-case/303CHM12YE.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Coffee mug",
+"page": "https://www.webstaurantstore.com/international-tableware-hearth-11-oz-caramel-stoneware-mug-case/3938481CA.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Coffee mug",
+"page": "https://www.webstaurantstore.com/tuxton-bsm-1202-duratux-12-oz-saffron-china-c-handle-mug-case/303CHM12YE.html",
 "msg": "This photo is only on its own website and cannot be shown here."
 }
 ]
