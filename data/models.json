@@ -16471,24 +16471,24 @@
 "what": "14-docks/steel-barrel",
 "name": "Steel barrel",
 "place": "Docks",
-"status": "merged",
-"pr": "https://github.com/genesisdone/sr2-remodelling/pull/37",
+"status": "review",
+"pr": "",
 "triangles": [
-7092,
-1792,
-746,
-400
+7522,
+1966,
+806,
+402
 ],
-"note": "",
-"rev": "21020518d9",
-"updated": "2026-12-29T23:44Z",
-"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/latest_front.webp",
+"note": "Changed for the group's part check; it is already in the game list. New: both plugs in the lid follow the maker's drawings (six sided rims, deep cups, a grip bar in the large one), rust no longer covers the 1 on the sign, and the sign is a little brighter so it reads well. Size, hoops, white paint and rust are the same.",
+"rev": "14427012a7",
+"updated": "2026-12-31T00:35Z",
+"thumb": "pics/14-docks/steel-barrel/latest_front.webp?14427012a7",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/14-docks/steel-barrel/sheet-look.webp?ffe0b959bc",
+"u": "pics/14-docks/steel-barrel/sheet-look.webp?1913ad29ba",
 "t": ""
 }
 ]
@@ -16497,7 +16497,7 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/14-docks/steel-barrel/sheet-all.webp?1654adf17b",
+"u": "pics/14-docks/steel-barrel/sheet-all.webp?3ce5bed237",
 "t": ""
 }
 ]
@@ -16506,11 +16506,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/original_front.webp",
+"u": "pics/14-docks/steel-barrel/original_front.webp?14427012a7",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/latest_front.webp",
+"u": "pics/14-docks/steel-barrel/latest_front.webp?14427012a7",
 "t": "New"
 }
 ]
@@ -16519,11 +16519,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/original_back.webp",
+"u": "pics/14-docks/steel-barrel/original_back.webp?14427012a7",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/latest_back.webp",
+"u": "pics/14-docks/steel-barrel/latest_back.webp?14427012a7",
 "t": "New"
 }
 ]
@@ -16532,11 +16532,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/original_side.webp",
+"u": "pics/14-docks/steel-barrel/original_side.webp?14427012a7",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/latest_side.webp",
+"u": "pics/14-docks/steel-barrel/latest_side.webp?14427012a7",
 "t": "New"
 }
 ]
@@ -16545,7 +16545,16 @@
 "t": "Close-up: sign",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/sign.webp",
+"u": "pics/14-docks/steel-barrel/sign.webp?14427012a7",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: top",
+"im": [
+{
+"u": "pics/14-docks/steel-barrel/top.webp?14427012a7",
 "t": ""
 }
 ]
@@ -16554,7 +16563,7 @@
 "t": "Close-up: low",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/low.webp",
+"u": "pics/14-docks/steel-barrel/low.webp?14427012a7",
 "t": ""
 }
 ]
@@ -16563,19 +16572,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/latest_front.webp",
+"u": "pics/14-docks/steel-barrel/latest_front.webp?14427012a7",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/lod1_front.webp",
+"u": "pics/14-docks/steel-barrel/lod1_front.webp?14427012a7",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/lod2_front.webp",
+"u": "pics/14-docks/steel-barrel/lod2_front.webp?14427012a7",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/lod3_front.webp",
+"u": "pics/14-docks/steel-barrel/lod3_front.webp?14427012a7",
 "t": "Level 3"
 }
 ]
@@ -16584,19 +16593,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/wire0_front.webp",
+"u": "pics/14-docks/steel-barrel/wire0_front.webp?14427012a7",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/wire1_front.webp",
+"u": "pics/14-docks/steel-barrel/wire1_front.webp?14427012a7",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/wire2_front.webp",
+"u": "pics/14-docks/steel-barrel/wire2_front.webp?14427012a7",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/wire3_front.webp",
+"u": "pics/14-docks/steel-barrel/wire3_front.webp?14427012a7",
 "t": "Level 3"
 }
 ]
@@ -16605,19 +16614,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/latest_back.webp",
+"u": "pics/14-docks/steel-barrel/latest_back.webp?14427012a7",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/lod1_back.webp",
+"u": "pics/14-docks/steel-barrel/lod1_back.webp?14427012a7",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/lod2_back.webp",
+"u": "pics/14-docks/steel-barrel/lod2_back.webp?14427012a7",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/lod3_back.webp",
+"u": "pics/14-docks/steel-barrel/lod3_back.webp?14427012a7",
 "t": "Level 3"
 }
 ]
@@ -16626,19 +16635,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/wire0_back.webp",
+"u": "pics/14-docks/steel-barrel/wire0_back.webp?14427012a7",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/wire1_back.webp",
+"u": "pics/14-docks/steel-barrel/wire1_back.webp?14427012a7",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/wire2_back.webp",
+"u": "pics/14-docks/steel-barrel/wire2_back.webp?14427012a7",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/wire3_back.webp",
+"u": "pics/14-docks/steel-barrel/wire3_back.webp?14427012a7",
 "t": "Level 3"
 }
 ]
@@ -16647,19 +16656,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/latest_side.webp",
+"u": "pics/14-docks/steel-barrel/latest_side.webp?14427012a7",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/lod1_side.webp",
+"u": "pics/14-docks/steel-barrel/lod1_side.webp?14427012a7",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/lod2_side.webp",
+"u": "pics/14-docks/steel-barrel/lod2_side.webp?14427012a7",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/lod3_side.webp",
+"u": "pics/14-docks/steel-barrel/lod3_side.webp?14427012a7",
 "t": "Level 3"
 }
 ]
@@ -16668,19 +16677,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/wire0_side.webp",
+"u": "pics/14-docks/steel-barrel/wire0_side.webp?14427012a7",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/wire1_side.webp",
+"u": "pics/14-docks/steel-barrel/wire1_side.webp?14427012a7",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/wire2_side.webp",
+"u": "pics/14-docks/steel-barrel/wire2_side.webp?14427012a7",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/steel-barrel/wire3_side.webp",
+"u": "pics/14-docks/steel-barrel/wire3_side.webp?14427012a7",
 "t": "Level 3"
 }
 ]
@@ -16736,6 +16745,41 @@
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Abandoned_rusty_oil_drum_with_moss_Hatfield_Broad_Oak.jpg"
 }
 ]
+},
+{
+"t": "Steel barrel",
+"page": "https://containerexchanger.com/bulk-containers/storage-drums-for-sale/used-55-gallons-steel-drums-previous-food-grade-kansas/s011193",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Steel barrel",
+"page": "https://containerexchanger.com/bulk-containers/storage-drums-for-sale/used-55-gallon-food-grade-closed-head-steel-drums-sealed-tops-w-2-bungs-minnesota/s010344",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Steel barrel",
+"page": "https://www.thecarycompany.com/2-s-250-visegrip-ii-zinc-drum-plug-gv-93w-gasket-200-bx-26wvg6",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Steel barrel",
+"page": "https://www.thecarycompany.com/2-s-250-rieke-visegrip-ii-drum-plug-gv-43-gasket-26wvg4",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Steel barrel",
+"page": "https://www.thecarycompany.com/3-4-s-200-visegrip-ii-zinc-durm-plug-gv-91w-gasket-500-bx-26wvg7",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Steel barrel",
+"page": "https://www.thecarycompany.com/3-4-s-200-rieke-visegrip-ii-drum-plug-g-v-41-gasket-26wvg5",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Steel barrel",
+"page": "https://www.thecarycompany.com/55-gallon-tight-head-tin-plating-drum-un-rated",
+"msg": "This photo is only on its own website and cannot be shown here."
 }
 ]
 },
@@ -19987,18 +20031,18 @@
 "what": "16-fences-gates-and-street/concrete-barrier",
 "name": "Concrete barrier",
 "place": "Fences gates and street",
-"status": "review",
-"pr": "",
+"status": "pr",
+"pr": "https://github.com/genesisdone/sr2-remodelling/pull/258",
 "triangles": [
-2152,
-1062,
-88,
+1812,
+962,
+112,
 36
 ],
-"note": "Changed for the group's part check; it is already in the game list. New: the bend between the two slopes sits lower, as on a real New Jersey barrier (before, it had the game's height), two round holes at the foot of each end, a lower slot, rounded end edges. Size, side holes and colors are the same.",
-"rev": "0988a1ef87",
-"updated": "2026-12-30T22:39Z",
-"thumb": "pics/16-fences-gates-and-street/concrete-barrier/latest_front.webp?0988a1ef87",
+"note": "",
+"rev": "175999db7c",
+"updated": "2026-12-31T00:35Z",
+"thumb": "pics/16-fences-gates-and-street/concrete-barrier/latest_front.webp?175999db7c",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
@@ -20022,11 +20066,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/original_front.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/original_front.webp?175999db7c",
 "t": "Original"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_front.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_front.webp?175999db7c",
 "t": "New"
 }
 ]
@@ -20035,11 +20079,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/original_back.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/original_back.webp?175999db7c",
 "t": "Original"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_back.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_back.webp?175999db7c",
 "t": "New"
 }
 ]
@@ -20048,11 +20092,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/original_side.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/original_side.webp?175999db7c",
 "t": "Original"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_side.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_side.webp?175999db7c",
 "t": "New"
 }
 ]
@@ -20061,7 +20105,7 @@
 "t": "Close-up: end",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/end.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/end.webp?175999db7c",
 "t": ""
 }
 ]
@@ -20070,25 +20114,7 @@
 "t": "Close-up: hole",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/hole.webp?0988a1ef87",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: foot",
-"im": [
-{
-"u": "pics/16-fences-gates-and-street/concrete-barrier/foot.webp?0988a1ef87",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: top",
-"im": [
-{
-"u": "pics/16-fences-gates-and-street/concrete-barrier/top.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/hole.webp?175999db7c",
 "t": ""
 }
 ]
@@ -20097,19 +20123,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_front.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_front.webp?175999db7c",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod1_front.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod1_front.webp?175999db7c",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod2_front.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod2_front.webp?175999db7c",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod3_front.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod3_front.webp?175999db7c",
 "t": "Level 3"
 }
 ]
@@ -20118,19 +20144,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire0_front.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire0_front.webp?175999db7c",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire1_front.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire1_front.webp?175999db7c",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire2_front.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire2_front.webp?175999db7c",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire3_front.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire3_front.webp?175999db7c",
 "t": "Level 3"
 }
 ]
@@ -20139,19 +20165,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_back.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_back.webp?175999db7c",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod1_back.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod1_back.webp?175999db7c",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod2_back.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod2_back.webp?175999db7c",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod3_back.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod3_back.webp?175999db7c",
 "t": "Level 3"
 }
 ]
@@ -20160,19 +20186,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire0_back.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire0_back.webp?175999db7c",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire1_back.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire1_back.webp?175999db7c",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire2_back.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire2_back.webp?175999db7c",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire3_back.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire3_back.webp?175999db7c",
 "t": "Level 3"
 }
 ]
@@ -20181,19 +20207,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_side.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_side.webp?175999db7c",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod1_side.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod1_side.webp?175999db7c",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod2_side.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod2_side.webp?175999db7c",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod3_side.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod3_side.webp?175999db7c",
 "t": "Level 3"
 }
 ]
@@ -20202,19 +20228,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire0_side.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire0_side.webp?175999db7c",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire1_side.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire1_side.webp?175999db7c",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire2_side.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire2_side.webp?175999db7c",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire3_side.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire3_side.webp?175999db7c",
 "t": "Level 3"
 }
 ]
