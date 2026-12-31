@@ -17201,24 +17201,24 @@ window.MODELS=[
 "what": "14-docks/wood-pallet",
 "name": "Wood pallet",
 "place": "Docks",
-"status": "merged",
-"pr": "https://github.com/genesisdone/sr2-remodelling/pull/40",
+"status": "review",
+"pr": "",
 "triangles": [
-2832,
-632,
-280,
+1572,
+492,
+212,
 132
 ],
-"note": "",
-"rev": "50a25e1955",
-"updated": "2026-12-29T23:44Z",
-"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/latest_front.webp",
+"note": "Changed for the group's part check, which it passes; it is already in the game list. Each board now has four flat nails per beam instead of three raised ones, after a real specification for dock pallets, and the board edges are slightly rougher. Size, boards and wood color are the same.",
+"rev": "a10dfe9882",
+"updated": "2026-12-31T21:21Z",
+"thumb": "pics/14-docks/wood-pallet/latest_front.webp?a10dfe9882",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/14-docks/wood-pallet/sheet-look.webp?2f8edbf349",
+"u": "pics/14-docks/wood-pallet/sheet-look.webp?d624f29981",
 "t": ""
 }
 ]
@@ -17227,7 +17227,7 @@ window.MODELS=[
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/14-docks/wood-pallet/sheet-all.webp?0dde1141b1",
+"u": "pics/14-docks/wood-pallet/sheet-all.webp?81b77302c2",
 "t": ""
 }
 ]
@@ -17236,11 +17236,11 @@ window.MODELS=[
 "t": "Front, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/original_front.webp",
+"u": "pics/14-docks/wood-pallet/original_front.webp?a10dfe9882",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/latest_front.webp",
+"u": "pics/14-docks/wood-pallet/latest_front.webp?a10dfe9882",
 "t": "New"
 }
 ]
@@ -17249,11 +17249,11 @@ window.MODELS=[
 "t": "Back, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/original_back.webp",
+"u": "pics/14-docks/wood-pallet/original_back.webp?a10dfe9882",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/latest_back.webp",
+"u": "pics/14-docks/wood-pallet/latest_back.webp?a10dfe9882",
 "t": "New"
 }
 ]
@@ -17262,11 +17262,11 @@ window.MODELS=[
 "t": "Side, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/original_side.webp",
+"u": "pics/14-docks/wood-pallet/original_side.webp?a10dfe9882",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/latest_side.webp",
+"u": "pics/14-docks/wood-pallet/latest_side.webp?a10dfe9882",
 "t": "New"
 }
 ]
@@ -17275,7 +17275,7 @@ window.MODELS=[
 "t": "Close-up: nails",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/nails.webp",
+"u": "pics/14-docks/wood-pallet/nails.webp?a10dfe9882",
 "t": ""
 }
 ]
@@ -17284,7 +17284,7 @@ window.MODELS=[
 "t": "Close-up: wedge",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/wedge.webp",
+"u": "pics/14-docks/wood-pallet/wedge.webp?a10dfe9882",
 "t": ""
 }
 ]
@@ -17293,7 +17293,7 @@ window.MODELS=[
 "t": "Close-up: low",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/low.webp",
+"u": "pics/14-docks/wood-pallet/low.webp?a10dfe9882",
 "t": ""
 }
 ]
@@ -17302,19 +17302,19 @@ window.MODELS=[
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/latest_front.webp",
+"u": "pics/14-docks/wood-pallet/latest_front.webp?a10dfe9882",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/lod1_front.webp",
+"u": "pics/14-docks/wood-pallet/lod1_front.webp?a10dfe9882",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/lod2_front.webp",
+"u": "pics/14-docks/wood-pallet/lod2_front.webp?a10dfe9882",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/lod3_front.webp",
+"u": "pics/14-docks/wood-pallet/lod3_front.webp?a10dfe9882",
 "t": "Level 3"
 }
 ]
@@ -17323,19 +17323,19 @@ window.MODELS=[
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/wire0_front.webp",
+"u": "pics/14-docks/wood-pallet/wire0_front.webp?a10dfe9882",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/wire1_front.webp",
+"u": "pics/14-docks/wood-pallet/wire1_front.webp?a10dfe9882",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/wire2_front.webp",
+"u": "pics/14-docks/wood-pallet/wire2_front.webp?a10dfe9882",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/wire3_front.webp",
+"u": "pics/14-docks/wood-pallet/wire3_front.webp?a10dfe9882",
 "t": "Level 3"
 }
 ]
@@ -17344,19 +17344,19 @@ window.MODELS=[
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/latest_back.webp",
+"u": "pics/14-docks/wood-pallet/latest_back.webp?a10dfe9882",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/lod1_back.webp",
+"u": "pics/14-docks/wood-pallet/lod1_back.webp?a10dfe9882",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/lod2_back.webp",
+"u": "pics/14-docks/wood-pallet/lod2_back.webp?a10dfe9882",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/lod3_back.webp",
+"u": "pics/14-docks/wood-pallet/lod3_back.webp?a10dfe9882",
 "t": "Level 3"
 }
 ]
@@ -17365,19 +17365,19 @@ window.MODELS=[
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/wire0_back.webp",
+"u": "pics/14-docks/wood-pallet/wire0_back.webp?a10dfe9882",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/wire1_back.webp",
+"u": "pics/14-docks/wood-pallet/wire1_back.webp?a10dfe9882",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/wire2_back.webp",
+"u": "pics/14-docks/wood-pallet/wire2_back.webp?a10dfe9882",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/wire3_back.webp",
+"u": "pics/14-docks/wood-pallet/wire3_back.webp?a10dfe9882",
 "t": "Level 3"
 }
 ]
@@ -17386,19 +17386,19 @@ window.MODELS=[
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/latest_side.webp",
+"u": "pics/14-docks/wood-pallet/latest_side.webp?a10dfe9882",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/lod1_side.webp",
+"u": "pics/14-docks/wood-pallet/lod1_side.webp?a10dfe9882",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/lod2_side.webp",
+"u": "pics/14-docks/wood-pallet/lod2_side.webp?a10dfe9882",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/lod3_side.webp",
+"u": "pics/14-docks/wood-pallet/lod3_side.webp?a10dfe9882",
 "t": "Level 3"
 }
 ]
@@ -17407,19 +17407,19 @@ window.MODELS=[
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/wire0_side.webp",
+"u": "pics/14-docks/wood-pallet/wire0_side.webp?a10dfe9882",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/wire1_side.webp",
+"u": "pics/14-docks/wood-pallet/wire1_side.webp?a10dfe9882",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/wire2_side.webp",
+"u": "pics/14-docks/wood-pallet/wire2_side.webp?a10dfe9882",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/14-docks/wood-pallet/wire3_side.webp",
+"u": "pics/14-docks/wood-pallet/wire3_side.webp?a10dfe9882",
 "t": "Level 3"
 }
 ]
@@ -17478,6 +17478,36 @@ window.MODELS=[
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/170712-N-RZ514-062_%2835783256901%29.jpg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/170712-N-RZ514-062_%2835783256901%29.jpg"
+}
+]
+},
+{
+"t": "Pallet",
+"page": "https://ukaa.com/reclaimed-pine-timber-joists-22064",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Pallet",
+"page": "https://ukaa.com/reclaimed-pine-timber-joists-22064",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Pallet",
+"page": "https://everyspec.com/MIL-SPECS/MIL-SPECS-MIL-P/MIL-P-15943D_5893/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Pallet",
+"page": "https://www.unitload.vt.edu/content/dam/unitload_vt_edu/graduate-research-and-subpages-pictures-and-docs/thesis-and-dissertations-/Franco%20-%20ETD%20-%20Evaluation%20of%20the%20Improved%20Stevedore%20Pallet.pdf",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Pallet nail",
+"page": "https://commons.wikimedia.org/wiki/File:Rostige_N%C3%A4gel_--_2021_--_4236.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Rostige_N%C3%A4gel_--_2021_--_4236.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Rostige_N%C3%A4gel_--_2021_--_4236.jpg"
 }
 ]
 }
