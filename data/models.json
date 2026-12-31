@@ -18495,24 +18495,24 @@
 "what": "15-warden-garden/picket-fence",
 "name": "Picket fence",
 "place": "Warden garden",
-"status": "merged",
-"pr": "https://github.com/genesisdone/sr2-remodelling/pull/115",
+"status": "review",
+"pr": "",
 "triangles": [
 370,
 214,
-214,
-214
+206,
+202
 ],
-"note": "",
-"rev": "a8e63e7271",
-"updated": "2026-12-25T03:16Z",
-"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/latest_front.webp",
+"note": "Changed for the group's part check, which it passes; it is already in the game list. Nearly nothing to see: the nail heads are 1 mm smaller, a real size, and at the two farthest levels the chipped points are a little blunter.",
+"rev": "cf8e76a909",
+"updated": "2026-12-31T22:52Z",
+"thumb": "pics/15-warden-garden/picket-fence/latest_front.webp?cf8e76a909",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/15-warden-garden/picket-fence/sheet-look.webp?eb33765e38",
+"u": "pics/15-warden-garden/picket-fence/sheet-look.webp?37597c9878",
 "t": ""
 }
 ]
@@ -18521,7 +18521,7 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/15-warden-garden/picket-fence/sheet-all.webp?8779c86fbc",
+"u": "pics/15-warden-garden/picket-fence/sheet-all.webp?5485b4874e",
 "t": ""
 }
 ]
@@ -18530,11 +18530,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/original_front.webp",
+"u": "pics/15-warden-garden/picket-fence/original_front.webp?cf8e76a909",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/latest_front.webp",
+"u": "pics/15-warden-garden/picket-fence/latest_front.webp?cf8e76a909",
 "t": "New"
 }
 ]
@@ -18543,11 +18543,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/original_side.webp",
+"u": "pics/15-warden-garden/picket-fence/original_side.webp?cf8e76a909",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/latest_side.webp",
+"u": "pics/15-warden-garden/picket-fence/latest_side.webp?cf8e76a909",
 "t": "New"
 }
 ]
@@ -18556,21 +18556,12 @@
 "t": "Top, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/original_top.webp",
+"u": "pics/15-warden-garden/picket-fence/original_top.webp?cf8e76a909",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/latest_top.webp",
+"u": "pics/15-warden-garden/picket-fence/latest_top.webp?cf8e76a909",
 "t": "New"
-}
-]
-},
-{
-"t": "Close-up: points",
-"im": [
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/points.webp",
-"t": ""
 }
 ]
 },
@@ -18578,7 +18569,7 @@
 "t": "Close-up: broken",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/broken.webp",
+"u": "pics/15-warden-garden/picket-fence/broken.webp?cf8e76a909",
 "t": ""
 }
 ]
@@ -18587,16 +18578,7 @@
 "t": "Close-up: cap",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/cap.webp",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: nails",
-"im": [
-{
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/nails.webp",
+"u": "pics/15-warden-garden/picket-fence/cap.webp?cf8e76a909",
 "t": ""
 }
 ]
@@ -18605,7 +18587,25 @@
 "t": "Close-up: feet",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/feet.webp",
+"u": "pics/15-warden-garden/picket-fence/feet.webp?cf8e76a909",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: nails",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/nails.webp?cf8e76a909",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: points",
+"im": [
+{
+"u": "pics/15-warden-garden/picket-fence/points.webp?cf8e76a909",
 "t": ""
 }
 ]
@@ -18614,19 +18614,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/latest_front.webp",
+"u": "pics/15-warden-garden/picket-fence/latest_front.webp?cf8e76a909",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/lod1_front.webp",
+"u": "pics/15-warden-garden/picket-fence/lod1_front.webp?cf8e76a909",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/lod2_front.webp",
+"u": "pics/15-warden-garden/picket-fence/lod2_front.webp?cf8e76a909",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/lod3_front.webp",
+"u": "pics/15-warden-garden/picket-fence/lod3_front.webp?cf8e76a909",
 "t": "Level 3"
 }
 ]
@@ -18635,19 +18635,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/wire0_front.webp",
+"u": "pics/15-warden-garden/picket-fence/wire0_front.webp?cf8e76a909",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/wire1_front.webp",
+"u": "pics/15-warden-garden/picket-fence/wire1_front.webp?cf8e76a909",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/wire2_front.webp",
+"u": "pics/15-warden-garden/picket-fence/wire2_front.webp?cf8e76a909",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/wire3_front.webp",
+"u": "pics/15-warden-garden/picket-fence/wire3_front.webp?cf8e76a909",
 "t": "Level 3"
 }
 ]
@@ -18656,19 +18656,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/latest_side.webp",
+"u": "pics/15-warden-garden/picket-fence/latest_side.webp?cf8e76a909",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/lod1_side.webp",
+"u": "pics/15-warden-garden/picket-fence/lod1_side.webp?cf8e76a909",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/lod2_side.webp",
+"u": "pics/15-warden-garden/picket-fence/lod2_side.webp?cf8e76a909",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/lod3_side.webp",
+"u": "pics/15-warden-garden/picket-fence/lod3_side.webp?cf8e76a909",
 "t": "Level 3"
 }
 ]
@@ -18677,19 +18677,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/wire0_side.webp",
+"u": "pics/15-warden-garden/picket-fence/wire0_side.webp?cf8e76a909",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/wire1_side.webp",
+"u": "pics/15-warden-garden/picket-fence/wire1_side.webp?cf8e76a909",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/wire2_side.webp",
+"u": "pics/15-warden-garden/picket-fence/wire2_side.webp?cf8e76a909",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/wire3_side.webp",
+"u": "pics/15-warden-garden/picket-fence/wire3_side.webp?cf8e76a909",
 "t": "Level 3"
 }
 ]
@@ -18698,19 +18698,19 @@
 "t": "Top, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/latest_top.webp",
+"u": "pics/15-warden-garden/picket-fence/latest_top.webp?cf8e76a909",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/lod1_top.webp",
+"u": "pics/15-warden-garden/picket-fence/lod1_top.webp?cf8e76a909",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/lod2_top.webp",
+"u": "pics/15-warden-garden/picket-fence/lod2_top.webp?cf8e76a909",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/lod3_top.webp",
+"u": "pics/15-warden-garden/picket-fence/lod3_top.webp?cf8e76a909",
 "t": "Level 3"
 }
 ]
@@ -18719,19 +18719,19 @@
 "t": "Top, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/wire0_top.webp",
+"u": "pics/15-warden-garden/picket-fence/wire0_top.webp?cf8e76a909",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/wire1_top.webp",
+"u": "pics/15-warden-garden/picket-fence/wire1_top.webp?cf8e76a909",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/wire2_top.webp",
+"u": "pics/15-warden-garden/picket-fence/wire2_top.webp?cf8e76a909",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/15-warden-garden/picket-fence/wire3_top.webp",
+"u": "pics/15-warden-garden/picket-fence/wire3_top.webp?cf8e76a909",
 "t": "Level 3"
 }
 ]
@@ -18765,6 +18765,41 @@
 {
 "u": "https://commons.wikimedia.org/wiki/Special:FilePath/HFF%21_%2814928646235%29.jpg?width=1280",
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/HFF%21_%2814928646235%29.jpg"
+}
+]
+},
+{
+"t": "Picket fence",
+"page": "https://www.homedepot.com/p/ProWood-3-8-in-x-3-3-8-in-x-40-1-4-in-Western-Red-Cedar-Pointed-Top-Wood-Fence-Picket-18-Pack-243756/206755904",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Picket fence",
+"page": "https://www.homedepot.com/p/ProWood-3-8-in-x-3-3-8-in-x-40-1-4-in-Western-Red-Cedar-Pointed-Top-Wood-Fence-Picket-18-Pack-243756/206755904",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Picket fence",
+"page": "https://www.homedepot.com/p/4-in-x-4-in-x-8-ft-2-Ground-Contact-Pressure-Treated-Southern-Yellow-Pine-Wood-Post-194354/205220341",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Picket fence",
+"page": "https://www.homedepot.com/p/1-25-in-x-6-in-x-8-ft-S4S-Radiata-Pine-Primed-Finger-Joint-Trim-Board-9654-PFJBD/206845690",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Picket fence",
+"page": "https://cdn.shopify.com/s/files/1/2393/7423/files/Wood_-_4-ft_Picket_Fence.pdf",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Nail",
+"page": "https://commons.wikimedia.org/wiki/File:Rostige_N%C3%A4gel_--_2021_--_4236.jpg",
+"im": [
+{
+"u": "https://commons.wikimedia.org/wiki/Special:FilePath/Rostige_N%C3%A4gel_--_2021_--_4236.jpg?width=1280",
+"big": "https://commons.wikimedia.org/wiki/Special:FilePath/Rostige_N%C3%A4gel_--_2021_--_4236.jpg"
 }
 ]
 }
