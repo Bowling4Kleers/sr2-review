@@ -7932,21 +7932,21 @@
 "status": "review",
 "pr": "",
 "triangles": [
-3192,
-1266,
-286,
-272
+5372,
+1812,
+930,
+370
 ],
-"note": "Only the soda can is made so far (it stands 145 times in the game). The game's own REAL HIGH SODA POP print in the same places and colors, drawn anew and sharp, on a black aluminium can with rolled rim, pull tab and domed base. The figures and small print of the nutrition panel are our own, because the old ones could not be read; the 32 fl oz fit the can's large size. It uses more triangles than usual for something this small (272 at the farthest level), so the print does not shift there. The bowl of nuts and the cutting board are not made yet.",
-"rev": "06f3719e34",
-"updated": "2026-12-25T11:55Z",
-"thumb": "pics/12-staff-and-kitchen/food-odds/latest_front.webp?06f3719e34",
+"note": "Only the soda can is made so far; the bowl of nuts and the cutting board are open. Changed for the group's part check, which it passes: the lid is now a separate part with a rolled seam, a deep groove and a tab with a real finger hole, and the black paint is smoother and a little glossier. Artwork and size are the same.",
+"rev": "744ba0629d",
+"updated": "2026-12-31T20:49Z",
+"thumb": "pics/12-staff-and-kitchen/food-odds/latest_front.webp?744ba0629d",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/food-odds/sheet-look.webp?412a08307e",
+"u": "pics/12-staff-and-kitchen/food-odds/sheet-look.webp?8beb9a99cb",
 "t": ""
 }
 ]
@@ -7955,7 +7955,7 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/food-odds/sheet-all.webp?351c19e069",
+"u": "pics/12-staff-and-kitchen/food-odds/sheet-all.webp?ef75c5ddd0",
 "t": ""
 }
 ]
@@ -7964,11 +7964,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/food-odds/original_front.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/original_front.webp?744ba0629d",
 "t": "Original"
 },
 {
-"u": "pics/12-staff-and-kitchen/food-odds/latest_front.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/latest_front.webp?744ba0629d",
 "t": "New"
 }
 ]
@@ -7977,11 +7977,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/food-odds/original_side.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/original_side.webp?744ba0629d",
 "t": "Original"
 },
 {
-"u": "pics/12-staff-and-kitchen/food-odds/latest_side.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/latest_side.webp?744ba0629d",
 "t": "New"
 }
 ]
@@ -7990,11 +7990,11 @@
 "t": "Top, original and new",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/food-odds/original_top.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/original_top.webp?744ba0629d",
 "t": "Original"
 },
 {
-"u": "pics/12-staff-and-kitchen/food-odds/latest_top.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/latest_top.webp?744ba0629d",
 "t": "New"
 }
 ]
@@ -8003,7 +8003,7 @@
 "t": "Close-up: logo",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/food-odds/logo.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/logo.webp?744ba0629d",
 "t": ""
 }
 ]
@@ -8012,16 +8012,7 @@
 "t": "Close-up: facts",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/food-odds/facts.webp?06f3719e34",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: end",
-"im": [
-{
-"u": "pics/12-staff-and-kitchen/food-odds/end.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/facts.webp?744ba0629d",
 "t": ""
 }
 ]
@@ -8030,7 +8021,25 @@
 "t": "Close-up: neck",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/food-odds/neck.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/neck.webp?744ba0629d",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: end",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/food-odds/end.webp?744ba0629d",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: underside",
+"im": [
+{
+"u": "pics/12-staff-and-kitchen/food-odds/underside.webp?744ba0629d",
 "t": ""
 }
 ]
@@ -8039,19 +8048,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/food-odds/latest_front.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/latest_front.webp?744ba0629d",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/food-odds/lod1_front.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/lod1_front.webp?744ba0629d",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/food-odds/lod2_front.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/lod2_front.webp?744ba0629d",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/food-odds/lod3_front.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/lod3_front.webp?744ba0629d",
 "t": "Level 3"
 }
 ]
@@ -8060,19 +8069,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/food-odds/wire0_front.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/wire0_front.webp?744ba0629d",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/food-odds/wire1_front.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/wire1_front.webp?744ba0629d",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/food-odds/wire2_front.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/wire2_front.webp?744ba0629d",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/food-odds/wire3_front.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/wire3_front.webp?744ba0629d",
 "t": "Level 3"
 }
 ]
@@ -8081,19 +8090,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/food-odds/latest_side.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/latest_side.webp?744ba0629d",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/food-odds/lod1_side.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/lod1_side.webp?744ba0629d",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/food-odds/lod2_side.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/lod2_side.webp?744ba0629d",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/food-odds/lod3_side.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/lod3_side.webp?744ba0629d",
 "t": "Level 3"
 }
 ]
@@ -8102,19 +8111,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/food-odds/wire0_side.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/wire0_side.webp?744ba0629d",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/food-odds/wire1_side.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/wire1_side.webp?744ba0629d",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/food-odds/wire2_side.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/wire2_side.webp?744ba0629d",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/food-odds/wire3_side.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/wire3_side.webp?744ba0629d",
 "t": "Level 3"
 }
 ]
@@ -8123,19 +8132,19 @@
 "t": "Top, levels of detail, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/food-odds/latest_top.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/latest_top.webp?744ba0629d",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/food-odds/lod1_top.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/lod1_top.webp?744ba0629d",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/food-odds/lod2_top.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/lod2_top.webp?744ba0629d",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/food-odds/lod3_top.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/lod3_top.webp?744ba0629d",
 "t": "Level 3"
 }
 ]
@@ -8144,19 +8153,19 @@
 "t": "Top, wireframes, near to far",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/food-odds/wire0_top.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/wire0_top.webp?744ba0629d",
 "t": "Level 0"
 },
 {
-"u": "pics/12-staff-and-kitchen/food-odds/wire1_top.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/wire1_top.webp?744ba0629d",
 "t": "Level 1"
 },
 {
-"u": "pics/12-staff-and-kitchen/food-odds/wire2_top.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/wire2_top.webp?744ba0629d",
 "t": "Level 2"
 },
 {
-"u": "pics/12-staff-and-kitchen/food-odds/wire3_top.webp?06f3719e34",
+"u": "pics/12-staff-and-kitchen/food-odds/wire3_top.webp?744ba0629d",
 "t": "Level 3"
 }
 ]
@@ -8261,6 +8270,36 @@
 {
 "t": "Food odds",
 "page": "https://www.dreamstime.com/stock-photo-old-cutting-board-place-cooking-scratches-markings-image58971871",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Drink can",
+"page": "https://www.tricorbraun.com/32-oz-silver-aluminum-crowler-brite-can-300-diameter.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Drink can",
+"page": "https://www.tricorbraun.com/300-diameter-silver-aluminum-can-end.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Drink can",
+"page": "https://www.gwkent.com/standard-202-loe-a-64-can-ends-bpani-blank.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Drink can",
+"page": "https://www.tricorbraun.com/202-diameter-b64-loe-silver-aluminum-can-end-5-040-case-ball.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Drink can",
+"page": "https://www.berlinpackaging.com/202-loe-b64-silver-aluminum-can-end-10-state-crv-323831-k/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Drink can",
+"page": "https://www.tricorbraun.com/12-oz-silver-aluminum-standard-brite-can-202-diameter-ball.html",
 "msg": "This photo is only on its own website and cannot be shown here."
 }
 ]
