@@ -20233,18 +20233,18 @@ window.MODELS=[
 "what": "16-fences-gates-and-street/concrete-barrier",
 "name": "Concrete barrier",
 "place": "Fences gates and street",
-"status": "pr",
-"pr": "https://github.com/genesisdone/sr2-remodelling/pull/258",
+"status": "review",
+"pr": "",
 "triangles": [
-2152,
+2836,
 1062,
 88,
 36
 ],
-"note": "",
-"rev": "0988a1ef87",
-"updated": "2026-12-31T22:12Z",
-"thumb": "pics/16-fences-gates-and-street/concrete-barrier/latest_front.webp?0988a1ef87",
+"note": "Small repair after your approval, for the group's new checks: the four holes at the ends and the top edge are rounder, and the slot at each end has a slightly soft edge, as on photos of the real one. From a normal distance it looks the same. Its open request is updated once you agree.",
+"rev": "4c9fc8223d",
+"updated": "2026-12-31T22:16Z",
+"thumb": "pics/16-fences-gates-and-street/concrete-barrier/latest_front.webp?4c9fc8223d",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
@@ -20268,11 +20268,11 @@ window.MODELS=[
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/original_front.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/original_front.webp?4c9fc8223d",
 "t": "Original"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_front.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_front.webp?4c9fc8223d",
 "t": "New"
 }
 ]
@@ -20281,11 +20281,11 @@ window.MODELS=[
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/original_back.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/original_back.webp?4c9fc8223d",
 "t": "Original"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_back.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_back.webp?4c9fc8223d",
 "t": "New"
 }
 ]
@@ -20294,11 +20294,11 @@ window.MODELS=[
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/original_side.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/original_side.webp?4c9fc8223d",
 "t": "Original"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_side.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_side.webp?4c9fc8223d",
 "t": "New"
 }
 ]
@@ -20307,7 +20307,7 @@ window.MODELS=[
 "t": "Close-up: end",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/end.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/end.webp?4c9fc8223d",
 "t": ""
 }
 ]
@@ -20316,16 +20316,7 @@ window.MODELS=[
 "t": "Close-up: hole",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/hole.webp?0988a1ef87",
-"t": ""
-}
-]
-},
-{
-"t": "Close-up: foot",
-"im": [
-{
-"u": "pics/16-fences-gates-and-street/concrete-barrier/foot.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/hole.webp?4c9fc8223d",
 "t": ""
 }
 ]
@@ -20334,7 +20325,16 @@ window.MODELS=[
 "t": "Close-up: top",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/top.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/top.webp?4c9fc8223d",
+"t": ""
+}
+]
+},
+{
+"t": "Close-up: foot",
+"im": [
+{
+"u": "pics/16-fences-gates-and-street/concrete-barrier/foot.webp?4c9fc8223d",
 "t": ""
 }
 ]
@@ -20343,19 +20343,19 @@ window.MODELS=[
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_front.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_front.webp?4c9fc8223d",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod1_front.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod1_front.webp?4c9fc8223d",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod2_front.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod2_front.webp?4c9fc8223d",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod3_front.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod3_front.webp?4c9fc8223d",
 "t": "Level 3"
 }
 ]
@@ -20364,19 +20364,19 @@ window.MODELS=[
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire0_front.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire0_front.webp?4c9fc8223d",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire1_front.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire1_front.webp?4c9fc8223d",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire2_front.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire2_front.webp?4c9fc8223d",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire3_front.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire3_front.webp?4c9fc8223d",
 "t": "Level 3"
 }
 ]
@@ -20385,19 +20385,19 @@ window.MODELS=[
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_back.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_back.webp?4c9fc8223d",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod1_back.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod1_back.webp?4c9fc8223d",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod2_back.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod2_back.webp?4c9fc8223d",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod3_back.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod3_back.webp?4c9fc8223d",
 "t": "Level 3"
 }
 ]
@@ -20406,19 +20406,19 @@ window.MODELS=[
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire0_back.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire0_back.webp?4c9fc8223d",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire1_back.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire1_back.webp?4c9fc8223d",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire2_back.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire2_back.webp?4c9fc8223d",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire3_back.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire3_back.webp?4c9fc8223d",
 "t": "Level 3"
 }
 ]
@@ -20427,19 +20427,19 @@ window.MODELS=[
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_side.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/latest_side.webp?4c9fc8223d",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod1_side.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod1_side.webp?4c9fc8223d",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod2_side.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod2_side.webp?4c9fc8223d",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/lod3_side.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/lod3_side.webp?4c9fc8223d",
 "t": "Level 3"
 }
 ]
@@ -20448,19 +20448,19 @@ window.MODELS=[
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire0_side.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire0_side.webp?4c9fc8223d",
 "t": "Level 0"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire1_side.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire1_side.webp?4c9fc8223d",
 "t": "Level 1"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire2_side.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire2_side.webp?4c9fc8223d",
 "t": "Level 2"
 },
 {
-"u": "pics/16-fences-gates-and-street/concrete-barrier/wire3_side.webp?0988a1ef87",
+"u": "pics/16-fences-gates-and-street/concrete-barrier/wire3_side.webp?4c9fc8223d",
 "t": "Level 3"
 }
 ]
