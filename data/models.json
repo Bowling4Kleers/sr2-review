@@ -4394,24 +4394,24 @@
 "what": "11-yard/pull-up-bar",
 "name": "Pull up bar",
 "place": "Yard",
-"status": "merged",
-"pr": "https://github.com/genesisdone/sr2-remodelling/pull/160",
+"status": "review",
+"pr": "",
 "triangles": [
 1276,
 660,
 292,
 168
 ],
-"note": "",
-"rev": "a989790c45",
-"updated": "2026-12-29T23:44Z",
-"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/latest_front.webp",
+"note": "Changed for the group's part check, which it passes; it is already in the game list. The bolts and washers are now zinc with a little rust instead of fully rusty, and have real M12 sizes. The bar has fewer small rust spots. Shape and everything else are the same.",
+"rev": "b76fd6e69b",
+"updated": "2027-01-01T23:51Z",
+"thumb": "pics/11-yard/pull-up-bar/latest_front.webp?b76fd6e69b",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/11-yard/pull-up-bar/sheet-look.webp?86a1d18730",
+"u": "pics/11-yard/pull-up-bar/sheet-look.webp?a1693e5134",
 "t": ""
 }
 ]
@@ -4420,7 +4420,7 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/11-yard/pull-up-bar/sheet-all.webp?4e452fc16d",
+"u": "pics/11-yard/pull-up-bar/sheet-all.webp?44321e1fb2",
 "t": ""
 }
 ]
@@ -4429,11 +4429,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/original_front.webp",
+"u": "pics/11-yard/pull-up-bar/original_front.webp?b76fd6e69b",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/latest_front.webp",
+"u": "pics/11-yard/pull-up-bar/latest_front.webp?b76fd6e69b",
 "t": "New"
 }
 ]
@@ -4442,11 +4442,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/original_back.webp",
+"u": "pics/11-yard/pull-up-bar/original_back.webp?b76fd6e69b",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/latest_back.webp",
+"u": "pics/11-yard/pull-up-bar/latest_back.webp?b76fd6e69b",
 "t": "New"
 }
 ]
@@ -4455,11 +4455,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/original_side.webp",
+"u": "pics/11-yard/pull-up-bar/original_side.webp?b76fd6e69b",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/latest_side.webp",
+"u": "pics/11-yard/pull-up-bar/latest_side.webp?b76fd6e69b",
 "t": "New"
 }
 ]
@@ -4468,7 +4468,7 @@
 "t": "Close-up: joint",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/joint.webp",
+"u": "pics/11-yard/pull-up-bar/joint.webp?b76fd6e69b",
 "t": ""
 }
 ]
@@ -4477,7 +4477,7 @@
 "t": "Close-up: bolt",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/bolt.webp",
+"u": "pics/11-yard/pull-up-bar/bolt.webp?b76fd6e69b",
 "t": ""
 }
 ]
@@ -4486,7 +4486,7 @@
 "t": "Close-up: grip",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/grip.webp",
+"u": "pics/11-yard/pull-up-bar/grip.webp?b76fd6e69b",
 "t": ""
 }
 ]
@@ -4495,19 +4495,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/latest_front.webp",
+"u": "pics/11-yard/pull-up-bar/latest_front.webp?b76fd6e69b",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/lod1_front.webp",
+"u": "pics/11-yard/pull-up-bar/lod1_front.webp?b76fd6e69b",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/lod2_front.webp",
+"u": "pics/11-yard/pull-up-bar/lod2_front.webp?b76fd6e69b",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/lod3_front.webp",
+"u": "pics/11-yard/pull-up-bar/lod3_front.webp?b76fd6e69b",
 "t": "Level 3"
 }
 ]
@@ -4516,19 +4516,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/wire0_front.webp",
+"u": "pics/11-yard/pull-up-bar/wire0_front.webp?b76fd6e69b",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/wire1_front.webp",
+"u": "pics/11-yard/pull-up-bar/wire1_front.webp?b76fd6e69b",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/wire2_front.webp",
+"u": "pics/11-yard/pull-up-bar/wire2_front.webp?b76fd6e69b",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/wire3_front.webp",
+"u": "pics/11-yard/pull-up-bar/wire3_front.webp?b76fd6e69b",
 "t": "Level 3"
 }
 ]
@@ -4537,19 +4537,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/latest_back.webp",
+"u": "pics/11-yard/pull-up-bar/latest_back.webp?b76fd6e69b",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/lod1_back.webp",
+"u": "pics/11-yard/pull-up-bar/lod1_back.webp?b76fd6e69b",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/lod2_back.webp",
+"u": "pics/11-yard/pull-up-bar/lod2_back.webp?b76fd6e69b",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/lod3_back.webp",
+"u": "pics/11-yard/pull-up-bar/lod3_back.webp?b76fd6e69b",
 "t": "Level 3"
 }
 ]
@@ -4558,19 +4558,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/wire0_back.webp",
+"u": "pics/11-yard/pull-up-bar/wire0_back.webp?b76fd6e69b",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/wire1_back.webp",
+"u": "pics/11-yard/pull-up-bar/wire1_back.webp?b76fd6e69b",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/wire2_back.webp",
+"u": "pics/11-yard/pull-up-bar/wire2_back.webp?b76fd6e69b",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/wire3_back.webp",
+"u": "pics/11-yard/pull-up-bar/wire3_back.webp?b76fd6e69b",
 "t": "Level 3"
 }
 ]
@@ -4579,19 +4579,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/latest_side.webp",
+"u": "pics/11-yard/pull-up-bar/latest_side.webp?b76fd6e69b",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/lod1_side.webp",
+"u": "pics/11-yard/pull-up-bar/lod1_side.webp?b76fd6e69b",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/lod2_side.webp",
+"u": "pics/11-yard/pull-up-bar/lod2_side.webp?b76fd6e69b",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/lod3_side.webp",
+"u": "pics/11-yard/pull-up-bar/lod3_side.webp?b76fd6e69b",
 "t": "Level 3"
 }
 ]
@@ -4600,19 +4600,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/wire0_side.webp",
+"u": "pics/11-yard/pull-up-bar/wire0_side.webp?b76fd6e69b",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/wire1_side.webp",
+"u": "pics/11-yard/pull-up-bar/wire1_side.webp?b76fd6e69b",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/wire2_side.webp",
+"u": "pics/11-yard/pull-up-bar/wire2_side.webp?b76fd6e69b",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/11-yard/pull-up-bar/wire3_side.webp",
+"u": "pics/11-yard/pull-up-bar/wire3_side.webp?b76fd6e69b",
 "t": "Level 3"
 }
 ]
@@ -4638,6 +4638,46 @@
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Klimmzugstangen_Neues_Ufer_Berlin_2v2.jpg"
 }
 ]
+},
+{
+"t": "Pull up bar",
+"page": "https://repfitness.com/products/wall-or-ceiling-mount-pull-up-bar",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Pull up bar",
+"page": "https://www.titan.fitness/products/wall-mounted-pull-up-bar",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Pull up bar",
+"page": "https://www.sorinex.com/products/wall-mounted-pull-up-bar",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Pull up bar",
+"page": "https://www.doitbest.com/product/439733/southland-1-1-2-in-x-48-in-carbon-steel-threaded-galvanized-pipe-439733/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Pull up bar",
+"page": "https://kent.ca/en/5-16-18-x-2-1-2-grade-5-zinc-plated-hex-cap-screw-1000081",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Pull up bar",
+"page": "https://kent.ca/en/5-16-18-x-2-1-2-grade-5-zinc-plated-hex-cap-screw-1000081",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Pull up bar",
+"page": "https://kent.ca/en/5-16-zinc-plated-wide-pattern-flat-washer-1004095",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Pull up bar",
+"page": "https://kent.ca/en/5-16-zinc-plated-wide-pattern-flat-washer-1004095",
+"msg": "This photo is only on its own website and cannot be shown here."
 }
 ]
 },
