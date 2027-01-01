@@ -8747,24 +8747,24 @@
 "what": "12-staff-and-kitchen/hanging-shelf",
 "name": "Hanging shelf",
 "place": "Staff and kitchen",
-"status": "merged",
-"pr": "https://github.com/genesisdone/sr2-remodelling/pull/69",
+"status": "review",
+"pr": "",
 "triangles": [
-2178,
-906,
-345,
-308
+2110,
+894,
+293,
+256
 ],
-"note": "",
-"rev": "0208955bf0",
-"updated": "2026-12-29T23:44Z",
-"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/hanging-shelf/latest_front.webp",
+"note": "Changed for the group's part check, which it passes; it is already in the game list. The screw heads were lying on their side; now they sit flat on the brackets, in a real size and less rusty. Shape and colors are the same. The pictures look darker because it is now shown on a wall instead of a floor.",
+"rev": "5724be7358",
+"updated": "2027-01-01T23:45Z",
+"thumb": "pics/12-staff-and-kitchen/hanging-shelf/latest_front.webp?5724be7358",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/hanging-shelf/sheet-look.webp?f750e131d4",
+"u": "pics/12-staff-and-kitchen/hanging-shelf/sheet-look.webp?e2c3139aa7",
 "t": ""
 }
 ]
@@ -8773,7 +8773,7 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/hanging-shelf/sheet-all.webp?d70cf1dd94",
+"u": "pics/12-staff-and-kitchen/hanging-shelf/sheet-all.webp?c0fedefda3",
 "t": ""
 }
 ]
@@ -8782,11 +8782,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/hanging-shelf/original_front.webp",
+"u": "pics/12-staff-and-kitchen/hanging-shelf/original_front.webp?5724be7358",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/hanging-shelf/latest_front.webp",
+"u": "pics/12-staff-and-kitchen/hanging-shelf/latest_front.webp?5724be7358",
 "t": "New"
 }
 ]
@@ -8795,11 +8795,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/hanging-shelf/original_side.webp",
+"u": "pics/12-staff-and-kitchen/hanging-shelf/original_side.webp?5724be7358",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/hanging-shelf/latest_side.webp",
+"u": "pics/12-staff-and-kitchen/hanging-shelf/latest_side.webp?5724be7358",
 "t": "New"
 }
 ]
@@ -8808,7 +8808,7 @@
 "t": "Close-up: bracket",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/hanging-shelf/bracket.webp",
+"u": "pics/12-staff-and-kitchen/hanging-shelf/bracket.webp?5724be7358",
 "t": ""
 }
 ]
@@ -8817,7 +8817,7 @@
 "t": "Close-up: chip",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/hanging-shelf/chip.webp",
+"u": "pics/12-staff-and-kitchen/hanging-shelf/chip.webp?5724be7358",
 "t": ""
 }
 ]
@@ -8826,7 +8826,7 @@
 "t": "Close-up: edge",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/hanging-shelf/edge.webp",
+"u": "pics/12-staff-and-kitchen/hanging-shelf/edge.webp?5724be7358",
 "t": ""
 }
 ]
@@ -8835,19 +8835,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/hanging-shelf/latest_front.webp",
+"u": "pics/12-staff-and-kitchen/hanging-shelf/latest_front.webp?5724be7358",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/hanging-shelf/lod1_front.webp",
+"u": "pics/12-staff-and-kitchen/hanging-shelf/lod1_front.webp?5724be7358",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/hanging-shelf/lod2_front.webp",
+"u": "pics/12-staff-and-kitchen/hanging-shelf/lod2_front.webp?5724be7358",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/hanging-shelf/lod3_front.webp",
+"u": "pics/12-staff-and-kitchen/hanging-shelf/lod3_front.webp?5724be7358",
 "t": "Level 3"
 }
 ]
@@ -8856,19 +8856,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/hanging-shelf/wire0_front.webp",
+"u": "pics/12-staff-and-kitchen/hanging-shelf/wire0_front.webp?5724be7358",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/hanging-shelf/wire1_front.webp",
+"u": "pics/12-staff-and-kitchen/hanging-shelf/wire1_front.webp?5724be7358",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/hanging-shelf/wire2_front.webp",
+"u": "pics/12-staff-and-kitchen/hanging-shelf/wire2_front.webp?5724be7358",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/hanging-shelf/wire3_front.webp",
+"u": "pics/12-staff-and-kitchen/hanging-shelf/wire3_front.webp?5724be7358",
 "t": "Level 3"
 }
 ]
@@ -8877,19 +8877,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/hanging-shelf/latest_side.webp",
+"u": "pics/12-staff-and-kitchen/hanging-shelf/latest_side.webp?5724be7358",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/hanging-shelf/lod1_side.webp",
+"u": "pics/12-staff-and-kitchen/hanging-shelf/lod1_side.webp?5724be7358",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/hanging-shelf/lod2_side.webp",
+"u": "pics/12-staff-and-kitchen/hanging-shelf/lod2_side.webp?5724be7358",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/hanging-shelf/lod3_side.webp",
+"u": "pics/12-staff-and-kitchen/hanging-shelf/lod3_side.webp?5724be7358",
 "t": "Level 3"
 }
 ]
@@ -8898,19 +8898,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/hanging-shelf/wire0_side.webp",
+"u": "pics/12-staff-and-kitchen/hanging-shelf/wire0_side.webp?5724be7358",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/hanging-shelf/wire1_side.webp",
+"u": "pics/12-staff-and-kitchen/hanging-shelf/wire1_side.webp?5724be7358",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/hanging-shelf/wire2_side.webp",
+"u": "pics/12-staff-and-kitchen/hanging-shelf/wire2_side.webp?5724be7358",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/hanging-shelf/wire3_side.webp",
+"u": "pics/12-staff-and-kitchen/hanging-shelf/wire3_side.webp?5724be7358",
 "t": "Level 3"
 }
 ]
@@ -8966,6 +8966,51 @@
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Shelve.jpg"
 }
 ]
+},
+{
+"t": "Hanging shelf",
+"page": "https://snapklik.com/en-ca/product/4pcs-heavy-duty-shelf-brackets-8-metal-wall-brackets-steel-triangle-bracket-300lbs-load-garage-workshop-home-shelf-brackets-industrial-shelf-supports/0PLS4PP7J1LC5",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging shelf",
+"page": "https://snapklik.com/en-ca/product/4pcs-heavy-duty-shelf-brackets-8-metal-wall-brackets-steel-triangle-bracket-300lbs-load-garage-workshop-home-shelf-brackets-industrial-shelf-supports/0PLS4PP7J1LC5",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging shelf",
+"page": "https://snapklik.com/en-ca/product/4pcs-heavy-duty-shelf-brackets-8-metal-wall-brackets-steel-triangle-bracket-300lbs-load-garage-workshop-home-shelf-brackets-industrial-shelf-supports/0PLS4PP7J1LC5",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging shelf",
+"page": "https://www.webstaurantstore.com/lavex-industrial-30-x-60-replacement-laminate-square-edge-heavy-duty-workbench-top/257WBT3060L.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging shelf",
+"page": "https://www.webstaurantstore.com/lavex-industrial-30-x-60-replacement-laminate-square-edge-heavy-duty-workbench-top/257WBT3060L.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging shelf",
+"page": "https://www.familyhandyman.com/project/laminate-repair-tips-reglue-loose-laminate/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging shelf",
+"page": "https://www.truevalue.com/product/Y4072V/midwest-fastener-10-x-1-1-4-in-zinc-plated-steel-phillips-pan-head-sheet-metal-screws-1-ct-y4072v/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging shelf",
+"page": "https://www.doitbest.com/product/985TJB/midwest-fastener-10-x-1-in-zinc-plated-steel-phillips-pan-head-sheet-metal-screws-40-ct-985tjb/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanging shelf",
+"page": "https://kent.ca/en/5-16-zinc-plated-wide-pattern-flat-washer-1004095",
+"msg": "This photo is only on its own website and cannot be shown here."
 }
 ]
 },
@@ -34289,24 +34334,24 @@
 "what": "9-security-and-visitors/police-bench",
 "name": "Police bench",
 "place": "Security and visitors",
-"status": "merged",
-"pr": "https://github.com/genesisdone/sr2-remodelling/pull/142",
+"status": "review",
+"pr": "",
 "triangles": [
-1028,
+1076,
 308,
-172,
+184,
 132
 ],
-"note": "",
-"rev": "9cc5c4d9d7",
-"updated": "2026-12-25T03:16Z",
-"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/latest_front.webp",
+"note": "Changed for the group's part check, which it passes; it is already in the game list. One visible change: the inner corner where the armrest meets the back is now a round curve, as on real courthouse benches. Wood, color, wear and carved names are the same. No single real bench matches it: the closed base was compared with a different bench than the ends and the seat.",
+"rev": "8dd63918c2",
+"updated": "2027-01-01T23:45Z",
+"thumb": "pics/9-security-and-visitors/police-bench/latest_front.webp?8dd63918c2",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/sheet-look.webp?a3fbea4955",
+"u": "pics/9-security-and-visitors/police-bench/sheet-look.webp?e4b9767335",
 "t": ""
 }
 ]
@@ -34315,7 +34360,7 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/sheet-all.webp?f7361f148d",
+"u": "pics/9-security-and-visitors/police-bench/sheet-all.webp?8641aea592",
 "t": ""
 }
 ]
@@ -34324,11 +34369,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/original_front.webp",
+"u": "pics/9-security-and-visitors/police-bench/original_front.webp?8dd63918c2",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/latest_front.webp",
+"u": "pics/9-security-and-visitors/police-bench/latest_front.webp?8dd63918c2",
 "t": "New"
 }
 ]
@@ -34337,11 +34382,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/original_back.webp",
+"u": "pics/9-security-and-visitors/police-bench/original_back.webp?8dd63918c2",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/latest_back.webp",
+"u": "pics/9-security-and-visitors/police-bench/latest_back.webp?8dd63918c2",
 "t": "New"
 }
 ]
@@ -34350,11 +34395,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/original_side.webp",
+"u": "pics/9-security-and-visitors/police-bench/original_side.webp?8dd63918c2",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/latest_side.webp",
+"u": "pics/9-security-and-visitors/police-bench/latest_side.webp?8dd63918c2",
 "t": "New"
 }
 ]
@@ -34363,7 +34408,7 @@
 "t": "Close-up: end",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/end.webp",
+"u": "pics/9-security-and-visitors/police-bench/end.webp?8dd63918c2",
 "t": ""
 }
 ]
@@ -34372,7 +34417,7 @@
 "t": "Close-up: seat",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/seat.webp",
+"u": "pics/9-security-and-visitors/police-bench/seat.webp?8dd63918c2",
 "t": ""
 }
 ]
@@ -34381,7 +34426,7 @@
 "t": "Close-up: middle",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/middle.webp",
+"u": "pics/9-security-and-visitors/police-bench/middle.webp?8dd63918c2",
 "t": ""
 }
 ]
@@ -34390,19 +34435,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/latest_front.webp",
+"u": "pics/9-security-and-visitors/police-bench/latest_front.webp?8dd63918c2",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/lod1_front.webp",
+"u": "pics/9-security-and-visitors/police-bench/lod1_front.webp?8dd63918c2",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/lod2_front.webp",
+"u": "pics/9-security-and-visitors/police-bench/lod2_front.webp?8dd63918c2",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/lod3_front.webp",
+"u": "pics/9-security-and-visitors/police-bench/lod3_front.webp?8dd63918c2",
 "t": "Level 3"
 }
 ]
@@ -34411,19 +34456,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/wire0_front.webp",
+"u": "pics/9-security-and-visitors/police-bench/wire0_front.webp?8dd63918c2",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/wire1_front.webp",
+"u": "pics/9-security-and-visitors/police-bench/wire1_front.webp?8dd63918c2",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/wire2_front.webp",
+"u": "pics/9-security-and-visitors/police-bench/wire2_front.webp?8dd63918c2",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/wire3_front.webp",
+"u": "pics/9-security-and-visitors/police-bench/wire3_front.webp?8dd63918c2",
 "t": "Level 3"
 }
 ]
@@ -34432,19 +34477,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/latest_back.webp",
+"u": "pics/9-security-and-visitors/police-bench/latest_back.webp?8dd63918c2",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/lod1_back.webp",
+"u": "pics/9-security-and-visitors/police-bench/lod1_back.webp?8dd63918c2",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/lod2_back.webp",
+"u": "pics/9-security-and-visitors/police-bench/lod2_back.webp?8dd63918c2",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/lod3_back.webp",
+"u": "pics/9-security-and-visitors/police-bench/lod3_back.webp?8dd63918c2",
 "t": "Level 3"
 }
 ]
@@ -34453,19 +34498,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/wire0_back.webp",
+"u": "pics/9-security-and-visitors/police-bench/wire0_back.webp?8dd63918c2",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/wire1_back.webp",
+"u": "pics/9-security-and-visitors/police-bench/wire1_back.webp?8dd63918c2",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/wire2_back.webp",
+"u": "pics/9-security-and-visitors/police-bench/wire2_back.webp?8dd63918c2",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/wire3_back.webp",
+"u": "pics/9-security-and-visitors/police-bench/wire3_back.webp?8dd63918c2",
 "t": "Level 3"
 }
 ]
@@ -34474,19 +34519,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/latest_side.webp",
+"u": "pics/9-security-and-visitors/police-bench/latest_side.webp?8dd63918c2",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/lod1_side.webp",
+"u": "pics/9-security-and-visitors/police-bench/lod1_side.webp?8dd63918c2",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/lod2_side.webp",
+"u": "pics/9-security-and-visitors/police-bench/lod2_side.webp?8dd63918c2",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/lod3_side.webp",
+"u": "pics/9-security-and-visitors/police-bench/lod3_side.webp?8dd63918c2",
 "t": "Level 3"
 }
 ]
@@ -34495,19 +34540,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/wire0_side.webp",
+"u": "pics/9-security-and-visitors/police-bench/wire0_side.webp?8dd63918c2",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/wire1_side.webp",
+"u": "pics/9-security-and-visitors/police-bench/wire1_side.webp?8dd63918c2",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/wire2_side.webp",
+"u": "pics/9-security-and-visitors/police-bench/wire2_side.webp?8dd63918c2",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/police-bench/wire3_side.webp",
+"u": "pics/9-security-and-visitors/police-bench/wire3_side.webp?8dd63918c2",
 "t": "Level 3"
 }
 ]
@@ -34563,6 +34608,56 @@
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Church_pews.jpg"
 }
 ]
+},
+{
+"t": "Bench",
+"page": "https://ogtstore.com/salvaged-seating/vintage-6-ft-simple-design-oak-courtroom-bench/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bench",
+"page": "https://ogtstore.com/salvaged-seating/reclaimed-6-ft-dark-tone-oak-courtroom-bench/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bench",
+"page": "https://ogtstore.com/salvaged-seating/vintage-6-ft-simple-design-oak-courtroom-bench/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bench",
+"page": "https://ogtstore.com/salvaged-seating/antique-6-ft-refinished-oak-simple-courthouse-bench/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bench",
+"page": "https://ogtstore.com/salvaged-seating/antique-6-ft-refinished-oak-simple-courthouse-bench/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bench",
+"page": "https://ogtstore.com/salvaged-seating/vintage-6-ft-simple-design-oak-courtroom-bench/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bench",
+"page": "https://ogtstore.com/salvaged-seating/antique-6-ft-refinished-oak-simple-courthouse-bench/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bench",
+"page": "https://ogtstore.com/salvaged-seating/reclaimed-6-ft-dark-tone-oak-courtroom-bench/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bench",
+"page": "https://ogtstore.com/salvaged-seating/reclaimed-6-ft-dark-tone-oak-courtroom-bench/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bench",
+"page": "https://www.1stdibs.com/furniture/seating/benches/enormous-train-station-bench/id-f_927402",
+"msg": "This photo is only on its own website and cannot be shown here."
 }
 ]
 },
