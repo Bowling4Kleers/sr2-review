@@ -843,7 +843,7 @@
 "what": "10-prison-services/fire-alarm-pull-station",
 "name": "Fire alarm pull station",
 "place": "Prison services",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
 1856,
@@ -851,16 +851,16 @@
 242,
 194
 ],
-"note": "Changed for the group's part check, which it passes; it is already in the game list. The red is darker now, like the game's own, and FIRE ALARM has clearer white letters. After a real pull station: a rounder frame, a deeper opening, an open slot for the handle, no screws on the front and no gap line on the sides. PULL DOWN and the arrow are dark red.",
-"rev": "b593039e8d",
-"updated": "2026-12-31T22:24Z",
-"thumb": "pics/10-prison-services/fire-alarm-pull-station/latest_front.webp?b593039e8d",
+"note": "Changed after your feedback: the name at the bottom now reads SIMPLEX in capitals, same place and same white. Everything else is as you saw it: the game's darker red, clearer FIRE ALARM letters, rounder frame, deeper opening, no front screws.",
+"rev": "e3b9ef5a9e",
+"updated": "2027-01-02T01:18Z",
+"thumb": "pics/10-prison-services/fire-alarm-pull-station/latest_front.webp?e3b9ef5a9e",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/10-prison-services/fire-alarm-pull-station/sheet-look.webp?61f7855e74",
+"u": "pics/10-prison-services/fire-alarm-pull-station/sheet-look.webp?731982612d",
 "t": ""
 }
 ]
@@ -869,7 +869,7 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/10-prison-services/fire-alarm-pull-station/sheet-all.webp?ab416fbef4",
+"u": "pics/10-prison-services/fire-alarm-pull-station/sheet-all.webp?6ce6b2f15e",
 "t": ""
 }
 ]
@@ -878,11 +878,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/10-prison-services/fire-alarm-pull-station/original_front.webp?b593039e8d",
+"u": "pics/10-prison-services/fire-alarm-pull-station/original_front.webp?e3b9ef5a9e",
 "t": "Original"
 },
 {
-"u": "pics/10-prison-services/fire-alarm-pull-station/latest_front.webp?b593039e8d",
+"u": "pics/10-prison-services/fire-alarm-pull-station/latest_front.webp?e3b9ef5a9e",
 "t": "New"
 }
 ]
@@ -891,11 +891,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/10-prison-services/fire-alarm-pull-station/original_side.webp?b593039e8d",
+"u": "pics/10-prison-services/fire-alarm-pull-station/original_side.webp?e3b9ef5a9e",
 "t": "Original"
 },
 {
-"u": "pics/10-prison-services/fire-alarm-pull-station/latest_side.webp?b593039e8d",
+"u": "pics/10-prison-services/fire-alarm-pull-station/latest_side.webp?e3b9ef5a9e",
 "t": "New"
 }
 ]
@@ -904,7 +904,7 @@
 "t": "Close-up: handle",
 "im": [
 {
-"u": "pics/10-prison-services/fire-alarm-pull-station/handle.webp?b593039e8d",
+"u": "pics/10-prison-services/fire-alarm-pull-station/handle.webp?e3b9ef5a9e",
 "t": ""
 }
 ]
@@ -913,7 +913,7 @@
 "t": "Close-up: straight",
 "im": [
 {
-"u": "pics/10-prison-services/fire-alarm-pull-station/straight.webp?b593039e8d",
+"u": "pics/10-prison-services/fire-alarm-pull-station/straight.webp?e3b9ef5a9e",
 "t": ""
 }
 ]
@@ -922,19 +922,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/fire-alarm-pull-station/latest_front.webp?b593039e8d",
+"u": "pics/10-prison-services/fire-alarm-pull-station/latest_front.webp?e3b9ef5a9e",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/fire-alarm-pull-station/lod1_front.webp?b593039e8d",
+"u": "pics/10-prison-services/fire-alarm-pull-station/lod1_front.webp?e3b9ef5a9e",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/fire-alarm-pull-station/lod2_front.webp?b593039e8d",
+"u": "pics/10-prison-services/fire-alarm-pull-station/lod2_front.webp?e3b9ef5a9e",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/fire-alarm-pull-station/lod3_front.webp?b593039e8d",
+"u": "pics/10-prison-services/fire-alarm-pull-station/lod3_front.webp?e3b9ef5a9e",
 "t": "Level 3"
 }
 ]
@@ -943,19 +943,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/fire-alarm-pull-station/wire0_front.webp?b593039e8d",
+"u": "pics/10-prison-services/fire-alarm-pull-station/wire0_front.webp?e3b9ef5a9e",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/fire-alarm-pull-station/wire1_front.webp?b593039e8d",
+"u": "pics/10-prison-services/fire-alarm-pull-station/wire1_front.webp?e3b9ef5a9e",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/fire-alarm-pull-station/wire2_front.webp?b593039e8d",
+"u": "pics/10-prison-services/fire-alarm-pull-station/wire2_front.webp?e3b9ef5a9e",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/fire-alarm-pull-station/wire3_front.webp?b593039e8d",
+"u": "pics/10-prison-services/fire-alarm-pull-station/wire3_front.webp?e3b9ef5a9e",
 "t": "Level 3"
 }
 ]
@@ -964,19 +964,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/fire-alarm-pull-station/latest_side.webp?b593039e8d",
+"u": "pics/10-prison-services/fire-alarm-pull-station/latest_side.webp?e3b9ef5a9e",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/fire-alarm-pull-station/lod1_side.webp?b593039e8d",
+"u": "pics/10-prison-services/fire-alarm-pull-station/lod1_side.webp?e3b9ef5a9e",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/fire-alarm-pull-station/lod2_side.webp?b593039e8d",
+"u": "pics/10-prison-services/fire-alarm-pull-station/lod2_side.webp?e3b9ef5a9e",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/fire-alarm-pull-station/lod3_side.webp?b593039e8d",
+"u": "pics/10-prison-services/fire-alarm-pull-station/lod3_side.webp?e3b9ef5a9e",
 "t": "Level 3"
 }
 ]
@@ -985,19 +985,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/10-prison-services/fire-alarm-pull-station/wire0_side.webp?b593039e8d",
+"u": "pics/10-prison-services/fire-alarm-pull-station/wire0_side.webp?e3b9ef5a9e",
 "t": "Level 0"
 },
 {
-"u": "pics/10-prison-services/fire-alarm-pull-station/wire1_side.webp?b593039e8d",
+"u": "pics/10-prison-services/fire-alarm-pull-station/wire1_side.webp?e3b9ef5a9e",
 "t": "Level 1"
 },
 {
-"u": "pics/10-prison-services/fire-alarm-pull-station/wire2_side.webp?b593039e8d",
+"u": "pics/10-prison-services/fire-alarm-pull-station/wire2_side.webp?e3b9ef5a9e",
 "t": "Level 2"
 },
 {
-"u": "pics/10-prison-services/fire-alarm-pull-station/wire3_side.webp?b593039e8d",
+"u": "pics/10-prison-services/fire-alarm-pull-station/wire3_side.webp?e3b9ef5a9e",
 "t": "Level 3"
 }
 ]
@@ -34444,7 +34444,7 @@
 "what": "9-security-and-visitors/police-bench",
 "name": "Police bench",
 "place": "Security and visitors",
-"status": "fixing",
+"status": "review",
 "pr": "",
 "triangles": [
 1076,
@@ -34452,16 +34452,16 @@
 184,
 132
 ],
-"note": "Changed for the group's part check, which it passes; it is already in the game list. One visible change: the inner corner where the armrest meets the back is now a round curve, as on real courthouse benches. Wood, color, wear and carved names are the same. No single real bench matches it: the closed base was compared with a different bench than the ends and the seat.",
-"rev": "8dd63918c2",
-"updated": "2027-01-01T23:45Z",
-"thumb": "pics/9-security-and-visitors/police-bench/latest_front.webp?8dd63918c2",
+"note": "Changed after your feedback: all carvings are gone, and bare wood from wear covers about half as much as before (2.2 instead of 4.4 percent). You were right, it stands indoors: in the prison's visitor hall, and the game's data also lists it for the courthouse lobby and an internet cafe. A few cup rings, small burns and floor grime are still there; say so if you want them gone too.",
+"rev": "be0506df04",
+"updated": "2027-01-02T01:18Z",
+"thumb": "pics/9-security-and-visitors/police-bench/latest_front.webp?be0506df04",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/sheet-look.webp?e4b9767335",
+"u": "pics/9-security-and-visitors/police-bench/sheet-look.webp?d424ac870f",
 "t": ""
 }
 ]
@@ -34470,7 +34470,7 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/sheet-all.webp?8641aea592",
+"u": "pics/9-security-and-visitors/police-bench/sheet-all.webp?34b8663b99",
 "t": ""
 }
 ]
@@ -34479,11 +34479,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/original_front.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/original_front.webp?be0506df04",
 "t": "Original"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/latest_front.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/latest_front.webp?be0506df04",
 "t": "New"
 }
 ]
@@ -34492,11 +34492,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/original_back.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/original_back.webp?be0506df04",
 "t": "Original"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/latest_back.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/latest_back.webp?be0506df04",
 "t": "New"
 }
 ]
@@ -34505,11 +34505,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/original_side.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/original_side.webp?be0506df04",
 "t": "Original"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/latest_side.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/latest_side.webp?be0506df04",
 "t": "New"
 }
 ]
@@ -34518,7 +34518,7 @@
 "t": "Close-up: end",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/end.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/end.webp?be0506df04",
 "t": ""
 }
 ]
@@ -34527,7 +34527,7 @@
 "t": "Close-up: seat",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/seat.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/seat.webp?be0506df04",
 "t": ""
 }
 ]
@@ -34536,7 +34536,7 @@
 "t": "Close-up: middle",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/middle.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/middle.webp?be0506df04",
 "t": ""
 }
 ]
@@ -34545,19 +34545,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/latest_front.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/latest_front.webp?be0506df04",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod1_front.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/lod1_front.webp?be0506df04",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod2_front.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/lod2_front.webp?be0506df04",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod3_front.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/lod3_front.webp?be0506df04",
 "t": "Level 3"
 }
 ]
@@ -34566,19 +34566,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/wire0_front.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/wire0_front.webp?be0506df04",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire1_front.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/wire1_front.webp?be0506df04",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire2_front.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/wire2_front.webp?be0506df04",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire3_front.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/wire3_front.webp?be0506df04",
 "t": "Level 3"
 }
 ]
@@ -34587,19 +34587,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/latest_back.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/latest_back.webp?be0506df04",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod1_back.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/lod1_back.webp?be0506df04",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod2_back.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/lod2_back.webp?be0506df04",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod3_back.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/lod3_back.webp?be0506df04",
 "t": "Level 3"
 }
 ]
@@ -34608,19 +34608,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/wire0_back.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/wire0_back.webp?be0506df04",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire1_back.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/wire1_back.webp?be0506df04",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire2_back.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/wire2_back.webp?be0506df04",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire3_back.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/wire3_back.webp?be0506df04",
 "t": "Level 3"
 }
 ]
@@ -34629,19 +34629,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/latest_side.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/latest_side.webp?be0506df04",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod1_side.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/lod1_side.webp?be0506df04",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod2_side.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/lod2_side.webp?be0506df04",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/lod3_side.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/lod3_side.webp?be0506df04",
 "t": "Level 3"
 }
 ]
@@ -34650,19 +34650,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "pics/9-security-and-visitors/police-bench/wire0_side.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/wire0_side.webp?be0506df04",
 "t": "Level 0"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire1_side.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/wire1_side.webp?be0506df04",
 "t": "Level 1"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire2_side.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/wire2_side.webp?be0506df04",
 "t": "Level 2"
 },
 {
-"u": "pics/9-security-and-visitors/police-bench/wire3_side.webp?8dd63918c2",
+"u": "pics/9-security-and-visitors/police-bench/wire3_side.webp?be0506df04",
 "t": "Level 3"
 }
 ]
