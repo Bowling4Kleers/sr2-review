@@ -32072,24 +32072,24 @@
 "what": "9-security-and-visitors/big-whiteboard",
 "name": "Big whiteboard",
 "place": "Security and visitors",
-"status": "merged",
-"pr": "https://github.com/genesisdone/sr2-remodelling/pull/114",
+"status": "review",
+"pr": "",
 "triangles": [
-828,
-432,
-236,
-92
+1448,
+630,
+266,
+102
 ],
-"note": "",
-"rev": "c2b89e3806",
-"updated": "2026-12-25T03:16Z",
-"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/latest_front.webp",
+"note": "Changed for the group's part check, which it passes; it is already in the game list. The writing is the same. After real whiteboards: a thin open metal tray instead of a thick one with end caps, white markers with colored caps, a black eraser with a sunken top, and smaller hangers on the back. The white sheet reaches 14 mm further down; the outer size is the same.",
+"rev": "f7fee22b45",
+"updated": "2027-01-02T00:37Z",
+"thumb": "pics/9-security-and-visitors/big-whiteboard/latest_front.webp?f7fee22b45",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/9-security-and-visitors/big-whiteboard/sheet-look.webp?a21bfb44dd",
+"u": "pics/9-security-and-visitors/big-whiteboard/sheet-look.webp?8de1218d28",
 "t": ""
 }
 ]
@@ -32098,7 +32098,7 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/9-security-and-visitors/big-whiteboard/sheet-all.webp?de3c09253d",
+"u": "pics/9-security-and-visitors/big-whiteboard/sheet-all.webp?d5424c15f1",
 "t": ""
 }
 ]
@@ -32107,11 +32107,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/original_front.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/original_front.webp?f7fee22b45",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/latest_front.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/latest_front.webp?f7fee22b45",
 "t": "New"
 }
 ]
@@ -32120,11 +32120,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/original_back.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/original_back.webp?f7fee22b45",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/latest_back.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/latest_back.webp?f7fee22b45",
 "t": "New"
 }
 ]
@@ -32133,11 +32133,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/original_side.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/original_side.webp?f7fee22b45",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/latest_side.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/latest_side.webp?f7fee22b45",
 "t": "New"
 }
 ]
@@ -32146,7 +32146,7 @@
 "t": "Close-up: words",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/words.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/words.webp?f7fee22b45",
 "t": ""
 }
 ]
@@ -32155,7 +32155,7 @@
 "t": "Close-up: drawing",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/drawing.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/drawing.webp?f7fee22b45",
 "t": ""
 }
 ]
@@ -32164,7 +32164,7 @@
 "t": "Close-up: tray",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/tray.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/tray.webp?f7fee22b45",
 "t": ""
 }
 ]
@@ -32173,7 +32173,7 @@
 "t": "Close-up: corner",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/corner.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/corner.webp?f7fee22b45",
 "t": ""
 }
 ]
@@ -32182,7 +32182,7 @@
 "t": "Close-up: eraser",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/eraser.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/eraser.webp?f7fee22b45",
 "t": ""
 }
 ]
@@ -32191,19 +32191,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/latest_front.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/latest_front.webp?f7fee22b45",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/lod1_front.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/lod1_front.webp?f7fee22b45",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/lod2_front.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/lod2_front.webp?f7fee22b45",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/lod3_front.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/lod3_front.webp?f7fee22b45",
 "t": "Level 3"
 }
 ]
@@ -32212,19 +32212,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/wire0_front.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/wire0_front.webp?f7fee22b45",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/wire1_front.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/wire1_front.webp?f7fee22b45",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/wire2_front.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/wire2_front.webp?f7fee22b45",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/wire3_front.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/wire3_front.webp?f7fee22b45",
 "t": "Level 3"
 }
 ]
@@ -32233,19 +32233,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/latest_back.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/latest_back.webp?f7fee22b45",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/lod1_back.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/lod1_back.webp?f7fee22b45",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/lod2_back.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/lod2_back.webp?f7fee22b45",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/lod3_back.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/lod3_back.webp?f7fee22b45",
 "t": "Level 3"
 }
 ]
@@ -32254,19 +32254,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/wire0_back.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/wire0_back.webp?f7fee22b45",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/wire1_back.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/wire1_back.webp?f7fee22b45",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/wire2_back.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/wire2_back.webp?f7fee22b45",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/wire3_back.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/wire3_back.webp?f7fee22b45",
 "t": "Level 3"
 }
 ]
@@ -32275,19 +32275,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/latest_side.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/latest_side.webp?f7fee22b45",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/lod1_side.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/lod1_side.webp?f7fee22b45",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/lod2_side.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/lod2_side.webp?f7fee22b45",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/lod3_side.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/lod3_side.webp?f7fee22b45",
 "t": "Level 3"
 }
 ]
@@ -32296,19 +32296,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/wire0_side.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/wire0_side.webp?f7fee22b45",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/wire1_side.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/wire1_side.webp?f7fee22b45",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/wire2_side.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/wire2_side.webp?f7fee22b45",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/9-security-and-visitors/big-whiteboard/wire3_side.webp",
+"u": "pics/9-security-and-visitors/big-whiteboard/wire3_side.webp?f7fee22b45",
 "t": "Level 3"
 }
 ]
@@ -32364,6 +32364,76 @@
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/Colored_whiteboard_markers.jpg"
 }
 ]
+},
+{
+"t": "Frame",
+"page": "https://shop.ghent.com/product/m1-procelain-magnetic-whiteboard-aluminum-frame/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Drawing",
+"page": "https://res.cloudinary.com/iwh/image/upload/q_auto%2Cg_center/assets/1/26/Ghent-M4-Series-InstallationInstructions.PDF",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Tray",
+"page": "https://extrude-a-trim.com/product/fr7255/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Drawing",
+"page": "https://extrude-a-trim.com/product/fr7255/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Hanger",
+"page": "https://www.schoolfix.com/extra-whiteboard-wall-mounting-l-bracket-kit",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Board",
+"page": "https://www.worthingtondirect.com/dry-erase-porcelain-steel-panels",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Board",
+"page": "https://www.allwhiteboard.com/product/single-side-dry-erase-aluminium-frame-hang-whiteboard/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Eraser",
+"page": "https://www.webstaurantstore.com/universal-unv43663-5-x-1-3-4-synthetic-wool-felt-dry-erase-eraser/328UNV43663.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Eraser",
+"page": "https://www.webstaurantstore.com/universal-unv43663-5-x-1-3-4-synthetic-wool-felt-dry-erase-eraser/328UNV43663.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Eraser",
+"page": "https://www.webstaurantstore.com/universal-unv43663-5-x-1-3-4-synthetic-wool-felt-dry-erase-eraser/328UNV43663.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Eraser",
+"page": "https://www.webstaurantstore.com/universal-unv43663-5-x-1-3-4-synthetic-wool-felt-dry-erase-eraser/328UNV43663.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Marker",
+"page": "https://www.webstaurantstore.com/aarco-m-4-dry-erase-markers-pack-of-4-pack/116M4.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Marker",
+"page": "https://www.webstaurantstore.com/aarco-m-4-dry-erase-markers-pack-of-4-pack/116M4.html",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Marker",
+"page": "https://www.webstaurantstore.com/aarco-m-4-dry-erase-markers-pack-of-4-pack/116M4.html",
+"msg": "This photo is only on its own website and cannot be shown here."
 }
 ]
 },
