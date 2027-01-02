@@ -9714,24 +9714,24 @@
 "what": "12-staff-and-kitchen/tall-locker",
 "name": "Tall locker",
 "place": "Staff and kitchen",
-"status": "merged",
-"pr": "https://github.com/genesisdone/sr2-remodelling/pull/67",
+"status": "review",
+"pr": "",
 "triangles": [
-4896,
-1168,
-432,
+5912,
+1172,
+412,
 184
 ],
-"note": "",
-"rev": "5415a383df",
-"updated": "2026-12-24T05:21Z",
-"thumb": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/latest_front.webp",
+"note": "Changed for the group's part check, which it passes; it is already in the game list. The air slots are wider and sit where the game has them; before, they were too narrow. The handles are black steel with worn edges and hexagon bolts, and the hinges show their joints. Size and the worn grey paint are the same.",
+"rev": "88e5f02b93",
+"updated": "2027-01-02T01:27Z",
+"thumb": "pics/12-staff-and-kitchen/tall-locker/latest_front.webp?88e5f02b93",
 "proof": [
 {
 "t": "Overview: original beside new, and all four levels",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/tall-locker/sheet-look.webp?238448b59a",
+"u": "pics/12-staff-and-kitchen/tall-locker/sheet-look.webp?1b7b19096e",
 "t": ""
 }
 ]
@@ -9740,7 +9740,7 @@
 "t": "All close-ups",
 "im": [
 {
-"u": "pics/12-staff-and-kitchen/tall-locker/sheet-all.webp?aa56ba8000",
+"u": "pics/12-staff-and-kitchen/tall-locker/sheet-all.webp?a8f9194c99",
 "t": ""
 }
 ]
@@ -9749,11 +9749,11 @@
 "t": "Front, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/original_front.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/original_front.webp?88e5f02b93",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/latest_front.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/latest_front.webp?88e5f02b93",
 "t": "New"
 }
 ]
@@ -9762,11 +9762,11 @@
 "t": "Back, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/original_back.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/original_back.webp?88e5f02b93",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/latest_back.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/latest_back.webp?88e5f02b93",
 "t": "New"
 }
 ]
@@ -9775,11 +9775,11 @@
 "t": "Side, original and new",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/original_side.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/original_side.webp?88e5f02b93",
 "t": "Original"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/latest_side.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/latest_side.webp?88e5f02b93",
 "t": "New"
 }
 ]
@@ -9788,7 +9788,7 @@
 "t": "Close-up: louver",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/louver.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/louver.webp?88e5f02b93",
 "t": ""
 }
 ]
@@ -9797,7 +9797,7 @@
 "t": "Close-up: pull",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/pull.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/pull.webp?88e5f02b93",
 "t": ""
 }
 ]
@@ -9806,7 +9806,7 @@
 "t": "Close-up: hinge",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/hinge.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/hinge.webp?88e5f02b93",
 "t": ""
 }
 ]
@@ -9815,7 +9815,7 @@
 "t": "Close-up: foot",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/foot.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/foot.webp?88e5f02b93",
 "t": ""
 }
 ]
@@ -9824,19 +9824,19 @@
 "t": "Front, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/latest_front.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/latest_front.webp?88e5f02b93",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/lod1_front.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/lod1_front.webp?88e5f02b93",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/lod2_front.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/lod2_front.webp?88e5f02b93",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/lod3_front.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/lod3_front.webp?88e5f02b93",
 "t": "Level 3"
 }
 ]
@@ -9845,19 +9845,19 @@
 "t": "Front, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/wire0_front.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/wire0_front.webp?88e5f02b93",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/wire1_front.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/wire1_front.webp?88e5f02b93",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/wire2_front.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/wire2_front.webp?88e5f02b93",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/wire3_front.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/wire3_front.webp?88e5f02b93",
 "t": "Level 3"
 }
 ]
@@ -9866,19 +9866,19 @@
 "t": "Back, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/latest_back.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/latest_back.webp?88e5f02b93",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/lod1_back.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/lod1_back.webp?88e5f02b93",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/lod2_back.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/lod2_back.webp?88e5f02b93",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/lod3_back.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/lod3_back.webp?88e5f02b93",
 "t": "Level 3"
 }
 ]
@@ -9887,19 +9887,19 @@
 "t": "Back, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/wire0_back.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/wire0_back.webp?88e5f02b93",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/wire1_back.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/wire1_back.webp?88e5f02b93",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/wire2_back.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/wire2_back.webp?88e5f02b93",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/wire3_back.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/wire3_back.webp?88e5f02b93",
 "t": "Level 3"
 }
 ]
@@ -9908,19 +9908,19 @@
 "t": "Side, levels of detail, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/latest_side.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/latest_side.webp?88e5f02b93",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/lod1_side.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/lod1_side.webp?88e5f02b93",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/lod2_side.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/lod2_side.webp?88e5f02b93",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/lod3_side.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/lod3_side.webp?88e5f02b93",
 "t": "Level 3"
 }
 ]
@@ -9929,19 +9929,19 @@
 "t": "Side, wireframes, near to far",
 "im": [
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/wire0_side.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/wire0_side.webp?88e5f02b93",
 "t": "Level 0"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/wire1_side.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/wire1_side.webp?88e5f02b93",
 "t": "Level 1"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/wire2_side.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/wire2_side.webp?88e5f02b93",
 "t": "Level 2"
 },
 {
-"u": "https://raw.githubusercontent.com/genesisdone/sr2-remodelling/main/remakes/12-staff-and-kitchen/tall-locker/wire3_side.webp",
+"u": "pics/12-staff-and-kitchen/tall-locker/wire3_side.webp?88e5f02b93",
 "t": "Level 3"
 }
 ]
@@ -9977,6 +9977,41 @@
 "big": "https://commons.wikimedia.org/wiki/Special:FilePath/ASTRONAUT_CONRAD%2C_CHARLES_-_SKYLAB-II_-_JSC.jpg"
 }
 ]
+},
+{
+"t": "Locker body",
+"page": "https://madisonliquidators.com/item/single-locker-standard/105055/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Locker door",
+"page": "https://materialflow.com/p/locker-doors-2/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Door louver",
+"page": "https://www.lyonworkspace.com/product/standard-steel-six-tier-locker-3-wide/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Door louver",
+"page": "https://www.lyonworkspace.com/product/standard-steel-six-tier-locker-3-wide/",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Door hinge",
+"page": "https://www.schoolfix.com/penco-locker-door-hinge",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Bar pull",
+"page": "https://handleco.co.za/products/flat-bar-cabinet-handle-160mm",
+"msg": "This photo is only on its own website and cannot be shown here."
+},
+{
+"t": "Drawing",
+"page": "https://www.tennsco.com/AppFiles/INSTRUCTIONS/49B105_1051220_Single%20Tier%20One%20Wide%20Locker%20Unassembled.pdf",
+"msg": "This photo is only on its own website and cannot be shown here."
 }
 ]
 },
